@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check locale-specific preview media, shared music and English fallbacks."""
+"""Check locale-specific preview media, shared music and complete language coverage."""
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -36,7 +36,7 @@ def main(rendered=None):
     english = Previews()
     english.feed((rendered / 'index.html').read_text())
     locales = sorted(path.stem for path in (ROOT / '_data/i18n').iterdir() if path.is_file())
-    assert set(manifest) <= set(locales), 'Unknown site locale in media mapping'
+    assert set(manifest) == set(locales) - {'en'}, 'Every non-English locale must have translated preview media'
     assert 'en' not in manifest, 'English previews must keep their approved assets'
     for locale in locales:
         slug = {'en': '', 'pt-PT': 'pt', 'pt-BR': 'pt-br', 'zh-Hant': 'zh-hant'}.get(locale, locale)
@@ -72,7 +72,7 @@ def main(rendered=None):
             else:
                 for attr in ('src', 'poster', 'data-stream', 'data-compatible', 'width', 'height'):
                     assert media.get(attr) == english.media[key].get(attr), (locale, key, 'broken English fallback')
-    print(f'Verified localized preview media in {len(manifest)} locales and shared/fallback media across all {len(locales)} homepages.')
+    print(f'Verified translated preview media in {len(manifest)} locales, plus English and shared music across all {len(locales)} homepages.')
 
 
 if __name__ == '__main__':

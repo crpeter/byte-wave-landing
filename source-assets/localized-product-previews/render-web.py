@@ -17,6 +17,9 @@ LOCALES = {
     'pt-BR': 'pt-BR', 'pt-PT': 'pt-PT', 'ro': 'ro', 'sk': 'sk',
     'sl': 'sl-SI', 'sv': 'sv', 'th': 'th', 'tr': 'tr', 'uk': 'uk',
     'vi': 'vi', 'zh-Hant': 'zh-Hant',
+    'bg': 'bg', 'bs': 'bs', 'et': 'et', 'ha': 'ha', 'is': 'is',
+    'km': 'km', 'lt': 'lt', 'lv': 'lv', 'mk': 'mk', 'qu': 'qu',
+    'sq': 'sq', 'sw': 'sw', 'yo': 'yo',
 }
 
 
@@ -77,10 +80,15 @@ def render(entry):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--jobs', type=int, default=2)
+    parser.add_argument('--locales', nargs='+', choices=sorted(LOCALES),
+                        help='Render only these site locales and preserve existing mappings')
     args = parser.parse_args()
-    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        manifest = dict(pool.map(render, LOCALES.items()))
     target = ROOT / '_data/home_preview_media_localized.json'
+    manifest = json.loads(target.read_text()) if args.locales and target.exists() else {}
+    selected = {locale: LOCALES[locale] for locale in (args.locales or LOCALES)}
+    with ThreadPoolExecutor(max_workers=args.jobs) as pool:
+        manifest.update(pool.map(render, selected.items()))
+    manifest = dict(sorted(manifest.items()))
     target.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     print(f'Wrote media mappings for {len(manifest)} site locales.', flush=True)
 
