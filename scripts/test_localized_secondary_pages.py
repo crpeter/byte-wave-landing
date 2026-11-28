@@ -492,7 +492,7 @@ print("Verified localized homepage reading links for the new feed and editing gu
 # Cover the replacement section in every site locale, including English and
 # the additional languages outside the original secondary-page rollout.
 preview_locales = sorted(path.stem for path in (SOURCE / "_data/i18n").iterdir() if path.is_file())
-english_heading = "Edit on your device. Audio-aware effects. Build your own filters."
+english_heading = "Edit on your device."
 for lang in preview_locales:
     slug = "" if lang == "en" else LOCALES.get(lang, lang.lower())
     prefix = f"/{slug}" if slug else ""
