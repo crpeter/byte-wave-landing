@@ -1,6 +1,6 @@
 # English homepage product previews
 
-These shared assets appear on every localized homepage with translated headings, captions, image descriptions and player labels. Text embedded in the media remains English until localized media is supplied.
+These English assets are the defaults for the homepage previews. The first and third panels use localized media when supplied in `_data/home_preview_media_localized.json`; otherwise they retain these English assets with translated headings, captions, image descriptions and player labels. The text-free music video remains shared.
 
 | Source upload | Website asset | Use |
 | --- | --- | --- |
@@ -37,11 +37,13 @@ The page initially loads posters, with video loading on play. Playback starts mu
 
 The section heading is:
 
-**Edit on your device. Audio-aware effects. Build your own filters.**
+**Edit on your device.**
 
 There is no repeated “Make something real” heading or explanatory paragraph.
 
 Localized copy lives in `_data/home_previews/`, and shared asset mappings live in `_data/home_preview_media.yml`, rendered by `_includes/home-product-previews.html`. On desktop, the three previews have equal image height and widths proportional to their actual source ratios. The 9:16 music video is wider than the App Store screenshots; nothing is cropped, stretched or letterboxed. On mobile, panels stack and each retains its source ratio. To replace the effects still with a video later, add the video and poster, then replace its `image` field with `video` and `poster` fields in the shared media file.
+
+Localized media overrides are selected independently for each panel. See `source-assets/localized-product-previews/README.md` for the App Store locale mappings and reproducible web preparation.
 
 ## Adding or replacing assets
 
