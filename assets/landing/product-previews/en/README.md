@@ -5,7 +5,7 @@ These assets appear on the English homepage only. The other languages retain the
 | Source upload | Website asset | Use |
 | --- | --- | --- |
 | `2.mp4` | `edit-locally.mp4` | English Edit locally preview, supplied for the brightness-corrected version |
-| `source-assets/music-wakes-the-light/BBF59C2D-705B-43B1-A19D-05F31195F936-stamped.MOV` | `music-wakes-the-light-hable.mp4` | Full 2:59 English Music wakes the light preview, including the supplied ending credit |
+| `source-assets/music-wakes-the-light/BBF59C2D-705B-43B1-A19D-05F31195F936-stamped.MOV` | `music-wakes-the-light-gamut.mp4` | Full 2:59 English Music wakes the light preview, including the supplied ending credit |
 | `06-code-your-own-effects.png` | `code-your-own-effects.png` | Original effects screenshot; no effects video supplied yet |
 
 ## Edit locally
@@ -18,13 +18,16 @@ The standalone MP4 is 720 × 1560, H.264 CRF 20, maximum video rate 2400 kb/s, o
 
 The full uploaded source is 1080 × 1920, 10-bit HEVC HLG, with Display P3 primaries and BT.2020 non-constant-luminance matrix metadata. The primary HLS stream is **720 × 1280 H.264 SDR Rec.709**, 30 fps, CRF 20 with a 2400 kb/s ceiling. The compatibility-only MP4 is 360 × 640, 30 fps, CRF 23 with a 330 kb/s ceiling to fit the upload connector’s 16 MiB request limit. The MP4 has fast-start headers. Both copy the original AAC audio without changing its level. Duration is approximately 179.32 seconds. No crop or trim is applied; the supplied ending credit remains part of the video. The source is retained in Git LFS and excluded from the published site.
 
-Color conversion reuses the accepted November 22 App Store recipe from `ByteWave-Brighter-SDR-Fix.zip`, `brightness-fix/scripts/bw_refresh_media.py` (`bytewave-hlg-hable-npl100-peak10-no-polish-v1`). It explicitly decodes the source primaries, transfer, matrix and range, applies Hable with fixed peak=10, and dithers to limited-range Rec.709. No additional contrast or saturation pass is applied. This replaces the incorrect Mobius website conversion. The exact conversion, before resizing, is:
+Color conversion uses libplacebo's Hable tone mapping with **perceptual gamut mapping** to SDR Rec.709. The earlier App Store CPU recipe used `desat=0` and a direct P3-to-709 matrix conversion; it retained excessively saturated magenta/cyan in this HDR globe. The replacement compresses colors into the SDR gamut instead of hard-clipping them. It reads the source's Display P3 primaries, HLG transfer and BT.2020 matrix independently. Peak detection and contrast recovery are disabled, so the conversion stays fixed as the globe pulses. No global saturation, brightness or contrast adjustment is added.
+
+The exact filter, producing the 720 × 1280 primary stream, is:
 
 ```text
-zscale=pin=smpte432:tin=arib-std-b67:min=bt2020nc:rin=limited:t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:peak=10:desat=0,zscale=t=bt709:m=bt709:r=limited:dither=error_diffusion,format=yuv420p
+zscale=w=720:h=1280,libplacebo=colorspace=bt709:color_primaries=bt709:color_trc=bt709:range=tv:tonemapping=hable:gamut_mode=perceptual:peak_detect=0:contrast_recovery=0,format=yuv420p,fps=30
 ```
 
-The HLS stream packages the 2400 kb/s encode into 4-second fragmented-MP4 segments, with a keyframe at each segment boundary. Its playlist advertises independent segments. The poster comes from that encode at 00:00:05. The converted frames are split into 720 × 1280 and 360 × 640 encodes, both at 30 fps. The fallback is not re-encoded from the HLS copy. The primary stream retains its higher resolution and bitrate. New `music-wakes-the-light-hable` filenames prevent reusing cached media from the previous color conversion.
+Run `bash source-assets/music-wakes-the-light/render-web.sh` to reproduce both encodes, the HLS package and poster. It requires FFmpeg with libplacebo and a Vulkan device; a software Vulkan implementation also works. This runs only when replacing the media, never in GitHub Actions or the Jekyll build.
+The HLS stream packages the 2400 kb/s encode into 4-second fragmented-MP4 segments, with a keyframe at each segment boundary. Its playlist advertises independent segments. The poster comes from that encode at 00:00:05. The converted 720 × 1280 frames are split before encoding; one branch is resized to 360 × 640 for the fallback, both at 30 fps. The fallback is not re-encoded from the HLS copy. The primary stream retains its higher resolution and bitrate. New `music-wakes-the-light-gamut` filenames prevent reusing cached media from the previous color conversion.
 
 The final five seconds credit **“Helios” by Scott Buckley, released under CC BY 4.0**, including the track and license URLs. See [track](https://www.scottbuckley.com.au/library/helios/), [license](https://creativecommons.org/licenses/by/4.0/) and `source-assets/music-wakes-the-light/credit.yml`. This web conversion copies the supplied audio unchanged; it does not assume the edits used in the earlier preview.
 
