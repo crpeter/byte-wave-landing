@@ -17,6 +17,42 @@
       }
     }
   },
+  "bg": {
+    "source_locale": "bg",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/bg/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/bg/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/bg/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
+  "bs": {
+    "source_locale": "bs",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/bs/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/bs/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/bs/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
   "cs": {
     "source_locale": "cs",
     "items": {
@@ -107,6 +143,24 @@
       }
     }
   },
+  "et": {
+    "source_locale": "et",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/et/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/et/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/et/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
   "fi": {
     "source_locale": "fi",
     "items": {
@@ -143,6 +197,24 @@
       }
     }
   },
+  "ha": {
+    "source_locale": "ha",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/ha/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/ha/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/ha/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
   "hr": {
     "source_locale": "hr",
     "items": {
@@ -156,6 +228,24 @@
       "code-your-own-effects": {
         "id": "code-your-own-effects",
         "image": "/assets/landing/product-previews/hr/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
+  "is": {
+    "source_locale": "is",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/is/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/is/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/is/code-your-own-effects.png",
         "width": 1320,
         "height": 2868
       }
@@ -197,6 +287,24 @@
       }
     }
   },
+  "km": {
+    "source_locale": "km",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/km/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/km/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/km/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
   "ko": {
     "source_locale": "ko",
     "items": {
@@ -210,6 +318,60 @@
       "code-your-own-effects": {
         "id": "code-your-own-effects",
         "image": "/assets/landing/product-previews/ko/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
+  "lt": {
+    "source_locale": "lt",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/lt/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/lt/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/lt/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
+  "lv": {
+    "source_locale": "lv",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/lv/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/lv/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/lv/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
+  "mk": {
+    "source_locale": "mk",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/mk/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/mk/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/mk/code-your-own-effects.png",
         "width": 1320,
         "height": 2868
       }
@@ -305,6 +467,24 @@
       }
     }
   },
+  "qu": {
+    "source_locale": "qu",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/qu/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/qu/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/qu/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
   "ro": {
     "source_locale": "ro",
     "items": {
@@ -359,6 +539,24 @@
       }
     }
   },
+  "sq": {
+    "source_locale": "sq",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/sq/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/sq/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/sq/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
   "sv": {
     "source_locale": "sv",
     "items": {
@@ -372,6 +570,24 @@
       "code-your-own-effects": {
         "id": "code-your-own-effects",
         "image": "/assets/landing/product-previews/sv/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
+  "sw": {
+    "source_locale": "sw",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/sw/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/sw/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/sw/code-your-own-effects.png",
         "width": 1320,
         "height": 2868
       }
@@ -444,6 +660,24 @@
       "code-your-own-effects": {
         "id": "code-your-own-effects",
         "image": "/assets/landing/product-previews/vi/code-your-own-effects.png",
+        "width": 1320,
+        "height": 2868
+      }
+    }
+  },
+  "yo": {
+    "source_locale": "yo",
+    "items": {
+      "edit-locally": {
+        "id": "edit-locally",
+        "video": "/assets/landing/product-previews/yo/edit-locally.mp4",
+        "poster": "/assets/landing/product-previews/yo/edit-locally.jpg",
+        "width": 886,
+        "height": 1920
+      },
+      "code-your-own-effects": {
+        "id": "code-your-own-effects",
+        "image": "/assets/landing/product-previews/yo/code-your-own-effects.png",
         "width": 1320,
         "height": 2868
       }

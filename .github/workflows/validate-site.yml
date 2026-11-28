@@ -61,6 +61,7 @@ jobs:
           python3 scripts/test_technical_provenance_guides.py
           python3 scripts/test_comparison_tutorial_translations.py
           python3 scripts/test_expanded_languages.py
+          python3 scripts/test_localized_product_previews.py
       - name: Test site validation rules
         if: steps.scope.outputs.validator == 'true'
         run: python3 scripts/test_site_validation.py

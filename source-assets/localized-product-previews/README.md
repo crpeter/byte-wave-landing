@@ -52,14 +52,23 @@ The template retains the source aspect ratios and uses native MP4 playback with
 the existing shared player's recovery and open-video fallback. No duplicate HLS
 copy is generated for these short localized videos.
 
-The 27 uploaded locale folders provide 26 site locales. `ar-SA`, `de-DE`, `es-ES`,
+The original 27 App Store locale folders provide 26 site locales. `ar-SA`, `de-DE`, `es-ES`,
 `fr-FR`, `nl-NL` and `sl-SI` map to `ar`, `de`, `es`, `fr`, `nl` and `sl`; other
 mapped locale codes retain their names. Both Portuguese variants remain separate.
 The site has one Spanish page, which uses `es-ES`; `es-MX` is retained as a source
 without generating an unused web copy.
 
-English keeps its existing media. The 13 site locales without supplied assets
-(`bg`, `bs`, `et`, `ha`, `is`, `km`, `lt`, `lv`, `mk`, `qu`, `sq`, `sw`, `yo`)
-fall back to English media with their translated page copy. Only the first and
-third panels are overridden. The approved text-free music video, its poster,
+The additional website renders cover `bg`, `bs`, `et`, `ha`, `is`, `km`, `lt`,
+`lv`, `mk`, `qu`, `sq`, `sw` and `yo`. Their source folders use the site locale
+codes directly and include matching review posters. These were rendered from
+the clean masters using the approved brightness-proof pipeline and reviewed
+before upload. All 39 non-English site locales now have translated first and
+third previews. English keeps its existing media. Only the first and third
+panels are overridden. The approved text-free music video, its poster,
 color conversion and ending credit remain shared across all 40 homepages.
+
+To prepare only a newly uploaded batch while preserving previous mappings:
+
+```sh
+python3 source-assets/localized-product-previews/render-web.py --locales bg bs et ha is km lt lv mk qu sq sw yo
+```
