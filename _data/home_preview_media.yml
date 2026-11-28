@@ -1,0 +1,16 @@
+- id: edit-locally
+  video: /assets/landing/product-previews/en/edit-locally.mp4
+  stream: /assets/landing/product-previews/en/edit-locally/playlist.m3u8
+  poster: /assets/landing/product-previews/en/edit-locally.jpg
+  width: 886
+  height: 1920
+- id: music-wakes-the-light
+  video: /assets/landing/product-previews/en/music-wakes-the-light-gamut.mp4
+  stream: /assets/landing/product-previews/en/music-wakes-the-light-gamut/playlist.m3u8
+  poster: /assets/landing/product-previews/en/music-wakes-the-light-gamut.jpg
+  width: 720
+  height: 1280
+- id: code-your-own-effects
+  image: /assets/landing/product-previews/en/code-your-own-effects.png
+  width: 942
+  height: 2048

@@ -1,0 +1,11 @@
+title: 내 기기에서 편집하세요. 소리에 반응하는 효과. 나만의 필터를 만드세요.
+gallery: ByteWave로 만든 영상 보기
+open_video: 동영상 열기
+items:
+  edit-locally:
+    title: 기기에서 바로 편집하세요.
+  music-wakes-the-light:
+    title: 음악이 빛을 깨웁니다.
+  code-your-own-effects:
+    title: 나만의 효과를 코딩하세요.
+    alt: iPad의 ByteWave 셰이더 편집기. 코드 옆에 노을과 해변 영상을 조합한 효과의 실시간 미리보기가 표시되어 있습니다

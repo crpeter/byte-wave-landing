@@ -473,18 +473,47 @@ for name, counts in article_counts.items():
                 assert f'href="/{route}"' not in privacy_guide, (lang, "English privacy guide link", route)
 print(f"Verified {len(article_counts) * len(LOCALES)} translated articles, paragraph and list counts, citations and related reading.")
 
+# The new preview section replaces the old animated-caption feature link.
+# Keep the localized Tutorials entry point here; the directory checks above
+# already require its animated-captions card and translated destination.
 for lang, slug in LOCALES.items():
     home = (RENDERED / slug / "index.html").read_text()
     for route in (
         "blog/reduce-ai-videos-facebook-feed.html", "blog/reduce-ai-content-tiktok-feed.html",
         "blog/tired-of-ai-videos-social-media.html", "blog/free-capcut-alternative-2026.html",
         "blog/provenance.html#signed-exports", "blog/tools-newsrooms-check-ai-generated-media.html",
-        "gallery/", "tutorials/animated-captions/", "tutorials/check-c2pa-content-credentials/",
+        "gallery/", "tutorials/", "tutorials/check-c2pa-content-credentials/",
         "tutorials/motion-blur/",
     ):
         assert f'href="/{slug}/{route}"' in home, (lang, route, "homepage reading link")
         assert f'href="/{route}"' not in home, (lang, route, "English homepage link")
 print("Verified localized homepage reading links for the new feed and editing guides.")
+
+# Cover the replacement section in every site locale, including English and
+# the additional languages outside the original secondary-page rollout.
+preview_locales = sorted(path.stem for path in (SOURCE / "_data/i18n").iterdir() if path.is_file())
+english_heading = "Edit on your device. Audio-aware effects. Build your own filters."
+for lang in preview_locales:
+    slug = "" if lang == "en" else LOCALES.get(lang, lang.lower())
+    prefix = f"/{slug}" if slug else ""
+    assert (SOURCE / "_data/home_previews" / f"{lang}.yml").is_file(), (lang, "missing preview translation")
+    home = (RENDERED / slug / "index.html").read_text()
+    section = re.search(r'<section class="product-previews"[^>]*>(.*?)</section>', home, re.S)
+    assert section, (lang, "missing product previews")
+    preview = section[1]
+    heading = re.search(r'<h2 id="showcase-title">([^<]+)</h2>', preview)
+    assert heading and unescape(heading[1]).strip(), (lang, "empty preview heading")
+    assert (unescape(heading[1]) == english_heading) == (lang == "en"), (lang, "preview heading language")
+    captions = re.findall(r'<h3 id="preview-([^"]+)-title">([^<]+)</h3>', preview)
+    assert [key for key, _ in captions] == ["edit-locally", "music-wakes-the-light", "code-your-own-effects"], (lang, "preview cards")
+    assert all(unescape(text).strip() for _, text in captions), (lang, "empty preview caption")
+    parsed = Markup(); parsed.feed(preview)
+    assert (parsed.h2, parsed.gallery_figcaption, parsed.gallery_video, parsed.video_with_labels) == (1, 3, 2, 2), (lang, "preview structure")
+    assert re.search(r'<img\b[^>]*alt="[^"]+"', preview), (lang, "missing preview image description")
+    assert f'href="{prefix}/gallery/"' in preview, (lang, "preview gallery destination")
+    labels = re.findall(r'data-bw-labels="([^"]+)"', preview)
+    assert all(json.loads(unescape(label)).get("play", "").strip() for label in labels), (lang, "empty player labels")
+print(f"Verified product previews in all {len(preview_locales)} site locales: headings, captions, media labels and gallery links.")
 
 from test_expanded_blog_guides import main as check_expanded_blog_guides
 check_expanded_blog_guides()
