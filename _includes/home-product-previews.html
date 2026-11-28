@@ -3,7 +3,9 @@
         <h2 id="showcase-title">{{ home_previews.title | escape }}</h2>
     </div>
     <div class="product-previews-grid">
-        {% for preview in site.data.home_preview_media %}
+        {% assign localized_media = site.data.home_preview_media_localized[page.lang] %}
+        {% for shared_preview in site.data.home_preview_media %}
+        {% assign preview = localized_media.items[shared_preview.id] | default: shared_preview %}
         {% assign preview_copy = home_previews.items[preview.id] %}
         <figure class="product-preview" style="--preview-ratio: {{ preview.width }} / {{ preview.height }}; --preview-weight: {{ preview.width | times: 1.0 | divided_by: preview.height }}">
             {% if preview.video %}

@@ -515,5 +515,8 @@ for lang in preview_locales:
     assert all(json.loads(unescape(label)).get("play", "").strip() for label in labels), (lang, "empty player labels")
 print(f"Verified product previews in all {len(preview_locales)} site locales: headings, captions, media labels and gallery links.")
 
+from test_localized_product_previews import main as check_localized_product_previews
+check_localized_product_previews()
+
 from test_expanded_blog_guides import main as check_expanded_blog_guides
 check_expanded_blog_guides()
