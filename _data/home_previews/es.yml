@@ -1,0 +1,12 @@
+title: Edita en tu dispositivo. Efectos que reaccionan al audio. Crea tus propios filtros.
+gallery: Ver videos hechos con ByteWave
+open_video: Abrir video
+items:
+  edit-locally:
+    title: Edita en local.
+  music-wakes-the-light:
+    title: La música despierta la luz.
+  code-your-own-effects:
+    title: Programa tus propios efectos.
+    alt: El editor de shaders de ByteWave en un iPad, con código junto a una vista previa en vivo de un efecto que
+      combina tomas del atardecer y la playa

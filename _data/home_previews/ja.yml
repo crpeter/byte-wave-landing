@@ -1,0 +1,11 @@
+title: デバイス上で編集。音に反応するエフェクト。自分だけのフィルターを作ろう。
+gallery: ByteWaveで作った動画を見る
+open_video: 動画を開く
+items:
+  edit-locally:
+    title: デバイス上で編集。
+  music-wakes-the-light:
+    title: 音楽が光を呼び覚ます。
+  code-your-own-effects:
+    title: 自分だけのエフェクトをコードで作ろう。
+    alt: iPad上のByteWaveシェーダーエディタ。コードの横に、夕日とビーチの映像を組み合わせたエフェクトのライブプレビューが表示されている
