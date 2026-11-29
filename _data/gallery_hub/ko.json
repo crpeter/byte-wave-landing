@@ -22,13 +22,6 @@
       "alt": "The All Scroll. 석양, 해안선, 일상의 순간이 열을 따라 스크롤됩니다."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "가로 스크롤 · 파도",
-      "effect": "물결 형태로 왜곡되는 가로 스크롤.",
-      "action": "Layout 살펴보기",
-      "alt": "가로 스크롤 · 파도. 물결 형태로 왜곡되는 가로 스크롤."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "왜곡된 석양",
       "effect": "ByteWave Layout · 굽이치는 석양 띠.",
@@ -90,6 +83,13 @@
       "effect": "뫼비우스 왜곡을 적용한 첫 번째 가로 스크롤 레이아웃.",
       "action": "Layout 살펴보기",
       "alt": "가로 스크롤 · 뫼비우스. 뫼비우스 왜곡을 적용한 첫 번째 가로 스크롤 레이아웃."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "가로 스크롤 · 파도",
+      "effect": "물결 형태로 왜곡되는 가로 스크롤.",
+      "action": "Layout 살펴보기",
+      "alt": "가로 스크롤 · 파도. 물결 형태로 왜곡되는 가로 스크롤."
     },
     {
       "id": "sunset-hexagons-landscape",

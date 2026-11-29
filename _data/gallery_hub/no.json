@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Rullende kolonner med solnedganger, kystlinjer og hverdagsøyeblikk."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horisontal rulling · Bølger",
-      "effect": "Horisontal rulling med bølgeforvrengning.",
-      "action": "Utforsk Layout",
-      "alt": "Horisontal rulling · Bølger. Horisontal rulling med bølgeforvrengning."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Forvrengt solnedgang",
       "effect": "ByteWave Layout · Buede solnedgangsbånd.",
@@ -90,6 +83,13 @@
       "effect": "Vårt første horisontalt rullende oppsett med Möbius-effekt.",
       "action": "Utforsk Layout",
       "alt": "Horisontal rulling · Möbius. Vårt første horisontalt rullende oppsett med Möbius-effekt."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horisontal rulling · Bølger",
+      "effect": "Horisontal rulling med bølgeforvrengning.",
+      "action": "Utforsk Layout",
+      "alt": "Horisontal rulling · Bølger. Horisontal rulling med bølgeforvrengning."
     },
     {
       "id": "sunset-hexagons-landscape",

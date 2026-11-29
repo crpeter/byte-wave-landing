@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Pomicanje kolona zalazaka sunca, obala i svakodnevnih trenutaka."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Vodoravno kretanje",
-      "effect": "Horizontalno kretanje sa valnim deformacijama.",
-      "action": "Istraži Layout od ByteWave",
-      "alt": "Vodoravno kretanje. Horizontalno kretanje sa valnim deformacijama."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Zalazak sunca",
       "effect": "Layout from ByteWave · curved sunset bands",
@@ -90,6 +83,13 @@
       "effect": "Naš prvi horizontalni raspored, omotan u Möbius warp.",
       "action": "Istraži Layout od ByteWave",
       "alt": "Vodoravno pomicanje · Möbius Warp. Naš prvi horizontalni raspored, omotan u Möbius warp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Vodoravno kretanje",
+      "effect": "Horizontalno kretanje sa valnim deformacijama.",
+      "action": "Istraži Layout od ByteWave",
+      "alt": "Vodoravno kretanje. Horizontalno kretanje sa valnim deformacijama."
     },
     {
       "id": "sunset-hexagons-landscape",

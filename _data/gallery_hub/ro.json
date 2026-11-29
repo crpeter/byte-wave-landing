@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Derularea coloanelor de apusuri de soare, coaste, și momente de zi cu zi."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Derulare orizontală · Valuri",
-      "effect": "Derulare orizontală cu o răsucire a valului.",
-      "action": "Explorează Layout din ByteWave",
-      "alt": "Derulare orizontală · Valuri. Derulare orizontală cu o răsucire a valului."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Apus de soare deformat",
       "effect": "Layout din ByteWave · benzi curbate de apus de soare",
@@ -90,6 +83,13 @@
       "effect": "Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius.",
       "action": "Explorează Layout din ByteWave",
       "alt": "Derulare orizontală · Deformare Möbius. Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Derulare orizontală · Valuri",
+      "effect": "Derulare orizontală cu o răsucire a valului.",
+      "action": "Explorează Layout din ByteWave",
+      "alt": "Derulare orizontală · Valuri. Derulare orizontală cu o răsucire a valului."
     },
     {
       "id": "sunset-hexagons-landscape",

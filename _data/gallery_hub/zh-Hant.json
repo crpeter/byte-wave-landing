@@ -22,13 +22,6 @@
       "alt": "The All Scroll. 夕陽、海岸與日常片刻沿著欄位滑動。"
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "水平捲動 · 波浪",
-      "effect": "水平捲動搭配波浪形變。",
-      "action": "探索 Layout",
-      "alt": "水平捲動 · 波浪. 水平捲動搭配波浪形變。"
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "扭曲的夕陽",
       "effect": "ByteWave Layout · 彎曲的夕陽色帶。",
@@ -90,6 +83,13 @@
       "effect": "第一個水平捲動 Layout，加上莫比烏斯變形。",
       "action": "探索 Layout",
       "alt": "水平捲動 · 莫比烏斯. 第一個水平捲動 Layout，加上莫比烏斯變形。"
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "水平捲動 · 波浪",
+      "effect": "水平捲動搭配波浪形變。",
+      "action": "探索 Layout",
+      "alt": "水平捲動 · 波浪. 水平捲動搭配波浪形變。"
     },
     {
       "id": "sunset-hexagons-landscape",

@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Gün batımları, kıyılar ve gündelik anlardan kaydırılan sütunlar."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Yatay kaydırma · Dalgalar",
-      "effect": "Dalga bükümüyle yatay kaydırma.",
-      "action": "Layout'u keşfet",
-      "alt": "Yatay kaydırma · Dalgalar. Dalga bükümüyle yatay kaydırma."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Bükülmüş gün batımı",
       "effect": "ByteWave Layout · Kıvrımlı gün batımı bantları.",
@@ -90,6 +83,13 @@
       "effect": "Möbius bükümüne sahip ilk yatay kaydırma düzenimiz.",
       "action": "Layout'u keşfet",
       "alt": "Yatay kaydırma · Möbius. Möbius bükümüne sahip ilk yatay kaydırma düzenimiz."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Yatay kaydırma · Dalgalar",
+      "effect": "Dalga bükümüyle yatay kaydırma.",
+      "action": "Layout'u keşfet",
+      "alt": "Yatay kaydırma · Dalgalar. Dalga bükümüyle yatay kaydırma."
     },
     {
       "id": "sunset-hexagons-landscape",

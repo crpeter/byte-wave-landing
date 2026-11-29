@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Drsni stolpci sončnih zahodov, obal in vsakdanjih trenutkov."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Vodoravno drsenje · Valovi",
-      "effect": "Vodoravno drsenje z valovno krivuljo.",
-      "action": "Raziščite Layout od ByteWave",
-      "alt": "Vodoravno drsenje · Valovi. Vodoravno drsenje z valovno krivuljo."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Popačen sončni zahod",
       "effect": "Layout od ByteWave · ukrivljeni pasovi sončnega zahoda",
@@ -90,6 +83,13 @@
       "effect": "Naša prva postavitev z vodoravnim drsenjem, zavita v Möbius warp.",
       "action": "Raziščite Layout od ByteWave",
       "alt": "Vodoravno drsenje · Möbius Poševno drsenje. Naša prva postavitev z vodoravnim drsenjem, zavita v Möbius warp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Vodoravno drsenje · Valovi",
+      "effect": "Vodoravno drsenje z valovno krivuljo.",
+      "action": "Raziščite Layout od ByteWave",
+      "alt": "Vodoravno drsenje · Valovi. Vodoravno drsenje z valovno krivuljo."
     },
     {
       "id": "sunset-hexagons-landscape",

@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Skruna dálka af sólsetur, strandlengjum og daglegum augnablikum."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Lárétt skrun · Waves",
-      "effect": "Lárétt fletti með bylgju varpa.",
-      "action": "Skoða Layout frá ByteWave",
-      "alt": "Lárétt skrun · Waves. Lárétt fletti með bylgju varpa."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Sólsetur",
       "effect": "Layout frá ByteWave · boginn sólsetur hljómsveitir",
@@ -90,6 +83,13 @@
       "effect": "Fyrsta lárétta skrunuppsetningin okkar, vafin í Möbius varp.",
       "action": "Skoða Layout frá ByteWave",
       "alt": "Lárétt fletting · Möbius Breyta. Fyrsta lárétta skrunuppsetningin okkar, vafin í Möbius varp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Lárétt skrun · Waves",
+      "effect": "Lárétt fletti með bylgju varpa.",
+      "action": "Skoða Layout frá ByteWave",
+      "alt": "Lárétt skrun · Waves. Lárétt fletti með bylgju varpa."
     },
     {
       "id": "sunset-hexagons-landscape",

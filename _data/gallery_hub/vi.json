@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Cuộn cột của mặt trời lặn, bờ biển, và những khoảnh khắc hàng ngày."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Cuộn ngang · Sóng",
-      "effect": "Cuộn ngang với biến dạng dạng sóng.",
-      "action": "Tìm hiểu Layout từ ByteWave",
-      "alt": "Cuộn ngang · Sóng. Cuộn ngang với biến dạng dạng sóng."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Mặt trời lặn biến dạng",
       "effect": "Layout từ ByteWave · Các dải hoàng hôn uốn cong",
@@ -90,6 +83,13 @@
       "effect": "Bố cục cuộn ngang đầu tiên của chúng tôi, được uốn theo dạng Möbius.",
       "action": "Tìm hiểu Layout từ ByteWave",
       "alt": "Cuộn ngang · Biến dạng Möbius. Bố cục cuộn ngang đầu tiên của chúng tôi, được uốn theo dạng Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Cuộn ngang · Sóng",
+      "effect": "Cuộn ngang với biến dạng dạng sóng.",
+      "action": "Tìm hiểu Layout từ ByteWave",
+      "alt": "Cuộn ngang · Sóng. Cuộn ngang với biến dạng dạng sóng."
     },
     {
       "id": "sunset-hexagons-landscape",

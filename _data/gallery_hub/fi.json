@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Vierittäviä sarakkeita, joissa näkyy auringonlaskuja, rantoja ja arjen hetkiä."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Vaakavieritys · Aallot",
-      "effect": "Vaakavieritys aaltovääristymällä.",
-      "action": "Tutustu Layoutiin",
-      "alt": "Vaakavieritys · Aallot. Vaakavieritys aaltovääristymällä."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Vääristynyt auringonlasku",
       "effect": "ByteWave Layout · Kaarevat auringonlaskukaistat.",
@@ -90,6 +83,13 @@
       "effect": "Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä.",
       "action": "Tutustu Layoutiin",
       "alt": "Vaakavieritys · Möbius. Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Vaakavieritys · Aallot",
+      "effect": "Vaakavieritys aaltovääristymällä.",
+      "action": "Tutustu Layoutiin",
+      "alt": "Vaakavieritys · Aallot. Vaakavieritys aaltovääristymällä."
     },
     {
       "id": "sunset-hexagons-landscape",

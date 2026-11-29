@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Colonne in scorrimento con tramonti, coste e momenti quotidiani."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Scorrimento orizzontale · Onde",
-      "effect": "Scorrimento orizzontale con deformazione a onda.",
-      "action": "Scopri Layout",
-      "alt": "Scorrimento orizzontale · Onde. Scorrimento orizzontale con deformazione a onda."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Tramonto deformato",
       "effect": "Layout di ByteWave · Fasce curve del tramonto.",
@@ -90,6 +83,13 @@
       "effect": "Il nostro primo layout a scorrimento orizzontale, deformato a Möbius.",
       "action": "Scopri Layout",
       "alt": "Scorrimento orizzontale · Möbius. Il nostro primo layout a scorrimento orizzontale, deformato a Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Scorrimento orizzontale · Onde",
+      "effect": "Scorrimento orizzontale con deformazione a onda.",
+      "action": "Scopri Layout",
+      "alt": "Scorrimento orizzontale · Onde. Scorrimento orizzontale con deformazione a onda."
     },
     {
       "id": "sunset-hexagons-landscape",

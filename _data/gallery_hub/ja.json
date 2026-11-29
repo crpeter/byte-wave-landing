@@ -22,13 +22,6 @@
       "alt": "The All Scroll. 夕焼け、海岸、日常の瞬間が列になって流れます。"
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "横スクロール · 波",
-      "effect": "波のようにゆがむ横スクロール。",
-      "action": "Layoutを詳しく見る",
-      "alt": "横スクロール · 波. 波のようにゆがむ横スクロール。"
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "ゆがんだ夕焼け",
       "effect": "ByteWave Layout · 湾曲した夕焼けの帯。",
@@ -90,6 +83,13 @@
       "effect": "初めての横スクロールレイアウトをメビウス状に変形。",
       "action": "Layoutを詳しく見る",
       "alt": "横スクロール · メビウス. 初めての横スクロールレイアウトをメビウス状に変形。"
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "横スクロール · 波",
+      "effect": "波のようにゆがむ横スクロール。",
+      "action": "Layoutを詳しく見る",
+      "alt": "横スクロール · 波. 波のようにゆがむ横スクロール。"
     },
     {
       "id": "sunset-hexagons-landscape",

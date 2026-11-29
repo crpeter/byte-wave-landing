@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Rolování sloupce západy slunce, pobřeží a každodenní okamžiky."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horizontální rolování · Vlny",
-      "effect": "Horizontální rolování s vlnou warp.",
-      "action": "Prozkoumejte Layout z ByteWave",
-      "alt": "Horizontální rolování · Vlny. Horizontální rolování s vlnou warp."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Zkroucený západ slunce",
       "effect": "Layout od ByteWave · zakřivené pásy západu slunce",
@@ -90,6 +83,13 @@
       "effect": "Naše první horizontálně rolující rozvržení, zabalené do Möbius warp.",
       "action": "Prozkoumejte Layout z ByteWave",
       "alt": "Vodorovné posouvání · Möbius Zkroucení. Naše první horizontálně rolující rozvržení, zabalené do Möbius warp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horizontální rolování · Vlny",
+      "effect": "Horizontální rolování s vlnou warp.",
+      "action": "Prozkoumejte Layout z ByteWave",
+      "alt": "Horizontální rolování · Vlny. Horizontální rolování s vlnou warp."
     },
     {
       "id": "sunset-hexagons-landscape",

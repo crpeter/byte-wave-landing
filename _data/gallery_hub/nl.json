@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Scrollende kolommen met zonsondergangen, kustlijnen en alledaagse momenten."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horizontaal scrollen · Golven",
-      "effect": "Horizontaal scrollen met golvende vervorming.",
-      "action": "Ontdek Layout",
-      "alt": "Horizontaal scrollen · Golven. Horizontaal scrollen met golvende vervorming."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Vervormde zonsondergang",
       "effect": "ByteWave Layout · Gebogen zonsondergangbanden.",
@@ -90,6 +83,13 @@
       "effect": "Onze eerste horizontaal scrollende layout met Möbius-vervorming.",
       "action": "Ontdek Layout",
       "alt": "Horizontaal scrollen · Möbius. Onze eerste horizontaal scrollende layout met Möbius-vervorming."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horizontaal scrollen · Golven",
+      "effect": "Horizontaal scrollen met golvende vervorming.",
+      "action": "Ontdek Layout",
+      "alt": "Horizontaal scrollen · Golven. Horizontaal scrollen met golvende vervorming."
     },
     {
       "id": "sunset-hexagons-landscape",

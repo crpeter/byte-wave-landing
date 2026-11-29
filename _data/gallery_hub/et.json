@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Päikeseloojangutest, rannikujoontest ja igapäevahetkedest koosnevad veerud."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horisontaalne kerimine · Laine",
-      "effect": "Horisontaalne kerimine laine keerdumisega.",
-      "action": "Tutvu Layout alates ByteWave",
-      "alt": "Horisontaalne kerimine · Laine. Horisontaalne kerimine laine keerdumisega."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Warped päikeseloojang",
       "effect": "Layout alates ByteWave · kõverdatud päikeseloojangu ribad",
@@ -90,6 +83,13 @@
       "effect": "Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku.",
       "action": "Tutvu Layout alates ByteWave",
       "alt": "Horisontaalne kerimine · Möbius Keeramine. Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horisontaalne kerimine · Laine",
+      "effect": "Horisontaalne kerimine laine keerdumisega.",
+      "action": "Tutvu Layout alates ByteWave",
+      "alt": "Horisontaalne kerimine · Laine. Horisontaalne kerimine laine keerdumisega."
     },
     {
       "id": "sunset-hexagons-landscape",

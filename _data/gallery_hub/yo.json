@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Àwọn ọ̀wọ́ àwòrán ìwọ̀ oòrùn, etí òkun àti ìṣẹ̀lẹ̀ ojoojúmọ́ tó ń yí."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Yíyí sí ẹ̀gbẹ́ · Ìgbì",
-      "effect": "Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì.",
-      "action": "Ṣàwárí Layout láti ByteWave",
-      "alt": "Yíyí sí ẹ̀gbẹ́ · Ìgbì. Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Ìwọ̀ oòrùn tí a tẹ̀",
       "effect": "Layout láti ByteWave · Àwọn ọ̀wọ́ ìwọ̀ oòrùn tí a tẹ̀",
@@ -90,6 +83,13 @@
       "effect": "Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká.",
       "action": "Ṣàwárí Layout láti ByteWave",
       "alt": "Yíyí sí ẹ̀gbẹ́ · Yíyí Möbius. Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Yíyí sí ẹ̀gbẹ́ · Ìgbì",
+      "effect": "Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì.",
+      "action": "Ṣàwárí Layout láti ByteWave",
+      "alt": "Yíyí sí ẹ̀gbẹ́ · Ìgbì. Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì."
     },
     {
       "id": "sunset-hexagons-landscape",
