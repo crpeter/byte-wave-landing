@@ -8,6 +8,13 @@
   "credit": "Applen esimerkkimateriaalia, muokattu ByteWavella.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Merikaruselli",
+      "effect": "Layout from ByteWave · Merikaruselli",
+      "action": "Tutustu Layoutiin",
+      "alt": "Aito ByteWave-vienti: pyöriviä puhelinkehyksiä merivideon päällä. Koko 55 sekunnin editissä ei ole näkyvää ByteWave-vesileimaa."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Vierittäviä sarakkeita, joissa näkyy auringonlaskuja, rantoja ja arjen hetkiä.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Vierittäviä sarakkeita, joissa näkyy auringonlaskuja, rantoja ja arjen hetkiä."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Vaakavieritys · Möbius",
-      "effect": "Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä.",
-      "action": "Tutustu Layoutiin",
-      "alt": "Vaakavieritys · Möbius. Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Vaakavieritys · Aallot",
       "effect": "Vaakavieritys aaltovääristymällä.",
       "action": "Tutustu Layoutiin",
       "alt": "Vaakavieritys · Aallot. Vaakavieritys aaltovääristymällä."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Auringonlaskuheksagonit (vaaka)",
-      "effect": "ByteWave Layout · Vaaka.",
-      "action": "Katso molemmat suunnat",
-      "alt": "Auringonlaskuheksagonit (vaaka). ByteWave Layout · Vaaka."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Liike-epäterävyys.",
       "action": "Kokeile tehostetta",
       "alt": "Satamassa. Liike-epäterävyys."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Vaakavieritys · Möbius",
+      "effect": "Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä.",
+      "action": "Tutustu Layoutiin",
+      "alt": "Vaakavieritys · Möbius. Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Auringonlaskuheksagonit (vaaka)",
+      "effect": "ByteWave Layout · Vaaka.",
+      "action": "Katso molemmat suunnat",
+      "alt": "Auringonlaskuheksagonit (vaaka). ByteWave Layout · Vaaka."
     },
     {
       "id": "red-leaves",

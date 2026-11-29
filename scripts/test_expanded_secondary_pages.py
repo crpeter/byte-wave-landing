@@ -88,9 +88,9 @@ for lang in sorted(EXPANDED_LOCALES):
                 assert copy_for(family, lang)[field] in unescape(html), (lang, field)
             assert '/logo.png' in page.links and '/assets/og-image.jpg' in page.links, lang
         if family == 'gallery_hub':
-            assert len(re.findall(r'<video\b', main)) == 13, lang
-            assert len(re.findall(r'<figcaption\b', main)) == 13, lang
-            assert main.count('data-bw-labels=') == 13, lang
+            assert len(re.findall(r'<video\b', main)) == 14, lang
+            assert len(re.findall(r'<figcaption\b', main)) == 14, lang
+            assert main.count('data-bw-labels=') == 14, lang
             assert [c['id'] for c in copy_for(family, lang)['cards']] == [c['id'] for c in copy_for(family, 'en')['cards']], lang
             for card in copy_for(family, lang)['cards']:
                 assert normalized(card['title']) in text, (lang, card['id'], 'visible title')

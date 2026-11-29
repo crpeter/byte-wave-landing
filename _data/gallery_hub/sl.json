@@ -8,6 +8,13 @@
   "credit": "Apple vzorčni posnetek, urejen v ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Oceanski vrtiljak",
+      "effect": "Layout from ByteWave · Oceanski vrtiljak",
+      "action": "Raziščite Layout od ByteWave",
+      "alt": "Pravi izvoz iz ByteWave: vrteči se okvirji telefonov nad posnetki oceana. Celotna 55-sekundna montaža nima vidnega vodnega žiga ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Drsni stolpci sončnih zahodov, obal in vsakdanjih trenutkov.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Drsni stolpci sončnih zahodov, obal in vsakdanjih trenutkov."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Vodoravno drsenje · Möbius Poševno drsenje",
-      "effect": "Naša prva postavitev z vodoravnim drsenjem, zavita v Möbius warp.",
-      "action": "Raziščite Layout od ByteWave",
-      "alt": "Vodoravno drsenje · Möbius Poševno drsenje. Naša prva postavitev z vodoravnim drsenjem, zavita v Möbius warp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Vodoravno drsenje · Valovi",
       "effect": "Vodoravno drsenje z valovno krivuljo.",
       "action": "Raziščite Layout od ByteWave",
       "alt": "Vodoravno drsenje · Valovi. Vodoravno drsenje z valovno krivuljo."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Sončni zahod šestkotniki (ležeče)",
-      "effect": "Layout od ByteWave · Ležeče",
-      "action": "Raziščite obe usmeritvi",
-      "alt": "Sončni zahod šestkotniki (ležeče). Layout od ByteWave · Ležeče"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Zameglitev gibanja",
       "action": "Preizkusite ta učinek: zameglitev gibanja",
       "alt": "V pristanišču. Zameglitev gibanja"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Vodoravno drsenje · Möbius Poševno drsenje",
+      "effect": "Naša prva postavitev z vodoravnim drsenjem, zavita v Möbius warp.",
+      "action": "Raziščite Layout od ByteWave",
+      "alt": "Vodoravno drsenje · Möbius Poševno drsenje. Naša prva postavitev z vodoravnim drsenjem, zavita v Möbius warp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Sončni zahod šestkotniki (ležeče)",
+      "effect": "Layout od ByteWave · Ležeče",
+      "action": "Raziščite obe usmeritvi",
+      "alt": "Sončni zahod šestkotniki (ležeče). Layout od ByteWave · Ležeče"
     },
     {
       "id": "red-leaves",

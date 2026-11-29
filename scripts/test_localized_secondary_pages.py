@@ -20,10 +20,20 @@ LOCALES = {
     "ko":"ko", "zh-Hant":"zh-hant",
 }
 GALLERY_IDS = [
-    "all-scroll", "horizontal-scroll-mobius-warp", "horizontal-scroll-waves",
-    "sunset-hexagons-landscape", "warped-sunset-4k", "seaside-grid-to-beach",
-    "sunset-hexagons", "air-show", "quadruple-dive", "free-as-in-geese",
-    "hummingbird", "harbor", "red-leaves",
+    "ocean-carousel",
+    "all-scroll",
+    "horizontal-scroll-waves",
+    "warped-sunset-4k",
+    "seaside-grid-to-beach",
+    "sunset-hexagons",
+    "air-show",
+    "quadruple-dive",
+    "free-as-in-geese",
+    "hummingbird",
+    "harbor",
+    "horizontal-scroll-mobius-warp",
+    "sunset-hexagons-landscape",
+    "red-leaves"
 ]
 TUTORIAL_HREFS = [
     "/layout/", "/tutorials/animated-captions/",
@@ -60,7 +70,7 @@ checked=0
 for lang,slug in LOCALES.items():
     gallery = json.loads((SOURCE/"_data"/"gallery_hub"/f"{lang}.json").read_text())
     tutorials = json.loads((SOURCE/"_data"/"tutorial_hub"/f"{lang}.json").read_text())
-    assert len(gallery["cards"]) == 13, (lang, "gallery count")
+    assert len(gallery["cards"]) == 14, (lang, "gallery count")
     assert [x["id"] for x in gallery["cards"]] == GALLERY_IDS, (lang, "gallery ids")
     assert len(tutorials["cards"]) == 12, (lang, "tutorial count")
     assert [x["href"] for x in tutorials["cards"]] == TUTORIAL_HREFS, (lang, "tutorial links")
@@ -89,9 +99,9 @@ for lang,slug in LOCALES.items():
                 href=f"/{slug}/tutorials/{short}/" if target.is_file() else f"/tutorials/{short}/"
                 assert f'href="{href}"' in rendered, (html, short, "link must use translated guide when available")
         if key=="gallery":
-            assert parsed.gallery_video==13, (html, "gallery videos",parsed.gallery_video)
-            assert parsed.gallery_figcaption==13, (html, "gallery captions",parsed.gallery_figcaption)
-            assert parsed.video_with_labels==13, (html, "translated video labels",parsed.video_with_labels)
+            assert parsed.gallery_video==14, (html, "gallery videos",parsed.gallery_video)
+            assert parsed.gallery_figcaption==14, (html, "gallery captions",parsed.gallery_figcaption)
+            assert parsed.video_with_labels==14, (html, "translated video labels",parsed.video_with_labels)
         if key=="privacy":
             assert parsed.h2 >= 5, (html, "privacy policy sections")
             assert "Google Firebase Authentication" in rendered, (html,"authentication details")
@@ -123,7 +133,7 @@ for lang, slug in LOCALES.items():
         assert video["name"] and video["description"], (lang, anchor)
         for key in ("thumbnailUrl", "contentUrl"):
             assert (RENDERED / video[key].removeprefix("https://bytewaveai.com/")).is_file()
-    for hub, css_class, count in [("gallery", "tutorial-link", 13), ("tutorials", "tutorial-card", 12)]:
+    for hub, css_class, count in [("gallery", "tutorial-link", 14), ("tutorials", "tutorial-card", 12)]:
         hub_html = (RENDERED / slug / hub / "index.html").read_text()
         links = re.findall(r'<a class="' + css_class + r'" href="([^"]+)"', hub_html)
         assert len(links) == count, (lang, hub, links)

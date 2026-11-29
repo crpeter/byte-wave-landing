@@ -8,6 +8,13 @@
   "credit": "Appleのサンプル映像をByteWaveで編集しました。",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "海のカルーセル",
+      "effect": "Layout from ByteWave · 海のカルーセル",
+      "action": "Layoutを詳しく見る",
+      "alt": "実際にByteWaveで書き出した映像です。海の映像の上でスマートフォンのフレームが回転します。55秒の全編に、目に見えるByteWaveの透かしはありません。"
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "夕焼け、海岸、日常の瞬間が列になって流れます。",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. 夕焼け、海岸、日常の瞬間が列になって流れます。"
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "横スクロール · メビウス",
-      "effect": "初めての横スクロールレイアウトをメビウス状に変形。",
-      "action": "Layoutを詳しく見る",
-      "alt": "横スクロール · メビウス. 初めての横スクロールレイアウトをメビウス状に変形。"
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "横スクロール · 波",
       "effect": "波のようにゆがむ横スクロール。",
       "action": "Layoutを詳しく見る",
       "alt": "横スクロール · 波. 波のようにゆがむ横スクロール。"
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "夕焼けの六角形（横向き）",
-      "effect": "ByteWave Layout · 横向き。",
-      "action": "両方の向きを見る",
-      "alt": "夕焼けの六角形（横向き）. ByteWave Layout · 横向き。"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "モーションブラー。",
       "action": "このエフェクトを試す",
       "alt": "港にて. モーションブラー。"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "横スクロール · メビウス",
+      "effect": "初めての横スクロールレイアウトをメビウス状に変形。",
+      "action": "Layoutを詳しく見る",
+      "alt": "横スクロール · メビウス. 初めての横スクロールレイアウトをメビウス状に変形。"
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "夕焼けの六角形（横向き）",
+      "effect": "ByteWave Layout · 横向き。",
+      "action": "両方の向きを見る",
+      "alt": "夕焼けの六角形（横向き）. ByteWave Layout · 横向き。"
     },
     {
       "id": "red-leaves",

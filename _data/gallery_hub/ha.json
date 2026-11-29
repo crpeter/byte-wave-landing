@@ -8,6 +8,13 @@
   "credit": "Bidiyon misali na Apple, wanda aka gyara da ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Karusel na teku",
+      "effect": "Layout from ByteWave · Karusel na teku",
+      "action": "Duba Layout na ByteWave",
+      "alt": "Ainihin fitarwar ByteWave: firam ɗin wayoyi suna juyawa a kan hotunan teku. Cikakken gyaran na daƙiƙa 55 ba shi da alamar ruwa ta ByteWave da ake gani."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Ginshikan hotunan faɗuwar rana, bakin teku da al'amuran yau da kullum suna gungurawa.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Ginshikan hotunan faɗuwar rana, bakin teku da al'amuran yau da kullum suna gungurawa."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Gungurawa a kwance · Lanƙwasawar Möbius",
-      "effect": "Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius.",
-      "action": "Duba Layout na ByteWave",
-      "alt": "Gungurawa a kwance · Lanƙwasawar Möbius. Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Gungurawa a kwance · Raƙuma",
       "effect": "Gungurawa a kwance tare da lanƙwasawar raƙuma.",
       "action": "Duba Layout na ByteWave",
       "alt": "Gungurawa a kwance · Raƙuma. Gungurawa a kwance tare da lanƙwasawar raƙuma."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Siffofi masu kusurwa shida na faɗuwar rana (a kwance)",
-      "effect": "Layout na ByteWave · A kwance.",
-      "action": "Duba dukkan alkibla biyu",
-      "alt": "Siffofi masu kusurwa shida na faɗuwar rana (a kwance). Layout na ByteWave · A kwance."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Tasirin motion blur.",
       "action": "Gwada motion blur",
       "alt": "A tashar jiragen ruwa. Tasirin motion blur."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Gungurawa a kwance · Lanƙwasawar Möbius",
+      "effect": "Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius.",
+      "action": "Duba Layout na ByteWave",
+      "alt": "Gungurawa a kwance · Lanƙwasawar Möbius. Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Siffofi masu kusurwa shida na faɗuwar rana (a kwance)",
+      "effect": "Layout na ByteWave · A kwance.",
+      "action": "Duba dukkan alkibla biyu",
+      "alt": "Siffofi masu kusurwa shida na faɗuwar rana (a kwance). Layout na ByteWave · A kwance."
     },
     {
       "id": "red-leaves",

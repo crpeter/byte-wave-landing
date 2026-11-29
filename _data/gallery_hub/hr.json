@@ -8,6 +8,13 @@
   "credit": "Apple uzorak snimke, uređen u ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Oceanski vrtuljak",
+      "effect": "Layout from ByteWave · Oceanski vrtuljak",
+      "action": "Istražite Layout od ByteWave",
+      "alt": "Stvarni izvoz iz ByteWavea: okviri telefona rotiraju preko snimki oceana. Cijela montaža od 55 sekundi nema vidljiv vodeni žig ByteWavea."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Pomicanje stupaca zalazaka sunca, obala i svakodnevnih trenutaka.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Pomicanje stupaca zalazaka sunca, obala i svakodnevnih trenutaka."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Vodoravno pomicanje · Möbius Okretanje",
-      "effect": "Naš prvi horizontalni izgled, omotan u Möbius warp.",
-      "action": "Istražite Layout od ByteWave",
-      "alt": "Vodoravno pomicanje · Möbius Okretanje. Naš prvi horizontalni izgled, omotan u Möbius warp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Vodoravno pomicanje · Valovi",
       "effect": "Vodoravno pomicanje s valnim krivuljom.",
       "action": "Istražite Layout od ByteWave",
       "alt": "Vodoravno pomicanje · Valovi. Vodoravno pomicanje s valnim krivuljom."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Zalazak sunca šesterokut (pejzaž)",
-      "effect": "Layout od ByteWave · Pejzaž",
-      "action": "Istražite obje orijentacije",
-      "alt": "Zalazak sunca šesterokut (pejzaž). Layout od ByteWave · Pejzaž"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Mutnoća pokreta",
       "action": "Isprobajte ovaj efekt: zamućenje pokreta",
       "alt": "U luci. Mutnoća pokreta"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Vodoravno pomicanje · Möbius Okretanje",
+      "effect": "Naš prvi horizontalni izgled, omotan u Möbius warp.",
+      "action": "Istražite Layout od ByteWave",
+      "alt": "Vodoravno pomicanje · Möbius Okretanje. Naš prvi horizontalni izgled, omotan u Möbius warp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Zalazak sunca šesterokut (pejzaž)",
+      "effect": "Layout od ByteWave · Pejzaž",
+      "action": "Istražite obje orijentacije",
+      "alt": "Zalazak sunca šesterokut (pejzaž). Layout od ByteWave · Pejzaž"
     },
     {
       "id": "red-leaves",

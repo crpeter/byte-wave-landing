@@ -8,6 +8,13 @@
   "credit": "Apple uzorak snimke, uređeno u ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Okeanski vrtuljak",
+      "effect": "Layout from ByteWave · Okeanski vrtuljak",
+      "action": "Istraži Layout od ByteWave",
+      "alt": "Stvarni ByteWave izvoz: okviri telefona rotiraju preko snimaka okeana. Cijela montaža od 55 sekundi nema vidljiv ByteWave vodeni žig."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Pomicanje kolona zalazaka sunca, obala i svakodnevnih trenutaka.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Pomicanje kolona zalazaka sunca, obala i svakodnevnih trenutaka."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Vodoravno pomicanje · Möbius Warp",
-      "effect": "Naš prvi horizontalni raspored, omotan u Möbius warp.",
-      "action": "Istraži Layout od ByteWave",
-      "alt": "Vodoravno pomicanje · Möbius Warp. Naš prvi horizontalni raspored, omotan u Möbius warp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Vodoravno kretanje",
       "effect": "Horizontalno kretanje sa valnim deformacijama.",
       "action": "Istraži Layout od ByteWave",
       "alt": "Vodoravno kretanje. Horizontalno kretanje sa valnim deformacijama."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Sunset hexagons (landscape)",
-      "effect": "Layout od ByteWave · Pejzaž",
-      "action": "Istražite obje orijentacije",
-      "alt": "Sunset hexagons (landscape). Layout od ByteWave · Pejzaž"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Pokretno zamućenje",
       "action": "Pokušajte ovaj efekt: zamagljivanje kretanja",
       "alt": "U luci. Pokretno zamućenje"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Vodoravno pomicanje · Möbius Warp",
+      "effect": "Naš prvi horizontalni raspored, omotan u Möbius warp.",
+      "action": "Istraži Layout od ByteWave",
+      "alt": "Vodoravno pomicanje · Möbius Warp. Naš prvi horizontalni raspored, omotan u Möbius warp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Sunset hexagons (landscape)",
+      "effect": "Layout od ByteWave · Pejzaž",
+      "action": "Istražite obje orijentacije",
+      "alt": "Sunset hexagons (landscape). Layout od ByteWave · Pejzaž"
     },
     {
       "id": "red-leaves",

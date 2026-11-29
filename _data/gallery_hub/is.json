@@ -8,6 +8,13 @@
   "credit": "Apple sýnishorn af myndefni, breytt í ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Sjávarkarusella",
+      "effect": "Layout from ByteWave · Sjávarkarusella",
+      "action": "Skoða Layout frá ByteWave",
+      "alt": "Raunverulegur ByteWave-útflutningur: símarammar snúast yfir sjávarmyndum. Öll 55 sekúndna klippingin er án sýnilegs ByteWave-vatnsmerkis."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Skruna dálka af sólsetur, strandlengjum og daglegum augnablikum.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Skruna dálka af sólsetur, strandlengjum og daglegum augnablikum."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Lárétt fletting · Möbius Breyta",
-      "effect": "Fyrsta lárétta skrunuppsetningin okkar, vafin í Möbius varp.",
-      "action": "Skoða Layout frá ByteWave",
-      "alt": "Lárétt fletting · Möbius Breyta. Fyrsta lárétta skrunuppsetningin okkar, vafin í Möbius varp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Lárétt skrun · Waves",
       "effect": "Lárétt fletti með bylgju varpa.",
       "action": "Skoða Layout frá ByteWave",
       "alt": "Lárétt skrun · Waves. Lárétt fletti með bylgju varpa."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Sunset sexhyrningar (landscape)",
-      "effect": "Layout frá ByteWave · Landslag",
-      "action": "Kannaðu báðar stefnurnar",
-      "alt": "Sunset sexhyrningar (landscape). Layout frá ByteWave · Landslag"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Hreyfióskýring",
       "action": "Prófaðu þessa áhrif: hreyfióskýring",
       "alt": "Í höfninni. Hreyfióskýring"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Lárétt fletting · Möbius Breyta",
+      "effect": "Fyrsta lárétta skrunuppsetningin okkar, vafin í Möbius varp.",
+      "action": "Skoða Layout frá ByteWave",
+      "alt": "Lárétt fletting · Möbius Breyta. Fyrsta lárétta skrunuppsetningin okkar, vafin í Möbius varp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Sunset sexhyrningar (landscape)",
+      "effect": "Layout frá ByteWave · Landslag",
+      "action": "Kannaðu báðar stefnurnar",
+      "alt": "Sunset sexhyrningar (landscape). Layout frá ByteWave · Landslag"
     },
     {
       "id": "red-leaves",

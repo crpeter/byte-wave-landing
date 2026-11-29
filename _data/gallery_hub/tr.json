@@ -8,6 +8,13 @@
   "credit": "Apple örnek görüntüleri, ByteWave ile düzenlendi.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Okyanus karuseli",
+      "effect": "Layout from ByteWave · Okyanus karuseli",
+      "action": "Layout'u keşfet",
+      "alt": "Gerçek bir ByteWave çıktısı: okyanus görüntüleri üzerinde dönen telefon çerçeveleri. 55 saniyelik düzenlemenin tamamında görünür ByteWave filigranı yoktur."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Gün batımları, kıyılar ve gündelik anlardan kaydırılan sütunlar.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Gün batımları, kıyılar ve gündelik anlardan kaydırılan sütunlar."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Yatay kaydırma · Möbius",
-      "effect": "Möbius bükümüne sahip ilk yatay kaydırma düzenimiz.",
-      "action": "Layout'u keşfet",
-      "alt": "Yatay kaydırma · Möbius. Möbius bükümüne sahip ilk yatay kaydırma düzenimiz."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Yatay kaydırma · Dalgalar",
       "effect": "Dalga bükümüyle yatay kaydırma.",
       "action": "Layout'u keşfet",
       "alt": "Yatay kaydırma · Dalgalar. Dalga bükümüyle yatay kaydırma."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Gün batımı altıgenleri (yatay)",
-      "effect": "ByteWave Layout · Yatay.",
-      "action": "İki yönü de incele",
-      "alt": "Gün batımı altıgenleri (yatay). ByteWave Layout · Yatay."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Hareket bulanıklığı.",
       "action": "Bu efekti dene",
       "alt": "Limanda. Hareket bulanıklığı."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Yatay kaydırma · Möbius",
+      "effect": "Möbius bükümüne sahip ilk yatay kaydırma düzenimiz.",
+      "action": "Layout'u keşfet",
+      "alt": "Yatay kaydırma · Möbius. Möbius bükümüne sahip ilk yatay kaydırma düzenimiz."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Gün batımı altıgenleri (yatay)",
+      "effect": "ByteWave Layout · Yatay.",
+      "action": "İki yönü de incele",
+      "alt": "Gün batımı altıgenleri (yatay). ByteWave Layout · Yatay."
     },
     {
       "id": "red-leaves",

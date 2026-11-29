@@ -8,6 +8,13 @@
   "credit": "Images d’exemple Apple, montées avec ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Carrousel océan",
+      "effect": "Layout from ByteWave · Carrousel océan",
+      "action": "Explorer Layout",
+      "alt": "Un véritable export ByteWave : des cadres de téléphone tournent sur des images de l’océan. Le montage complet de 55 secondes ne comporte aucun filigrane ByteWave visible."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Colonnes défilantes de couchers de soleil, côtes et moments du quotidien.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Colonnes défilantes de couchers de soleil, côtes et moments du quotidien."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Défilement horizontal · Möbius",
-      "effect": "Notre première composition à défilement horizontal avec déformation Möbius.",
-      "action": "Explorer Layout",
-      "alt": "Défilement horizontal · Möbius. Notre première composition à défilement horizontal avec déformation Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Défilement horizontal · Vagues",
       "effect": "Défilement horizontal avec déformation en vagues.",
       "action": "Explorer Layout",
       "alt": "Défilement horizontal · Vagues. Défilement horizontal avec déformation en vagues."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Hexagones de coucher de soleil (paysage)",
-      "effect": "Layout de ByteWave · Format paysage.",
-      "action": "Voir les deux orientations",
-      "alt": "Hexagones de coucher de soleil (paysage). Layout de ByteWave · Format paysage."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Flou de mouvement.",
       "action": "Essayer cet effet",
       "alt": "Dans le port. Flou de mouvement."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Défilement horizontal · Möbius",
+      "effect": "Notre première composition à défilement horizontal avec déformation Möbius.",
+      "action": "Explorer Layout",
+      "alt": "Défilement horizontal · Möbius. Notre première composition à défilement horizontal avec déformation Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Hexagones de coucher de soleil (paysage)",
+      "effect": "Layout de ByteWave · Format paysage.",
+      "action": "Voir les deux orientations",
+      "alt": "Hexagones de coucher de soleil (paysage). Layout de ByteWave · Format paysage."
     },
     {
       "id": "red-leaves",

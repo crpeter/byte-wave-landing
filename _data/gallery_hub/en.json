@@ -8,6 +8,13 @@
   "credit": "Apple sample footage, edited in ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Ocean carousel",
+      "effect": "Layout from ByteWave · Ocean carousel",
+      "action": "Explore Layout from ByteWave",
+      "alt": "An actual ByteWave export: rotating phone frames over ocean footage. The full 55-second edit has no visible ByteWave watermark."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Scrolling columns of sunsets, coastlines, and everyday moments.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Scrolling columns of sunsets, coastlines, and everyday moments."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Horizontal Scroll · Möbius Warp",
-      "effect": "Our first horizontal-scrolling layout, wrapped in a Möbius warp.",
-      "action": "Explore Layout from ByteWave",
-      "alt": "Horizontal Scroll · Möbius Warp. Our first horizontal-scrolling layout, wrapped in a Möbius warp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Horizontal Scroll · Waves",
       "effect": "Horizontal scrolling with a wave warp.",
       "action": "Explore Layout from ByteWave",
       "alt": "Horizontal Scroll · Waves. Horizontal scrolling with a wave warp."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Sunset hexagons (landscape)",
-      "effect": "Layout from ByteWave · Landscape",
-      "action": "Explore both orientations",
-      "alt": "Sunset hexagons (landscape). Layout from ByteWave · Landscape"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Motion blur",
       "action": "Try this effect: motion blur",
       "alt": "At the harbor. Motion blur"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Horizontal Scroll · Möbius Warp",
+      "effect": "Our first horizontal-scrolling layout, wrapped in a Möbius warp.",
+      "action": "Explore Layout from ByteWave",
+      "alt": "Horizontal Scroll · Möbius Warp. Our first horizontal-scrolling layout, wrapped in a Möbius warp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Sunset hexagons (landscape)",
+      "effect": "Layout from ByteWave · Landscape",
+      "action": "Explore both orientations",
+      "alt": "Sunset hexagons (landscape). Layout from ByteWave · Landscape"
     },
     {
       "id": "red-leaves",

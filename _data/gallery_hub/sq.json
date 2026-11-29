@@ -8,6 +8,13 @@
   "credit": "Apple shembuj të filmimit, të modifikuara në ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Karuseli i oqeanit",
+      "effect": "Layout from ByteWave · Karuseli i oqeanit",
+      "action": "Eksploro Layout nga ByteWave",
+      "alt": "Një eksport i vërtetë nga ByteWave: korniza telefonash që rrotullohen mbi pamje të oqeanit. Montazhi i plotë prej 55 sekondash nuk ka filigran të dukshëm ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Shkëmbimi i kolonave të perëndimit të diellit, bregdetit, dhe momenteve të përditshme.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Shkëmbimi i kolonave të perëndimit të diellit, bregdetit, dhe momenteve të përditshme."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Lëvizje horizontale · Deformim Möbius",
-      "effect": "Paraqitja jonë e parë me lëvizje horizontale, e mbështjellë në një deformim Möbius.",
-      "action": "Eksploro Layout nga ByteWave",
-      "alt": "Lëvizje horizontale · Deformim Möbius. Paraqitja jonë e parë me lëvizje horizontale, e mbështjellë në një deformim Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Lëvizje horizontale · Valë",
       "effect": "Lëvizje horizontale me deformim valësh.",
       "action": "Eksploro Layout nga ByteWave",
       "alt": "Lëvizje horizontale · Valë. Lëvizje horizontale me deformim valësh."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Gjashtëkëndësha të perëndimit (horizontal)",
-      "effect": "Layout nga ByteWave · Pejzazh",
-      "action": "Eksploro të dyja orientimet",
-      "alt": "Gjashtëkëndësha të perëndimit (horizontal). Layout nga ByteWave · Pejzazh"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Lëvizja e paqartë",
       "action": "Provo këtë efekt: lëvizje e paqartë",
       "alt": "Në port. Lëvizja e paqartë"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Lëvizje horizontale · Deformim Möbius",
+      "effect": "Paraqitja jonë e parë me lëvizje horizontale, e mbështjellë në një deformim Möbius.",
+      "action": "Eksploro Layout nga ByteWave",
+      "alt": "Lëvizje horizontale · Deformim Möbius. Paraqitja jonë e parë me lëvizje horizontale, e mbështjellë në një deformim Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Gjashtëkëndësha të perëndimit (horizontal)",
+      "effect": "Layout nga ByteWave · Pejzazh",
+      "action": "Eksploro të dyja orientimet",
+      "alt": "Gjashtëkëndësha të perëndimit (horizontal). Layout nga ByteWave · Pejzazh"
     },
     {
       "id": "red-leaves",

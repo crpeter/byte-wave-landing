@@ -8,6 +8,13 @@
   "credit": "Apple parauga video, rediģēts ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Okeāna karuselis",
+      "effect": "Layout from ByteWave · Okeāna karuselis",
+      "action": "Izpētīt Layout no ByteWave",
+      "alt": "Īsts ByteWave eksports: rotējoši tālruņu rāmji virs okeāna kadriem. Pilnajā 55 sekunžu montāžā nav redzamas ByteWave ūdenszīmes."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Ritinot kolonnas saulrietu, krasta līnijas, un ikdienas mirkļus.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Ritinot kolonnas saulrietu, krasta līnijas, un ikdienas mirkļus."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Horizontālā ritināšana · Möbius Izliekums",
-      "effect": "Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp.",
-      "action": "Izpētīt Layout no ByteWave",
-      "alt": "Horizontālā ritināšana · Möbius Izliekums. Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Horizontālā ritināšana · Viļņi",
       "effect": "Horizontālā ritināšana ar viļņu vērpjot.",
       "action": "Izpētīt Layout no ByteWave",
       "alt": "Horizontālā ritināšana · Viļņi. Horizontālā ritināšana ar viļņu vērpjot."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Saulrieta sešstūri (ainava)",
-      "effect": "Layout no ByteWave · Ainava",
-      "action": "Izpētiet abas orientācijas",
-      "alt": "Saulrieta sešstūri (ainava). Layout no ByteWave · Ainava"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Kustības izplūdums",
       "action": "Izmēģiniet šo efektu: kustības izplūdums",
       "alt": "Pie ostas. Kustības izplūdums"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Horizontālā ritināšana · Möbius Izliekums",
+      "effect": "Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp.",
+      "action": "Izpētīt Layout no ByteWave",
+      "alt": "Horizontālā ritināšana · Möbius Izliekums. Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Saulrieta sešstūri (ainava)",
+      "effect": "Layout no ByteWave · Ainava",
+      "action": "Izpētiet abas orientācijas",
+      "alt": "Saulrieta sešstūri (ainava). Layout no ByteWave · Ainava"
     },
     {
       "id": "red-leaves",

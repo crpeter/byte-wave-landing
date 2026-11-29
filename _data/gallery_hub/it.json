@@ -8,6 +8,13 @@
   "credit": "Filmati di esempio Apple, montati con ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Carosello sull’oceano",
+      "effect": "Layout from ByteWave · Carosello sull’oceano",
+      "action": "Scopri Layout",
+      "alt": "Una vera esportazione ByteWave: cornici di telefoni che ruotano su riprese dell’oceano. Il montaggio completo di 55 secondi non presenta alcuna filigrana ByteWave visibile."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Colonne in scorrimento con tramonti, coste e momenti quotidiani.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Colonne in scorrimento con tramonti, coste e momenti quotidiani."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Scorrimento orizzontale · Möbius",
-      "effect": "Il nostro primo layout a scorrimento orizzontale, deformato a Möbius.",
-      "action": "Scopri Layout",
-      "alt": "Scorrimento orizzontale · Möbius. Il nostro primo layout a scorrimento orizzontale, deformato a Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Scorrimento orizzontale · Onde",
       "effect": "Scorrimento orizzontale con deformazione a onda.",
       "action": "Scopri Layout",
       "alt": "Scorrimento orizzontale · Onde. Scorrimento orizzontale con deformazione a onda."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Esagoni al tramonto (orizzontale)",
-      "effect": "Layout di ByteWave · Orizzontale.",
-      "action": "Esplora entrambi gli orientamenti",
-      "alt": "Esagoni al tramonto (orizzontale). Layout di ByteWave · Orizzontale."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Sfocatura movimento.",
       "action": "Prova questo effetto",
       "alt": "Al porto. Sfocatura movimento."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Scorrimento orizzontale · Möbius",
+      "effect": "Il nostro primo layout a scorrimento orizzontale, deformato a Möbius.",
+      "action": "Scopri Layout",
+      "alt": "Scorrimento orizzontale · Möbius. Il nostro primo layout a scorrimento orizzontale, deformato a Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Esagoni al tramonto (orizzontale)",
+      "effect": "Layout di ByteWave · Orizzontale.",
+      "action": "Esplora entrambi gli orientamenti",
+      "alt": "Esagoni al tramonto (orizzontale). Layout di ByteWave · Orizzontale."
     },
     {
       "id": "red-leaves",

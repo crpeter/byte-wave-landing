@@ -8,6 +8,13 @@
   "credit": "Apple prøveoptagelser, redigeret i ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Havkarrusel",
+      "effect": "Layout from ByteWave · Havkarrusel",
+      "action": "Udforsk Layout fra ByteWave",
+      "alt": "En rigtig ByteWave-eksport: roterende telefonrammer over havoptagelser. Hele redigeringen på 55 sekunder har intet synligt ByteWave-vandmærke."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Rullende kolonner af solnedgange, kystlinjer og hverdagsøjeblikke.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Rullende kolonner af solnedgange, kystlinjer og hverdagsøjeblikke."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Vandret rulning · Möbius Forvrængning",
-      "effect": "Vores første vandret-rullende layout, pakket ind i en Möbius warp.",
-      "action": "Udforsk Layout fra ByteWave",
-      "alt": "Vandret rulning · Möbius Forvrængning. Vores første vandret-rullende layout, pakket ind i en Möbius warp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Vandret rulning · Bølger",
       "effect": "Vandret rulning med en bølge warp.",
       "action": "Udforsk Layout fra ByteWave",
       "alt": "Vandret rulning · Bølger. Vandret rulning med en bølge warp."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Solnedgangsekskanter (liggende)",
-      "effect": "Layout fra ByteWave · Landskab",
-      "action": "Udforsk begge retninger",
-      "alt": "Solnedgangsekskanter (liggende). Layout fra ByteWave · Landskab"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Bevægelsessløring",
       "action": "Prøv denne effekt: bevægelsessløring",
       "alt": "Ved havnen. Bevægelsessløring"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Vandret rulning · Möbius Forvrængning",
+      "effect": "Vores første vandret-rullende layout, pakket ind i en Möbius warp.",
+      "action": "Udforsk Layout fra ByteWave",
+      "alt": "Vandret rulning · Möbius Forvrængning. Vores første vandret-rullende layout, pakket ind i en Möbius warp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Solnedgangsekskanter (liggende)",
+      "effect": "Layout fra ByteWave · Landskab",
+      "action": "Udforsk begge retninger",
+      "alt": "Solnedgangsekskanter (liggende). Layout fra ByteWave · Landskab"
     },
     {
       "id": "red-leaves",

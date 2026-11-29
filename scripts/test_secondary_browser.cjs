@@ -230,7 +230,7 @@ function test(ok, label, result) {
       test(data.tutorialCards===expectedTutorialCards&&data.brokenCardBounds.length===0,key+' all catalog tutorial cards are readable',{count:data.tutorialCards,expected:expectedTutorialCards,overflow:data.brokenCardBounds});
      }
      if(kind==='gallery'){
-      test(data.galleryVideos===13&&data.mediaLabels===13&&data.missingPoster===0&&data.firstAlt,key+' thirteen intact localized video players',
+      test(data.galleryVideos===14&&data.mediaLabels===14&&data.missingPoster===0&&data.firstAlt,key+' fourteen intact localized video players',
        {videoCount:data.galleryVideos,labels:data.mediaLabels,missingPosters:data.missingPoster});
      }
      if(kind==='layout'){

@@ -8,6 +8,13 @@
   "credit": "Apple pavyzdžių medžiaga, redaguota ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Vandenyno karuselė",
+      "effect": "Layout from ByteWave · Vandenyno karuselė",
+      "action": "Naršyti Layout iš ByteWave",
+      "alt": "Tikras „ByteWave“ eksportas: besisukantys telefonų rėmeliai virš vandenyno vaizdų. Visame 55 sekundžių montaže nėra matomo „ByteWave“ vandens ženklo."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Slinkimo stulpeliai saulėlydžių, pakrančių ir kasdienių akimirkų.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Slinkimo stulpeliai saulėlydžių, pakrančių ir kasdienių akimirkų."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Horizontalus slinkimas · Möbius Iškreipimas",
-      "effect": "Mūsų pirmasis horizontalus slinkimo išdėstymas, suvyniotas į Möbius mezginį.",
-      "action": "Naršyti Layout iš ByteWave",
-      "alt": "Horizontalus slinkimas · Möbius Iškreipimas. Mūsų pirmasis horizontalus slinkimo išdėstymas, suvyniotas į Möbius mezginį."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Horizontalus slinkimas · Bangos",
       "effect": "Horizontalus slinkimas su bangos deformacija.",
       "action": "Naršyti Layout iš ByteWave",
       "alt": "Horizontalus slinkimas · Bangos. Horizontalus slinkimas su bangos deformacija."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Saulėlydžio šešiakampiai (kraštovaizdis)",
-      "effect": "Layout nuo ByteWave · Kraštovaizdis",
-      "action": "Ištirkite abi orientacijas",
-      "alt": "Saulėlydžio šešiakampiai (kraštovaizdis). Layout nuo ByteWave · Kraštovaizdis"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Judėjimo suliejimas",
       "action": "Išbandykite šį efektą: judesio suliejimas",
       "alt": "Prie uosto. Judėjimo suliejimas"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Horizontalus slinkimas · Möbius Iškreipimas",
+      "effect": "Mūsų pirmasis horizontalus slinkimo išdėstymas, suvyniotas į Möbius mezginį.",
+      "action": "Naršyti Layout iš ByteWave",
+      "alt": "Horizontalus slinkimas · Möbius Iškreipimas. Mūsų pirmasis horizontalus slinkimo išdėstymas, suvyniotas į Möbius mezginį."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Saulėlydžio šešiakampiai (kraštovaizdis)",
+      "effect": "Layout nuo ByteWave · Kraštovaizdis",
+      "action": "Ištirkite abi orientacijas",
+      "alt": "Saulėlydžio šešiakampiai (kraštovaizdis). Layout nuo ByteWave · Kraštovaizdis"
     },
     {
       "id": "red-leaves",

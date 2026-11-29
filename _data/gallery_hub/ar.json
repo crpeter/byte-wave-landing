@@ -8,6 +8,13 @@
   "credit": "لقطات نموذجية من Apple، حُررت باستخدام ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "عرض دائري فوق المحيط",
+      "effect": "Layout from ByteWave · عرض دائري فوق المحيط",
+      "action": "استكشف Layout من ByteWave",
+      "alt": "تصدير فعلي من ByteWave: إطارات هواتف تدور فوق مشاهد للمحيط. لا يحتوي المونتاج الكامل البالغ 55 ثانية على علامة مائية مرئية من ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "أعمدة متحركة تعرض غروب الشمس والسواحل ولحظات يومية.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. أعمدة متحركة تعرض غروب الشمس والسواحل ولحظات يومية."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "تمرير أفقي · تشوّه موبيوس",
-      "effect": "أول تخطيط لدينا بتمرير أفقي مع تأثير تشوّه موبيوس.",
-      "action": "استكشف Layout من ByteWave",
-      "alt": "تمرير أفقي · تشوّه موبيوس. أول تخطيط لدينا بتمرير أفقي مع تأثير تشوّه موبيوس."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "تمرير أفقي · موجات",
       "effect": "تمرير أفقي مع تأثير تشوّه الموجات.",
       "action": "استكشف Layout من ByteWave",
       "alt": "تمرير أفقي · موجات. تمرير أفقي مع تأثير تشوّه الموجات."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "سداسيات غروب الشمس (أفقي)",
-      "effect": "Layout من ByteWave · اتجاه أفقي.",
-      "action": "استكشف الاتجاهين",
-      "alt": "سداسيات غروب الشمس (أفقي). Layout من ByteWave · اتجاه أفقي."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "ضبابية الحركة.",
       "action": "جرّب هذا التأثير: ضبابية الحركة",
       "alt": "في الميناء. ضبابية الحركة."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "تمرير أفقي · تشوّه موبيوس",
+      "effect": "أول تخطيط لدينا بتمرير أفقي مع تأثير تشوّه موبيوس.",
+      "action": "استكشف Layout من ByteWave",
+      "alt": "تمرير أفقي · تشوّه موبيوس. أول تخطيط لدينا بتمرير أفقي مع تأثير تشوّه موبيوس."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "سداسيات غروب الشمس (أفقي)",
+      "effect": "Layout من ByteWave · اتجاه أفقي.",
+      "action": "استكشف الاتجاهين",
+      "alt": "سداسيات غروب الشمس (أفقي). Layout من ByteWave · اتجاه أفقي."
     },
     {
       "id": "red-leaves",
