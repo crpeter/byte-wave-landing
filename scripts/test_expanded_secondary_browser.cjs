@@ -50,8 +50,8 @@ fs.mkdirSync(output, { recursive: true });
             await page.waitForFunction(expected => navigator.clipboard.readText().then(text => text === expected), expected);
           }
           if (route === 'gallery/') {
-            assert.equal(await page.locator('main video[data-bw-labels]').count(), 13, url);
-            assert.equal(await page.locator('main figcaption').count(), 13, url);
+            assert.equal(await page.locator('main video[data-bw-labels]').count(), 14, url);
+            assert.equal(await page.locator('main figcaption').count(), 14, url);
           }
           if (width === 390 && ['press.html', 'gallery/', 'blog/google-schools-ai-search-access.html'].includes(route)) {
             await page.screenshot({ path: path.join(output, `${lang}-${route.replace(/[^a-z]/g, '-')}.png`), fullPage: true });
