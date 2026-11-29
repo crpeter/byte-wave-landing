@@ -8,6 +8,13 @@
   "credit": "Imágenes de ejemplo de Apple, editadas con ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Carrusel oceánico",
+      "effect": "Layout from ByteWave · Carrusel oceánico",
+      "action": "Explorar Layout",
+      "alt": "Una exportación real de ByteWave: marcos de teléfono girando sobre imágenes del océano. El montaje completo de 55 segundos no tiene ninguna marca de agua visible de ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Columnas de atardeceres, costas y momentos cotidianos que se desplazan.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Columnas de atardeceres, costas y momentos cotidianos que se desplazan."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Desplazamiento horizontal · Möbius",
-      "effect": "Nuestro primer diseño de desplazamiento horizontal con deformación Möbius.",
-      "action": "Explorar Layout",
-      "alt": "Desplazamiento horizontal · Möbius. Nuestro primer diseño de desplazamiento horizontal con deformación Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Desplazamiento horizontal · Olas",
       "effect": "Desplazamiento horizontal con efecto de olas.",
       "action": "Explorar Layout",
       "alt": "Desplazamiento horizontal · Olas. Desplazamiento horizontal con efecto de olas."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Hexágonos de atardecer (horizontal)",
-      "effect": "Layout de ByteWave · Formato horizontal.",
-      "action": "Ver ambas orientaciones",
-      "alt": "Hexágonos de atardecer (horizontal). Layout de ByteWave · Formato horizontal."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Desenfoque de movimiento.",
       "action": "Probar este efecto",
       "alt": "En el puerto. Desenfoque de movimiento."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Desplazamiento horizontal · Möbius",
+      "effect": "Nuestro primer diseño de desplazamiento horizontal con deformación Möbius.",
+      "action": "Explorar Layout",
+      "alt": "Desplazamiento horizontal · Möbius. Nuestro primer diseño de desplazamiento horizontal con deformación Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Hexágonos de atardecer (horizontal)",
+      "effect": "Layout de ByteWave · Formato horizontal.",
+      "action": "Ver ambas orientaciones",
+      "alt": "Hexágonos de atardecer (horizontal). Layout de ByteWave · Formato horizontal."
     },
     {
       "id": "red-leaves",

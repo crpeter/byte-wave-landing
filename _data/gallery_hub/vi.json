@@ -8,6 +8,13 @@
   "credit": "Video mẫu của Apple, được chỉnh sửa bằng ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Vòng xoay đại dương",
+      "effect": "Layout from ByteWave · Vòng xoay đại dương",
+      "action": "Tìm hiểu Layout từ ByteWave",
+      "alt": "Video thực sự được xuất từ ByteWave: các khung điện thoại xoay trên cảnh đại dương. Toàn bộ bản dựng dài 55 giây không có hình mờ ByteWave hiển thị."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Cuộn cột của mặt trời lặn, bờ biển, và những khoảnh khắc hàng ngày.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Cuộn cột của mặt trời lặn, bờ biển, và những khoảnh khắc hàng ngày."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Cuộn ngang · Biến dạng Möbius",
-      "effect": "Bố cục cuộn ngang đầu tiên của chúng tôi, được uốn theo dạng Möbius.",
-      "action": "Tìm hiểu Layout từ ByteWave",
-      "alt": "Cuộn ngang · Biến dạng Möbius. Bố cục cuộn ngang đầu tiên của chúng tôi, được uốn theo dạng Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Cuộn ngang · Sóng",
       "effect": "Cuộn ngang với biến dạng dạng sóng.",
       "action": "Tìm hiểu Layout từ ByteWave",
       "alt": "Cuộn ngang · Sóng. Cuộn ngang với biến dạng dạng sóng."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Các hình lục giác hoàng hôn (ngang)",
-      "effect": "Layout từ ByteWave · Khung ngang",
-      "action": "Khám phá cả hai hướng",
-      "alt": "Các hình lục giác hoàng hôn (ngang). Layout từ ByteWave · Khung ngang"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Mờ chuyển động",
       "action": "Thử hiệu ứng này: chuyển động mờ",
       "alt": "Ở bến cảng.. Mờ chuyển động"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Cuộn ngang · Biến dạng Möbius",
+      "effect": "Bố cục cuộn ngang đầu tiên của chúng tôi, được uốn theo dạng Möbius.",
+      "action": "Tìm hiểu Layout từ ByteWave",
+      "alt": "Cuộn ngang · Biến dạng Möbius. Bố cục cuộn ngang đầu tiên của chúng tôi, được uốn theo dạng Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Các hình lục giác hoàng hôn (ngang)",
+      "effect": "Layout từ ByteWave · Khung ngang",
+      "action": "Khám phá cả hai hướng",
+      "alt": "Các hình lục giác hoàng hôn (ngang). Layout từ ByteWave · Khung ngang"
     },
     {
       "id": "red-leaves",

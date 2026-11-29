@@ -8,6 +8,13 @@
   "credit": "Material video demonstrativ Apple, editat în ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Carusel pe ocean",
+      "effect": "Layout from ByteWave · Carusel pe ocean",
+      "action": "Explorează Layout din ByteWave",
+      "alt": "Un export real din ByteWave: rame de telefon care se rotesc peste imagini cu oceanul. Montajul complet de 55 de secunde nu are filigran ByteWave vizibil."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Derularea coloanelor de apusuri de soare, coaste, și momente de zi cu zi.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Derularea coloanelor de apusuri de soare, coaste, și momente de zi cu zi."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Derulare orizontală · Deformare Möbius",
-      "effect": "Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius.",
-      "action": "Explorează Layout din ByteWave",
-      "alt": "Derulare orizontală · Deformare Möbius. Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Derulare orizontală · Valuri",
       "effect": "Derulare orizontală cu o răsucire a valului.",
       "action": "Explorează Layout din ByteWave",
       "alt": "Derulare orizontală · Valuri. Derulare orizontală cu o răsucire a valului."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Apus de soare hexagoane (peisaj)",
-      "effect": "Layout din ByteWave · Peisaj",
-      "action": "Explorați ambele orientări",
-      "alt": "Apus de soare hexagoane (peisaj). Layout din ByteWave · Peisaj"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Estomparea mișcării",
       "action": "Încercați acest efect: estomparea mișcării",
       "alt": "La port. Estomparea mișcării"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Derulare orizontală · Deformare Möbius",
+      "effect": "Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius.",
+      "action": "Explorează Layout din ByteWave",
+      "alt": "Derulare orizontală · Deformare Möbius. Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Apus de soare hexagoane (peisaj)",
+      "effect": "Layout din ByteWave · Peisaj",
+      "action": "Explorați ambele orientări",
+      "alt": "Apus de soare hexagoane (peisaj). Layout din ByteWave · Peisaj"
     },
     {
       "id": "red-leaves",

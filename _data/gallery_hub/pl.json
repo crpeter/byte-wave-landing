@@ -8,6 +8,13 @@
   "credit": "Przykładowe nagrania Apple, zmontowane w ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Karuzela nad oceanem",
+      "effect": "Layout from ByteWave · Karuzela nad oceanem",
+      "action": "Poznaj Layout",
+      "alt": "Prawdziwy eksport ByteWave: obracające się ramki telefonów na tle oceanu. Pełny, 55-sekundowy montaż nie ma widocznego znaku wodnego ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Przewijane kolumny zachodów słońca, wybrzeży i codziennych chwil.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Przewijane kolumny zachodów słońca, wybrzeży i codziennych chwil."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Przewijanie poziome · Möbius",
-      "effect": "Nasz pierwszy przewijany poziomo układ z efektem Möbiusa.",
-      "action": "Poznaj Layout",
-      "alt": "Przewijanie poziome · Möbius. Nasz pierwszy przewijany poziomo układ z efektem Möbiusa."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Przewijanie poziome · Fale",
       "effect": "Przewijanie poziome z falistym zniekształceniem.",
       "action": "Poznaj Layout",
       "alt": "Przewijanie poziome · Fale. Przewijanie poziome z falistym zniekształceniem."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Sześciokąty zachodu słońca (poziomo)",
-      "effect": "ByteWave Layout · Poziomo.",
-      "action": "Zobacz oba układy",
-      "alt": "Sześciokąty zachodu słońca (poziomo). ByteWave Layout · Poziomo."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Rozmycie ruchu.",
       "action": "Wypróbuj efekt",
       "alt": "W porcie. Rozmycie ruchu."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Przewijanie poziome · Möbius",
+      "effect": "Nasz pierwszy przewijany poziomo układ z efektem Möbiusa.",
+      "action": "Poznaj Layout",
+      "alt": "Przewijanie poziome · Möbius. Nasz pierwszy przewijany poziomo układ z efektem Möbiusa."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Sześciokąty zachodu słońca (poziomo)",
+      "effect": "ByteWave Layout · Poziomo.",
+      "action": "Zobacz oba układy",
+      "alt": "Sześciokąty zachodu słońca (poziomo). ByteWave Layout · Poziomo."
     },
     {
       "id": "red-leaves",

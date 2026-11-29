@@ -8,6 +8,13 @@
   "credit": "Apple-voorbeeldbeelden, bewerkt met ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Oceaancarrousel",
+      "effect": "Layout from ByteWave · Oceaancarrousel",
+      "action": "Ontdek Layout",
+      "alt": "Een echte ByteWave-export: draaiende telefoonframes boven beelden van de oceaan. De volledige montage van 55 seconden heeft geen zichtbaar ByteWave-watermerk."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Scrollende kolommen met zonsondergangen, kustlijnen en alledaagse momenten.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Scrollende kolommen met zonsondergangen, kustlijnen en alledaagse momenten."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Horizontaal scrollen · Möbius",
-      "effect": "Onze eerste horizontaal scrollende layout met Möbius-vervorming.",
-      "action": "Ontdek Layout",
-      "alt": "Horizontaal scrollen · Möbius. Onze eerste horizontaal scrollende layout met Möbius-vervorming."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Horizontaal scrollen · Golven",
       "effect": "Horizontaal scrollen met golvende vervorming.",
       "action": "Ontdek Layout",
       "alt": "Horizontaal scrollen · Golven. Horizontaal scrollen met golvende vervorming."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Zonsondergangzeshoeken (liggend)",
-      "effect": "ByteWave Layout · Liggend.",
-      "action": "Bekijk beide oriëntaties",
-      "alt": "Zonsondergangzeshoeken (liggend). ByteWave Layout · Liggend."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Bewegingsonscherpte.",
       "action": "Probeer dit effect",
       "alt": "In de haven. Bewegingsonscherpte."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Horizontaal scrollen · Möbius",
+      "effect": "Onze eerste horizontaal scrollende layout met Möbius-vervorming.",
+      "action": "Ontdek Layout",
+      "alt": "Horizontaal scrollen · Möbius. Onze eerste horizontaal scrollende layout met Möbius-vervorming."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Zonsondergangzeshoeken (liggend)",
+      "effect": "ByteWave Layout · Liggend.",
+      "action": "Bekijk beide oriëntaties",
+      "alt": "Zonsondergangzeshoeken (liggend). ByteWave Layout · Liggend."
     },
     {
       "id": "red-leaves",

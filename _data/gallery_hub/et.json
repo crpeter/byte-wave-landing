@@ -8,6 +8,13 @@
   "credit": "Apple näidismaterjal, redigeeritud ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Ookeanikarussell",
+      "effect": "Layout from ByteWave · Ookeanikarussell",
+      "action": "Tutvu Layout alates ByteWave",
+      "alt": "Tegelik ByteWave’i eksport: pöörlevad telefoniraamid ookeanikaadrite kohal. Kogu 55-sekundilisel montaažil pole nähtavat ByteWave’i vesimärki."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Päikeseloojangutest, rannikujoontest ja igapäevahetkedest koosnevad veerud.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Päikeseloojangutest, rannikujoontest ja igapäevahetkedest koosnevad veerud."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Horisontaalne kerimine · Möbius Keeramine",
-      "effect": "Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku.",
-      "action": "Tutvu Layout alates ByteWave",
-      "alt": "Horisontaalne kerimine · Möbius Keeramine. Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Horisontaalne kerimine · Laine",
       "effect": "Horisontaalne kerimine laine keerdumisega.",
       "action": "Tutvu Layout alates ByteWave",
       "alt": "Horisontaalne kerimine · Laine. Horisontaalne kerimine laine keerdumisega."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Päikeseloojangu kuusnurgad (maastik)",
-      "effect": "Layout alates ByteWave · Maastik",
-      "action": "Tutvuge mõlema orientatsiooniga",
-      "alt": "Päikeseloojangu kuusnurgad (maastik). Layout alates ByteWave · Maastik"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Liikumise hägusus",
       "action": "Proovige seda efekti: liikumishägu",
       "alt": "Sadama juures. Liikumise hägusus"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Horisontaalne kerimine · Möbius Keeramine",
+      "effect": "Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku.",
+      "action": "Tutvu Layout alates ByteWave",
+      "alt": "Horisontaalne kerimine · Möbius Keeramine. Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Päikeseloojangu kuusnurgad (maastik)",
+      "effect": "Layout alates ByteWave · Maastik",
+      "action": "Tutvuge mõlema orientatsiooniga",
+      "alt": "Päikeseloojangu kuusnurgad (maastik). Layout alates ByteWave · Maastik"
     },
     {
       "id": "red-leaves",

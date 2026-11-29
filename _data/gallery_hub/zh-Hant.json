@@ -8,6 +8,13 @@
   "credit": "Apple 範例影片，由 ByteWave 編輯。",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "海洋旋轉輪播",
+      "effect": "Layout from ByteWave · 海洋旋轉輪播",
+      "action": "探索 Layout",
+      "alt": "實際從 ByteWave 匯出的影片：手機外框在海洋畫面上旋轉。完整 55 秒影片沒有可見的 ByteWave 浮水印。"
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "夕陽、海岸與日常片刻沿著欄位滑動。",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. 夕陽、海岸與日常片刻沿著欄位滑動。"
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "水平捲動 · 莫比烏斯",
-      "effect": "第一個水平捲動 Layout，加上莫比烏斯變形。",
-      "action": "探索 Layout",
-      "alt": "水平捲動 · 莫比烏斯. 第一個水平捲動 Layout，加上莫比烏斯變形。"
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "水平捲動 · 波浪",
       "effect": "水平捲動搭配波浪形變。",
       "action": "探索 Layout",
       "alt": "水平捲動 · 波浪. 水平捲動搭配波浪形變。"
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "夕陽六角形（橫向）",
-      "effect": "ByteWave Layout · 橫向。",
-      "action": "查看兩種方向",
-      "alt": "夕陽六角形（橫向）. ByteWave Layout · 橫向。"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "動態模糊。",
       "action": "試用這個效果",
       "alt": "港口. 動態模糊。"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "水平捲動 · 莫比烏斯",
+      "effect": "第一個水平捲動 Layout，加上莫比烏斯變形。",
+      "action": "探索 Layout",
+      "alt": "水平捲動 · 莫比烏斯. 第一個水平捲動 Layout，加上莫比烏斯變形。"
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "夕陽六角形（橫向）",
+      "effect": "ByteWave Layout · 橫向。",
+      "action": "查看兩種方向",
+      "alt": "夕陽六角形（橫向）. ByteWave Layout · 橫向。"
     },
     {
       "id": "red-leaves",

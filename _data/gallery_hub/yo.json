@@ -8,6 +8,13 @@
   "credit": "Fídíò àpẹẹrẹ Apple, tí a ṣàtúnṣe nínú ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Kárúsẹ́lì òkun",
+      "effect": "Layout from ByteWave · Kárúsẹ́lì òkun",
+      "action": "Ṣàwárí Layout láti ByteWave",
+      "alt": "Ìgbéjáde gidi láti ByteWave: àwọn férémù fóònù ń yí lórí àwòrán òkun. Gbogbo àtúnṣe iṣẹ́jú-àáyá 55 kò ní àmì omi ByteWave tó hàn."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Àwọn ọ̀wọ́ àwòrán ìwọ̀ oòrùn, etí òkun àti ìṣẹ̀lẹ̀ ojoojúmọ́ tó ń yí.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Àwọn ọ̀wọ́ àwòrán ìwọ̀ oòrùn, etí òkun àti ìṣẹ̀lẹ̀ ojoojúmọ́ tó ń yí."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Yíyí sí ẹ̀gbẹ́ · Yíyí Möbius",
-      "effect": "Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká.",
-      "action": "Ṣàwárí Layout láti ByteWave",
-      "alt": "Yíyí sí ẹ̀gbẹ́ · Yíyí Möbius. Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Yíyí sí ẹ̀gbẹ́ · Ìgbì",
       "effect": "Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì.",
       "action": "Ṣàwárí Layout láti ByteWave",
       "alt": "Yíyí sí ẹ̀gbẹ́ · Ìgbì. Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní ìbú)",
-      "effect": "Layout láti ByteWave · Ní ìbú",
-      "action": "Wo ìtọ́sọ́nà méjèèjì",
-      "alt": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní ìbú). Layout láti ByteWave · Ní ìbú"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Blur ìṣípò",
       "action": "Gbìyànjú blur ìṣípò",
       "alt": "Ní èbúté. Blur ìṣípò"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Yíyí sí ẹ̀gbẹ́ · Yíyí Möbius",
+      "effect": "Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká.",
+      "action": "Ṣàwárí Layout láti ByteWave",
+      "alt": "Yíyí sí ẹ̀gbẹ́ · Yíyí Möbius. Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní ìbú)",
+      "effect": "Layout láti ByteWave · Ní ìbú",
+      "action": "Wo ìtọ́sọ́nà méjèèjì",
+      "alt": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní ìbú). Layout láti ByteWave · Ní ìbú"
     },
     {
       "id": "red-leaves",

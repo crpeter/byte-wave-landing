@@ -8,6 +8,13 @@
   "credit": "Apples exempelmaterial, redigerat med ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Havskarusell",
+      "effect": "Layout from ByteWave · Havskarusell",
+      "action": "Utforska Layout",
+      "alt": "En verklig ByteWave-export: roterande telefonramar över havsbilder. Hela redigeringen på 55 sekunder saknar synlig ByteWave-vattenstämpel."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Rullande kolumner med solnedgångar, kust och vardagliga ögonblick.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Rullande kolumner med solnedgångar, kust och vardagliga ögonblick."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Horisontell rullning · Möbius",
-      "effect": "Vår första horisontellt rullande layout med Möbius-effekt.",
-      "action": "Utforska Layout",
-      "alt": "Horisontell rullning · Möbius. Vår första horisontellt rullande layout med Möbius-effekt."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Horisontell rullning · Vågor",
       "effect": "Horisontell rullning med vågförvrängning.",
       "action": "Utforska Layout",
       "alt": "Horisontell rullning · Vågor. Horisontell rullning med vågförvrängning."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Solnedgångshexagoner (liggande)",
-      "effect": "ByteWave Layout · Liggande.",
-      "action": "Se båda orienteringarna",
-      "alt": "Solnedgångshexagoner (liggande). ByteWave Layout · Liggande."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Rörelseoskärpa.",
       "action": "Prova effekten",
       "alt": "I hamnen. Rörelseoskärpa."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Horisontell rullning · Möbius",
+      "effect": "Vår första horisontellt rullande layout med Möbius-effekt.",
+      "action": "Utforska Layout",
+      "alt": "Horisontell rullning · Möbius. Vår första horisontellt rullande layout med Möbius-effekt."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Solnedgångshexagoner (liggande)",
+      "effect": "ByteWave Layout · Liggande.",
+      "action": "Se båda orienteringarna",
+      "alt": "Solnedgångshexagoner (liggande). ByteWave Layout · Liggande."
     },
     {
       "id": "red-leaves",

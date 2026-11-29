@@ -8,6 +8,13 @@
   "credit": "Video ya mfano ya Apple, iliyohaririwa kwa ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Karuseli ya bahari",
+      "effect": "Layout from ByteWave · Karuseli ya bahari",
+      "action": "Gundua Layout kutoka ByteWave",
+      "alt": "Video iliyohifadhiwa kutoka ByteWave: fremu za simu zinazozunguka juu ya picha za bahari. Uhariri wote wa sekunde 55 hauna alama inayoonekana ya ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Safu zinazosogea za machweo, ufukwe na matukio ya kila siku.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Safu zinazosogea za machweo, ufukwe na matukio ya kila siku."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Mwendo wa mlalo · Mkunjo wa Möbius",
-      "effect": "Mpangilio wetu wa kwanza unaosogea kwa mlalo, ukiwa katika mkunjo wa Möbius.",
-      "action": "Gundua Layout kutoka ByteWave",
-      "alt": "Mwendo wa mlalo · Mkunjo wa Möbius. Mpangilio wetu wa kwanza unaosogea kwa mlalo, ukiwa katika mkunjo wa Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Mwendo wa mlalo · Mawimbi",
       "effect": "Mwendo wa mlalo wenye mkunjo wa mawimbi.",
       "action": "Gundua Layout kutoka ByteWave",
       "alt": "Mwendo wa mlalo · Mawimbi. Mwendo wa mlalo wenye mkunjo wa mawimbi."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Maumbo ya pembe sita ya machweo (mlalo)",
-      "effect": "Layout kutoka ByteWave · Mlalo",
-      "action": "Gundua mielekeo yote miwili",
-      "alt": "Maumbo ya pembe sita ya machweo (mlalo). Layout kutoka ByteWave · Mlalo"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Ukungu wa mwendo",
       "action": "Jaribu ukungu wa mwendo",
       "alt": "Bandarini. Ukungu wa mwendo"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Mwendo wa mlalo · Mkunjo wa Möbius",
+      "effect": "Mpangilio wetu wa kwanza unaosogea kwa mlalo, ukiwa katika mkunjo wa Möbius.",
+      "action": "Gundua Layout kutoka ByteWave",
+      "alt": "Mwendo wa mlalo · Mkunjo wa Möbius. Mpangilio wetu wa kwanza unaosogea kwa mlalo, ukiwa katika mkunjo wa Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Maumbo ya pembe sita ya machweo (mlalo)",
+      "effect": "Layout kutoka ByteWave · Mlalo",
+      "action": "Gundua mielekeo yote miwili",
+      "alt": "Maumbo ya pembe sita ya machweo (mlalo). Layout kutoka ByteWave · Mlalo"
     },
     {
       "id": "red-leaves",

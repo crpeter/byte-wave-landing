@@ -8,6 +8,13 @@
   "credit": "Imagens de exemplo da Apple, editadas no ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Carrossel do oceano",
+      "effect": "Layout from ByteWave · Carrossel do oceano",
+      "action": "Explorar Layout",
+      "alt": "Uma exportação real do ByteWave: molduras de celulares girando sobre imagens do oceano. A edição completa de 55 segundos não tem nenhuma marca d’água visível do ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Colunas rolando com pôr do sol, litorais e momentos do dia a dia.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Colunas rolando com pôr do sol, litorais e momentos do dia a dia."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Rolagem horizontal · Möbius",
-      "effect": "Nosso primeiro layout com rolagem horizontal e distorção Möbius.",
-      "action": "Explorar Layout",
-      "alt": "Rolagem horizontal · Möbius. Nosso primeiro layout com rolagem horizontal e distorção Möbius."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Rolagem horizontal · Ondas",
       "effect": "Rolagem horizontal com distorção de ondas.",
       "action": "Explorar Layout",
       "alt": "Rolagem horizontal · Ondas. Rolagem horizontal com distorção de ondas."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Hexágonos de pôr do sol (paisagem)",
-      "effect": "Layout do ByteWave · Paisagem.",
-      "action": "Ver as duas orientações",
-      "alt": "Hexágonos de pôr do sol (paisagem). Layout do ByteWave · Paisagem."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Desfoque de movimento.",
       "action": "Experimentar este efeito",
       "alt": "No porto. Desfoque de movimento."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Rolagem horizontal · Möbius",
+      "effect": "Nosso primeiro layout com rolagem horizontal e distorção Möbius.",
+      "action": "Explorar Layout",
+      "alt": "Rolagem horizontal · Möbius. Nosso primeiro layout com rolagem horizontal e distorção Möbius."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Hexágonos de pôr do sol (paisagem)",
+      "effect": "Layout do ByteWave · Paisagem.",
+      "action": "Ver as duas orientações",
+      "alt": "Hexágonos de pôr do sol (paisagem). Layout do ByteWave · Paisagem."
     },
     {
       "id": "red-leaves",

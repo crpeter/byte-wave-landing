@@ -8,6 +8,13 @@
   "credit": "Apple примерок од снимката, уреден во ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Океанска вртелешка",
+      "effect": "Layout from ByteWave · Океанска вртелешка",
+      "action": "Истражувај Layout од ByteWave",
+      "alt": "Вистински извоз од ByteWave: рамки на телефони ротираат над снимки од океанот. Целата монтажа од 55 секунди нема видлив воден печат на ByteWave."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Слики од зајдисонце, крајбрежје и секојдневни моменти.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Слики од зајдисонце, крајбрежје и секојдневни моменти."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Хоризонтално лизгање · Möbius Увртување",
-      "effect": "Нашата прва хоризонтална поставеност, завиткана во Möbius warp.",
-      "action": "Истражувај Layout од ByteWave",
-      "alt": "Хоризонтално лизгање · Möbius Увртување. Нашата прва хоризонтална поставеност, завиткана во Möbius warp."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Хоризонтално лизгање",
       "effect": "Хоризонтално лизгање со бран.",
       "action": "Истражувај Layout од ByteWave",
       "alt": "Хоризонтално лизгање. Хоризонтално лизгање со бран."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Залез на сонцето (пејзаж)",
-      "effect": "Layout од ByteWave · Пејзаж",
-      "action": "Истражете ги двете ориентации",
-      "alt": "Залез на сонцето (пејзаж). Layout од ByteWave · Пејзаж"
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Замаглување на движење",
       "action": "Пробајте го овој ефект: замаглување на движењето",
       "alt": "На пристаништето.. Замаглување на движење"
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Хоризонтално лизгање · Möbius Увртување",
+      "effect": "Нашата прва хоризонтална поставеност, завиткана во Möbius warp.",
+      "action": "Истражувај Layout од ByteWave",
+      "alt": "Хоризонтално лизгање · Möbius Увртување. Нашата прва хоризонтална поставеност, завиткана во Möbius warp."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Залез на сонцето (пејзаж)",
+      "effect": "Layout од ByteWave · Пејзаж",
+      "action": "Истражете ги двете ориентации",
+      "alt": "Залез на сонцето (пејзаж). Layout од ByteWave · Пејзаж"
     },
     {
       "id": "red-leaves",

@@ -8,6 +8,13 @@
   "credit": "Apple-Beispielmaterial, bearbeitet mit ByteWave.",
   "cards": [
     {
+      "id": "ocean-carousel",
+      "title": "Ozean-Karussell",
+      "effect": "Layout from ByteWave · Ozean-Karussell",
+      "action": "Layout entdecken",
+      "alt": "Ein tatsächlicher ByteWave-Export: rotierende Telefonrahmen vor Meeresaufnahmen. Der vollständige 55-Sekunden-Schnitt hat kein sichtbares ByteWave-Wasserzeichen."
+    },
+    {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Scrollende Spalten mit Sonnenuntergängen, Küsten und Alltagsmomenten.",
@@ -15,25 +22,11 @@
       "alt": "The All Scroll. Scrollende Spalten mit Sonnenuntergängen, Küsten und Alltagsmomenten."
     },
     {
-      "id": "horizontal-scroll-mobius-warp",
-      "title": "Horizontaler Bildlauf · Möbius",
-      "effect": "Unser erstes horizontal scrollendes Layout mit Möbius-Verzerrung.",
-      "action": "Layout entdecken",
-      "alt": "Horizontaler Bildlauf · Möbius. Unser erstes horizontal scrollendes Layout mit Möbius-Verzerrung."
-    },
-    {
       "id": "horizontal-scroll-waves",
       "title": "Horizontaler Bildlauf · Wellen",
       "effect": "Horizontaler Bildlauf mit Wellenverformung.",
       "action": "Layout entdecken",
       "alt": "Horizontaler Bildlauf · Wellen. Horizontaler Bildlauf mit Wellenverformung."
-    },
-    {
-      "id": "sunset-hexagons-landscape",
-      "title": "Sonnenuntergangs-Sechsecke (Querformat)",
-      "effect": "ByteWave Layout · Querformat.",
-      "action": "Beide Ausrichtungen ansehen",
-      "alt": "Sonnenuntergangs-Sechsecke (Querformat). ByteWave Layout · Querformat."
     },
     {
       "id": "warped-sunset-4k",
@@ -90,6 +83,20 @@
       "effect": "Bewegungsunschärfe.",
       "action": "Effekt ausprobieren",
       "alt": "Im Hafen. Bewegungsunschärfe."
+    },
+    {
+      "id": "horizontal-scroll-mobius-warp",
+      "title": "Horizontaler Bildlauf · Möbius",
+      "effect": "Unser erstes horizontal scrollendes Layout mit Möbius-Verzerrung.",
+      "action": "Layout entdecken",
+      "alt": "Horizontaler Bildlauf · Möbius. Unser erstes horizontal scrollendes Layout mit Möbius-Verzerrung."
+    },
+    {
+      "id": "sunset-hexagons-landscape",
+      "title": "Sonnenuntergangs-Sechsecke (Querformat)",
+      "effect": "ByteWave Layout · Querformat.",
+      "action": "Beide Ausrichtungen ansehen",
+      "alt": "Sonnenuntergangs-Sechsecke (Querformat). ByteWave Layout · Querformat."
     },
     {
       "id": "red-leaves",
