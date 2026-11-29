@@ -7,9 +7,9 @@ description: Edita y exporta videos en tu iPhone, iPad o Mac, incluso sin conexi
 category_label: Privacidad
 read_time: 2 min de lectura
 published_on: '2026-11-12'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: Actualizado el
-display_date: 15 de noviembre de 2026
+display_date: "29 de noviembre de 2026"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_es&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_es&mt=8
 cta_title: Edita en tu propio dispositivo.
@@ -34,7 +34,7 @@ No necesitas registrarte para editar ni para exportar. El perfil y las funciones
 
 ## ¿Hay suscripción o marca de agua?
 
-No. El editor es gratis y ByteWave no añade una marca de agua al video exportado.
+No. El editor es gratis y ByteWave no añade una marca de agua al video exportado. <a href="/es/blog/best-free-video-editor-no-watermark.html">Compara las exportaciones gratuitas</a>
 
 ## ¿Y los datos de ubicación?
 

@@ -7,9 +7,9 @@ description: Bewerk en exporteer je video's lokaal op iPhone, iPad en Mac. Geen 
 category_label: Privacy
 read_time: 2 min leestijd
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: Gepubliceerd op
-display_date: 15 november 2026
+display_date: "29 november 2026"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_nl&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_nl&mt=8
 cta_title: Houd je montage op je apparaat.
@@ -34,7 +34,7 @@ Nee. Monteren en exporteren kan zonder account. Profielen en sociale functies zi
 
 ## Zijn er abonnementen of watermerken?
 
-Nee. De editor is gratis en ByteWave voegt geen watermerk aan je exports toe.
+Nee. De editor is gratis en ByteWave voegt geen watermerk aan je exports toe. <a href="/nl/blog/best-free-video-editor-no-watermark.html">Vergelijk gratis exports</a>
 
 ## Hoe zit het met locatiegegevens?
 

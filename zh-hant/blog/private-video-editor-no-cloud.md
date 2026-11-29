@@ -7,9 +7,9 @@ description: 在 iPhone、iPad、Mac 上本機剪輯及匯出影片。ByteWave �
 category_label: 隱私權
 read_time: 約 2 分鐘閱讀
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: 發布日期
-display_date: 2026 年 11 月 15 日
+display_date: "2026年11月29日"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_zhhant&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_zhhant&mt=8
 cta_title: 在自己的裝置上剪輯影片。
@@ -34,7 +34,7 @@ cta_text: iPhone、iPad 與 Apple 晶片 Mac 免費使用。
 
 ## 要訂閱或加上浮水印嗎？
 
-不用。編輯器完全免費，ByteWave 不會在匯出影片上加浮水印。
+不用。編輯器完全免費，ByteWave 不會在匯出影片上加浮水印。 <a href="/zh-hant/blog/best-free-video-editor-no-watermark.html">比較免費匯出</a>
 
 ## 位置中繼資料呢？
 

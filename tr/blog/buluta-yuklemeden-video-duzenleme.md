@@ -7,9 +7,9 @@ description: iPhone, iPad ve Mac'te videolarınızı cihazınızda düzenleyip d
 category_label: Gizlilik
 read_time: 2 dk okuma
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: Yayınlandı
-display_date: 15 Kasım 2026
+display_date: "29 Kasım 2026"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_tr&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_tr&mt=8
 cta_title: Videolarınızı kendi cihazınızda düzenleyin.
@@ -34,7 +34,7 @@ Hayır. Düzenleme ve dışa aktarma için hesap gerekmez. Profiller ve sosyal �
 
 ## Abonelik veya filigran var mı?
 
-Hayır. Editör ücretsizdir; ByteWave dışa aktardığınız videolara filigran eklemez.
+Hayır. Editör ücretsizdir; ByteWave dışa aktardığınız videolara filigran eklemez. <a href="/tr/blog/best-free-video-editor-no-watermark.html">Ücretsiz dışa aktarmayı karşılaştırın</a>
 
 ## Konum metaverileri ne olacak?
 

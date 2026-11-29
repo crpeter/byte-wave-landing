@@ -7,9 +7,9 @@ description: Montuj i eksportuj filmy lokalnie na iPhonie, iPadzie i Macu. Bez k
 category_label: Prywatność
 read_time: 2 min czytania
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: Opublikowano
-display_date: 15 listopada 2026
+display_date: "29 listopada 2026"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_pl&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_pl&mt=8
 cta_title: Montuj bezpośrednio na swoim urządzeniu.
@@ -34,7 +34,7 @@ Nie. Do montażu i eksportu nie musisz się rejestrować. Profile i funkcje spo�
 
 ## Czy jest abonament lub znak wodny?
 
-Nie. Edytor jest darmowy, a ByteWave nie dodaje własnych znaków wodnych do eksportów.
+Nie. Edytor jest darmowy, a ByteWave nie dodaje własnych znaków wodnych do eksportów. <a href="/pl/blog/best-free-video-editor-no-watermark.html">Porównaj bezpłatny eksport</a>
 
 ## A metadane lokalizacji?
 

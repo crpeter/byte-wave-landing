@@ -7,9 +7,9 @@ description: iPhone, iPad, Mac에서 기기 내 동영상 편집 및 내보내�
 category_label: 개인정보 보호
 read_time: 약 2분
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: 게시일
-display_date: 2026년 11월 15일
+display_date: "2026년 11월 29일"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_ko&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_ko&mt=8
 cta_title: 내 영상은 내 기기에서 편집하세요.
@@ -34,7 +34,7 @@ cta_text: iPhone, iPad, Apple 칩 Mac에서 무료.
 
 ## 구독료나 워터마크가 있나요?
 
-아니요. 편집기는 무료이며 ByteWave는 내보낸 동영상에 워터마크를 추가하지 않습니다.
+아니요. 편집기는 무료이며 ByteWave는 내보낸 동영상에 워터마크를 추가하지 않습니다. <a href="/ko/blog/best-free-video-editor-no-watermark.html">무료 내보내기 비교</a>
 
 ## 위치 메타데이터는 어떻게 되나요?
 

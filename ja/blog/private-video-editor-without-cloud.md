@@ -7,9 +7,9 @@ description: iPhone、iPad、Macで動画を端末内編集・書き出し。Byt
 category_label: プライバシー
 read_time: 読了約2分
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: 公開日
-display_date: 2026年11月15日
+display_date: "2026年11月29日"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_ja&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_ja&mt=8
 cta_title: 動画編集は自分の端末で。
@@ -34,7 +34,7 @@ cta_text: iPhone、iPad、Appleチップ搭載Macで無料。
 
 ## サブスクや透かしはありますか？
 
-ありません。編集機能は無料で、書き出した動画にByteWaveの透かしは入りません。
+ありません。編集機能は無料で、書き出した動画にByteWaveの透かしは入りません。 <a href="/ja/blog/best-free-video-editor-no-watermark.html">無料書き出しを比較</a>
 
 ## 位置情報のメタデータは？
 

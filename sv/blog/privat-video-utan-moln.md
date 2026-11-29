@@ -7,9 +7,9 @@ description: Redigera och exportera videor lokalt på iPhone, iPad eller Mac. By
 category_label: Integritet
 read_time: 2 min läsning
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: Publicerad
-display_date: 15 november 2026
+display_date: "29 november 2026"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_sv&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_sv&mt=8
 cta_title: Behåll redigeringen på din enhet.
@@ -34,7 +34,7 @@ Nej. Du behöver inte registrera dig för att redigera eller exportera. Profiler
 
 ## Finns det prenumerationer eller vattenstämplar?
 
-Nej. Redigeraren är gratis och ByteWave lägger inte till vattenstämplar i exporter.
+Nej. Redigeraren är gratis och ByteWave lägger inte till vattenstämplar i exporter. <a href="/sv/blog/best-free-video-editor-no-watermark.html">Jämför gratis export</a>
 
 ## Vad händer med platsmetadata?
 
