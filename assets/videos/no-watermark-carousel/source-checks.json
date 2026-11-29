@@ -164,6 +164,11 @@
       "bytes": 2219813,
       "sha256": "4bc612038c0a2dc27dffe6ceb8e6d3eadd795d439dffeef6a17e0ab92ccabc73",
       "git_blob_sha": "e9f8192b0e9b9cf070777116380e626a540b3a84"
+    },
+    "poster-srgb.jpg": {
+      "bytes": 229652,
+      "sha256": "2ac0e8456dc4c702d979868af8aaf387341124bb9ca93ae1b81b933bdc1d1e3b",
+      "git_blob_sha": "d71ff49a82af216be6eb072c2038e28fb7779260"
     }
   },
   "original_stream_hashes": {

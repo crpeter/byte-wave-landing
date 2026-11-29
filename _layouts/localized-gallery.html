@@ -51,7 +51,7 @@
           "name": {{ h.cards[0].title | jsonify }},
           "description": {{ h.cards[0].effect | jsonify }},
           "contentUrl": "https://bytewaveai.com/assets/videos/no-watermark-carousel/original.m3u8",
-          "thumbnailUrl": "https://bytewaveai.com/assets/videos/no-watermark-carousel/poster.jpg",
+          "thumbnailUrl": "https://bytewaveai.com/assets/videos/no-watermark-carousel/poster-srgb.jpg",
           "width": 2160,
           "height": 3840,
           "uploadDate": "2026-11-29",
@@ -298,7 +298,7 @@
         <figure id="ocean-carousel">
           <div class="bw-player">
             <div class="bw-media">
-              <video data-bw-player data-bw-labels="{{ t.player | jsonify | escape }}" id="ocean-carousel-video" controls playsinline preload="none" width="2160" height="3840" poster="/assets/videos/no-watermark-carousel/poster.jpg" data-stream="/assets/videos/no-watermark-carousel/original.m3u8" data-compatible="/assets/videos/no-watermark-carousel/compatible.mp4" aria-label="{{ h.cards[0].alt | escape }}">
+              <video data-bw-player data-bw-labels="{{ t.player | jsonify | escape }}" id="ocean-carousel-video" controls playsinline preload="none" width="2160" height="3840" poster="/assets/videos/no-watermark-carousel/poster-srgb.jpg" data-stream="/assets/videos/no-watermark-carousel/original.m3u8" data-compatible="/assets/videos/no-watermark-carousel/compatible.mp4" aria-label="{{ h.cards[0].alt | escape }}">
                 <source src="/assets/videos/no-watermark-carousel/original.m3u8" type="application/vnd.apple.mpegurl">
                 <source src="/assets/videos/no-watermark-carousel/compatible.mp4" type="video/mp4">
               </video>
