@@ -457,6 +457,11 @@ for name, counts in article_counts.items():
                 target = RENDERED / link_path.strip("/")
                 if target.is_dir():
                     target = target / "index.html"
+                if target.suffix.lower() != ".html":
+                    # Shared media downloads have no translated HTML alternate.
+                    assert target.is_file(), (lang, name, "missing linked asset", link)
+                    expected.append(link)
+                    continue
                 alternate = re.search(r'<link rel="alternate" hreflang="' + lang + r'" href="([^"]+)"', target.read_text())
                 if alternate:
                     link = urlsplit(alternate[1]).path + separator + fragment
