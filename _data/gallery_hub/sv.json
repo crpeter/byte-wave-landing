@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Rullande kolumner med solnedgångar, kust och vardagliga ögonblick."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horisontell rullning · Vågor",
-      "effect": "Horisontell rullning med vågförvrängning.",
-      "action": "Utforska Layout",
-      "alt": "Horisontell rullning · Vågor. Horisontell rullning med vågförvrängning."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Förvrängd solnedgång",
       "effect": "ByteWave Layout · Böjda solnedgångsband.",
@@ -90,6 +83,13 @@
       "effect": "Vår första horisontellt rullande layout med Möbius-effekt.",
       "action": "Utforska Layout",
       "alt": "Horisontell rullning · Möbius. Vår första horisontellt rullande layout med Möbius-effekt."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horisontell rullning · Vågor",
+      "effect": "Horisontell rullning med vågförvrängning.",
+      "action": "Utforska Layout",
+      "alt": "Horisontell rullning · Vågor. Horisontell rullning med vågförvrängning."
     },
     {
       "id": "sunset-hexagons-landscape",

@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Scrollende Spalten mit Sonnenuntergängen, Küsten und Alltagsmomenten."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horizontaler Bildlauf · Wellen",
-      "effect": "Horizontaler Bildlauf mit Wellenverformung.",
-      "action": "Layout entdecken",
-      "alt": "Horizontaler Bildlauf · Wellen. Horizontaler Bildlauf mit Wellenverformung."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Verzerrter Sonnenuntergang",
       "effect": "ByteWave Layout · Gebogene Sonnenuntergangsbänder.",
@@ -90,6 +83,13 @@
       "effect": "Unser erstes horizontal scrollendes Layout mit Möbius-Verzerrung.",
       "action": "Layout entdecken",
       "alt": "Horizontaler Bildlauf · Möbius. Unser erstes horizontal scrollendes Layout mit Möbius-Verzerrung."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horizontaler Bildlauf · Wellen",
+      "effect": "Horizontaler Bildlauf mit Wellenverformung.",
+      "action": "Layout entdecken",
+      "alt": "Horizontaler Bildlauf · Wellen. Horizontaler Bildlauf mit Wellenverformung."
     },
     {
       "id": "sunset-hexagons-landscape",

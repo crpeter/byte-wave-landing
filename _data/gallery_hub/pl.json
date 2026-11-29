@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Przewijane kolumny zachodów słońca, wybrzeży i codziennych chwil."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Przewijanie poziome · Fale",
-      "effect": "Przewijanie poziome z falistym zniekształceniem.",
-      "action": "Poznaj Layout",
-      "alt": "Przewijanie poziome · Fale. Przewijanie poziome z falistym zniekształceniem."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Zniekształcony zachód słońca",
       "effect": "ByteWave Layout · Zakrzywione pasy zachodu słońca.",
@@ -90,6 +83,13 @@
       "effect": "Nasz pierwszy przewijany poziomo układ z efektem Möbiusa.",
       "action": "Poznaj Layout",
       "alt": "Przewijanie poziome · Möbius. Nasz pierwszy przewijany poziomo układ z efektem Möbiusa."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Przewijanie poziome · Fale",
+      "effect": "Przewijanie poziome z falistym zniekształceniem.",
+      "action": "Poznaj Layout",
+      "alt": "Przewijanie poziome · Fale. Przewijanie poziome z falistym zniekształceniem."
     },
     {
       "id": "sunset-hexagons-landscape",

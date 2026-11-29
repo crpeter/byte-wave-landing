@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Columnas de atardeceres, costas y momentos cotidianos que se desplazan."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Desplazamiento horizontal · Olas",
-      "effect": "Desplazamiento horizontal con efecto de olas.",
-      "action": "Explorar Layout",
-      "alt": "Desplazamiento horizontal · Olas. Desplazamiento horizontal con efecto de olas."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Atardecer deformado",
       "effect": "Layout de ByteWave · Bandas curvas de atardecer.",
@@ -90,6 +83,13 @@
       "effect": "Nuestro primer diseño de desplazamiento horizontal con deformación Möbius.",
       "action": "Explorar Layout",
       "alt": "Desplazamiento horizontal · Möbius. Nuestro primer diseño de desplazamiento horizontal con deformación Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Desplazamiento horizontal · Olas",
+      "effect": "Desplazamiento horizontal con efecto de olas.",
+      "action": "Explorar Layout",
+      "alt": "Desplazamiento horizontal · Olas. Desplazamiento horizontal con efecto de olas."
     },
     {
       "id": "sunset-hexagons-landscape",

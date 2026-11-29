@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Colonnes défilantes de couchers de soleil, côtes et moments du quotidien."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Défilement horizontal · Vagues",
-      "effect": "Défilement horizontal avec déformation en vagues.",
-      "action": "Explorer Layout",
-      "alt": "Défilement horizontal · Vagues. Défilement horizontal avec déformation en vagues."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Coucher de soleil déformé",
       "effect": "Layout de ByteWave · Bandes courbes de coucher de soleil.",
@@ -90,6 +83,13 @@
       "effect": "Notre première composition à défilement horizontal avec déformation Möbius.",
       "action": "Explorer Layout",
       "alt": "Défilement horizontal · Möbius. Notre première composition à défilement horizontal avec déformation Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Défilement horizontal · Vagues",
+      "effect": "Défilement horizontal avec déformation en vagues.",
+      "action": "Explorer Layout",
+      "alt": "Défilement horizontal · Vagues. Défilement horizontal avec déformation en vagues."
     },
     {
       "id": "sunset-hexagons-landscape",

@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Shkëmbimi i kolonave të perëndimit të diellit, bregdetit, dhe momenteve të përditshme."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Lëvizje horizontale · Valë",
-      "effect": "Lëvizje horizontale me deformim valësh.",
-      "action": "Eksploro Layout nga ByteWave",
-      "alt": "Lëvizje horizontale · Valë. Lëvizje horizontale me deformim valësh."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Perëndimi i deformuar",
       "effect": "Layout nga ByteWave · banda të kurbuara të perëndimit të diellit",
@@ -90,6 +83,13 @@
       "effect": "Paraqitja jonë e parë me lëvizje horizontale, e mbështjellë në një deformim Möbius.",
       "action": "Eksploro Layout nga ByteWave",
       "alt": "Lëvizje horizontale · Deformim Möbius. Paraqitja jonë e parë me lëvizje horizontale, e mbështjellë në një deformim Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Lëvizje horizontale · Valë",
+      "effect": "Lëvizje horizontale me deformim valësh.",
+      "action": "Eksploro Layout nga ByteWave",
+      "alt": "Lëvizje horizontale · Valë. Lëvizje horizontale me deformim valësh."
     },
     {
       "id": "sunset-hexagons-landscape",

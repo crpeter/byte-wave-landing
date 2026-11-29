@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Scrolling columns of sunsets, coastlines, and everyday moments."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horizontal Scroll · Waves",
-      "effect": "Horizontal scrolling with a wave warp.",
-      "action": "Explore Layout from ByteWave",
-      "alt": "Horizontal Scroll · Waves. Horizontal scrolling with a wave warp."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Warped sunset",
       "effect": "Layout from ByteWave · curved sunset bands",
@@ -90,6 +83,13 @@
       "effect": "Our first horizontal-scrolling layout, wrapped in a Möbius warp.",
       "action": "Explore Layout from ByteWave",
       "alt": "Horizontal Scroll · Möbius Warp. Our first horizontal-scrolling layout, wrapped in a Möbius warp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horizontal Scroll · Waves",
+      "effect": "Horizontal scrolling with a wave warp.",
+      "action": "Explore Layout from ByteWave",
+      "alt": "Horizontal Scroll · Waves. Horizontal scrolling with a wave warp."
     },
     {
       "id": "sunset-hexagons-landscape",

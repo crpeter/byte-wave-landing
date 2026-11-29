@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Slinkimo stulpeliai saulėlydžių, pakrančių ir kasdienių akimirkų."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horizontalus slinkimas · Bangos",
-      "effect": "Horizontalus slinkimas su bangos deformacija.",
-      "action": "Naršyti Layout iš ByteWave",
-      "alt": "Horizontalus slinkimas · Bangos. Horizontalus slinkimas su bangos deformacija."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Iškreiptas saulėlydis",
       "effect": "Layout nuo ByteWave · lenktos saulėlydžio juostos",
@@ -90,6 +83,13 @@
       "effect": "Mūsų pirmasis horizontalus slinkimo išdėstymas, suvyniotas į Möbius mezginį.",
       "action": "Naršyti Layout iš ByteWave",
       "alt": "Horizontalus slinkimas · Möbius Iškreipimas. Mūsų pirmasis horizontalus slinkimo išdėstymas, suvyniotas į Möbius mezginį."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horizontalus slinkimas · Bangos",
+      "effect": "Horizontalus slinkimas su bangos deformacija.",
+      "action": "Naršyti Layout iš ByteWave",
+      "alt": "Horizontalus slinkimas · Bangos. Horizontalus slinkimas su bangos deformacija."
     },
     {
       "id": "sunset-hexagons-landscape",

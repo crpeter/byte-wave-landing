@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Ritinot kolonnas saulrietu, krasta līnijas, un ikdienas mirkļus."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Horizontālā ritināšana · Viļņi",
-      "effect": "Horizontālā ritināšana ar viļņu vērpjot.",
-      "action": "Izpētīt Layout no ByteWave",
-      "alt": "Horizontālā ritināšana · Viļņi. Horizontālā ritināšana ar viļņu vērpjot."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Savērpts saulriets",
       "effect": "Layout no ByteWave · izliektas saulrieta joslas",
@@ -90,6 +83,13 @@
       "effect": "Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp.",
       "action": "Izpētīt Layout no ByteWave",
       "alt": "Horizontālā ritināšana · Möbius Izliekums. Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Horizontālā ritināšana · Viļņi",
+      "effect": "Horizontālā ritināšana ar viļņu vērpjot.",
+      "action": "Izpētīt Layout no ByteWave",
+      "alt": "Horizontālā ritināšana · Viļņi. Horizontālā ritināšana ar viļņu vērpjot."
     },
     {
       "id": "sunset-hexagons-landscape",

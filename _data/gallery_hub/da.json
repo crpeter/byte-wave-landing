@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Rullende kolonner af solnedgange, kystlinjer og hverdagsøjeblikke."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Vandret rulning · Bølger",
-      "effect": "Vandret rulning med en bølge warp.",
-      "action": "Udforsk Layout fra ByteWave",
-      "alt": "Vandret rulning · Bølger. Vandret rulning med en bølge warp."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Forvrænget solnedgang",
       "effect": "Layout fra ByteWave · buede solnedgangsbånd",
@@ -90,6 +83,13 @@
       "effect": "Vores første vandret-rullende layout, pakket ind i en Möbius warp.",
       "action": "Udforsk Layout fra ByteWave",
       "alt": "Vandret rulning · Möbius Forvrængning. Vores første vandret-rullende layout, pakket ind i en Möbius warp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Vandret rulning · Bølger",
+      "effect": "Vandret rulning med en bølge warp.",
+      "action": "Udforsk Layout fra ByteWave",
+      "alt": "Vandret rulning · Bølger. Vandret rulning med en bølge warp."
     },
     {
       "id": "sunset-hexagons-landscape",

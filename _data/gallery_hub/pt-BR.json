@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Colunas rolando com pôr do sol, litorais e momentos do dia a dia."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Rolagem horizontal · Ondas",
-      "effect": "Rolagem horizontal com distorção de ondas.",
-      "action": "Explorar Layout",
-      "alt": "Rolagem horizontal · Ondas. Rolagem horizontal com distorção de ondas."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Pôr do sol distorcido",
       "effect": "Layout do ByteWave · Faixas curvas de pôr do sol.",
@@ -90,6 +83,13 @@
       "effect": "Nosso primeiro layout com rolagem horizontal e distorção Möbius.",
       "action": "Explorar Layout",
       "alt": "Rolagem horizontal · Möbius. Nosso primeiro layout com rolagem horizontal e distorção Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Rolagem horizontal · Ondas",
+      "effect": "Rolagem horizontal com distorção de ondas.",
+      "action": "Explorar Layout",
+      "alt": "Rolagem horizontal · Ondas. Rolagem horizontal com distorção de ondas."
     },
     {
       "id": "sunset-hexagons-landscape",

@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Inti chinkaykuna, mama qucha patakuna, sapa p'unchaw kausaypa siq'inkuna sayaq wachukunapi purinku."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Kinray puriy · Unu q'inqukuna",
-      "effect": "Kinray puriy unu q'inqu hina k'uyuywan.",
-      "action": "ByteWave Layout nisqata qhaway",
-      "alt": "Kinray puriy · Unu q'inqukuna. Kinray puriy unu q'inqu hina k'uyuywan."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "K'uyusqa inti chinkay",
       "effect": "ByteWave Layout · K'uyusqa inti chinkay wachukuna.",
@@ -90,6 +83,13 @@
       "effect": "Ñawpaq kinray puriq wakichiyniyku, Möbius k'uyuywan.",
       "action": "ByteWave Layout nisqata qhaway",
       "alt": "Kinray puriy · Möbius k'uyuy. Ñawpaq kinray puriq wakichiyniyku, Möbius k'uyuywan."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Kinray puriy · Unu q'inqukuna",
+      "effect": "Kinray puriy unu q'inqu hina k'uyuywan.",
+      "action": "ByteWave Layout nisqata qhaway",
+      "alt": "Kinray puriy · Unu q'inqukuna. Kinray puriy unu q'inqu hina k'uyuywan."
     },
     {
       "id": "sunset-hexagons-landscape",

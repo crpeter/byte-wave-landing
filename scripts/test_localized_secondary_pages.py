@@ -22,7 +22,6 @@ LOCALES = {
 GALLERY_IDS = [
     "ocean-carousel",
     "all-scroll",
-    "horizontal-scroll-waves",
     "warped-sunset-4k",
     "seaside-grid-to-beach",
     "sunset-hexagons",
@@ -32,6 +31,7 @@ GALLERY_IDS = [
     "hummingbird",
     "harbor",
     "horizontal-scroll-mobius-warp",
+    "horizontal-scroll-waves",
     "sunset-hexagons-landscape",
     "red-leaves"
 ]

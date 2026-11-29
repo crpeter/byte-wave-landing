@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Ginshikan hotunan faɗuwar rana, bakin teku da al'amuran yau da kullum suna gungurawa."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Gungurawa a kwance · Raƙuma",
-      "effect": "Gungurawa a kwance tare da lanƙwasawar raƙuma.",
-      "action": "Duba Layout na ByteWave",
-      "alt": "Gungurawa a kwance · Raƙuma. Gungurawa a kwance tare da lanƙwasawar raƙuma."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Faɗuwar rana mai lanƙwasa",
       "effect": "Layout na ByteWave · Lanƙwasassun tsirin faɗuwar rana.",
@@ -90,6 +83,13 @@
       "effect": "Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius.",
       "action": "Duba Layout na ByteWave",
       "alt": "Gungurawa a kwance · Lanƙwasawar Möbius. Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Gungurawa a kwance · Raƙuma",
+      "effect": "Gungurawa a kwance tare da lanƙwasawar raƙuma.",
+      "action": "Duba Layout na ByteWave",
+      "alt": "Gungurawa a kwance · Raƙuma. Gungurawa a kwance tare da lanƙwasawar raƙuma."
     },
     {
       "id": "sunset-hexagons-landscape",

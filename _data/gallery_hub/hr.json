@@ -22,13 +22,6 @@
       "alt": "The All Scroll. Pomicanje stupaca zalazaka sunca, obala i svakodnevnih trenutaka."
     },
     {
-      "id": "horizontal-scroll-waves",
-      "title": "Vodoravno pomicanje · Valovi",
-      "effect": "Vodoravno pomicanje s valnim krivuljom.",
-      "action": "Istražite Layout od ByteWave",
-      "alt": "Vodoravno pomicanje · Valovi. Vodoravno pomicanje s valnim krivuljom."
-    },
-    {
       "id": "warped-sunset-4k",
       "title": "Iskrivljeni zalazak sunca",
       "effect": "Layout od ByteWave · zakrivljene trake zalaska sunca",
@@ -90,6 +83,13 @@
       "effect": "Naš prvi horizontalni izgled, omotan u Möbius warp.",
       "action": "Istražite Layout od ByteWave",
       "alt": "Vodoravno pomicanje · Möbius Okretanje. Naš prvi horizontalni izgled, omotan u Möbius warp."
+    },
+    {
+      "id": "horizontal-scroll-waves",
+      "title": "Vodoravno pomicanje · Valovi",
+      "effect": "Vodoravno pomicanje s valnim krivuljom.",
+      "action": "Istražite Layout od ByteWave",
+      "alt": "Vodoravno pomicanje · Valovi. Vodoravno pomicanje s valnim krivuljom."
     },
     {
       "id": "sunset-hexagons-landscape",
