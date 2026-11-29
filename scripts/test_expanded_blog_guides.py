@@ -174,7 +174,7 @@ def main():
             assert guide_article.counts[tag] == guide_reference.counts[tag], (lang, 'incomplete private guide', tag)
         assert guide_article.text != guide_reference.text, (lang, 'English private guide')
         assert '{{' not in guide and '{%' not in guide and 'href="@' not in guide, lang
-        for date in ('published_on: "2026-04-26"', 'updated_on: "2026-11-15"'):
+        for date in ('published_on: "2026-04-26"', 'updated_on: "2026-11-29"'):
             assert date in guide_source, (lang, 'changed private-guide source date')
         guide_links = {a.get('href') for a in guide_article.links}
         for target in ('edit-videos-no-account-iphone', 'offline-video-editor-airplane-mode-test'):

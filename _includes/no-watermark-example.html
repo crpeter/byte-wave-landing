@@ -1,0 +1,46 @@
+{% assign example = site.data.no_watermark_example[page.lang] %}
+{% assign player_labels = site.data.i18n[page.lang].player %}
+{% assign private_guide = site.pages | where: 'translation_key', 'private-editor' | where: 'lang', page.lang | first %}
+<p>{{ example.intro | escape }}</p>
+<h2 id="no-watermark-comparison">{{ example.comparison | escape }}</h2>
+<div class="comparison-scroll" role="region" aria-labelledby="no-watermark-comparison" tabindex="0">
+  <table class="comparison-table">
+    <thead><tr><th scope="col">{{ example.editor | escape }}</th><th scope="col">{{ example.devices | escape }}</th><th scope="col">{{ example.export | escape }}</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">ByteWave</th><td>iPhone · iPad · Mac (Apple silicon)</td><td>{{ example.free_export | escape }}</td></tr>
+      <tr><th scope="row">iMovie</th><td>iPhone · iPad · Mac</td><td>{{ example.free_export | escape }}</td></tr>
+      <tr><th scope="row">DaVinci Resolve</th><td>Mac · Windows · Linux · iPad</td><td>{{ example.resolve_export | escape }} <a href="https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Beginners-Guide.pdf?_v=1757574010000">Blackmagic Design (PDF)</a></td></tr>
+    </tbody>
+  </table>
+</div>
+<h2 id="carousel-example-title">{{ example.video_title | escape }}</h2>
+<figure class="no-watermark-example">
+  <div class="bw-player">
+    <div class="bw-media">
+      <video id="no-watermark-carousel" data-bw-player data-bw-labels="{{ player_labels | jsonify | escape }}"
+             data-stream="{{ '/assets/videos/no-watermark-carousel/original.m3u8' | relative_url }}"
+             data-compatible="{{ '/assets/videos/no-watermark-carousel/compatible.mp4' | relative_url }}"
+             controls playsinline preload="none" width="720" height="1280"
+             poster="{{ '/assets/videos/no-watermark-carousel/poster.jpg' | relative_url }}"
+             aria-labelledby="carousel-example-title" aria-describedby="carousel-example-caption">
+        <source src="{{ '/assets/videos/no-watermark-carousel/original.m3u8' | relative_url }}" type="application/vnd.apple.mpegurl">
+        <source src="{{ '/assets/videos/no-watermark-carousel/compatible.mp4' | relative_url }}" type="video/mp4">
+      </video>
+      <button class="bw-play" type="button" aria-label="{{ player_labels.play | escape }}" aria-controls="no-watermark-carousel" hidden>
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <p class="bw-video-status" role="status"></p>
+    <a class="bw-video-link" data-bw-fallback-link href="{{ '/assets/videos/no-watermark-carousel/compatible.mp4' | relative_url }}">{{ example.open_video | escape }}</a>
+  </div>
+  <figcaption id="carousel-example-caption">{{ example.caption | escape }}</figcaption>
+</figure>
+<p><a href="{{ private_guide.url | relative_url }}">{{ example.private_guide | escape }}</a></p>
+<style>
+  .no-watermark-example { max-width: 360px; margin: 1.5rem auto; }
+  .no-watermark-example video { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 16px; background: #000; }
+  .no-watermark-example figcaption { margin-top: .75rem; font-size: .9rem; line-height: 1.5; }
+  .no-watermark-example .bw-video-link { display: block; }
+  .no-watermark-example .bw-video-link[hidden] { display: none; }
+</style>
+<script src="{{ '/assets/js/video-player.js?v=e1794e660a0a' | relative_url }}" defer></script>

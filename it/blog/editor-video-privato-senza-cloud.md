@@ -7,9 +7,9 @@ description: Modifica ed esporta i tuoi video su iPhone, iPad e Mac senza carica
 category_label: Privacy
 read_time: 2 min di lettura
 published_on: '2026-11-15'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: Pubblicato il
-display_date: 15 novembre 2026
+display_date: "29 novembre 2026"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_it&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_it&mt=8
 cta_title: Continua a montare sul tuo dispositivo.
@@ -34,7 +34,7 @@ No. Nessun account è richiesto per modificare o esportare. Profili e funzioni s
 
 ## C'è un abbonamento o una filigrana?
 
-No. L'editor è gratuito e non aggiunge filigrane ByteWave ai video esportati.
+No. L'editor è gratuito e non aggiunge filigrane ByteWave ai video esportati. <a href="/it/blog/best-free-video-editor-no-watermark.html">Confronta le esportazioni gratuite</a>
 
 ## Cosa succede ai metadati di posizione?
 

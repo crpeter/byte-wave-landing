@@ -7,9 +7,9 @@ description: Edit videos locally with ByteWave on iPhone, iPad, and Mac. No edit
 category_label: Privacy
 read_time: 2 min read
 published_on: '2026-04-26'
-updated_on: '2026-11-15'
+updated_on: "2026-11-29"
 date_label: Updated
-display_date: November 15, 2026
+display_date: "November 29, 2026"
 store_url: https://apps.apple.com/us/app/bytewave/id6752225642
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor&mt=8
 cta_title: Keep editing on your device.
@@ -32,7 +32,7 @@ No account is required to edit or export. Profiles and social features are optio
 
 ## Is there a subscription or watermark?
 
-No subscription. No ByteWave export watermark. The editor is free.
+No subscription. No ByteWave export watermark. The editor is free. <a href="/blog/best-free-video-editor-no-watermark.html">Compare free exports</a>
 
 ## What about location metadata?
 

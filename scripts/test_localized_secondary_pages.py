@@ -300,7 +300,7 @@ article_counts = {
     "meta-settlement-youth-safety-social-media-design": (6, 14, 5),
     "tiktok-congress-child-safety-platform-accountability": (6, 20, 4),
     "video-editing-app-comparison-2026": (7, 13, 0),
-    "best-free-video-editor-no-watermark": (4, 10, 0),
+    "best-free-video-editor-no-watermark": (6, 12, 0),
     "slow-motion-video-iphone-free": (4, 18, 0),
     "custom-video-filters-ai-tutorial": (4, 19, 0),
     "community-filters-bytewave": (5, 15, 0),
@@ -457,6 +457,11 @@ for name, counts in article_counts.items():
                 target = RENDERED / link_path.strip("/")
                 if target.is_dir():
                     target = target / "index.html"
+                if target.suffix.lower() != ".html":
+                    # Shared media downloads have no translated HTML alternate.
+                    assert target.is_file(), (lang, name, "missing linked asset", link)
+                    expected.append(link)
+                    continue
                 alternate = re.search(r'<link rel="alternate" hreflang="' + lang + r'" href="([^"]+)"', target.read_text())
                 if alternate:
                     link = urlsplit(alternate[1]).path + separator + fragment
