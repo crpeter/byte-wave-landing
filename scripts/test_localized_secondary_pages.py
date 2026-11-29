@@ -66,6 +66,24 @@ class Markup(HTMLParser):
         if tag=="a" and "tutorial-card" in a.get("class","").split():
             self.tutorial_cards+=1
 
+def verify_english_gallery(source, rendered):
+    assert "layout: localized-gallery" in source, "English gallery must use the shared gallery layout"
+    parsed = Markup()
+    parsed.feed(rendered)
+    assert parsed.h1 == 1, "English gallery heading"
+    assert (parsed.gallery_video, parsed.gallery_figcaption, parsed.video_with_labels) == (14, 14, 14), "English gallery players and captions"
+    ids = re.findall(r'<figure id="([^"]+)"', rendered)
+    assert ids == GALLERY_IDS, ("English gallery order", ids)
+    schema = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', rendered, re.S)[1])["mainEntity"]
+    assert schema["numberOfItems"] == 14
+    assert [urlsplit(item["url"]).fragment for item in schema["itemListElement"]] == GALLERY_IDS
+    assert [item["position"] for item in schema["itemListElement"]] == list(range(1, 15))
+    assert schema["itemListElement"][0]["item"]["thumbnailUrl"].endswith("/no-watermark-carousel/poster-srgb.jpg")
+    assert 'poster="/assets/videos/no-watermark-carousel/poster-srgb.jpg"' in rendered
+
+verify_english_gallery((SOURCE / "gallery/index.html").read_text(), (RENDERED / "gallery/index.html").read_text())
+print("Verified English gallery route: carousel first, requested order, corrected poster and matching schema.")
+
 checked=0
 for lang,slug in LOCALES.items():
     gallery = json.loads((SOURCE/"_data"/"gallery_hub"/f"{lang}.json").read_text())
