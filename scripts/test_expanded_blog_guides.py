@@ -11,6 +11,16 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'reduce-ai-videos-facebook-feed',
+    'reduce-ai-content-tiktok-feed',
+    'tired-of-ai-videos-social-media',
+    'youre-not-alone-wanting-less-ai',
+    'your-feed',
+    'how-bytewave-feed-works-without-server-watch-history',
+    'disable-youtube-ai-remix',
+    'turn-off-youtube-automatic-dubbing',
+    'google-photos-ai-memories-dont-need-fixing',
+    'tiktok-ai-avatars-product-ads',
     'check-ai-video-without-uploading',
     'how-to-check-ai-generated-photos-videos',
     'provenance',
@@ -106,7 +116,7 @@ def main():
                     assert (SITE / (path.lstrip('/') + ('index.html' if path.endswith('/') else ''))).is_file(), (lang, href)
             for other in LANGUAGES:
                 assert f'hreflang="{other}" href="https://bytewaveai.com/{other}/blog/{slug}.html"' in raw, (lang, other)
-            for field in ('published_on', 'updated_on', 'source_updated_on'):
+            for field in ('published_on', 'updated_on', 'source_updated_on', 'sources_checked_on'):
                 match = re.search(rf'^{field}: (.+)$', (SOURCE / 'blog' / f'{slug}.html').read_text(), re.M)
                 if match:
                     assert f'{field}: {match[1]}' in source.read_text(), (lang, slug, 'changed source date')

@@ -21,7 +21,12 @@
     "provenance": "Porijeklo",
     "newsroom-guide": "Vodič za redakcije",
     "privacy-opinion": "Mišljenje o privatnosti",
-    "creator-opinion": "Mišljenje autora"
+    "creator-opinion": "Mišljenje autora",
+    "facebook-guide": "Vodič za Facebook",
+    "tiktok-guide": "Vodič za TikTok",
+    "ai-choice": "AI i izbor",
+    "product-documentation": "Dokumentacija proizvoda",
+    "youtube-guide": "Vodič za YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Vi ste to napravili. Trebaju li AI kompanije smjeti trenirati na tome?",
       "summary": "OpenAI i Anthropic vrše pritisak na Australiju u vezi s autorskim pravilima za treniranje AI-ja. Stav ByteWavea: autori zaslužuju stvaran utjecaj na to kako se njihov rad koristi."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Kako smanjiti broj AI videa u Facebook toku",
+      "summary": "Facebook tok pun AI videa? Koristite povratne informacije o objavama, prestanak praćenja, Omiljene i Tokove da oblikujete ono što vidite i razumijete ograničenja svake kontrole."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Kako vidjeti manje AI sadržaja na TikToku",
+      "summary": "Dosta vam je AI videa na TikToku? Provjerite Upravljanje temama, koristite Ne zanima me i filtere ključnih riječi te saznajte šta kontrole toka mogu, a šta ne mogu ukloniti."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Dosta vam je AI videa na društvenim mrežama? Vratite kreativnu kontrolu",
+      "summary": "Dosta vam je nekvalitetnog AI sadržaja na Facebooku, Instagramu ili TikToku? Istražite kontrole toka, kompanije koje promovišu generisani video i uređivanje vlastitih snimaka u ByteWaveu."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Niste jedini koji žele manje AI-ja.",
+      "summary": "57% Amerikanaca kaže da je AI loš za društvo. Možete željeti korisne alate, a da ne želite AI u svemu."
+    },
+    "/blog/your-feed.html": {
+      "title": "Vaš tok pripada vama",
+      "summary": "Vlade žele kontrolisati šta se pojavljuje u vašem video toku. Smatramo da vaš sadržaj i vaša pažnja pripadaju vama."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Kako ByteWave personalizira video tok bez historije gledanja na serveru",
+      "summary": "Lokalne preporuke, anonimno pregledanje, neobavezni profili, namjerno objavljivanje i granice za koje ByteWave zaista može iznositi tvrdnje."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Objavili ste video. Sada ga neko može remiksirati uz AI.",
+      "summary": "Pronađite postavku koja ograničava vizuelne remikse vaših Shorts videa i shvatite šta može zaustaviti."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Vaš video. Riječi koje nikada niste odobrili.",
+      "summary": "Isključite automatsku sinhronizaciju, pregledajte prijevode prije objavljivanja i uklonite postojeću sinhronizaciju."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Vašim uspomenama ne treba popravka.",
+      "summary": "Izostali osmijeh i dalje je dio trenutka. Zašto nesavršenu fotografiju može vrijediti sačuvati baš onakvu kakva je bila."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Osoba koja vam nešto prodaje možda je generisana.",
+      "summary": "TikTok može generisati prezentera i video proizvoda. Šta to zapravo dokazuje o proizvodu?"
     }
   }
 }

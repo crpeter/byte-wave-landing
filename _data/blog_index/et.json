@@ -21,7 +21,12 @@
     "provenance": "Päritolu",
     "newsroom-guide": "Uudistetoimetuse juhend",
     "privacy-opinion": "Arvamus privaatsusest",
-    "creator-opinion": "Looja arvamus"
+    "creator-opinion": "Looja arvamus",
+    "facebook-guide": "Facebooki juhend",
+    "tiktok-guide": "TikToki juhend",
+    "ai-choice": "AI ja valikuvabadus",
+    "product-documentation": "Toote dokumentatsioon",
+    "youtube-guide": "YouTube’i juhend"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Sina lõid selle. Kas tehisintellektiettevõtted peaksid saama seda treenimiseks kasutada?",
       "summary": "OpenAI ja Anthropic survestavad Austraaliat tehisintellekti treenimise autoriõigusreeglite osas. ByteWave’i arvamus: loojad väärivad sisulist sõnaõigust oma töö kasutamise üle."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Kuidas vähendada AI-videoid oma Facebooki voos",
+      "summary": "Kas sinu Facebooki voog on täis AI-videoid? Kujunda nähtavat postituste tagasiside, jälgimise lõpetamise, lemmikute ja voogude abil ning mõista iga valiku piiranguid."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Kuidas näha TikTokis vähem AI-sisu",
+      "summary": "Oled TikToki AI-videotest väsinud? Vaata teemade haldust, kasuta valikut Ei huvita ja märksõnafiltreid ning saa teada, mida voo seaded saavad ja mida ei saa eemaldada."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Oled sotsiaalmeedia AI-videotest väsinud? Võta loominguline kontroll tagasi",
+      "summary": "Oled Facebookis, Instagramis või TikTokis AI-rämpsust väsinud? Tutvu voo seadete, genereeritud videot edendavate ettevõtete ja enda materjali monteerimisega ByteWave’is."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Sa pole üksi, kui tahad vähem AI-d.",
+      "summary": "57% ameeriklastest peab AI-d ühiskonnale halvaks. Sa võid tahta kasulikke tööriistu, soovimata AI-d kõigesse."
+    },
+    "/blog/your-feed.html": {
+      "title": "Sinu voog kuulub sulle",
+      "summary": "Valitsused tahavad kontrollida, mis sinu videovoos kuvatakse. Meie arvates kuuluvad sinu sisu ja tähelepanu sulle."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Kuidas ByteWave isikupärastab videovoogu ilma serveripoolse vaatamisajaloota",
+      "summary": "Kohalikud soovitused, anonüümne sirvimine, valikulised profiilid, teadlik avaldamine ja piirid, mida ByteWave saab tegelikult kinnitada."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Laadisid video üles. Nüüd saab keegi sellest AI-remiksi teha.",
+      "summary": "Leia seade, mis piirab sinu Shortsi visuaalseid remikse, ja mõista, mida see peatada saab."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Sinu video. Sõnad, mida sa pole kunagi heaks kiitnud.",
+      "summary": "Keela automaatne dubleerimine, vaata tõlked enne avaldamist üle ja eemalda olemasolev dublaaž."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Sinu mälestused ei vaja parandamist.",
+      "summary": "Puuduv naeratus on endiselt osa hetkest. Miks ebatäiuslikku fotot võib tasuda säilitada täpselt sellisena, nagu see oli."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Inimene, kes sulle midagi müüb, võib olla genereeritud.",
+      "summary": "TikTok saab genereerida esitleja ja tootevideo. Mida see toote kohta tegelikult tõestab?"
     }
   }
 }

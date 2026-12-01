@@ -21,7 +21,12 @@
     "provenance": "Nguồn gốc",
     "newsroom-guide": "Hướng dẫn cho tòa soạn",
     "privacy-opinion": "Ý kiến về quyền riêng tư",
-    "creator-opinion": "Ý kiến của người sáng tạo"
+    "creator-opinion": "Ý kiến của người sáng tạo",
+    "facebook-guide": "Hướng dẫn Facebook",
+    "tiktok-guide": "Hướng dẫn TikTok",
+    "ai-choice": "AI và lựa chọn",
+    "product-documentation": "Tài liệu sản phẩm",
+    "youtube-guide": "Hướng dẫn YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Bạn tạo ra nó. Công ty AI có nên được dùng nó để huấn luyện?",
       "summary": "OpenAI và Anthropic đang thúc ép Úc về quy định bản quyền trong huấn luyện AI. Quan điểm của ByteWave: người sáng tạo xứng đáng có tiếng nói thực chất về cách tác phẩm được sử dụng."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Cách giảm video AI trong bảng tin Facebook",
+      "summary": "Bảng tin Facebook đầy video AI? Dùng phản hồi về bài viết, bỏ theo dõi, Mục yêu thích và Bảng feed để điều chỉnh nội dung bạn thấy, đồng thời hiểu giới hạn của từng công cụ."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Cách xem ít nội dung AI hơn trên TikTok",
+      "summary": "Chán video AI trên TikTok? Kiểm tra Quản lý chủ đề, dùng Không quan tâm và bộ lọc từ khóa, đồng thời tìm hiểu những gì công cụ kiểm soát bảng tin có thể và không thể loại bỏ."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Chán video AI trên mạng xã hội? Giành lại quyền chủ động sáng tạo",
+      "summary": "Chán nội dung AI chất lượng thấp trên Facebook, Instagram hay TikTok? Tìm hiểu các công cụ kiểm soát bảng tin, những công ty thúc đẩy video được tạo bằng AI và cách chỉnh sửa cảnh quay của bạn với ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Không chỉ mình bạn muốn ít AI hơn.",
+      "summary": "57% người Mỹ cho rằng AI có hại cho xã hội. Bạn có thể muốn công cụ hữu ích mà không muốn AI có mặt trong mọi thứ."
+    },
+    "/blog/your-feed.html": {
+      "title": "Bảng tin của bạn thuộc về bạn",
+      "summary": "Các chính phủ muốn kiểm soát nội dung xuất hiện trong bảng tin video của bạn. Chúng tôi cho rằng nội dung và sự chú ý của bạn thuộc về bạn."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Cách ByteWave cá nhân hóa bảng tin video mà không lưu lịch sử xem trên máy chủ",
+      "summary": "Đề xuất cục bộ, duyệt ẩn danh, hồ sơ tùy chọn, chủ động xuất bản và những ranh giới mà ByteWave thực sự có thể khẳng định."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Bạn đã tải một video lên. Giờ người khác có thể phối lại nó bằng AI.",
+      "summary": "Tìm cài đặt hạn chế phối lại hình ảnh từ Shorts của bạn và hiểu nó có thể ngăn những gì."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Video của bạn. Những lời bạn chưa từng duyệt.",
+      "summary": "Tắt lồng tiếng tự động, duyệt bản dịch trước khi công bố và gỡ bản lồng tiếng hiện có."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Kỷ niệm của bạn không cần sửa chữa.",
+      "summary": "Một nụ cười chưa kịp nở vẫn là một phần của khoảnh khắc. Vì sao một bức ảnh không hoàn hảo có thể đáng được giữ nguyên."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Người đang bán hàng cho bạn có thể được tạo bằng AI.",
+      "summary": "TikTok có thể tạo cả người giới thiệu lẫn video sản phẩm. Điều đó thực sự chứng minh gì về sản phẩm?"
     }
   }
 }

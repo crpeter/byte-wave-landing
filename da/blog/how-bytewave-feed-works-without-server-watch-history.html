@@ -1,0 +1,38 @@
+---
+layout: "localized-editorial"
+lang: "da"
+translation_key: "how-bytewave-feed-works-without-server-watch-history"
+permalink: "/da/blog/how-bytewave-feed-works-without-server-watch-history.html"
+published_on: "2026-08-28"
+updated_on: "2026-10-18"
+published_label: "Udgivet"
+display_date: "28. august 2026"
+section_tag: "product-documentation"
+store_url: "https://apps.apple.com/app/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. oktober 2026"
+updated_label: "Opdateret"
+publisher_note: "ByteWave har kontrolleret udsagn om produktet og politikkerne op imod de primære kilder, der linkes til."
+social_image: "/assets/og-image.jpg"
+image_alt: "ByteWave-kort med branding til Sådan tilpasser ByteWave et videofeed uden visningshistorik på serveren — ByteWave"
+article_title: "Sådan tilpasser ByteWave et videofeed uden visningshistorik på serveren"
+seo_title: "Sådan tilpasser ByteWave et videofeed uden visningshistorik på serveren"
+description: "En førstehåndsforklaring af lokale anbefalinger, valgfrie konti, bevidst offentliggørelse, Firebase Authentication og ByteWaves datagrænser."
+---
+<h2>De fire datagrænser</h2>
+<div class="flow" role="list" aria-label="ByteWaves dataflow"><div role="listitem"><strong>1. Redigér</strong>Råoptagelser forbliver i den lokale redigeringsproces og uploades ikke til ByteWave.</div><div role="listitem"><strong>2. Godkend identitet</strong>En valgfri profil bruger Firebase Authentication; godkendelsesoplysninger er adskilt fra optagelser.</div><div role="listitem"><strong>3. Offentliggør</strong>En video uploades kun, når brugeren bevidst offentliggør eller deler via en onlinefunktion.</div><div role="listitem"><strong>4. Gennemse</strong>Anbefalingssignaler og historik over videoer, du har syntes godt om, forbliver lokale; ByteWave modtager ingen visningshistorik på serveren.</div></div>
+<h2>Uden en profil</h2>
+<p>Folk kan redigere og rendere lokalt og gennemse det offentlige feed anonymt. ByteWave gemmer ikke visningshistorik på serveren, hverken ved anonym visning eller visning som logget ind.</p>
+<h2>Hvad en profil ændrer</h2>
+<p>Profiler understøtter valgfri social deltagelse. Firebase Authentication håndterer kontogodkendelse. Offentliggjort indhold og profiloplysninger bruger nødvendigvis onlinetjenester; det gør ikke lokal redigering til en uploadarbejdsgang.</p>
+<h2>Tilpasning og synes godt om</h2>
+<p>Personlige anbefalinger er valgfrie og beregnes på enheden. Historikken over »videoer, du har syntes godt om«, som beskrives i privatlivspolitikken, gemmes også lokalt. En profil omdanner ikke disse lokale adfærdsoplysninger til visningshistorik på serveren.</p>
+<h2>Undertekster og tags til at finde indhold</h2>
+<p>Transskription af undertekster kører på din enhed uden en konto. Automatisk tagging er en særskilt funktion, som aktivt skal tilvælges, og som kombinerer talegenkendelse og visuel analyse for at hjælpe andre med at finde delte videoer. Den kræver en konto og tilladelse til talegenkendelse. Taletransskription til tagging kører også på din enhed. Hvis genkendelse på enheden ikke er tilgængelig, springes taletrinnet over uden at uploade lyd til transskription. Se <a href="/da/privacy.html">privatlivspolitikken</a>.</p>
+<h2>Hvad denne arkitektur viser — og ikke viser</h2>
+<p>Den understøtter en afgrænset påstand: ByteWave kan tilbyde lokal redigering og valgfri tilpasning af feedet uden at gemme visningshistorik på serveren eller bruge adfærdsdata til målrettede annoncer. Mindre dataindsamling beviser ikke i sig selv trivsel, børns sikkerhed eller fravær af risiko for tvangspræget brug.</p>
+<h2>Kilder og næste skridt</h2>
+<ul class="source-list"><li><a href="/da/privacy.html">ByteWaves privatlivspolitik</a></li><li><a href="https://apps.apple.com/app/id6752225642">ByteWaves officielle side i App Store</a></li><li><a href="/blog/meta-settlement-youth-safety-social-media-design.html" hreflang="en">Hvordan arkitekturen hænger sammen med Meta-forliget</a> <small lang="en">(English)</small></li><li><a href="/da/blog/provenance.html">Hvad signerede eksporter dokumenterer</a></li></ul>
+<div class="callout"><h2>Redigér uden at oprette en profil</h2><p>Lokal redigering fungerer uden en konto. Offentliggørelse er stadig dit valg.</p><a class="button" href="https://apps.apple.com/app/id6752225642">Hent ByteWave i App Store</a></div>
+<p>Ejerskabet af platformen betyder også noget: <a href="/blog/tiktok-us-deal-bytedance-china-ties.html" hreflang="en">ByteDances fortsatte forbindelser til TikToks amerikanske forretning</a> <small lang="en">(English)</small>.</p>

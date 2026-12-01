@@ -21,7 +21,12 @@
     "provenance": "Προέλευση",
     "newsroom-guide": "Οδηγός για συντακτικές ομάδες",
     "privacy-opinion": "Άποψη για την ιδιωτικότητα",
-    "creator-opinion": "Άποψη δημιουργών"
+    "creator-opinion": "Άποψη δημιουργών",
+    "facebook-guide": "Οδηγός Facebook",
+    "tiktok-guide": "Οδηγός TikTok",
+    "ai-choice": "ΤΝ και επιλογή",
+    "product-documentation": "Τεκμηρίωση προϊόντος",
+    "youtube-guide": "Οδηγός YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Το δημιουργήσατε. Πρέπει οι εταιρείες AI να μπορούν να εκπαιδεύονται με αυτό;",
       "summary": "Η OpenAI και η Anthropic πιέζουν την Αυστραλία για τους κανόνες πνευματικών δικαιωμάτων στην εκπαίδευση AI. Η άποψη του ByteWave: οι δημιουργοί αξίζουν ουσιαστικό λόγο στη χρήση του έργου τους."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Πώς να μειώσετε τα βίντεο ΤΝ στη ροή σας στο Facebook",
+      "summary": "Η ροή σας στο Facebook είναι γεμάτη βίντεο ΤΝ; Χρησιμοποιήστε σχόλια για αναρτήσεις, διακοπή ακολούθησης, Αγαπημένα και Ροές για να διαμορφώσετε όσα βλέπετε και να κατανοήσετε τα όρια κάθε ρύθμισης."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Πώς να βλέπετε λιγότερο περιεχόμενο ΤΝ στο TikTok",
+      "summary": "Κουραστήκατε από τα βίντεο ΤΝ στο TikTok; Ελέγξτε τη Διαχείριση θεμάτων, χρησιμοποιήστε το Δεν ενδιαφέρομαι και φίλτρα λέξεων-κλειδιών, και μάθετε τι μπορούν και τι δεν μπορούν να αφαιρέσουν οι ρυθμίσεις της ροής."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Κουραστήκατε από τα βίντεο ΤΝ στα κοινωνικά μέσα; Πάρτε ξανά τον δημιουργικό έλεγχο",
+      "summary": "Κουραστήκατε από το πρόχειρο περιεχόμενο ΤΝ στο Facebook, το Instagram ή το TikTok; Εξερευνήστε τις ρυθμίσεις της ροής, τις εταιρείες που προωθούν παραγόμενο βίντεο και την επεξεργασία των δικών σας λήψεων με το ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Δεν είστε μόνοι στο να θέλετε λιγότερη ΤΝ.",
+      "summary": "Το 57% των Αμερικανών θεωρεί την ΤΝ κακή για την κοινωνία. Μπορείτε να θέλετε χρήσιμα εργαλεία χωρίς να θέλετε ΤΝ στα πάντα."
+    },
+    "/blog/your-feed.html": {
+      "title": "Η ροή σας σάς ανήκει",
+      "summary": "Οι κυβερνήσεις θέλουν να ελέγχουν τι εμφανίζεται στη ροή βίντεό σας. Πιστεύουμε ότι το περιεχόμενο και η προσοχή σας ανήκουν σε εσάς."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Πώς το ByteWave εξατομικεύει μια ροή βίντεο χωρίς ιστορικό προβολών στον διακομιστή",
+      "summary": "Τοπικές προτάσεις, ανώνυμη περιήγηση, προαιρετικά προφίλ, συνειδητή δημοσίευση και τα όρια που μπορεί πράγματι να υποστηρίξει το ByteWave."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Ανεβάσατε ένα βίντεο. Τώρα κάποιος μπορεί να το μετατρέψει σε remix με ΤΝ.",
+      "summary": "Βρείτε τη ρύθμιση που περιορίζει τα οπτικά remix των Shorts σας και κατανοήστε τι μπορεί να σταματήσει."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Το βίντεό σας. Λόγια που δεν εγκρίνατε ποτέ.",
+      "summary": "Απενεργοποιήστε την αυτόματη μεταγλώττιση, ελέγξτε τις μεταφράσεις πριν δημοσιευτούν και αφαιρέστε υπάρχουσα μεταγλώττιση."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Οι αναμνήσεις σας δεν χρειάζονται διόρθωση.",
+      "summary": "Ένα χαμόγελο που λείπει παραμένει μέρος της στιγμής. Γιατί μπορεί να αξίζει να κρατήσετε μια ατελή φωτογραφία ακριβώς όπως ήταν."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Το άτομο που σας πουλά κάτι μπορεί να είναι παραγόμενο.",
+      "summary": "Το TikTok μπορεί να παράγει τον παρουσιαστή και το βίντεο προϊόντος. Τι αποδεικνύει αυτό πραγματικά για το προϊόν;"
     }
   }
 }

@@ -1,5 +1,10 @@
 {%- assign provenance_article = site.pages | where: 'translation_key', 'provenance' | where: 'lang', page.lang | first -%}
 {%- assign locale_pages = site.pages | where: "lang", page.lang -%}
+{%- assign feed_article = locale_pages | where: 'translation_key', 'how-bytewave-feed-works-without-server-watch-history' | first -%}
+{%- assign facebook_article = locale_pages | where: 'translation_key', 'reduce-ai-videos-facebook-feed' | first -%}
+{%- assign tiktok_article = locale_pages | where: 'translation_key', 'reduce-ai-content-tiktok-feed' | first -%}
+{%- assign creative_article = locale_pages | where: 'translation_key', 'tired-of-ai-videos-social-media' | first -%}
+{%- assign newsroom_article = locale_pages | where: 'translation_key', 'tools-newsrooms-check-ai-generated-media' | first -%}
 {%- assign local_blog = locale_pages | where: 'translation_key', 'blog-index' | first -%}
 {%- if local_blog.blog_coverage == 'partial' -%}
   {%- assign local_blog = nil -%}
@@ -595,7 +600,7 @@
         </div>
     </div>
     <p class="credentials-note">{{ h.credentials.caveat | escape }}</p>
-    <a class="credentials-guide" href="{{ blog_base | relative_url }}tools-newsrooms-check-ai-generated-media.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.credentials.newsrooms | escape }}</a>
+    <a class="credentials-guide" href="{{ newsroom_article.url | default: '/blog/tools-newsrooms-check-ai-generated-media.html' | relative_url }}"{% unless newsroom_article %} hreflang="en"{% endunless %}>{{ h.credentials.newsrooms | escape }}</a>
 </section>
 
 <section class="geese-section" aria-labelledby="geese-title">
@@ -653,12 +658,12 @@
         {{ h.creative.tools | escape }}
     </p>
     <p>
-        {{ h.creative.feed | escape }} <a href="{{ blog_base | relative_url }}how-bytewave-feed-works-without-server-watch-history.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.creative.feed_link | escape }}</a>
+        {{ h.creative.feed | escape }} <a href="{{ feed_article.url | default: '/blog/how-bytewave-feed-works-without-server-watch-history.html' | relative_url }}"{% unless feed_article %} hreflang="en"{% endunless %}>{{ h.creative.feed_link | escape }}</a>
     </p>
     <ul class="guide-links">
-        <li><a href="{{ blog_base | relative_url }}reduce-ai-videos-facebook-feed.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.creative.facebook | escape }}</a></li>
-        <li><a href="{{ blog_base | relative_url }}reduce-ai-content-tiktok-feed.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.creative.tiktok | escape }}</a></li>
-        <li><a href="{{ blog_base | relative_url }}tired-of-ai-videos-social-media.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.creative.real | escape }}</a></li>
+        <li><a href="{{ facebook_article.url | default: '/blog/reduce-ai-videos-facebook-feed.html' | relative_url }}"{% unless facebook_article %} hreflang="en"{% endunless %}>{{ h.creative.facebook | escape }}</a></li>
+        <li><a href="{{ tiktok_article.url | default: '/blog/reduce-ai-content-tiktok-feed.html' | relative_url }}"{% unless tiktok_article %} hreflang="en"{% endunless %}>{{ h.creative.tiktok | escape }}</a></li>
+        <li><a href="{{ creative_article.url | default: '/blog/tired-of-ai-videos-social-media.html' | relative_url }}"{% unless creative_article %} hreflang="en"{% endunless %}>{{ h.creative.real | escape }}</a></li>
         <li><a href="{{ blog_base | relative_url }}free-capcut-alternative-2026.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.creative.capcut | escape }}</a></li>
     </ul>
     <p><a href="{{ gallery.url | default: '/gallery/' | relative_url }}">{{ h.creative.gallery | escape }}</a> {{ h.creative.or | escape }} <a href="{{ home.url | relative_url }}tutorials/motion-blur/">{{ h.creative.tutorial | escape }}</a></p>

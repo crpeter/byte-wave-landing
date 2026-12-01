@@ -1,0 +1,38 @@
+---
+layout: "localized-editorial"
+lang: "cs"
+translation_key: "how-bytewave-feed-works-without-server-watch-history"
+permalink: "/cs/blog/how-bytewave-feed-works-without-server-watch-history.html"
+published_on: "2026-08-28"
+updated_on: "2026-10-18"
+published_label: "Publikováno"
+display_date: "28. srpna 2026"
+section_tag: "product-documentation"
+store_url: "https://apps.apple.com/app/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. října 2026"
+updated_label: "Aktualizováno"
+publisher_note: "ByteWave zkontroloval tvrzení o produktu a zásadách podle odkazovaných primárních zdrojů."
+social_image: "/assets/og-image.jpg"
+image_alt: "Karta se značkou ByteWave k článku Jak ByteWave personalizuje kanál videí bez historie sledování na serveru — ByteWave"
+article_title: "Jak ByteWave personalizuje kanál videí bez historie sledování na serveru"
+seo_title: "Jak ByteWave personalizuje kanál videí bez historie sledování na serveru"
+description: "Vysvětlení místních doporučení, volitelných účtů, vědomého publikování, Firebase Authentication a hranic dat v ByteWave přímo od tvůrců."
+---
+<h2>Čtyři hranice dat</h2>
+<div class="flow" role="list" aria-label="Tok dat v ByteWave"><div role="listitem"><strong>1. Úpravy</strong>Nezpracované záběry zůstávají v místním procesu úprav a nenahrávají se do ByteWave.</div><div role="listitem"><strong>2. Ověření identity</strong>Volitelný profil používá Firebase Authentication; údaje pro ověření identity jsou oddělené od záběrů.</div><div role="listitem"><strong>3. Publikování</strong>Video se nahraje pouze tehdy, když ho uživatel vědomě zveřejní nebo sdílí prostřednictvím online funkce.</div><div role="listitem"><strong>4. Prohlížení</strong>Signály pro doporučení a historie videí označených jako To se mi líbí zůstávají místní; ByteWave nepřijímá historii sledování na serveru.</div></div>
+<h2>Bez profilu</h2>
+<p>Lidé mohou místně upravovat a renderovat a anonymně prohlížet veřejný kanál. ByteWave neuchovává historii sledování na serveru při anonymním ani přihlášeném prohlížení.</p>
+<h2>Co mění profil</h2>
+<p>Profily umožňují volitelné zapojení do sociálních funkcí. Firebase Authentication zajišťuje ověřování účtu. Zveřejněný obsah a informace profilu nutně využívají online služby; to z místních úprav nedělá postup nahrávání.</p>
+<h2>Personalizace a označení To se mi líbí</h2>
+<p>Personalizovaná doporučení jsou volitelná a vypočítávají se v zařízení. Historie „videí, která se vám líbí“, popsaná v zásadách ochrany soukromí, se také ukládá místně. Profil z těchto místních záznamů chování nedělá historii sledování na serveru.</p>
+<h2>Titulky a značky pro objevování</h2>
+<p>Přepis pro titulky běží na vašem zařízení bez účtu. Automatické označování je samostatná, volitelně zapínaná funkce, která kombinuje rozpoznávání řeči a vizuální analýzu, aby ostatním pomohla objevovat sdílená videa. Vyžaduje účet a oprávnění k rozpoznávání řeči. Přepis řeči pro značky také probíhá v zařízení. Pokud rozpoznávání v zařízení není dostupné, krok zpracování řeči se přeskočí bez nahrání zvuku k přepisu. Podívejte se na <a href="/cs/privacy.html">zásady ochrany soukromí</a>.</p>
+<h2>Co tato architektura ukazuje a co ne</h2>
+<p>Podporuje úzké tvrzení: ByteWave může nabízet místní úpravy a volitelnou personalizaci kanálu bez uchovávání historie sledování na serveru nebo využívání údajů o chování k cílené reklamě. Samotné omezení sběru dat nedokazuje duševní pohodu, bezpečnost dětí ani absenci rizika nutkavého používání.</p>
+<h2>Zdroje a další kroky</h2>
+<ul class="source-list"><li><a href="/cs/privacy.html">Zásady ochrany soukromí ByteWave</a></li><li><a href="https://apps.apple.com/app/id6752225642">Oficiální stránka ByteWave v App Storu</a></li><li><a href="/blog/meta-settlement-youth-safety-social-media-design.html" hreflang="en">Jak architektura souvisí s dohodou o urovnání společnosti Meta</a> <small lang="en">(English)</small></li><li><a href="/cs/blog/provenance.html">Co dokládají podepsané exporty</a></li></ul>
+<div class="callout"><h2>Upravujte bez vytvoření profilu</h2><p>Místní úpravy fungují bez účtu. Publikování zůstává vaší volbou.</p><a class="button" href="https://apps.apple.com/app/id6752225642">Získejte ByteWave v App Storu</a></div>
+<p>Záleží také na vlastnictví platformy: <a href="/blog/tiktok-us-deal-bytedance-china-ties.html" hreflang="en">Přetrvávající vazby ByteDance na podnikání TikToku v USA</a> <small lang="en">(English)</small>.</p>

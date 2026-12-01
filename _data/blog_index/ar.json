@@ -21,7 +21,12 @@
     "provenance": "توثيق المصدر",
     "newsroom-guide": "دليل غرف الأخبار",
     "privacy-opinion": "رأي حول الخصوصية",
-    "creator-opinion": "رأي المبدعين"
+    "creator-opinion": "رأي المبدعين",
+    "facebook-guide": "دليل Facebook",
+    "tiktok-guide": "دليل TikTok",
+    "ai-choice": "الذكاء الاصطناعي والاختيار",
+    "product-documentation": "وثائق المنتج",
+    "youtube-guide": "دليل YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "أنت صنعته. هل ينبغي السماح لشركات الذكاء الاصطناعي بالتدريب عليه؟",
       "summary": "تضغط OpenAI وAnthropic على أستراليا بشأن قواعد حقوق النشر لتدريب الذكاء الاصطناعي. موقف ByteWave: يستحق المبدعون رأياً مؤثراً في كيفية استخدام أعمالهم."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "كيفية تقليل فيديوهات الذكاء الاصطناعي في خلاصتك على Facebook",
+      "summary": "هل تمتلئ خلاصتك على Facebook بفيديوهات الذكاء الاصطناعي؟ استخدم ملاحظات المنشورات وإلغاء المتابعة والمفضلة والخلاصات لتشكيل ما تراه، وافهم حدود كل أداة تحكم."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "كيفية مشاهدة محتوى أقل من الذكاء الاصطناعي على TikTok",
+      "summary": "هل سئمت فيديوهات الذكاء الاصطناعي على TikTok؟ تحقق من إدارة الموضوعات، واستخدم «غير مهتم» وفلاتر الكلمات الرئيسية، وتعرّف إلى ما تستطيع أدوات التحكم في الخلاصة إزالته وما لا تستطيع."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "هل سئمت فيديوهات الذكاء الاصطناعي على وسائل التواصل؟ استعد التحكم في إبداعك",
+      "summary": "هل سئمت المحتوى الرديء المولّد بالذكاء الاصطناعي على Facebook أو Instagram أو TikTok؟ استكشف أدوات التحكم في الخلاصة والشركات التي تروّج للفيديو المولّد وتحرير لقطاتك باستخدام ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "لست وحدك من يريد حضوراً أقل للذكاء الاصطناعي.",
+      "summary": "يقول 57% من الأمريكيين إن الذكاء الاصطناعي سيئ للمجتمع. يمكنك أن ترغب في أدوات مفيدة دون أن ترغب في الذكاء الاصطناعي في كل شيء."
+    },
+    "/blog/your-feed.html": {
+      "title": "خلاصتك ملك لك",
+      "summary": "تريد الحكومات التحكم فيما يظهر في خلاصة الفيديو لديك. نعتقد أن محتواك وانتباهك ملك لك."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "كيف تخصص ByteWave خلاصة الفيديو دون سجل مشاهدة على الخادم",
+      "summary": "توصيات محلية، وتصفح مجهول الهوية، وملفات شخصية اختيارية، ونشر متعمد، والحدود التي يمكن لـ ByteWave فعلاً تأكيدها."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "رفعت فيديو. والآن يستطيع شخص آخر إعادة مزجه بالذكاء الاصطناعي.",
+      "summary": "اعثر على الإعداد الذي يحد من إعادة المزج المرئي لفيديوهات Shorts، وافهم ما يمكنه إيقافه."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "فيديوك. كلمات لم توافق عليها قط.",
+      "summary": "عطّل الدبلجة التلقائية، وراجع الترجمات قبل نشرها، وأزل دبلجة موجودة."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "ذكرياتك لا تحتاج إلى إصلاح.",
+      "summary": "الابتسامة التي لم تظهر لا تزال جزءاً من اللحظة. لماذا قد تستحق صورة غير مثالية أن تبقى كما كانت تماماً."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "الشخص الذي يبيع لك شيئاً قد يكون مولّداً.",
+      "summary": "يمكن لـ TikTok توليد المقدم وفيديو المنتج. ما الذي يثبته ذلك فعلاً عن المنتج؟"
     }
   }
 }

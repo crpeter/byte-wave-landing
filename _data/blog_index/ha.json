@@ -21,7 +21,12 @@
     "provenance": "Asalin fayil",
     "newsroom-guide": "Jagorar ɗakunan labarai",
     "privacy-opinion": "Ra’ayi kan sirri",
-    "creator-opinion": "Ra’ayin masu ƙirƙira"
+    "creator-opinion": "Ra’ayin masu ƙirƙira",
+    "facebook-guide": "Jagorar Facebook",
+    "tiktok-guide": "Jagorar TikTok",
+    "ai-choice": "AI da zaɓi",
+    "product-documentation": "Takardun samfur",
+    "youtube-guide": "Jagorar YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Kai Ka Ƙirƙire Shi. Shin Ya Kamata Kamfanonin AI Su Sami Damar Yin Horo da Shi?",
       "summary": "OpenAI da Anthropic suna matsa wa Australiya kan ƙa'idodin haƙƙin mallaka na horar da AI. Ra'ayin ByteWave: masu ƙirƙira sun cancanci samun muhimmiyar magana kan yadda ake amfani da aikinsu."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Yadda za ka rage bidiyoyin AI a shafin kwararar Facebook ɗinka",
+      "summary": "Shafin Facebook ɗinka ya cika da bidiyoyin AI? Yi amfani da ra’ayi kan wallafe-wallafe, daina bi, Abubuwan da aka fi so, da Shafukan kwarara don tsara abin da kake gani, kuma ka fahimci iyakar kowane iko."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Yadda za ka ga ƙarancin abubuwan AI a TikTok",
+      "summary": "Ka gaji da bidiyoyin AI a TikTok? Duba Sarrafa batutuwa, yi amfani da Ba na sha’awa da matatun kalmomi, sannan ka koyi abin da ikon shafin kwarara zai iya cirewa da abin da ba zai iya ba."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Ka gaji da bidiyoyin AI a kafofin sada zumunta? Ka dawo da ikon ƙirƙira",
+      "summary": "Ka gaji da tarkacen AI a Facebook, Instagram, ko TikTok? Bincika sarrafa shafin kwarara, kamfanonin da ke tallata bidiyon da aka samar, da gyara bidiyonka da ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Ba kai kaɗai ne kake son ƙarancin AI ba.",
+      "summary": "57% na Amurkawa sun ce AI ba shi da kyau ga al’umma. Za ka iya son kayan aiki masu amfani ba tare da son AI cikin komai ba."
+    },
+    "/blog/your-feed.html": {
+      "title": "Shafin kwarararka naka ne",
+      "summary": "Gwamnatoci suna son sarrafa abin da yake bayyana a shafin bidiyonka. Muna ganin abubuwanka da hankalinka naka ne."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Yadda ByteWave yake keɓance shafin bidiyo ba tare da tarihin kallo a uwar garke ba",
+      "summary": "Shawarwari a na’ura, kallo ba tare da bayyana kai ba, bayanan martaba na zaɓi, wallafawa da gangan, da iyakokin da ByteWave zai iya iƙirari a zahiri."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Ka loda bidiyo. Yanzu wani zai iya sake haɗa shi da AI.",
+      "summary": "Nemo saitin da ke takaita sake haɗa ɓangaren gani na Shorts ɗinka, kuma ka fahimci abin da zai iya hanawa."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Bidiyonka. Kalmomin da ba ka taɓa amincewa da su ba.",
+      "summary": "Kashe fassarar murya ta atomatik, duba fassara kafin wallafawa, kuma ka cire fassarar muryar da ke akwai."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Tunawarka ba ta buƙatar gyarawa.",
+      "summary": "Rashin murmushi ma wani ɓangare ne na lokacin. Dalilin da ya sa hoto marar kamala zai iya cancantar a riƙe shi yadda yake."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Mutumin da yake sayar maka da wani abu wataƙila an samar da shi ne.",
+      "summary": "TikTok zai iya samar da mai gabatarwa da bidiyon samfur. Me wannan yake tabbatarwa da gaske game da samfurin?"
     }
   }
 }

@@ -21,7 +21,12 @@
     "provenance": "Maymanta hamusqan",
     "newsroom-guide": "Willakuy ruraqkunapaq pusaq",
     "privacy-opinion": "Sapanchasqa willakuykunamanta yuyay",
-    "creator-opinion": "Ruraqkunapa yuyaynin"
+    "creator-opinion": "Ruraqkunapa yuyaynin",
+    "facebook-guide": "Facebook yachachiy",
+    "tiktok-guide": "TikTok yachachiy",
+    "ai-choice": "AI hinaspa akllay",
+    "product-documentation": "Ruwanamanta qillqakuna",
+    "youtube-guide": "YouTube yachachiy"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Qan Ruwarqanki. ¿AI Empresakuna Chaywan Yachachinankupaq Atiyniyuq Kanankuchu?",
       "summary": "OpenAI, Anthropicpas Australiata tanqachkanku AI yachachinapaq ruraqpa derechonmanta kamachiykunata tikrananpaq. ByteWavepa yuyaynin: ruraqkunaqa llamk'asqanku imayna llamk'achisqa kananpi chiqap chaniyuq rimayniyuq kananku."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Imayna Facebook feedniykipi AI videokunata pisiyachiy",
+      "summary": "Facebook feedniyki AI videokunawan hunt’asqachu? Lluqsichisqakunamanta kutichiyta, mana qatiyta, Munasqakunata hinaspa Feedkunata llamk’achiy rikunaykita akllanapaq, sapa controlpa saywanintapas yachay."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Imayna TikTokpi aswan pisi AI ruwasqakunata rikuy",
+      "summary": "TikTokpi AI videokunamanta sayk’usqachu? Rimaykunata kamachiy nisqata qhaway, Mana munanichu nisqata hinaspa simi filtrokunata llamk’achiy, hinaspa feed controlkuna imata qichuyta atinku mana atinku chayta yachay."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Social mediapi AI videokunamanta sayk’usqachu? Ruwana atiyta kutichiy",
+      "summary": "Facebookpi, Instagrampi utaq TikTokpi mana allin AI ruwasqakunamanta sayk’usqachu? Feed controlkunata, ruwasqa videota kallpachaq empresakunata, hinaspa ByteWavewan kikin videoykita allichayta riqsiy."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Aswan pisi AIta munaypi mana sapallaykichu kanki.",
+      "summary": "57% estadounidense runakuna ninku AI llaqtapaq mana allinmi. Allin ruwanakunata munayta atinki, mana tukuy imapi AIta munaspachu."
+    },
+    "/blog/your-feed.html": {
+      "title": "Feedniyki qampam",
+      "summary": "Gobiernokuna video feedniykipi imata rikurisqanta kamachiyta munanku. Yuyayku contenidoyki hinaspa yuyayniyki qampam."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Imayna ByteWave video feedta munayniykiman hina allichan mana servidorpi qhaway historiayuq",
+      "summary": "Aparatupi yuyaychaykuna, mana riqsichikuspa qhaway, munaspalla perfilkuna, munaspa lluqsichiy, hinaspa ByteWave chiqaqta niyta atisqan saywakuna."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Videota wichachirqanki. Kunan huk runa AIwan yapamanta chaqrunman.",
+      "summary": "Shortsniykipa rikch’ayninta yapamanta chaqruyta saywachaq ajusteta tariy, hinaspa imata hark’ayta atisqanta yachay."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Videoyki. Mana hayk’aq chaskisqayki simikuna.",
+      "summary": "Kikillanmanta simi tikrasqa uyarinata wañuchiy, simi tikrasqakunata manaraq lluqsispa qhawariy, hinaspa ña kaq tikrasqa uyarinata qichuy."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Yuyariyniykikunaqa mana allichayta necesitankuchu.",
+      "summary": "Mana asiyqa chay pachapa rakinmi kachkanraq. Imarayku mana hunt’a fotoqa kikin kasqan hina waqaychaypaq chaninniyuq kanman."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Imatapas qhatusuq chay runaqa ruwasqa kanman.",
+      "summary": "TikTokqa riqsichiqta hinaspa productopa videonta ruwayta atin. Chay chiqaqta productomanta imata takyachin?"
     }
   }
 }

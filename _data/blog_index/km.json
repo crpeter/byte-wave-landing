@@ -21,7 +21,12 @@
     "provenance": "ប្រភពដើម",
     "newsroom-guide": "មគ្គុទ្ទេសក៍សម្រាប់បន្ទប់ព័ត៌មាន",
     "privacy-opinion": "មតិយោបល់អំពីឯកជនភាព",
-    "creator-opinion": "មតិយោបល់របស់អ្នកបង្កើត"
+    "creator-opinion": "មតិយោបល់របស់អ្នកបង្កើត",
+    "facebook-guide": "ការណែនាំអំពី Facebook",
+    "tiktok-guide": "ការណែនាំអំពី TikTok",
+    "ai-choice": "AI និងជម្រើស",
+    "product-documentation": "ឯកសារផលិតផល",
+    "youtube-guide": "ការណែនាំអំពី YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "អ្នកបានបង្កើតវា។ តើក្រុមហ៊ុន AI គួរមានសិទ្ធិប្រើវាបណ្តុះបណ្តាលម៉ូដែលឬទេ?",
       "summary": "OpenAI និង Anthropic កំពុងជំរុញអូស្ត្រាលីលើបទប្បញ្ញត្តិសិទ្ធិអ្នកនិពន្ធសម្រាប់ការបណ្តុះបណ្តាល AI។ ទស្សនៈរបស់ ByteWave៖ អ្នកបង្កើតសមនឹងមានសំឡេងសម្រេចដ៏មានន័យអំពីការប្រើប្រាស់ស្នាដៃរបស់ខ្លួន។"
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "របៀបកាត់បន្ថយវីដេអូ AI ក្នុងផ្ទាំងព័ត៌មាន Facebook របស់អ្នក",
+      "summary": "ផ្ទាំងព័ត៌មាន Facebook ពោរពេញដោយវីដេអូ AI មែនទេ? ប្រើមតិត្រឡប់លើការបង្ហោះ ការឈប់តាមដាន ចំណូលចិត្ត និងផ្ទាំងព័ត៌មាន ដើម្បីកែសម្រួលអ្វីដែលអ្នកឃើញ ហើយយល់ពីដែនកំណត់នៃឧបករណ៍នីមួយៗ។"
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "របៀបមើលមាតិកា AI ឱ្យតិចជាងមុននៅលើ TikTok",
+      "summary": "ធុញនឹងវីដេអូ AI នៅលើ TikTok មែនទេ? ពិនិត្យគ្រប់គ្រងប្រធានបទ ប្រើមិនចាប់អារម្មណ៍ និងតម្រងពាក្យគន្លឹះ ហើយស្វែងយល់ថាការគ្រប់គ្រងផ្ទាំងព័ត៌មានអាច និងមិនអាចដកអ្វីចេញបាន។"
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "ធុញនឹងវីដេអូ AI លើបណ្ដាញសង្គមមែនទេ? យកការគ្រប់គ្រងការច្នៃប្រឌិតមកវិញ",
+      "summary": "ធុញនឹងមាតិកា AI គុណភាពទាបលើ Facebook, Instagram ឬ TikTok មែនទេ? ស្វែងយល់ពីការគ្រប់គ្រងផ្ទាំងព័ត៌មាន ក្រុមហ៊ុនដែលជំរុញវីដេអូដែលបង្កើតឡើង និងការកាត់តវីដេអូរបស់អ្នកផ្ទាល់ជាមួយ ByteWave។"
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "អ្នកមិនមែនជាមនុស្សតែម្នាក់ដែលចង់បាន AI តិចជាងមុនទេ។",
+      "summary": "ជនជាតិអាមេរិក 57% និយាយថា AI អាក្រក់សម្រាប់សង្គម។ អ្នកអាចចង់បានឧបករណ៍មានប្រយោជន៍ ដោយមិនចង់បាន AI ក្នុងគ្រប់អ្វីទាំងអស់។"
+    },
+    "/blog/your-feed.html": {
+      "title": "ផ្ទាំងព័ត៌មានរបស់អ្នកជារបស់អ្នក",
+      "summary": "រដ្ឋាភិបាលចង់គ្រប់គ្រងអ្វីដែលបង្ហាញក្នុងផ្ទាំងព័ត៌មានវីដេអូរបស់អ្នក។ យើងគិតថាមាតិកា និងការយកចិត្តទុកដាក់របស់អ្នកជារបស់អ្នក។"
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "របៀបដែល ByteWave កែសម្រួលផ្ទាំងព័ត៌មានវីដេអូតាមបុគ្គលដោយគ្មានប្រវត្តិមើលនៅខាងម៉ាស៊ីនមេ",
+      "summary": "ការណែនាំក្នុងឧបករណ៍ ការមើលដោយអនាមិក ប្រវត្តិរូបជាជម្រើស ការផ្សាយដោយចេតនា និងដែនកំណត់ដែល ByteWave ពិតជាអាចអះអាងបាន។"
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "អ្នកបានផ្ទុកវីដេអូមួយឡើង។ ឥឡូវអ្នកផ្សេងអាចកែច្នៃវាឡើងវិញដោយ AI។",
+      "summary": "រកការកំណត់ដែលកំណត់ការកែច្នៃផ្នែករូបភាពពី Shorts របស់អ្នក ហើយយល់ថាវាអាចបញ្ឈប់អ្វីបាន។"
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "វីដេអូរបស់អ្នក។ ពាក្យដែលអ្នកមិនធ្លាប់អនុម័ត។",
+      "summary": "បិទការបញ្ចូលសំឡេងបកប្រែស្វ័យប្រវត្តិ ពិនិត្យការបកប្រែមុនផ្សាយ និងដកសំឡេងបកប្រែដែលមានស្រាប់។"
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "អនុស្សាវរីយ៍របស់អ្នកមិនត្រូវការកែទេ។",
+      "summary": "ស្នាមញញឹមដែលថតមិនទាន់នៅតែជាផ្នែកនៃពេលវេលានោះ។ មូលហេតុដែលរូបថតមិនល្អឥតខ្ចោះអាចមានតម្លៃក្នុងការរក្សាទុកដូចដើម។"
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "មនុស្សដែលកំពុងលក់អ្វីមួយឱ្យអ្នក ប្រហែលជាត្រូវបានបង្កើតឡើង។",
+      "summary": "TikTok អាចបង្កើតទាំងអ្នកបង្ហាញ និងវីដេអូផលិតផល។ តើវាពិតជាបញ្ជាក់អ្វីអំពីផលិតផល?"
     }
   }
 }

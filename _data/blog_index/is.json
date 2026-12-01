@@ -21,7 +21,12 @@
     "provenance": "Uppruni",
     "newsroom-guide": "Leiðarvísir fyrir fréttastofur",
     "privacy-opinion": "Skoðun á friðhelgi einkalífs",
-    "creator-opinion": "Skoðun höfunda"
+    "creator-opinion": "Skoðun höfunda",
+    "facebook-guide": "Facebook-leiðbeiningar",
+    "tiktok-guide": "TikTok-leiðbeiningar",
+    "ai-choice": "Gervigreind og val",
+    "product-documentation": "Vöruskjöl",
+    "youtube-guide": "YouTube-leiðbeiningar"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Þú bjóst það til. Eiga gervigreindarfyrirtæki að mega þjálfa á því?",
       "summary": "OpenAI og Anthropic þrýsta á Ástralíu um reglur höfundaréttar við þjálfun gervigreindar. Afstaða ByteWave: höfundar eiga skilið raunveruleg áhrif á hvernig verk þeirra eru notuð."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Hvernig má fækka gervigreindarmyndskeiðum í Facebook-straumnum þínum",
+      "summary": "Er Facebook-straumurinn fullur af gervigreindarmyndskeiðum? Mótaðu það sem þú sérð með viðbrögðum við færslum, því að hætta að fylgja, Eftirlætum og Straumum, og kynntu þér takmörk hverrar stillingar."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Hvernig má sjá minna gervigreindarefni á TikTok",
+      "summary": "Ertu þreytt/ur á gervigreindarmyndskeiðum á TikTok? Skoðaðu Stjórna efnisflokkum, notaðu Hef ekki áhuga og lykilorðasíur og kynntu þér hvað straumstillingar geta og geta ekki fjarlægt."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Ertu þreytt/ur á gervigreindarmyndskeiðum á samfélagsmiðlum? Náðu aftur skapandi stjórn",
+      "summary": "Ertu þreytt/ur á gervigreindarrusli á Facebook, Instagram eða TikTok? Kynntu þér straumstillingar, fyrirtækin sem ýta undir tilbúin myndskeið og vinnslu eigin myndefnis með ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Þú ert ekki ein/n um að vilja minni gervigreind.",
+      "summary": "57% Bandaríkjamanna segja gervigreind slæma fyrir samfélagið. Þú getur viljað gagnleg verkfæri án þess að vilja gervigreind í öllu."
+    },
+    "/blog/your-feed.html": {
+      "title": "Straumurinn þinn tilheyrir þér",
+      "summary": "Stjórnvöld vilja stjórna því sem birtist í myndskeiðastraumnum þínum. Við teljum að efnið þitt og athygli þín tilheyri þér."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Hvernig ByteWave sérsníður myndskeiðastraum án áhorfsferils á þjóni",
+      "summary": "Staðbundnar tillögur, nafnlaus skoðun, valfrjálsir prófílar, meðvituð birting og mörkin sem ByteWave getur í raun fullyrt um."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Þú hlóðst upp myndskeiði. Nú getur einhver endurunnið það með gervigreind.",
+      "summary": "Finndu stillinguna sem takmarkar sjónræna endurvinnslu Shorts-myndskeiðanna þinna og skildu hvað hún getur stöðvað."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Þitt myndskeið. Orð sem þú samþykktir aldrei.",
+      "summary": "Slökktu á sjálfvirkri talsetningu, farðu yfir þýðingar áður en þær birtast og fjarlægðu fyrirliggjandi talsetningu."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Minningarnar þínar þurfa ekki lagfæringu.",
+      "summary": "Brosið sem náðist ekki er samt hluti af augnablikinu. Hvers vegna ófullkomin ljósmynd getur verið þess virði að varðveita nákvæmlega eins og hún var."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Manneskjan sem er að selja þér eitthvað gæti verið búin til með gervigreind.",
+      "summary": "TikTok getur búið til kynninn og vörumyndskeiðið. Hvað sannar það í raun um vöruna?"
     }
   }
 }
