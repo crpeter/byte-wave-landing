@@ -21,7 +21,12 @@
     "provenance": "Orísun àti ìtàn fáìlì",
     "newsroom-guide": "Ìtọ́sọ́nà fún ilé iṣẹ́ ìròyìn",
     "privacy-opinion": "Èrò nípa àṣírí",
-    "creator-opinion": "Èrò àwọn aṣẹ̀dá"
+    "creator-opinion": "Èrò àwọn aṣẹ̀dá",
+    "facebook-guide": "Ìtọ́sọ́nà Facebook",
+    "tiktok-guide": "Ìtọ́sọ́nà TikTok",
+    "ai-choice": "AI àti àṣàyàn",
+    "product-documentation": "Àwọn ìwé àlàyé ọja",
+    "youtube-guide": "Ìtọ́sọ́nà YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Ìwọ Ló Ṣe É. Ṣé Ó Yẹ Kí Ilé Iṣẹ́ AI Lè Lo Ó Fún Ìdálẹ́kọ̀ọ́?",
       "summary": "OpenAI àti Anthropic ń tẹ Australia lórí àwọn òfin ẹ̀tọ́ àdàkọ fún ìdálẹ́kọ̀ọ́ AI. Èrò ByteWave: àwọn aṣẹ̀dá yẹ kí wọ́n ní ohùn tó ní ìtumọ̀ nínú bí a ṣe ń lo iṣẹ́ wọn."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Bí o ṣe lè dín fídíò AI kù nínú àtòjọ Facebook rẹ",
+      "summary": "Ṣé àtòjọ Facebook rẹ kún fún fídíò AI? Lo èsì sí ìfìwéránṣẹ́, dẹ́kun títẹ̀lé, Àwọn Àyànfẹ́ àti Àwọn Àtòjọ láti darí ohun tí o rí, kí o sì mọ ààlà ìṣàkóso kọ̀ọ̀kan."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Bí o ṣe lè rí àkóónú AI tí ó dín kù lórí TikTok",
+      "summary": "Ṣé fídíò AI ti sú ọ lórí TikTok? Ṣàyẹ̀wò Ṣàkóso àwọn kókó, lo Mi ò nífẹ̀ẹ́ àti àwọn àlẹ̀mọ́ ọ̀rọ̀ pàtàkì, kí o sì mọ ohun tí ìṣàkóso àtòjọ lè yọ kúrò àti ohun tí kò lè yọ."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Ṣé fídíò AI ti sú ọ lórí ìkànnì àjọṣepọ̀? Gba ìṣàkóso ìṣẹ̀dá padà",
+      "summary": "Ṣé àkóónú AI tí kò níye lórí Facebook, Instagram tàbí TikTok ti sú ọ? Ṣàwárí ìṣàkóso àtòjọ, àwọn ilé-iṣẹ́ tó ń gbé fídíò tí a dá sílẹ̀ lárugẹ àti ṣíṣe àtúnṣe fídíò tìrẹ pẹ̀lú ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Kì í ṣe ìwọ nìkan ló fẹ́ AI tó dín kù.",
+      "summary": "57% àwọn ará Amẹ́ríkà sọ pé AI burú fún àwùjọ. O lè fẹ́ àwọn irinṣẹ́ tó wúlò láìfẹ́ AI nínú ohun gbogbo."
+    },
+    "/blog/your-feed.html": {
+      "title": "Àtòjọ rẹ jẹ́ tìrẹ",
+      "summary": "Àwọn ìjọba fẹ́ ṣàkóso ohun tó ń hàn nínú àtòjọ fídíò rẹ. A rò pé àkóónú rẹ àti àkíyèsí rẹ jẹ́ tìrẹ."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Bí ByteWave ṣe ń ṣe àtòjọ fídíò ní ìbámu pẹ̀lú ìfẹ́ rẹ láìsí ìtàn wíwo lórí ẹ̀rọ ìpèsè",
+      "summary": "Àbá nínú ẹ̀rọ, wíwo láìfi ara rẹ hàn, ìdánimọ̀ àṣàyàn, títẹ̀jáde tí a mọ̀ọ́mọ̀ ṣe àti ààlà tí ByteWave lè sọ lóòótọ́."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "O gbé fídíò sókè. Ẹnìkan lè tún un dá pẹ̀lú AI báyìí.",
+      "summary": "Wá ètò tó ń fi ààlà sí àtúndà àwòrán Shorts rẹ, kí o sì mọ ohun tí ó lè dá dúró."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Fídíò rẹ. Àwọn ọ̀rọ̀ tí o kò fọwọ́ sí rí.",
+      "summary": "Pa ìtumọ̀ ohùn aládàáṣiṣẹ́, ṣàyẹ̀wò ìtumọ̀ kí wọ́n tó jáde, kí o sì yọ ìtumọ̀ ohùn tó wà kúrò."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Ìrántí rẹ kò nílò àtúnṣe.",
+      "summary": "Àìrẹ́rìn-ín ṣì jẹ́ apá àkókò náà. Ìdí tí àwòrán tí kò péye fi lè yẹ kí a pa á mọ́ bí ó ṣe wà."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Ó ṣeé ṣe kí ẹni tó ń ta ohun kan fún ọ jẹ́ ẹni tí a dá sílẹ̀.",
+      "summary": "TikTok lè dá olùfihàn àti fídíò ọja sílẹ̀. Kí ni ìyẹn fi hàn gan-an nípa ọja náà?"
     }
   }
 }

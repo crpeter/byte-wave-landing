@@ -14,7 +14,7 @@ strings; existing locales retain their YAML files.
 Gallery, About, Press, Privacy Policy, and Free Expression / Appeals also cover
 all 40 locale variants. The 23 additional locales include the full source text,
 metadata, gallery descriptions, press copy controls, and policy/appeal details.
-Each additional language has a partial blog index with 21 complete articles.
+Each additional language has a partial blog index with 31 complete articles.
 The original nine guides cover:
 editing without an account, the airplane-mode editing test, private editing without
 cloud uploads, free video editors without watermarks, free slow-motion editing
@@ -26,6 +26,9 @@ Google school search access. Ten further articles connect upload-free C2PA check
 accessible media-verification tools, ByteWave signed exports, newsroom workflows,
 Facebook AI labels and filters, covering children's faces before sharing,
 photo-access inferences, unpublished camera-roll photos, and creator consent.
+Ten more cover Facebook and TikTok feed controls, unwanted AI video, attitudes
+toward AI, feed choice, ByteWave local personalization, YouTube remixing and
+automatic dubbing, Google Photos edits, and TikTok generated product ads.
 The indexes retain an explicit link to the full English archive.
 Links to available translations stay in the selected language; links to untranslated articles use labelled English
 destinations. Language menus and hreflang alternates list only real translations
@@ -61,7 +64,7 @@ checks do not certify linguistic or legal equivalence. Source policy and press
 fact dates are retained; page modification dates record the translation update.
 
 Run `python3 scripts/test_expanded_blog_guides.py` after building to check the
-23 partial blog indexes and 483 translated articles. It checks source-complete
+23 partial blog indexes and 713 translated articles. It checks source-complete
 article structure, preserved source dates and product links, same-language
 navigation and related reading, labelled English fallbacks, reciprocal language
 alternates, and Arabic RTL. Slow-motion checks also retain all five steps, frame-rate
@@ -85,3 +88,9 @@ structure, attributes, source citations and dates, and checks local destinations
 fragment anchors, JSON-LD, and homepage/About/tutorial incoming links. Native
 language review remains pending; structural checks do not establish linguistic
 accuracy. No publication dates are reset by the translation rollout.
+
+Run `python3 scripts/test_expanded_feed_batch.py` after building for the next
+230 feed and creator-control translations. It checks complete source structure,
+localized accessibility text, original publication/update/source-check dates,
+company-list coverage, poll figures, internal anchors and incoming homepage/About
+links. All 31 articles per expanded language remain covered by the blog suite.

@@ -21,7 +21,12 @@
     "provenance": "Kilmė",
     "newsroom-guide": "Vadovas redakcijoms",
     "privacy-opinion": "Nuomonė apie privatumą",
-    "creator-opinion": "Kūrėjų nuomonė"
+    "creator-opinion": "Kūrėjų nuomonė",
+    "facebook-guide": "Facebook vadovas",
+    "tiktok-guide": "TikTok vadovas",
+    "ai-choice": "DI ir pasirinkimas",
+    "product-documentation": "Produkto dokumentacija",
+    "youtube-guide": "YouTube vadovas"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Jūs tai sukūrėte. Ar DI bendrovėms turėtų būti leidžiama tuo mokyti modelius?",
       "summary": "„OpenAI“ ir „Anthropic“ spaudžia Australiją dėl autorių teisių taisyklių DI mokymui. „ByteWave“ požiūriu, kūrėjai nusipelno realios įtakos tam, kaip naudojami jų darbai."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Kaip sumažinti DI vaizdo įrašų kiekį Facebook sraute",
+      "summary": "Facebook sraute pilna DI vaizdo įrašų? Keiskite tai, ką matote, teikdami atsiliepimus apie įrašus, nebesekdami paskyrų, naudodami Parankinius ir Srautus, ir supraskite kiekvienos priemonės ribas."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Kaip TikTok matyti mažiau DI turinio",
+      "summary": "Pavargote nuo DI vaizdo įrašų TikTok? Patikrinkite Temų valdymą, naudokite Nedomina ir raktažodžių filtrus bei sužinokite, ką srauto valdymo priemonės gali ir ko negali pašalinti."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Pavargote nuo DI vaizdo įrašų socialiniuose tinkluose? Susigrąžinkite kūrybinę kontrolę",
+      "summary": "Pavargote nuo DI šlamšto Facebook, Instagram ar TikTok? Susipažinkite su srauto valdymo priemonėmis, sugeneruotus vaizdo įrašus skatinančiomis įmonėmis ir savo medžiagos redagavimu su ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Ne jūs vieni norite mažiau DI.",
+      "summary": "57% amerikiečių teigia, kad DI kenkia visuomenei. Galima norėti naudingų įrankių nenorint DI visur."
+    },
+    "/blog/your-feed.html": {
+      "title": "Jūsų srautas priklauso jums",
+      "summary": "Valdžios institucijos nori kontroliuoti, kas rodoma jūsų vaizdo įrašų sraute. Manome, kad jūsų turinys ir dėmesys priklauso jums."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Kaip ByteWave suasmenina vaizdo įrašų srautą be peržiūrų istorijos serveryje",
+      "summary": "Vietinės rekomendacijos, anoniminis naršymas, neprivalomi profiliai, sąmoningas publikavimas ir ribos, kurias ByteWave iš tiesų gali pagrįsti."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Įkėlėte vaizdo įrašą. Dabar kas nors gali jį perdirbti su DI.",
+      "summary": "Raskite nuostatą, ribojančią vaizdinius jūsų Shorts perdirbinius, ir supraskite, ką ji gali sustabdyti."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Jūsų vaizdo įrašas. Žodžiai, kurių niekada nepatvirtinote.",
+      "summary": "Išjunkite automatinį dubliavimą, peržiūrėkite vertimus prieš juos paskelbiant ir pašalinkite esamą dubliavimą."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Jūsų prisiminimų nereikia taisyti.",
+      "summary": "Neužfiksuota šypsena vis tiek yra akimirkos dalis. Kodėl netobulą nuotrauką gali būti verta išsaugoti būtent tokią, kokia ji buvo."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Kažką jums parduodantis žmogus gali būti sugeneruotas.",
+      "summary": "TikTok gali sugeneruoti vedėją ir produkto vaizdo įrašą. Ką tai iš tiesų įrodo apie produktą?"
     }
   }
 }

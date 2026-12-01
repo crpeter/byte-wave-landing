@@ -21,7 +21,12 @@
     "provenance": "Původ",
     "newsroom-guide": "Průvodce pro redakce",
     "privacy-opinion": "Názor na soukromí",
-    "creator-opinion": "Názor tvůrců"
+    "creator-opinion": "Názor tvůrců",
+    "facebook-guide": "Průvodce Facebookem",
+    "tiktok-guide": "Průvodce TikTokem",
+    "ai-choice": "AI a volba",
+    "product-documentation": "Dokumentace produktu",
+    "youtube-guide": "Průvodce YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Vytvořili jste to. Mají na tom firmy vyvíjející AI smět trénovat?",
       "summary": "OpenAI a Anthropic tlačí na Austrálii ohledně autorských pravidel pro trénování AI. Pohled ByteWave: tvůrci mají mít skutečný vliv na to, jak se jejich dílo používá."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Jak omezit videa s AI v kanálu na Facebooku",
+      "summary": "Máte kanál na Facebooku plný videí s AI? Pomocí zpětné vazby k příspěvkům, zrušení sledování, Oblíbených a Kanálů ovlivněte, co vidíte, a pochopte omezení jednotlivých možností."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Jak na TikToku vídat méně obsahu s AI",
+      "summary": "Máte dost videí s AI na TikToku? Zkontrolujte Správu témat, používejte Nezajímá mě a filtry klíčových slov a zjistěte, co ovládání kanálu dokáže a nedokáže odstranit."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Máte dost videí s AI na sociálních sítích? Získejte zpět kontrolu nad tvorbou",
+      "summary": "Máte dost nekvalitního obsahu s AI na Facebooku, Instagramu nebo TikToku? Prozkoumejte nastavení kanálů, společnosti prosazující generované video a úpravy vlastních záběrů v ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Nejste sami, kdo chce méně AI.",
+      "summary": "57% Američanů říká, že AI škodí společnosti. Můžete chtít užitečné nástroje, aniž byste chtěli AI ve všem."
+    },
+    "/blog/your-feed.html": {
+      "title": "Váš kanál patří vám",
+      "summary": "Vlády chtějí ovládat, co se objevuje ve vašem kanálu videí. Myslíme si, že váš obsah a vaše pozornost patří vám."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Jak ByteWave personalizuje kanál videí bez historie sledování na serveru",
+      "summary": "Místní doporučení, anonymní prohlížení, volitelné profily, vědomé publikování a hranice toho, co ByteWave skutečně může tvrdit."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Nahráli jste video. Teď ho někdo může remixovat pomocí AI.",
+      "summary": "Najděte nastavení, které omezuje vizuální remixy vašich Shorts, a pochopte, čemu dokáže zabránit."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Vaše video. Slova, která jste nikdy neschválili.",
+      "summary": "Vypněte automatický dabing, kontrolujte překlady před zveřejněním a odstraňte existující dabing."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Vaše vzpomínky nepotřebují opravit.",
+      "summary": "Chybějící úsměv je také součástí okamžiku. Proč může stát za to zachovat nedokonalou fotografii přesně takovou, jaká byla."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Člověk, který vám něco prodává, může být vygenerovaný.",
+      "summary": "TikTok umí vygenerovat moderátora i produktové video. Co to vlastně dokazuje o produktu?"
     }
   }
 }

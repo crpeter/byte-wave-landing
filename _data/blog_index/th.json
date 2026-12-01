@@ -21,7 +21,12 @@
     "provenance": "ที่มา",
     "newsroom-guide": "คู่มือสำหรับห้องข่าว",
     "privacy-opinion": "ความคิดเห็นเรื่องความเป็นส่วนตัว",
-    "creator-opinion": "ความคิดเห็นของผู้สร้างสรรค์"
+    "creator-opinion": "ความคิดเห็นของผู้สร้างสรรค์",
+    "facebook-guide": "คู่มือ Facebook",
+    "tiktok-guide": "คู่มือ TikTok",
+    "ai-choice": "AI และทางเลือก",
+    "product-documentation": "เอกสารผลิตภัณฑ์",
+    "youtube-guide": "คู่มือ YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "คุณสร้างมัน บริษัท AI ควรนำไปฝึกโมเดลได้หรือ?",
       "summary": "OpenAI และ Anthropic กำลังกดดันออสเตรเลียเรื่องกฎลิขสิทธิ์ในการฝึก AI มุมมองของ ByteWave คือผู้สร้างควรมีสิทธิ์มีเสียงอย่างแท้จริงว่างานของตนถูกใช้อย่างไร"
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "วิธีลดวิดีโอ AI ในฟีด Facebook ของคุณ",
+      "summary": "ฟีด Facebook เต็มไปด้วยวิดีโอ AI ใช่ไหม? ใช้ความคิดเห็นต่อโพสต์ เลิกติดตาม รายการโปรด และฟีด เพื่อปรับสิ่งที่คุณเห็น พร้อมเข้าใจข้อจำกัดของแต่ละเครื่องมือ"
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "วิธีเห็นเนื้อหา AI บน TikTok ให้น้อยลง",
+      "summary": "เบื่อวิดีโอ AI บน TikTok หรือไม่? ตรวจสอบจัดการหัวข้อ ใช้ไม่สนใจและตัวกรองคำสำคัญ พร้อมเรียนรู้ว่าการควบคุมฟีดลบอะไรได้และไม่ได้"
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "เบื่อวิดีโอ AI บนโซเชียลมีเดียหรือไม่? ทวงคืนการควบคุมงานสร้างสรรค์",
+      "summary": "เบื่อเนื้อหา AI คุณภาพต่ำบน Facebook, Instagram หรือ TikTok หรือไม่? สำรวจการควบคุมฟีด บริษัทที่ส่งเสริมวิดีโอที่สร้างขึ้น และการตัดต่อภาพวิดีโอของคุณเองด้วย ByteWave"
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "คุณไม่ได้อยากให้มี AI น้อยลงอยู่คนเดียว",
+      "summary": "ชาวอเมริกัน 57% ระบุว่า AI ส่งผลเสียต่อสังคม คุณอยากได้เครื่องมือที่มีประโยชน์ได้โดยไม่ต้องอยากให้มี AI ในทุกอย่าง"
+    },
+    "/blog/your-feed.html": {
+      "title": "ฟีดของคุณเป็นของคุณ",
+      "summary": "รัฐบาลต้องการควบคุมสิ่งที่ปรากฏในฟีดวิดีโอของคุณ เราคิดว่าเนื้อหาและความสนใจของคุณเป็นของคุณ"
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "ByteWave ปรับฟีดวิดีโอให้เหมาะกับบุคคลได้อย่างไรโดยไม่มีประวัติการดูฝั่งเซิร์ฟเวอร์",
+      "summary": "คำแนะนำในเครื่อง การเรียกดูแบบไม่ระบุตัวตน โปรไฟล์ที่เลือกใช้ได้ การเผยแพร่โดยตั้งใจ และขอบเขตที่ ByteWave อ้างได้จริง"
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "คุณอัปโหลดวิดีโอแล้ว ตอนนี้คนอื่นสามารถรีมิกซ์ด้วย AI ได้",
+      "summary": "ค้นหาการตั้งค่าที่จำกัดการรีมิกซ์ภาพจาก Shorts ของคุณ และเข้าใจว่าหยุดอะไรได้บ้าง"
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "วิดีโอของคุณ ถ้อยคำที่คุณไม่เคยอนุมัติ",
+      "summary": "ปิดการพากย์เสียงอัตโนมัติ ตรวจสอบคำแปลก่อนเผยแพร่ และนำเสียงพากย์ที่มีอยู่ออก"
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "ความทรงจำของคุณไม่จำเป็นต้องแก้",
+      "summary": "รอยยิ้มที่พลาดไปก็ยังเป็นส่วนหนึ่งของช่วงเวลานั้น เหตุใดภาพถ่ายที่ไม่สมบูรณ์จึงอาจควรค่าแก่การเก็บไว้อย่างที่เป็น"
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "คนที่กำลังขายของให้คุณอาจถูกสร้างขึ้นมา",
+      "summary": "TikTok สร้างได้ทั้งผู้นำเสนอและวิดีโอสินค้า แล้วสิ่งนั้นพิสูจน์อะไรเกี่ยวกับสินค้าจริง ๆ?"
     }
   }
 }

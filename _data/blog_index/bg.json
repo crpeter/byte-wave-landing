@@ -21,7 +21,12 @@
     "provenance": "Произход",
     "newsroom-guide": "Ръководство за редакции",
     "privacy-opinion": "Мнение за поверителността",
-    "creator-opinion": "Мнение на авторите"
+    "creator-opinion": "Мнение на авторите",
+    "facebook-guide": "Ръководство за Facebook",
+    "tiktok-guide": "Ръководство за TikTok",
+    "ai-choice": "ИИ и избор",
+    "product-documentation": "Документация на продукта",
+    "youtube-guide": "Ръководство за YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Вие го създадохте. Трябва ли компаниите за ИИ да могат да обучават модели с него?",
       "summary": "OpenAI и Anthropic оказват натиск върху Австралия за авторскоправните правила за обучение на ИИ. Позицията на ByteWave: авторите заслужават реален глас за използването на труда им."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Как да намалите видеата с ИИ във Facebook емисията си",
+      "summary": "Facebook емисията ви е пълна с видеа с ИИ? Използвайте обратна връзка за публикации, спиране на следването, „Любими“ и „Емисии“, за да оформите това, което виждате, и разберете ограниченията на всяка настройка."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Как да виждате по-малко съдържание с ИИ в TikTok",
+      "summary": "Омръзнаха ли ви видеата с ИИ в TikTok? Проверете „Управление на теми“, използвайте „Не ме интересува“ и филтри за ключови думи и научете какво могат и какво не могат да премахнат настройките на емисията."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Омръзнаха ли ви видеата с ИИ в социалните мрежи? Върнете си творческия контрол",
+      "summary": "Омръзна ли ви нискокачественото съдържание с ИИ във Facebook, Instagram или TikTok? Разгледайте настройките на емисиите, компаниите, популяризиращи генерирано видео, и редактирането на собствени кадри с ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Не само вие искате по-малко ИИ.",
+      "summary": "57% от американците казват, че ИИ е вреден за обществото. Можете да искате полезни инструменти, без да искате ИИ във всичко."
+    },
+    "/blog/your-feed.html": {
+      "title": "Вашата емисия принадлежи на вас",
+      "summary": "Правителствата искат да контролират какво се появява във видеоемисията ви. Според нас вашето съдържание и внимание принадлежат на вас."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Как ByteWave персонализира видеоемисия без история на гледане на сървъра",
+      "summary": "Локални препоръки, анонимно разглеждане, незадължителни профили, съзнателно публикуване и границите, които ByteWave действително може да заяви."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Качихте видео. Сега някой може да го ремиксира с ИИ.",
+      "summary": "Намерете настройката, която ограничава визуалните ремикси на вашите Shorts, и разберете какво може да спре."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Вашето видео. Думи, които никога не сте одобрявали.",
+      "summary": "Изключете автоматичния дублаж, преглеждайте преводите преди публикуване и премахнете съществуващ дублаж."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Спомените ви не се нуждаят от поправка.",
+      "summary": "Пропуснатата усмивка също е част от момента. Защо една несъвършена снимка може да си заслужава да бъде запазена точно такава, каквато е."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Човекът, който ви продава нещо, може да е генериран.",
+      "summary": "TikTok може да генерира водещия и продуктовото видео. Какво всъщност доказва това за продукта?"
     }
   }
 }

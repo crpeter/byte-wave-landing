@@ -21,7 +21,12 @@
     "provenance": "Izcelsme",
     "newsroom-guide": "Ceļvedis ziņu redakcijām",
     "privacy-opinion": "Viedoklis par privātumu",
-    "creator-opinion": "Autoru viedoklis"
+    "creator-opinion": "Autoru viedoklis",
+    "facebook-guide": "Facebook ceļvedis",
+    "tiktok-guide": "TikTok ceļvedis",
+    "ai-choice": "MI un izvēle",
+    "product-documentation": "Produkta dokumentācija",
+    "youtube-guide": "YouTube ceļvedis"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Jūs to radījāt. Vai MI uzņēmumiem būtu jāļauj ar to apmācīt modeļus?",
       "summary": "OpenAI un Anthropic izdara spiedienu uz Austrāliju par autortiesību noteikumiem MI apmācībai. ByteWave skatījumā autori ir pelnījuši reālu teikšanu par savu darbu izmantošanu."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Kā samazināt MI video daudzumu savā Facebook plūsmā",
+      "summary": "Facebook plūsma pilna ar MI video? Veido to, ko redzi, sniedzot atsauksmes par ierakstiem, pārtraucot sekošanu, izmantojot Izlasi un Plūsmas, un izproti katras vadības iespējas ierobežojumus."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Kā TikTok redzēt mazāk MI satura",
+      "summary": "Noguris no MI video TikTok? Pārbaudi Tēmu pārvaldību, izmanto Neinteresē un atslēgvārdu filtrus un uzzini, ko plūsmas vadības iespējas var un nevar noņemt."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Noguris no MI video sociālajos tīklos? Atgūsti radošo kontroli",
+      "summary": "Noguris no MI drazu satura Facebook, Instagram vai TikTok? Iepazīsti plūsmas vadības iespējas, uzņēmumus, kas popularizē ģenerētus video, un savu kadru rediģēšanu ar ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Tu neesi vienīgais, kas vēlas mazāk MI.",
+      "summary": "57% amerikāņu uzskata MI par sabiedrībai kaitīgu. Vari vēlēties noderīgus rīkus, nevēloties MI it visā."
+    },
+    "/blog/your-feed.html": {
+      "title": "Tava plūsma pieder tev",
+      "summary": "Valdības vēlas kontrolēt, kas parādās tavā video plūsmā. Mēs uzskatām, ka tavs saturs un tava uzmanība pieder tev."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Kā ByteWave personalizē video plūsmu bez skatīšanās vēstures serverī",
+      "summary": "Lokāli ieteikumi, anonīma pārlūkošana, neobligāti profili, apzināta publicēšana un robežas, ko ByteWave patiešām var pamatot."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Tu augšupielādēji video. Tagad kāds to var pārveidot ar MI.",
+      "summary": "Atrodi iestatījumu, kas ierobežo tavu Shorts vizuālos remiksus, un izproti, ko tas var apturēt."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Tavs video. Vārdi, kurus tu nekad neapstiprināji.",
+      "summary": "Atspējo automātisko dublēšanu, pārskati tulkojumus pirms to publicēšanas un noņem esošu dublējumu."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Tavas atmiņas nav jālabo.",
+      "summary": "Nenotverts smaids joprojām ir daļa no mirkļa. Kāpēc nepilnīgu fotogrāfiju var būt vērts paturēt tieši tādu, kāda tā bija."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Cilvēks, kas tev kaut ko pārdod, var būt ģenerēts.",
+      "summary": "TikTok var ģenerēt prezentētāju un produkta video. Ko tas patiesībā pierāda par produktu?"
     }
   }
 }

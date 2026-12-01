@@ -100,6 +100,7 @@ def main():
     for lang in LANGUAGES:
         for relative, slug in (
             ('index.html', 'provenance'),
+            ('index.html', 'tools-newsrooms-check-ai-generated-media'),
             ('about.html', 'provenance'),
             ('tutorials/check-c2pa-content-credentials/index.html', 'check-ai-video-without-uploading'),
             ('tutorials/remove-location-metadata/index.html', 'does-emoji-protect-child-face-facebook'),

@@ -74,8 +74,8 @@ for lang in sorted(EXPANDED_LOCALES):
             assert normalized(value) in text, (lang, family, path, 'missing rendered prose')
         for script in page.jsonld: json.loads(script)
         if family == 'about':
-            assert '/blog/how-bytewave-feed-works-without-server-watch-history.html' in page.links, lang
-            assert f'/{lang}/blog/how-bytewave-feed-works-without-server-watch-history.html' not in page.links, lang
+            assert f'/{lang}/blog/how-bytewave-feed-works-without-server-watch-history.html' in page.links, lang
+            assert '/blog/how-bytewave-feed-works-without-server-watch-history.html' not in page.links, lang
         if family in ('privacy', 'expression', 'press'):
             assert 'cpeter@codyworks.org' in main, (lang, family, 'contact')
         if family == 'expression':

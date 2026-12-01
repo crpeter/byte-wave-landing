@@ -21,7 +21,12 @@
     "provenance": "Asili na historia",
     "newsroom-guide": "Mwongozo wa vyumba vya habari",
     "privacy-opinion": "Maoni kuhusu faragha",
-    "creator-opinion": "Maoni ya wabunifu"
+    "creator-opinion": "Maoni ya wabunifu",
+    "facebook-guide": "Mwongozo wa Facebook",
+    "tiktok-guide": "Mwongozo wa TikTok",
+    "ai-choice": "AI na uchaguzi",
+    "product-documentation": "Nyaraka za bidhaa",
+    "youtube-guide": "Mwongozo wa YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Uliitengeneza. Je, Kampuni za AI Zipate Kuitumia kwa Mafunzo?",
       "summary": "OpenAI na Anthropic zinaishinikiza Australia kuhusu sheria za hakimiliki za mafunzo ya AI. Mtazamo wa ByteWave: wabunifu wanastahili kuwa na sauti yenye maana kuhusu jinsi kazi yao inavyotumika."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Jinsi ya kupunguza video za AI kwenye mlisho wako wa Facebook",
+      "summary": "Mlisho wako wa Facebook umejaa video za AI? Tumia maoni kuhusu machapisho, acha kufuata, Vipendwa na Milisho kuathiri unachoona, na uelewe mipaka ya kila kidhibiti."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Jinsi ya kuona maudhui machache ya AI kwenye TikTok",
+      "summary": "Umechoka na video za AI kwenye TikTok? Kagua Dhibiti mada, tumia Sipendezwi na vichujio vya maneno muhimu, kisha ujifunze vidhibiti vya mlisho vinaweza na haviwezi kuondoa nini."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Umechoka na video za AI kwenye mitandao ya kijamii? Rejesha udhibiti wa ubunifu",
+      "summary": "Umechoka na maudhui duni ya AI kwenye Facebook, Instagram au TikTok? Chunguza vidhibiti vya mlisho, kampuni zinazotangaza video zilizozalishwa na kuhariri video zako mwenyewe kwa ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Si wewe pekee unayetaka AI chache.",
+      "summary": "57% ya Wamarekani wanasema AI ni mbaya kwa jamii. Unaweza kutaka zana zenye manufaa bila kutaka AI katika kila kitu."
+    },
+    "/blog/your-feed.html": {
+      "title": "Mlisho wako ni wako",
+      "summary": "Serikali zinataka kudhibiti kinachoonekana kwenye mlisho wako wa video. Tunaamini maudhui yako na umakini wako ni vyako."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Jinsi ByteWave inavyobinafsisha mlisho wa video bila historia ya utazamaji kwenye seva",
+      "summary": "Mapendekezo ndani ya kifaa, kuvinjari bila kujitambulisha, wasifu wa hiari, uchapishaji wa makusudi na mipaka ambayo ByteWave inaweza kudai kwa kweli."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Ulipakia video. Sasa mtu anaweza kuibadili kwa AI.",
+      "summary": "Tafuta mpangilio unaowekea mipaka miksi mipya ya picha za Shorts zako, na uelewe unaweza kuzuia nini."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Video yako. Maneno ambayo hukuwahi kuidhinisha.",
+      "summary": "Zima ubadilishaji wa sauti kwa lugha nyingine kiotomatiki, kagua tafsiri kabla hazijachapishwa na uondoe sauti iliyobadilishwa iliyopo."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Kumbukumbu zako hazihitaji kurekebishwa.",
+      "summary": "Kutotabasamu bado ni sehemu ya wakati ule. Kwa nini picha isiyo kamilifu inaweza kustahili kuhifadhiwa ilivyokuwa."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Huenda mtu huyo anayekuuzia kitu amezalishwa.",
+      "summary": "TikTok inaweza kuzalisha mtangazaji na video ya bidhaa. Hilo kwa kweli linathibitisha nini kuhusu bidhaa?"
     }
   }
 }

@@ -21,7 +21,12 @@
     "provenance": "Oprindelse",
     "newsroom-guide": "Guide til redaktioner",
     "privacy-opinion": "Holdning om privatliv",
-    "creator-opinion": "Skaberholdning"
+    "creator-opinion": "Skaberholdning",
+    "facebook-guide": "Facebook-guide",
+    "tiktok-guide": "TikTok-guide",
+    "ai-choice": "AI og valgfrihed",
+    "product-documentation": "Produktdokumentation",
+    "youtube-guide": "YouTube-guide"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Du skabte det. Skal AI-virksomheder have lov til at træne på det?",
       "summary": "OpenAI og Anthropic presser Australien om ophavsretsregler for AI-træning. ByteWaves holdning: Skabere fortjener reel indflydelse på, hvordan deres arbejde bruges."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Sådan reducerer du AI-videoer i dit Facebook-feed",
+      "summary": "Er dit Facebook-feed fyldt med AI-videoer? Brug feedback på opslag, stop med at følge konti, og brug Favoritter og Feeds til at forme det, du ser, og forstå begrænsningerne ved hver indstilling."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Sådan ser du mindre AI-indhold på TikTok",
+      "summary": "Træt af AI-videoer på TikTok? Se under Administrer emner, brug Ikke interesseret og nøgleordsfiltre, og lær, hvad feedindstillinger kan og ikke kan fjerne."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Træt af AI-videoer på sociale medier? Tag den kreative kontrol tilbage",
+      "summary": "Træt af AI-skrammel på Facebook, Instagram eller TikTok? Se på feedindstillinger, virksomhederne bag promoveringen af genereret video og redigering af dine egne optagelser med ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Du er ikke alene om at ønske mindre AI.",
+      "summary": "57% af amerikanerne siger, at AI er dårligt for samfundet. Du kan ønske nyttige værktøjer uden at ønske AI i alt."
+    },
+    "/blog/your-feed.html": {
+      "title": "Dit feed tilhører dig",
+      "summary": "Regeringer vil kontrollere, hvad der vises i dit videofeed. Vi mener, at dit indhold og din opmærksomhed tilhører dig."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Sådan tilpasser ByteWave et videofeed uden visningshistorik på serveren",
+      "summary": "Lokale anbefalinger, anonym visning, valgfrie profiler, bevidst offentliggørelse og de grænser, ByteWave faktisk kan stå inde for."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Du uploadede en video. Nu kan nogen lave et AI-remix af den.",
+      "summary": "Find indstillingen, der begrænser visuelle remix af dine Shorts, og forstå, hvad den kan stoppe."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Din video. Ord, du aldrig har godkendt.",
+      "summary": "Deaktivér automatisk dubbing, gennemgå oversættelser før offentliggørelse, og fjern en eksisterende dubbing."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Dine minder behøver ikke blive rettet.",
+      "summary": "Et manglende smil er stadig en del af øjeblikket. Derfor kan et uperfekt foto være værd at bevare præcis, som det var."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Personen, der sælger dig noget, kan være genereret.",
+      "summary": "TikTok kan generere præsentationsværten og produktvideoen. Hvad beviser det egentlig om produktet?"
     }
   }
 }

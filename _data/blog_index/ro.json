@@ -21,7 +21,12 @@
     "provenance": "Proveniență",
     "newsroom-guide": "Ghid pentru redacții",
     "privacy-opinion": "Opinie despre confidențialitate",
-    "creator-opinion": "Opinia creatorilor"
+    "creator-opinion": "Opinia creatorilor",
+    "facebook-guide": "Ghid Facebook",
+    "tiktok-guide": "Ghid TikTok",
+    "ai-choice": "IA și alegere",
+    "product-documentation": "Documentația produsului",
+    "youtube-guide": "Ghid YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Tu ai creat-o. Ar trebui companiile de IA să o poată folosi la antrenare?",
       "summary": "OpenAI și Anthropic fac presiuni asupra Australiei în privința regulilor de drepturi de autor pentru antrenarea IA. Opinia ByteWave: creatorii merită un cuvânt real de spus în felul în care le este folosită munca."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Cum să reduci numărul videoclipurilor cu IA din fluxul tău Facebook",
+      "summary": "Fluxul tău Facebook este plin de videoclipuri cu IA? Folosește feedbackul despre postări, renunțarea la urmărire, Favorite și Fluxuri pentru a influența ce vezi și află limitele fiecărei opțiuni."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Cum să vezi mai puțin conținut cu IA pe TikTok",
+      "summary": "Te-ai săturat de videoclipurile cu IA de pe TikTok? Verifică Gestionare subiecte, folosește Nu mă interesează și filtrele de cuvinte-cheie și află ce pot și ce nu pot elimina opțiunile fluxului."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Te-ai săturat de videoclipurile cu IA de pe rețelele sociale? Recâștigă controlul creativ",
+      "summary": "Te-ai săturat de conținutul generat cu IA de slabă calitate de pe Facebook, Instagram sau TikTok? Descoperă opțiunile fluxului, companiile care promovează videoclipurile generate și editarea propriilor filmări cu ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Nu ești singurul care își dorește mai puțină IA.",
+      "summary": "57% dintre americani spun că IA dăunează societății. Poți dori instrumente utile fără să dorești IA în orice."
+    },
+    "/blog/your-feed.html": {
+      "title": "Fluxul tău îți aparține",
+      "summary": "Guvernele vor să controleze ce apare în fluxul tău video. Credem că propriul conținut și propria atenție îți aparțin."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Cum personalizează ByteWave un flux video fără istoric de vizionare pe server",
+      "summary": "Recomandări locale, navigare anonimă, profiluri opționale, publicare deliberată și limitele pe care ByteWave le poate afirma în mod real."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Ai încărcat un videoclip. Acum cineva îl poate remixa cu IA.",
+      "summary": "Găsește setarea care limitează remixurile vizuale ale videoclipurilor tale Shorts și înțelege ce poate opri."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Videoclipul tău. Cuvinte pe care nu le-ai aprobat niciodată.",
+      "summary": "Dezactivează dublarea automată, verifică traducerile înainte să fie publicate și elimină un dublaj existent."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Amintirile tale nu trebuie reparate.",
+      "summary": "Un zâmbet ratat face și el parte din moment. De ce o fotografie imperfectă poate merita păstrată exact așa cum era."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Persoana care îți vinde ceva ar putea fi generată.",
+      "summary": "TikTok poate genera prezentatorul și videoclipul produsului. Ce dovedește asta, de fapt, despre produs?"
     }
   }
 }

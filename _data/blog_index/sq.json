@@ -21,7 +21,12 @@
     "provenance": "Prejardhje",
     "newsroom-guide": "Udhëzues për redaksitë",
     "privacy-opinion": "Opinion për privatësinë",
-    "creator-opinion": "Opinion i krijuesve"
+    "creator-opinion": "Opinion i krijuesve",
+    "facebook-guide": "Udhëzues për Facebook",
+    "tiktok-guide": "Udhëzues për TikTok",
+    "ai-choice": "IA dhe zgjedhja",
+    "product-documentation": "Dokumentacion i produktit",
+    "youtube-guide": "Udhëzues për YouTube"
   },
   "card_order": [
     {
@@ -112,6 +117,46 @@
     {
       "href": "/blog/ai-training-creator-consent.html",
       "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/reduce-ai-videos-facebook-feed.html",
+      "tag": "facebook-guide"
+    },
+    {
+      "href": "/blog/reduce-ai-content-tiktok-feed.html",
+      "tag": "tiktok-guide"
+    },
+    {
+      "href": "/blog/tired-of-ai-videos-social-media.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/youre-not-alone-wanting-less-ai.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/your-feed.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
+      "tag": "product-documentation"
+    },
+    {
+      "href": "/blog/disable-youtube-ai-remix.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
+      "tag": "youtube-guide"
+    },
+    {
+      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-ai-avatars-product-ads.html",
+      "tag": "opinion"
     }
   ],
   "cards": {
@@ -198,6 +243,46 @@
     "/blog/ai-training-creator-consent.html": {
       "title": "Ju e krijuat. A duhet të lejohen kompanitë e IA-së ta përdorin për trajnim?",
       "summary": "OpenAI dhe Anthropic po ushtrojnë presion ndaj Australisë për rregullat e së drejtës së autorit në trajnimin e IA-së. Qëndrimi i ByteWave: krijuesit meritojnë të kenë një zë real në mënyrën si përdoret puna e tyre."
+    },
+    "/blog/reduce-ai-videos-facebook-feed.html": {
+      "title": "Si të pakësoni videot me IA në rrjedhën tuaj në Facebook",
+      "summary": "Rrjedha juaj në Facebook është plot me video me IA? Përdorni reagimet ndaj postimeve, ndalimin e ndjekjes, Të preferuarat dhe Rrjedhat për të ndikuar në atë që shihni dhe kuptoni kufijtë e secilit kontroll."
+    },
+    "/blog/reduce-ai-content-tiktok-feed.html": {
+      "title": "Si të shihni më pak përmbajtje me IA në TikTok",
+      "summary": "Jeni lodhur nga videot me IA në TikTok? Kontrolloni Menaxho temat, përdorni Nuk më intereson dhe filtrat e fjalëve kyçe, dhe mësoni çfarë mund të heqin kontrollet e rrjedhës dhe çfarë jo."
+    },
+    "/blog/tired-of-ai-videos-social-media.html": {
+      "title": "Jeni lodhur nga videot me IA në rrjetet sociale? Rimerrni kontrollin krijues",
+      "summary": "Jeni lodhur nga përmbajtja e dobët e gjeneruar me IA në Facebook, Instagram ose TikTok? Eksploroni kontrollet e rrjedhës, kompanitë që promovojnë videot e gjeneruara dhe redaktimin e pamjeve tuaja me ByteWave."
+    },
+    "/blog/youre-not-alone-wanting-less-ai.html": {
+      "title": "Nuk jeni të vetmit që dëshironi më pak IA.",
+      "summary": "57% e amerikanëve thonë se IA është e dëmshme për shoqërinë. Mund të dëshironi mjete të dobishme pa dëshiruar IA në gjithçka."
+    },
+    "/blog/your-feed.html": {
+      "title": "Rrjedha juaj ju përket juve",
+      "summary": "Qeveritë duan të kontrollojnë çfarë shfaqet në rrjedhën tuaj të videove. Mendojmë se përmbajtja dhe vëmendja juaj ju përkasin juve."
+    },
+    "/blog/how-bytewave-feed-works-without-server-watch-history.html": {
+      "title": "Si e personalizon ByteWave një rrjedhë videosh pa historik shikimi në server",
+      "summary": "Rekomandime lokale, shfletim anonim, profile opsionale, publikim i qëllimshëm dhe kufijtë që ByteWave mund të pretendojë realisht."
+    },
+    "/blog/disable-youtube-ai-remix.html": {
+      "title": "Ngarkuat një video. Tani dikush mund ta ripërpunojë me IA.",
+      "summary": "Gjeni cilësimin që kufizon ripërpunimet pamore të Shorts tuaj dhe kuptoni çfarë mund të ndalojë."
+    },
+    "/blog/turn-off-youtube-automatic-dubbing.html": {
+      "title": "Videoja juaj. Fjalë që nuk i miratuat kurrë.",
+      "summary": "Çaktivizoni dublimin automatik, rishikoni përkthimet para publikimit dhe hiqni një dublim ekzistues."
+    },
+    "/blog/google-photos-ai-memories-dont-need-fixing.html": {
+      "title": "Kujtimet tuaja nuk kanë nevojë të rregullohen.",
+      "summary": "Një buzëqeshje e munguar është ende pjesë e çastit. Pse një fotografi e papërsosur mund t'ia vlejë të ruhet pikërisht siç ishte."
+    },
+    "/blog/tiktok-ai-avatars-product-ads.html": {
+      "title": "Personi që po ju shet diçka mund të jetë i gjeneruar.",
+      "summary": "TikTok mund të gjenerojë prezantuesin dhe videon e produktit. Çfarë provon kjo në të vërtetë për produktin?"
     }
   }
 }

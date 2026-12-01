@@ -556,3 +556,6 @@ check_expanded_blog_guides()
 
 from test_expanded_provenance_batch import main as check_expanded_provenance_batch
 check_expanded_provenance_batch()
+
+from test_expanded_feed_batch import main as check_expanded_feed_batch
+check_expanded_feed_batch()
