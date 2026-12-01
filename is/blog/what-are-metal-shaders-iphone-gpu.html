@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "is"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/is/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Birt"
+display_date: "26. apríl 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. október 2026"
+updated_label: "Uppfært"
+publisher_note: "ByteWave yfirfór fullyrðingar um vörur; samanburðurinn endurspeglar viðskiptahagsmuni ByteWave og er ekki óháð umsögn."
+reading_time: "5 mín. lestur"
+social_image: "/assets/og-image.jpg"
+image_alt: "Forskoðun fyrir samfélagsmiðla með vörumerki ByteWave"
+article_title: "Hvað eru Metal-skyggingarforrit? Hvernig ByteWave notar GPU iPhone"
+seo_title: "Hvað eru Metal-skyggingarforrit? Hvernig ByteWave notar GPU iPhone"
+description: "Metal-skyggingarforrit keyra á GPU iPhone. Kynntu þér hvernig ByteWave notar Metal-umgjörð Apple til að vinna myndskeiðabrellur í tækinu."
+---
+<p>Þegar þú notar síu í flestum myndskeiðaklippiforritum gerist eitthvað bak við tjöldin sem þú sérð aldrei. Appið tekur hvern ramma myndskeiðsins, vinnur hann með einhverju reikniriti og gefur þér útkomuna. Í flestum öppum er það reiknirit lokaður kassi. Í ByteWave er það Metal-skyggingarforrit sem þú getur í raun lesið og breytt.</p>
+
+  <h2>Hvað er Metal?</h2>
+
+  <p>Metal er GPU-forritunarumgjörð Apple. Bæði CPU og GPU vinna verk samhliða, en GPU hentar sérstaklega vel til að beita svipuðum aðgerðum á marga myndpunkta. 4K-rammi hefur yfir átta milljónir myndpunkta; GPU skipuleggur hópa þráða til að vinna þá í stað þess að vinna alla myndpunkta samtímis.</p>
+
+  <p>Metal tók við af OpenGL á Apple-kerfum og gefur þróunaraðilum mun beinni stjórn á vélbúnaðinum. Sama umgjörð knýr háþróaða leiki og fagleg sköpunarverkfæri á Apple-tækjum.</p>
+
+  <h2>Hvað er skyggingarforrit?</h2>
+
+  <p>Skyggingarforrit er lítið forrit sem keyrir á GPU. Í myndskeiðaklippingu tekur það lit myndpunkts sem inntak og skilar nýjum lit. Það er grunnurinn. Grátónaskyggingarforrit les rauð, græn og blá gildi myndpunkts og sameinar þau með meðaltali í eitt grátónagildi. Litunarskyggingarforrit hliðrar litblænum. Þokuskyggingarforrit tekur sýni úr nálægum myndpunktum og blandar þeim saman.</p>
+
+  <p>Hér er lítið dæmi um útreikning með Metal. Það gerir ráð fyrir inntaks- og úttaksáferðum af sömu stærð; það sýnir Metal-málskipan, ekki viðmót ByteWave fyrir eigin síur:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Hver þráður vinnur einn myndpunkt. Hvort brella heldur í við spilun fer eftir tæki, upplausn og skyggingarforriti. Í <a href="https://developer.apple.com/metal/sample-code/">Metal-kóðadæmum Apple</a> eru dæmi um myndvinnslu með útreikningum.</p>
+
+  <h2>Af hverju þetta skiptir máli við myndskeiðaklippingu</h2>
+
+  <p>Flest farsímaklippiforrit nota síur með forþýddum kóða sem þú getur hvorki séð né breytt. Þú færð „Gamaldags“-síu eða „Hlýtt“-forstillingu og getur kannski stillt styrkinn með sleða. Það er allt. Þú veist ekki hvað sían gerir í raun og getur ekki breytt undirliggjandi rökvirkni.</p>
+
+  <p>ByteWave fer aðra leið. Hver sía sýnir frumkóða skyggingarforritsins. Þú getur opnað kóðasýnina og séð nákvæmlega hvað grátónasían, impressjóníska sían eða önnur brella gerir við hvern myndpunkt. Enn fremur geturðu breytt því.</p>
+
+  <h2>Hvernig ByteWave gerir skyggingarforrit aðgengileg</h2>
+
+  <p>Þú þarft ekki að vera grafíkforritari til að nota þetta. Vinnuferli ByteWave byggist á því að afrita lýsingu skyggingarforritsins og líma hana í gervigreindaraðstoð á borð við ChatGPT eða Claude. Þú lýsir á einfaldri ensku því sem þú vilt, svo sem „láttu þetta líta út eins og dofnaða Kodachrome-filmu með djúpum skuggum“, og gervigreindin skrifar kóðann. Límdu hann aftur í ByteWave, forskoðaðu á upptökunum þínum og endurtaktu.</p>
+
+  <p>Þannig virka líka <a href="/is/blog/community-filters-bytewave.html">samfélagssíur</a>. Þegar einhver birtir síu deilir viðkomandi skyggingarkóðanum. Þú getur notað hann óbreyttan eða opnað kóðann og notað hann sem útgangspunkt fyrir eitthvað nýtt.</p>
+
+  <h2>Skyggingarforrit sem þekkja aðalmyndefnið</h2>
+
+  <p>ByteWave gengur skrefi lengra og veitir skyggingarforritum aðgang að gögnum úr Vision-umgjörðinni. Appið getur greint aðalmyndefnið í myndskeiðinu og sent grímu til skyggingarforritsins. Þannig geturðu skrifað brellur sem meðhöndla aðalmyndefni og bakgrunn á mismunandi hátt. Impressjónísk málverksbrella á bakgrunninum á meðan aðalmyndefnið helst skarpt. Litvinnsla á aðalmyndefninu á meðan dregið er úr litmettun bakgrunns. Þoka sem hefur aðeins áhrif á allt nema andlitið. Þetta eru brellur sem hefðbundið kröfðust handvirkrar rotoscoping-vinnu í After Effects.</p>
+
+  <h2>Tæknigrunnurinn</h2>
+
+  <p>Fyrir tæknilega forvitin: Metal-reiknikjarnar geta lesið rammaáferð, beitt aðgerðum á hvern myndpunkt og skrifað úttaksáferð. Hægt er að tengja síur í keðju og myndefnisgrímur geta verið annað inntak. FRC, hreyfiþoka og suðminnkun milli ramma í ByteWave krefjast vinnsluskrefs í tækinu fyrir forskoðun.</p>
+
+  <p>ByteWave vinnur klippibrellur í tækinu. Afköst fara eftir tækinu, upplausn klippunnar og brellustillingum.</p>
+
+  <div class="callout">
+    <h3>Sjáðu kóðann. Breyttu kóðanum. Gerðu hann að þínum.</h3>
+    <p>Lestu og breyttu Metal-kóðanum á bak við síur ByteWave.</p>
+    <a href="/is/#download" class="button">Sækja ókeypis</a>
+  </div>
+
+  <p>Lestu einnig: <a href="/is/blog/custom-video-filters-ai-tutorial.html">Búðu til eigin síur með gervigreind</a> · <a href="/is/blog/community-filters-bytewave.html">Samfélagssíur</a></p>

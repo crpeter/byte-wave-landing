@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "lv"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/lv/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Publicēts"
+display_date: "2026. gada 26. aprīlis"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "2026. gada 18. oktobris"
+updated_label: "Atjaunināts"
+publisher_note: "Produktu apgalvojumus pārbaudīja ByteWave; salīdzinājumi atspoguļo ByteWave komerciālās intereses un nav neatkarīgi apskati."
+reading_time: "5 min lasīšanai"
+social_image: "/assets/og-image.jpg"
+image_alt: "ByteWave zīmola priekšskatījums sociālajiem tīkliem"
+article_title: "Kas ir Metal ēnotāji? Kā ByteWave izmanto tava iPhone GPU"
+seo_title: "Kas ir Metal ēnotāji? Kā ByteWave izmanto tava iPhone GPU"
+description: "Metal ēnotāji ir programmas, kas darbojas tava iPhone GPU. Uzzini, kā ByteWave izmanto Apple Metal sistēmu video efektu apstrādei ierīcē."
+---
+<p>Kad lielākajā daļā video redaktoru izmanto filtru, aizkulisēs notiek kaut kas, ko nekad neredzi. Lietotne paņem katru video kadru, apstrādā to ar kādu algoritmu un parāda rezultātu. Vairumā lietotņu šis algoritms ir melnā kaste. ByteWave tas ir Metal ēnotājs, ko tiešām vari lasīt un rediģēt.</p>
+
+  <h2>Kas ir Metal?</h2>
+
+  <p>Metal ir Apple GPU programmēšanas sistēma. Gan CPU, gan GPU izpilda darbu paralēli, taču GPU ir īpaši piemēroti līdzīgu darbību veikšanai ar daudziem pikseļiem. 4K kadrā ir vairāk nekā astoņi miljoni pikseļu; GPU plāno pavedienu grupas to apstrādei, nevis apstrādā visus pikseļus vienlaikus.</p>
+
+  <p>Metal aizstāja OpenGL Apple platformās un dod izstrādātājiem daudz tiešāku kontroli pār aparatūru. Tā pati sistēma darbina augstas klases spēles un profesionālus radošos rīkus Apple ierīcēs.</p>
+
+  <h2>Kas ir ēnotājs?</h2>
+
+  <p>Ēnotājs ir neliela programma, kas darbojas GPU. Video montāžas kontekstā ēnotājs saņem pikseļa krāsu un izvada jaunu krāsu. Tas ir pats pamats. Pelēktoņu ēnotājs nolasa pikseļa sarkanās, zaļās un zilās krāsas vērtības un aprēķina to vidējo kā vienu pelēktoņa vērtību. Tonēšanas ēnotājs maina nokrāsu. Izplūduma ēnotājs ņem blakus esošo pikseļu paraugus un tos sajauc.</p>
+
+  <p>Lūk, neliels Metal skaitļošanas piemērs. Tas pieņem vienāda izmēra ievades un izvades tekstūras; tas ilustrē Metal sintaksi, nevis ByteWave pielāgoto filtru saskarni:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Katrs pavediens apstrādā vienu pikseli. Tas, vai efekts spēj sekot atskaņošanai, ir atkarīgs no ierīces, izšķirtspējas un ēnotāja. Apple <a href="https://developer.apple.com/metal/sample-code/">Metal koda paraugos</a> ir iekļauti skaitļošanā balstītas attēlu apstrādes piemēri.</p>
+
+  <h2>Kāpēc tas ir svarīgi video montāžai</h2>
+
+  <p>Vairums mobilo video redaktoru izmanto filtrus ar iepriekš kompilētu kodu, ko nevari redzēt vai mainīt. Tu saņem „Retro“ filtru vai „Siltu“ priekšiestatījumu un varbūt vari regulēt stiprumu ar slīdni. Tas arī viss. Tu nezini, ko filtrs patiešām dara, un nevari mainīt tā pamatloģiku.</p>
+
+  <p>ByteWave pieeja ir citāda. Katrs filtrs atklāj sava ēnotāja pirmkodu. Vari atvērt koda skatu un precīzi redzēt, ko pelēktoņu filtrs, impresionisma filtrs vai jebkurš cits efekts dara pikseļu līmenī. Vēl svarīgāk — tu vari to mainīt.</p>
+
+  <h2>Kā ByteWave padara ēnotājus pieejamus</h2>
+
+  <p>Lai to izmantotu, nav jābūt grafikas programmētājam. ByteWave darba process balstās ēnotāja apraksta kopēšanā un ielīmēšanā MI palīgā, piemēram, ChatGPT vai Claude. Tu vienkāršā angļu valodā apraksti vēlamo, piemēram, „lai tas izskatās kā izbalējusi Kodachrome filma ar tumšām ēnām“, un MI uzraksta ēnotāja kodu. Ielīmē to atpakaļ ByteWave, priekšskati savā materiālā un turpini pilnveidot.</p>
+
+  <p>Tā darbojas arī <a href="/lv/blog/community-filters-bytewave.html">kopienas filtri</a>. Kad kāds publicē filtru, tiek kopīgots ēnotāja kods. Vari to izmantot nemainītu vai atvērt kodu un izmantot par sākumpunktu kam jaunam.</p>
+
+  <h2>Ēnotāji, kas ņem vērā objektu</h2>
+
+  <p>ByteWave iet soli tālāk, ļaujot ēnotājiem piekļūt Vision sistēmas datiem. Lietotne var noteikt objektu video un nodot masku ēnotājam, tāpēc vari rakstīt efektus, kas objektu un fonu apstrādā atšķirīgi. Impresionistiskas gleznas efekts fonam, kamēr objekts paliek ass. Krāsu korekcija objektam, kamēr fons zaudē piesātinājumu. Izplūdums, kas ietekmē visu, izņemot seju. Šādiem efektiem tradicionāli bija vajadzīga manuāla rotoskopēšana After Effects.</p>
+
+  <h2>Tehnoloģiju pamats</h2>
+
+  <p>Tehniski zinātkārajiem: Metal skaitļošanas kodoli var nolasīt kadra tekstūru, piemērot darbības katram pikselim un ierakstīt izvades tekstūru. Filtrus var savienot ķēdē, bet objektu maskas var nodrošināt papildu ievadi. ByteWave FRC, kustības izplūdumam un trokšņu mazināšanai starp kadriem pirms priekšskatījuma vajadzīgs vietējas apstrādes solis.</p>
+
+  <p>ByteWave apstrādā montāžas efektus ierīcē. Veiktspēja atkarīga no ierīces, klipa izšķirtspējas un efektu iestatījumiem.</p>
+
+  <div class="callout">
+    <h3>Apskati kodu. Maini kodu. Pielāgo sev.</h3>
+    <p>Lasi un rediģē ByteWave filtru Metal kodu.</p>
+    <a href="/lv/#download" class="button">Lejupielādēt bez maksas</a>
+  </div>
+
+  <p>Lasīt arī: <a href="/lv/blog/custom-video-filters-ai-tutorial.html">Izveido savus filtrus ar MI</a> · <a href="/lv/blog/community-filters-bytewave.html">Kopienas filtri</a></p>

@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "ro"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/ro/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Publicat"
+display_date: "26 aprilie 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18 octombrie 2026"
+updated_label: "Actualizat"
+publisher_note: "Afirmațiile despre produse au fost verificate de ByteWave; comparațiile reflectă interesul comercial al ByteWave și nu sunt recenzii independente."
+reading_time: "5 min de lectură"
+social_image: "/assets/og-image.jpg"
+image_alt: "Previzualizare pentru rețele sociale cu marca ByteWave"
+article_title: "Ce sunt shaderele Metal? Cum folosește ByteWave GPU-ul iPhone-ului tău"
+seo_title: "Ce sunt shaderele Metal? Cum folosește ByteWave GPU-ul iPhone-ului tău"
+description: "Shaderele Metal sunt programe care rulează pe GPU-ul iPhone-ului. Află cum folosește ByteWave cadrul Metal de la Apple pentru a prelucra efecte video pe dispozitiv."
+---
+<p>Când aplici un filtru în majoritatea editorilor video, în culise se întâmplă ceva ce nu vezi niciodată. Aplicația preia fiecare cadru al videoclipului, îl prelucrează printr-un algoritm și îți oferă rezultatul. În majoritatea aplicațiilor, acel algoritm este o cutie neagră. În ByteWave, este un shader Metal pe care chiar îl poți citi și edita.</p>
+
+  <h2>Ce este Metal?</h2>
+
+  <p>Metal este cadrul de programare GPU al Apple. Atât procesoarele CPU, cât și GPU execută lucrări în paralel, dar GPU-urile sunt deosebit de potrivite pentru aplicarea unor operații similare asupra multor pixeli. Un cadru 4K are peste opt milioane de pixeli; GPU-ul planifică grupuri de fire de execuție pentru a-i prelucra, în loc să execute fiecare pixel simultan.</p>
+
+  <p>Metal a înlocuit OpenGL pe platformele Apple și le oferă dezvoltatorilor un control mult mai direct asupra hardware-ului. Este același cadru care stă la baza jocurilor de vârf și instrumentelor creative profesionale de pe dispozitivele Apple.</p>
+
+  <h2>Ce este un shader?</h2>
+
+  <p>Un shader este un mic program care rulează pe GPU. În editarea video, un shader primește culoarea unui pixel ca intrare și produce o culoare nouă. Acesta este principiul de bază. Un shader în tonuri de gri citește valorile de roșu, verde și albastru ale unui pixel și le calculează media într-o singură valoare de gri. Un shader de tentă schimbă nuanța. Un shader de neclaritate eșantionează pixelii vecini și îi combină.</p>
+
+  <p>Iată un mic exemplu de calcul Metal. Presupune texturi de intrare și ieșire de aceeași dimensiune; ilustrează sintaxa Metal, nu interfața de filtre personalizate ByteWave:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Fiecare fir de execuție prelucrează un pixel. Posibilitatea ca un efect să țină pasul cu redarea depinde de dispozitiv, rezoluție și shader. <a href="https://developer.apple.com/metal/sample-code/">Exemplele de cod Metal de la Apple</a> includ exemple de prelucrare a imaginilor bazată pe calcul.</p>
+
+  <h2>De ce contează pentru editarea video</h2>
+
+  <p>Majoritatea editorilor video mobili aplică filtre folosind cod precompilat pe care nu îl poți vedea sau schimba. Primești un filtru „Retro” sau o presetare „Cald” și poate îi poți regla intensitatea cu un glisor. Atât. Nu știi ce face de fapt filtrul și nu poți modifica logica de bază.</p>
+
+  <p>ByteWave are altă abordare. Fiecare filtru își expune codul sursă shader. Poți deschide vizualizarea codului și poți vedea exact ce face filtrul în tonuri de gri, filtrul impresionist sau orice alt efect la nivel de pixel. Mai important, îl poți modifica.</p>
+
+  <h2>Cum face ByteWave shaderele accesibile</h2>
+
+  <p>Nu trebuie să fii programator grafic pentru a folosi acest sistem. Fluxul ByteWave este conceput în jurul copierii referinței shaderului și lipirii acesteia într-un asistent IA precum ChatGPT sau Claude. Descrii în engleză simplă ce dorești, de exemplu „fă-l să arate ca o peliculă Kodachrome decolorată, cu umbre foarte întunecate”, iar IA scrie codul shader. Lipește-l înapoi în ByteWave, previzualizează-l pe filmările tale și repetă.</p>
+
+  <p>Așa funcționează și <a href="/ro/blog/community-filters-bytewave.html">filtrele comunității</a>. Când cineva publică un filtru, distribuie codul shader. Îl poți folosi ca atare sau poți deschide codul și îl poți folosi ca punct de plecare pentru ceva nou.</p>
+
+  <h2>Shadere care țin cont de subiect</h2>
+
+  <p>ByteWave merge mai departe, permițând shaderelor să acceseze datele cadrului Vision. Aplicația poate detecta subiectul din videoclip și transmite o mască shaderului, ceea ce înseamnă că poți scrie efecte care tratează diferit subiectul și fundalul. Un efect de pictură impresionistă pe fundal, în timp ce subiectul rămâne clar. O ajustare de culoare pe subiect, în timp ce fundalul este desaturat. O neclaritate care afectează totul în afară de față. Acestea sunt efecte care necesitau în mod tradițional rotoscopie manuală în After Effects.</p>
+
+  <h2>Tehnologiile folosite</h2>
+
+  <p>Pentru cei curioși de detaliile tehnice: nucleele de calcul Metal pot citi textura unui cadru, aplica operații pentru fiecare pixel și scrie o textură de ieșire. Filtrele pot fi înlănțuite, iar măștile subiectului pot oferi o intrare suplimentară. FRC, neclaritatea de mișcare și reducerea temporală a zgomotului din ByteWave necesită o etapă de prelucrare locală înainte de previzualizare.</p>
+
+  <p>ByteWave prelucrează efectele de editare pe dispozitiv. Performanța depinde de dispozitiv, rezoluția clipului și configurările efectelor.</p>
+
+  <div class="callout">
+    <h3>Vezi codul. Schimbă codul. Fă-l al tău.</h3>
+    <p>Citește și editează codul Metal din spatele filtrelor ByteWave.</p>
+    <a href="/ro/#download" class="button">Descarcă gratuit</a>
+  </div>
+
+  <p>Citește și: <a href="/ro/blog/custom-video-filters-ai-tutorial.html">Creează filtre personalizate cu IA</a> · <a href="/ro/blog/community-filters-bytewave.html">Filtrele comunității</a></p>

@@ -11,6 +11,16 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'free-capcut-alternative-2026',
+    'capcut-privacy-video-upload',
+    'is-capcut-banned-2026',
+    'bytewave-vs-vn-video-editor-2026',
+    'video-editing-app-comparison-2026',
+    'bytewave-vs-meta-creative-control',
+    'bytewave-advanced-editing-keyframes-translation',
+    'custom-video-filters-ai-tutorial',
+    'community-filters-bytewave',
+    'what-are-metal-shaders-iphone-gpu',
     'reduce-ai-videos-facebook-feed',
     'reduce-ai-content-tiktok-feed',
     'tired-of-ai-videos-social-media',
@@ -178,7 +188,8 @@ def main():
                 article_links = {a.get('href') for a in article.links}
                 for target in ('tutorials/frame-rate-conversion/', 'blog/best-free-video-editor-no-watermark.html', '#download'):
                     assert f'/{lang}/{target}' in article_links, (lang, 'English related destination', target)
-                assert '/blog/video-editing-app-comparison-2026.html' in article_links, (lang, 'missing comparison fallback')
+                assert f'/{lang}/blog/video-editing-app-comparison-2026.html' in article_links, (lang, 'missing localized comparison')
+                assert '/blog/video-editing-app-comparison-2026.html' not in article_links, (lang, 'stale comparison fallback')
             if slug == 'best-free-video-editor-no-watermark':
                 assert {a['href'] for a in translated.links if a['href'].startswith('https://')} == {
                     a['href'] for a in english[slug].links if a['href'].startswith('https://')

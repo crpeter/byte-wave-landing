@@ -26,7 +26,14 @@
     "tiktok-guide": "Sprievodca TikTokom",
     "ai-choice": "AI a možnosť voľby",
     "product-documentation": "Dokumentácia produktu",
-    "youtube-guide": "Sprievodca YouTube"
+    "youtube-guide": "Sprievodca YouTube",
+    "vs-capcut": "vs CapCut",
+    "news": "Novinky",
+    "comparison": "Porovnanie",
+    "comparison-opinion": "Porovnanie a názor",
+    "feature-guide": "Sprievodca funkciami",
+    "new-feature": "Nová funkcia",
+    "technical": "Technické"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Osoba, ktorá vám niečo predáva, môže byť vygenerovaná.",
       "summary": "TikTok dokáže vygenerovať moderátora aj produktové video. Čo to vlastne dokazuje o produkte?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Bezplatná alternatíva ku CapCut v roku 2026: upravujte vlastné zábery",
+      "summary": "Upravujte vlastné zábery bez predplatného ByteWave a vodoznaku pri exporte. Praktický návod na prechod a jasné rozlíšenie medzi pomocou pri úpravách a generovanými scénami."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "Nahráva CapCut vaše videá do cloudu? Čo by ste mali vedieť",
+      "summary": "Kedy cloudové funkcie CapCut nahrávajú zábery, čím sa líšia lokálne úpravy a čo ByteWave ponecháva vo vašom zariadení."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "Je CapCut zakázaný? Čo sa stalo a čo použiť namiesto neho",
+      "summary": "Prečo sa dostupnosť aplikácií mení, ako overiť aktuálny stav a ako môžu tvorcovia znížiť riziká pre svoj pracovný postup."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave vs VN Video Editor: bezplatné funkcie, súkromie a preklad (2026)",
+      "summary": "Porovnajte export bez vodoznaku, predplatné, úpravy pomocou kľúčových snímok, vlastné efekty a natívny preklad titulkov od Apple."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Porovnanie aplikácií na úpravu videa: ByteWave vs CapCut vs iMovie vs InShot (2026)",
+      "summary": "Porovnanie pracovných postupov, funkcií, hraníc súkromia a podporovaných platforiem v roku 2026 s priznaným obchodným záujmom."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave vs Meta: vaše zábery. Vaše zariadenie. Vaše rozhodnutie.",
+      "summary": "Lokálne úpravy, kontrola tvorcov a otázky, ktoré vyvoláva reklama s AI od Meta a jej upravené obchodné podmienky."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Pokročilá úprava videa na iPhone v ByteWave: kľúčové snímky, preklad titulkov a efekty Metal",
+      "summary": "Ako fungujú titulky s kľúčovými snímkami, stiahnuté prekladové jazyky Apple, upraviteľné shadery a geometria reagujúca na zvuk."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Ako vytvárať vlastné video filtre pomocou AI a kódu shaderov",
+      "summary": "Pozrite si kód ľubovoľného filtra, opíšte AI, čo chcete, a vložte výsledok späť. Návod krok za krokom."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Komunitné filtre sú tu: publikujte a objavujte vlastné efekty",
+      "summary": "Zdieľajte vlastné shaderové filtre s komunitou ByteWave alebo prehliadajte a získavajte efekty ostatných tvorcov."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Čo sú shadery Metal? Ako ByteWave využíva GPU vášho iPhonu",
+      "summary": "Pohľad na framework programovania GPU, na ktorom stojí systém upraviteľných filtrov ByteWave."
     }
   }
 }

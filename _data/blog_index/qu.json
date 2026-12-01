@@ -26,7 +26,14 @@
     "tiktok-guide": "TikTok yachachiy",
     "ai-choice": "AI hinaspa akllay",
     "product-documentation": "Ruwanamanta qillqakuna",
-    "youtube-guide": "YouTube yachachiy"
+    "youtube-guide": "YouTube yachachiy",
+    "vs-capcut": "CapCutwan tupachisqa",
+    "news": "Willakuykuna",
+    "comparison": "Tupanachiy",
+    "comparison-opinion": "Tupanachiy hinaspa yuyay",
+    "feature-guide": "Ruwanakunapa pusaynin",
+    "new-feature": "Musuq ruwana",
+    "technical": "Tecnologíamanta"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Imatapas qhatusuq chay runaqa ruwasqa kanman.",
       "summary": "TikTokqa riqsichiqta hinaspa productopa videonta ruwayta atin. Chay chiqaqta productomanta imata takyachin?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "2026 watapi CapCutpa rantinpi mana qullqillapa akllana: kikin videoykikunata allichay",
+      "summary": "Kikin videoykikunata allichay, mana ByteWave suscripción nitaq lluqsichisqapi unanchawan. CapCutmanta tikrakunapaq ruwana pusayta hinaspa allichay yanapaywan paqarichisqa escenakunapa huknirayninta sut'ita rikuchin."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "¿CapCutqa videoykikunata nubeman wichachinchu? Yachanayki kaqkuna",
+      "summary": "Mayk'aq CapCutpa nube ruwanakuna videota wichachinku, imayna dispositivollapi allichay hukniray, hinaspa imata ByteWave dispositivoykipi waqaychan."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "¿CapCutqa hark'asqachu? Ima ruwakurqan hinaspa imata rantinpi llamk'achiy",
+      "summary": "Imarayku app tarikunanchus mana tarikunanchus tikrakun, imayna kunan kayninta chiqapchay, hinaspa imayna ruraqkuna llamkay ñankupa sasachakuyninta pisiyachiyta atinku."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave hinaspa VN Video Editor: mana qullqillapa ruwanakuna, sapanchasqa willakuy hinaspa tikray (2026)",
+      "summary": "Mana unanchawan lluqsichiyta, suscripción nisqakunata, fotograma clavewan allichayta, kikin efectokunata hinaspa Applepa sistemanwan subtítulo tikrayta tupachiy."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Video allichaq appkunapa tupanachiynin: ByteWave, CapCut, iMovie hinaspa InShot (2026)",
+      "summary": "2026 watapi llamkay ñankunapa, ruwanakunapa, sapanchasqa willakuy saywakunapa hinaspa plataforma yanapaypa tupanachiynin, qhatuy munayta willaspa."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave hinaspa Meta: videoykikuna. Dispositivoyki. Akllasqayki.",
+      "summary": "Dispositivollapi allichay, ruraqpa kamachiynin, hinaspa Metapa AI reklamakunanwan musuqchasqa qhatuy condicionninkunawan paqarimuq tapuykuna."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "ByteWavepi iPhone video ñawpaqman purisqa allichay: fotograma clavekuna, subtítulo tikray hinaspa Metal efectokuna",
+      "summary": "Imayna fotograma clavewan kuyuq subtítulokuna, Applepa uraykachisqa tikray siminkuna, allichanapaq shaderkuna hinaspa uyarinaman kutichiq geometría llamk'anku."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "AIwan hinaspa shader codigowan imayna kikiykipaq video filtrokunata paqarichiy",
+      "summary": "Mayqin filtropa codigonta qhaway, AI yanapaqman munasqaykita willay hinaspa kutichisqanta yapamanta pegay. Sapa puriypa pusaynin."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Ayllupa filtrokuna chayamunña: kikin efectokunata lluqsichiy hinaspa tariy",
+      "summary": "Kikin shader filtroykikunata ByteWave aylluwan rakiy, utaq huk ruraqkunapa ruwasqan efectokunata maskhay hinaspa hap’iy."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "¿Imataq Metal shaderkuna? Imayna ByteWave iPhoneykipa GPU nisqanta llamk'achin",
+      "summary": "ByteWavepa allichanapaq filtro sistemanpa qhipanpi kaq GPU programación marcoman huk qhaway."
     }
   }
 }

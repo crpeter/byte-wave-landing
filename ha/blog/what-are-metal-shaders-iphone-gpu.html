@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "ha"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/ha/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "An wallafa"
+display_date: "26 Afrilu 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18 Oktoba 2026"
+updated_label: "An sabunta"
+publisher_note: "ByteWave ya duba iƙirarin samfurin; kwatancen yana nuna maslahar kasuwancin ByteWave, ba nazari ne mai zaman kansa ba."
+reading_time: "Karatu na minti 5"
+social_image: "/assets/og-image.jpg"
+image_alt: "Samfotin ByteWave na kafofin sada zumunta"
+article_title: "Mene ne Metal shader? Yadda ByteWave yake amfani da GPU na iPhone ɗinka"
+seo_title: "Mene ne Metal shader? Yadda ByteWave yake amfani da GPU na iPhone ɗinka"
+description: "Metal shader shirye-shirye ne da suke aiki a GPU na iPhone ɗinka. Koyi yadda ByteWave yake amfani da tsarin Metal na Apple don sarrafa tasirin bidiyo a na'ura."
+---
+<p>Idan ka sa matata a yawancin manhajojin gyaran bidiyo, wani abu yana faruwa a bayan fage da ba ka gani. Manhajar tana ɗaukar kowane firam na bidiyonka, ta sarrafa shi ta wata hanyar lissafi, sannan ta ba ka sakamakon. A yawancin manhajoji, wannan hanyar ɓoyayyiya ce. A ByteWave, Metal shader ce da za ka iya karantawa da gyarawa a zahiri.</p>
+
+  <h2>Mene ne Metal?</h2>
+
+  <p>Metal tsarin Apple ne na rubuta shirye-shiryen GPU. CPU da GPU duk suna iya aiwatar da ayyuka a lokaci guda, amma GPU sun fi dacewa da aiwatar da irin ayyuka ɗaya a kan pixels da yawa. Firam na 4K yana da pixels fiye da miliyan takwas; GPU yana tsara rukunin zaren aiki don sarrafa su, maimakon aiwatar da kowane pixel duka a lokaci guda.</p>
+
+  <p>Metal ya maye gurbin OpenGL a dandalan Apple kuma yana ba masu ƙera damar sarrafa na'ura kai tsaye sosai. Shi ne tsarin da yake tafiyar da manyan wasanni da kayan ƙirƙira na ƙwararru a na'urorin Apple.</p>
+
+  <h2>Mene ne shader?</h2>
+
+  <p>Shader ƙaramin shiri ne da yake aiki a GPU. A batun gyaran bidiyo, shader yana karɓar launin pixel a matsayin shigarwa ya fitar da sabon launi. Wannan shi ne a matakin tushe. Shader na launin toka yana karanta ƙimar ja, kore da shuɗin pixel ya samo matsakaicinsu ya zama ƙimar toka guda ɗaya. Shader na sa launi yana sauya nau'in launi. Shader na dusashewa yana ɗaukar samfurin pixels na kusa ya gauraya su.</p>
+
+  <p>Ga ƙaramin misalin lissafin Metal. Ya ɗauka cewa zanen shigarwa da na fitarwa suna da girma ɗaya; yana nuna tsarin rubutun Metal, ba fuskar matatun musamman ta ByteWave ba:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Kowane zaren aiki yana sarrafa pixel ɗaya. Ko tasiri zai iya tafiya tare da kunna bidiyo ya dogara ga na'ura, ƙuduri da shader. <a href="https://developer.apple.com/metal/sample-code/">Lambar misalan Metal ta Apple</a> ta haɗa da misalan sarrafa hoto ta lissafi.</p>
+
+  <h2>Me ya sa wannan yake da muhimmanci ga gyaran bidiyo</h2>
+
+  <p>Yawancin manhajojin gyaran bidiyo na waya suna sa matatu ta amfani da lambar da aka riga aka shirya wadda ba za ka iya gani ko sauyawa ba. Ana ba ka matatar “Na da” ko samfurin “Launin ɗumi”, kuma wataƙila za ka iya daidaita ƙarfinsa da maɓallin ja. Shi ke nan. Ba ka san abin da matatar take yi a zahiri ba, kuma ba za ka iya sauya dabarar da ke ƙarƙashinta ba.</p>
+
+  <p>ByteWave yana bin wata hanya dabam. Kowace matata tana nuna tushen lambar shader ɗinta. Za ka iya buɗe ganin lamba ka ga ainihin abin da matatar toka, matatar impressionism ko kowane tasiri yake yi a matakin pixel. Mafi muhimmanci, za ka iya sauya shi.</p>
+
+  <h2>Yadda ByteWave yake sa shader su zama masu sauƙin amfani</h2>
+
+  <p>Ba sai ka zama mai rubuta shirye-shiryen hoto ba don amfani da wannan. Tsarin aikin ByteWave yana dogara ga kwafe bayanin tsarin shader da liƙa shi a mataimakin AI kamar ChatGPT ko Claude. Ka bayyana abin da kake so da Turanci mai sauƙi, kamar “sanya wannan ya yi kama da fim ɗin Kodachrome da ya dusashe tare da inuwa masu duhu sosai”, sannan AI ya rubuta lambar shader. Sake liƙa ta a ByteWave, duba samfoti a bidiyonka, ka maimaita.</p>
+
+  <p>Haka ma <a href="/ha/blog/community-filters-bytewave.html">matatun al'umma</a> suke aiki. Idan wani ya wallafa matata, yana raba lambar shader ne. Za ka iya amfani da ita yadda take, ko buɗe lambar ka yi amfani da ita a matsayin farawar sabon abu.</p>
+
+  <h2>Shader da suke gane babban abin da ke hoto</h2>
+
+  <p>ByteWave yana ƙara gaba ta ba shader damar samun bayanan tsarin Vision. Manhajar za ta iya gano babban abin da ke bidiyonka ta ba shader abin rufe shi, wanda yake nufin za ka iya rubuta tasirin da yake sarrafa babban abin da bango ta hanyoyi daban. Tasirin zanen impressionism a bango yayin da babban abin ya kasance a fili. Gyaran launi a babban abin yayin da aka rage launin bango. Dusashewar da take shafar komai sai fuska. Waɗannan tasiri ne da a al'ada suke buƙatar bin iyakokin abu da hannu firam bayan firam a After Effects.</p>
+
+  <h2>Tsarin fasahar da ake amfani da ita</h2>
+
+  <p>Ga masu sha'awar fasaha: kernels na lissafin Metal za su iya karanta zanen firam, aiwatar da aiki ga kowane pixel, sannan su rubuta zanen fitarwa. Za a iya haɗa matatu a jere, kuma abin rufe babban abin da ke hoto zai iya zama wata shigarwa. FRC, dusashewar motsi da rage hayaniyar hoto ta firam-firam a jere na ByteWave suna buƙatar matakin sarrafawa a na'ura kafin ganin samfoti.</p>
+
+  <p>ByteWave yana sarrafa tasirin gyara a na'ura. Ingancin aiki yana dogara ga na'ura, ƙudurin ɓangaren bidiyo da saitunan tasiri.</p>
+
+  <div class="callout">
+    <h3>Ga lambar. Sauya lambar. Ka mai da ita taka.</h3>
+    <p>Karanta kuma gyara lambar Metal da ke bayan matatun ByteWave.</p>
+    <a href="/ha/#download" class="button">Sauke kyauta</a>
+  </div>
+
+  <p>Karanta kuma: <a href="/ha/blog/custom-video-filters-ai-tutorial.html">Ƙirƙiri matatu na musamman da AI</a> · <a href="/ha/blog/community-filters-bytewave.html">Matatun al'umma</a></p>

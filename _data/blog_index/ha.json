@@ -26,7 +26,14 @@
     "tiktok-guide": "Jagorar TikTok",
     "ai-choice": "AI da zaɓi",
     "product-documentation": "Takardun samfur",
-    "youtube-guide": "Jagorar YouTube"
+    "youtube-guide": "Jagorar YouTube",
+    "vs-capcut": "da CapCut",
+    "news": "Labarai",
+    "comparison": "Kwatance",
+    "comparison-opinion": "Kwatance da ra'ayi",
+    "feature-guide": "Jagorar fasali",
+    "new-feature": "Sabon fasali",
+    "technical": "Fasaha"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Mutumin da yake sayar maka da wani abu wataƙila an samar da shi ne.",
       "summary": "TikTok zai iya samar da mai gabatarwa da bidiyon samfur. Me wannan yake tabbatarwa da gaske game da samfurin?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Madadin CapCut kyauta a 2026: Gyara bidiyon da ka ɗauka da kanka",
+      "summary": "Gyara bidiyonka ba tare da biyan rajistar ByteWave ko alamar ruwa a fitarwa ba. Ya haɗa da jagorar sauyawa da bayyana bambanci tsakanin taimakon gyara da abubuwan da aka ƙirƙira."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "Shin CapCut yana loda bidiyonka zuwa girgije? Abin da ya kamata ka sani",
+      "summary": "Lokacin da fasalolin girgijen CapCut suke loda bidiyo, yadda gyara a na’ura ya bambanta, da abin da ByteWave yake riƙewa a na’urarka."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "Shin an hana CapCut? Abin da ya faru da abin da za a yi amfani da shi a madadinsa",
+      "summary": "Dalilin da samuwar manhaja ke sauyawa, yadda za a tabbatar da matsayin yanzu, da yadda masu ƙirƙira za su rage haɗarin tsarin aiki."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave da VN Video Editor: Fasaloli kyauta, keɓantawa da fassara (2026)",
+      "summary": "Kwatanta fitarwa marar alamar ruwa, biyan rajista, gyara da firam-firam na maɓalli, tasiri na musamman da fassarar rubutun magana ta tsarin Apple."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Kwatancen manhajojin gyaran bidiyo: ByteWave, CapCut, iMovie da InShot (2026)",
+      "summary": "Kwatancen da ya bayyana maslaharsa kan tsarukan aiki, fasaloli, iyakokin keɓantawa da tallafin dandali a 2026."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave da Meta: Bidiyonka. Na'urarka. Shawararka.",
+      "summary": "Gyara a na'ura, ikon mai ƙirƙira da tambayoyin da tallace-tallacen AI da sabbin sharuɗɗan kasuwancin Meta suka haifar."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Gyaran bidiyo na iPhone na ci gaba a ByteWave: Firam-firam na maɓalli, fassarar rubutun magana da tasirin Metal",
+      "summary": "Yadda rubutun magana mai firam-firam na maɓalli, harsunan fassarar Apple da aka sauke, shader da za a iya gyarawa da siffofin da ke amsa sauti suke aiki."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Yadda za a ƙirƙiri matatun bidiyo na musamman da AI da lambar shader",
+      "summary": "Duba lambar da ke bayan kowace matata, bayyana abin da kake so ga AI, ka liƙa sakamakon. Jagora mataki-mataki."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Matatun al'umma sun iso: Wallafa kuma gano tasiri na musamman",
+      "summary": "Raba matatun shader naka na musamman da al'ummar ByteWave, ko bincika ka ɗauki tasirin da sauran masu ƙirƙira suka yi."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Mene ne Metal shader? Yadda ByteWave yake amfani da GPU na iPhone ɗinka",
+      "summary": "Duba tsarin rubuta shirye-shiryen GPU da ke bayan tsarin matatun ByteWave da za a iya sauya lambar su."
     }
   }
 }

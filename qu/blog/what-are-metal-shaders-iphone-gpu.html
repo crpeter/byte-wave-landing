@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "qu"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/qu/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Lluqsichisqa"
+display_date: "26 abril 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18 octubre 2026"
+updated_label: "Musuqyachisqa"
+publisher_note: "ByteWave ruwanakunamanta nisqakunata qhawarirqan; tupachiykunaqa ByteWavepa qhatuy munayninta rikuchin, mana sapallan qhawariykunachu."
+reading_time: "5 minutupi ñawinchana"
+social_image: "/assets/og-image.jpg"
+image_alt: "ByteWavepa llikakunapaq ñawpaq qhawaynin"
+article_title: "¿Imataq Metal shaderkuna? Imayna ByteWave iPhoneykipa GPU nisqanta llamk'achin"
+seo_title: "¿Imataq Metal shaderkuna? Imayna ByteWave iPhoneykipa GPU nisqanta llamk'achin"
+description: "Metal shaderkunaqa iPhoneykipa GPU nisqanpi llamk'aq programakunam. Yachay imayna ByteWave Applepa Metal marconta llamk'achin video efectokunata dispositivollapi procesanapaq."
+---
+<p>Aswan achka video allichaqkunapi filtrota churaptikiqa, qhipapi mana hayk'aqpas rikusqayki ima ruwakun. Appqa videoykipa sapa fotogramanta hap'in, huk algoritmowan procesan, hinaspa ruwasqanta qusunki. Aswan achka appkunapi chay algoritmoqa yana caja hinam. ByteWavepiqa chiqapta ñawinchayta hinaspa allichayta atisqayki Metal shadermi.</p>
+
+  <h2>¿Imataq Metal?</h2>
+
+  <p>Metalqa Applepa GPU programación marconmi. CPUkunapas GPUkunapas llamkaykunata paralelopi ruwanku, ichaqa GPUkunaqa achka píxelkunapi rikch'akuq operacionkunata ruwanapaq aswan allinmi. Huk 4K fotogramaqa pusaq millónmanta aswan achka píxelyuqmi; GPUqa hilokunapa huñunkunata wakichin chay píxelkunata procesanankupaq, mana llapan píxelkunata huk pachallapi procesanchu.</p>
+
+  <p>Metalqa Apple plataformakunapi OpenGLpa rantinman yaykurqan hinaspa ruraqkunaman hardwareta aswan chiqalla kamachiyta qun. Kikin marcom Apple dispositivokunapi aswan allin pukllanakunata hinaspa profesional paqarichina yanapakuqkunata llamk'achin.</p>
+
+  <h2>¿Imataq shader?</h2>
+
+  <p>Shaderqa GPUpi llamk'aq huch'uy programam. Video allichaypiqa, shader huk píxelpa llimp'inta haykuq hina chaskin hinaspa musuq llimp'ita lluqsichin. Aswan qallariy patapiqa chayllam. Uq'i llimp'i shaderqa píxelpa puka, q'umir hinaspa anqas valorninkunata ñawinchan, chaykunapa chawpi valorninta yupaspa huk uq'i valorman tukuchin. Llimp'i tiñiq shaderqa llimp'ipa rikch'ayninta tikran. Mana sut'i shaderqa qaylla píxelkunamanta muestrakunata hap'in hinaspa chaqrun.</p>
+
+  <p>Kaypi huk huch'uy Metal cálculo rikuchiy kachkan. Haykuq hinaspa lluqsiq texturakuna kikin sayayniyuq kasqanta hap'in; Metal sintaxista rikuchin, mana ByteWavepa kikin filtrokunapa interfaznintachu:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Sapa hilo huk píxelta procesan. Huk efecto video purichiyta qatiyta atinchu manachu chayqa dispositivomanta, resoluciónmanta hinaspa shadermanta kan. Applepa <a href="https://developer.apple.com/metal/sample-code/">Metal código rikuchiyninkuna</a> cálculowan imagen procesay rikuchiykunata apanku.</p>
+
+  <h2>Imarayku kay video allichaypaq chaninniyuq</h2>
+
+  <p>Aswan achka celularpi video allichaqkunaqa ñawpaqta compilasqa codigowan filtrokunata churanku; chay codigota mana qhawayta nitaq tikrayta atinkichu. Huk «Ñawpaq pacha» filtrota utaq «Q'uñi» presetta chaskinki, hinaspa ichapas huk lluchk'achina controlwan kallpanta allichayta atinki. Chayllam. Filtro chiqapta imata ruwasqanta mana yachankichu, hinaspa ukhunpi kaq logikanta mana tikrayta atinkichu.</p>
+
+  <p>ByteWaveqa hukniray ñanta qatin. Sapa filtro shaderninpa qallariy codigonta rikuchin. Código qhawanata kichaspa sut'ita rikuyta atinki imata uq'i llimp'i filtro, impresionista filtro utaq huk efecto píxel patapi ruwachkan. Aswan chaninniyuqtaq, tikrayta atinki.</p>
+
+  <h2>Imayna ByteWave shaderkunawan llamk'ayta aswan facilta ruwan</h2>
+
+  <p>Kayta llamk'achinapaq mana gráficos programador kanaykichu. ByteWavepa llamkay ñanqa shaderpa willakuyninta copiaspa ChatGPT utaq Claude hina AI yanapaqman k'askanapaq ruwasqam. Sasa mana kaq inglés simipi munasqaykita willanki, kay hina: «Kayta tutayasqa llanthukunawan llimp'in chinkaq Kodachrome película hina rikuchiy», hinaspa AI shader codigota qillqan. ByteWaveman kutichispa k'askay, videoykipi ñawpaqta qhaway hinaspa kutimanta allichay.</p>
+
+  <p>Kay hinallataq <a href="/qu/blog/community-filters-bytewave.html">ayllupa filtrokunan</a> llamk'anku. Huk runa filtrota publicaptinqa, shader codigotam rakin. Kasqan hinalla llamk'achiyta atinki, utaq codigota kichaspa musuq imapaq qallariy hina hap'iyta atinki.</p>
+
+  <h2>Sujetota riqsiq shaderkuna</h2>
+
+  <p>ByteWaveqa huk tatkita aswan ñawpaqman purin, shaderkunaman Vision marcopa datonkunaman yaykuyta saqispa. Appqa videoykipi sujetota riqsiyta atin hinaspa shaderman huk máscarata apachin; chayrayku sujetotawan qhipa kaqtawan huknirayta procesaq efectokunata qillqayta atinki. Qhipa kaqpi impresionista pintura efecto, sujetotaq sut'illa qhipan. Sujetopi llimp'i allichay, qhipa kaqpa llimp'inkunataq pisiyachisqa. Uyallata mana llamispa, huk llapan kaqta mana sut'iman tukuchiq efecto. Kay efectokunapaqqa ñawpaqta After Effectspi makiwan rotoscopíata ruwana karqan.</p>
+
+  <h2>Tecnologíapa huñusqan</h2>
+
+  <p>Tecnologíamanta yachay munaqkunapaq: Metal cálculo kernelkunaqa fotograma texturata ñawinchayta, sapa píxelpi operacionkunata ruwayta hinaspa lluqsiq texturata qillqayta atinku. Filtrokunaqa qatiq qatiq tinkuchisqa kayta atinku, sujetopa máscarankunañataq huk haykuqta quyta atinku. ByteWavepa FRC nisqan, kuyuy mana sut'i hinaspa qatiq fotogramakunawan ch'aqwayta pisiyachiyqa ñawpaq qhaway ñawpaqta dispositivollapi huk procesana mit'ata mañakunku.</p>
+
+  <p>ByteWaveqa allichay efectokunata dispositivollapi procesan. Llamkay utqaynin dispositivomanta, clippa resoluciónninmanta hinaspa efectopa ajustenkunamanta kan.</p>
+
+  <div class="callout">
+    <h3>Codigota qhaway. Codigota tikray. Kikiykipaq ruway.</h3>
+    <p>ByteWavepa filtrokunapa qhipanpi kaq Metal codigota ñawinchay hinaspa allichay.</p>
+    <a href="/qu/#download" class="button">Mana qullqillapa uraykachiy</a>
+  </div>
+
+  <p>Kaytapas ñawinchay: <a href="/qu/blog/custom-video-filters-ai-tutorial.html">AIwan kikin filtrokunata ruway</a> · <a href="/qu/blog/community-filters-bytewave.html">Ayllupa filtrokuna</a></p>

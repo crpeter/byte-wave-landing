@@ -5,11 +5,7 @@
 {%- assign tiktok_article = locale_pages | where: 'translation_key', 'reduce-ai-content-tiktok-feed' | first -%}
 {%- assign creative_article = locale_pages | where: 'translation_key', 'tired-of-ai-videos-social-media' | first -%}
 {%- assign newsroom_article = locale_pages | where: 'translation_key', 'tools-newsrooms-check-ai-generated-media' | first -%}
-{%- assign local_blog = locale_pages | where: 'translation_key', 'blog-index' | first -%}
-{%- if local_blog.blog_coverage == 'partial' -%}
-  {%- assign local_blog = nil -%}
-{%- endif -%}
-{%- assign blog_base = local_blog.url | default: '/blog/' -%}
+{%- assign capcut_article = locale_pages | where: 'translation_key', 'free-capcut-alternative-2026' | first -%}
 {%- assign layout_page = locale_pages | where: "translation_key", "layout-guide" | first -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign h = t.home -%}
@@ -664,7 +660,7 @@
         <li><a href="{{ facebook_article.url | default: '/blog/reduce-ai-videos-facebook-feed.html' | relative_url }}"{% unless facebook_article %} hreflang="en"{% endunless %}>{{ h.creative.facebook | escape }}</a></li>
         <li><a href="{{ tiktok_article.url | default: '/blog/reduce-ai-content-tiktok-feed.html' | relative_url }}"{% unless tiktok_article %} hreflang="en"{% endunless %}>{{ h.creative.tiktok | escape }}</a></li>
         <li><a href="{{ creative_article.url | default: '/blog/tired-of-ai-videos-social-media.html' | relative_url }}"{% unless creative_article %} hreflang="en"{% endunless %}>{{ h.creative.real | escape }}</a></li>
-        <li><a href="{{ blog_base | relative_url }}free-capcut-alternative-2026.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.creative.capcut | escape }}</a></li>
+        <li><a href="{{ capcut_article.url | default: '/blog/free-capcut-alternative-2026.html' | relative_url }}"{% unless capcut_article %} hreflang="en"{% endunless %}>{{ h.creative.capcut | escape }}</a></li>
     </ul>
     <p><a href="{{ gallery.url | default: '/gallery/' | relative_url }}">{{ h.creative.gallery | escape }}</a> {{ h.creative.or | escape }} <a href="{{ home.url | relative_url }}tutorials/motion-blur/">{{ h.creative.tutorial | escape }}</a></p>
     <div class="hero-actions">
@@ -704,7 +700,7 @@
 <tr><th scope="row">{{ h.compare.subject | escape }}</th><td>{{ h.compare.included | escape }}</td><td>{{ h.compare.masks | escape }}</td></tr>
 </tbody>
     </table>
-<p class="comparison-note" id="capcut-plan-note">{{ h.compare.note | escape }} <a href="{{ blog_base | relative_url }}free-capcut-alternative-2026.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.compare.full | escape }}</a>.</p>
+<p class="comparison-note" id="capcut-plan-note">{{ h.compare.note | escape }} <a href="{{ capcut_article.url | default: '/blog/free-capcut-alternative-2026.html' | relative_url }}"{% unless capcut_article %} hreflang="en"{% endunless %}>{{ h.compare.full | escape }}</a>.</p>
 </section>
 
 <hr class="divider">

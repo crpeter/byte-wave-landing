@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "lt"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/lt/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Paskelbta"
+display_date: "2026 m. balandžio 26 d."
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "2026 m. spalio 18 d."
+updated_label: "Atnaujinta"
+publisher_note: "Teiginius apie produktus peržiūrėjo ByteWave; palyginimai atspindi ByteWave komercinį interesą ir nėra nepriklausomos apžvalgos."
+reading_time: "5 min. skaitymo"
+social_image: "/assets/og-image.jpg"
+image_alt: "ByteWave bendrinimo peržiūros vaizdas"
+article_title: "Kas yra Metal šešėliuokliai? Kaip ByteWave naudoja jūsų iPhone GPU"
+seo_title: "Kas yra Metal šešėliuokliai? Kaip ByteWave naudoja jūsų iPhone GPU"
+description: "Metal šešėliuokliai — programos, veikiančios jūsų iPhone GPU. Sužinokite, kaip ByteWave naudoja Apple Metal sistemą vaizdo efektams apdoroti įrenginyje."
+---
+<p>Pritaikius filtrą daugumoje vaizdo redaktorių užkulisiuose vyksta tai, ko niekada nematote. Programėlė paima kiekvieną vaizdo kadrą, apdoroja jį tam tikru algoritmu ir pateikia rezultatą. Daugelyje programėlių šis algoritmas yra juodoji dėžė. ByteWave tai Metal šešėliuoklis, kurį iš tiesų galite skaityti ir redaguoti.</p>
+
+  <h2>Kas yra Metal?</h2>
+
+  <p>Metal yra Apple GPU programavimo sistema. Ir CPU, ir GPU atlieka darbą lygiagrečiai, tačiau GPU ypač tinka panašioms operacijoms su daugeliu pikselių. 4K kadre yra daugiau nei aštuoni milijonai pikselių; GPU planuoja gijų grupes jiems apdoroti, o ne vykdo kiekvieną pikselį vienu metu.</p>
+
+  <p>Metal Apple platformose pakeitė OpenGL ir suteikia kūrėjams daug tiesioginesnę aparatinės įrangos kontrolę. Ta pati sistema naudojama aukštos klasės žaidimams ir profesionaliems kūrybos įrankiams Apple įrenginiuose.</p>
+
+  <h2>Kas yra šešėliuoklis?</h2>
+
+  <p>Šešėliuoklis yra nedidelė programa, veikianti GPU. Vaizdo redagavimo kontekste šešėliuoklis gauna pikselio spalvą ir pateikia naują spalvą. Tai pats pagrindas. Pilkumo šešėliuoklis perskaito raudoną, žalią ir mėlyną pikselio reikšmes ir suvidurkina jas į vieną pilkumo reikšmę. Atspalvio šešėliuoklis pakeičia atspalvį. Suliejimo šešėliuoklis paima gretimų pikselių reikšmes ir jas sumaišo.</p>
+
+  <p>Štai nedidelis Metal skaičiavimo pavyzdys. Jis numato vienodo dydžio įvesties ir išvesties tekstūras; iliustruoja Metal sintaksę, o ne ByteWave savitų filtrų sąsają:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Kiekviena gija apdoroja pikselį. Ar efektas spėja su atkūrimu, priklauso nuo įrenginio, raiškos ir šešėliuoklio. Apple <a href="https://developer.apple.com/metal/sample-code/">Metal kodo pavyzdžiai</a> apima skaičiavimu pagrįsto vaizdų apdorojimo pavyzdžius.</p>
+
+  <h2>Kodėl tai svarbu vaizdo montažui</h2>
+
+  <p>Dauguma mobiliųjų vaizdo redaktorių filtrus taiko naudodami iš anksto sukompiliuotą kodą, kurio negalite matyti ar keisti. Gaunate „Retro“ filtrą ar „Šiltą“ išankstinę nuostatą ir galbūt galite slankikliu pakoreguoti jos stiprumą. Tiek ir viskas. Nežinote, ką filtras iš tiesų daro, ir negalite pakeisti pagrindinės logikos.</p>
+
+  <p>ByteWave renkasi kitą kelią. Kiekvienas filtras atskleidžia savo šešėliuoklio pirminį kodą. Galite atverti kodo rodinį ir tiksliai pamatyti, ką pilkumo, impresionistinis ar bet kuris kitas efektas daro pikselių lygmeniu. Dar svarbiau — galite tai pakeisti.</p>
+
+  <h2>Kaip ByteWave daro šešėliuoklius prieinamus</h2>
+
+  <p>Kad tuo naudotumėtės, nereikia būti grafikos programuotoju. ByteWave darbo procesas paremtas šešėliuoklio aprašo kopijavimu ir įklijavimu į DI asistentą, pavyzdžiui, ChatGPT ar Claude. Paprasta anglų kalba apibūdinate, ko norite, pavyzdžiui, „suteik tam išblukusios Kodachrome juostos vaizdą su užtamsintais šešėliais“, ir DI parašo šešėliuoklio kodą. Įklijuokite jį atgal į ByteWave, peržiūrėkite savo medžiagoje ir tobulinkite.</p>
+
+  <p>Taip pat veikia ir <a href="/lt/blog/community-filters-bytewave.html">bendruomenės filtrai</a>. Kai kas nors publikuoja filtrą, bendrina šešėliuoklio kodą. Galite naudoti jį nepakeistą arba atverti kodą ir pradėti nuo jo kurti ką nors naujo.</p>
+
+  <h2>Objektą atpažįstantys šešėliuokliai</h2>
+
+  <p>ByteWave žengia toliau ir leidžia šešėliuokliams pasiekti Vision sistemos duomenis. Programėlė gali aptikti objektą vaizdo įraše ir perduoti kaukę šešėliuokliui, todėl galite kurti efektus, skirtingai apdorojančius objektą ir foną. Impresionistinio paveikslo efektas fone, o objektas lieka ryškus. Objekto spalvų korekcija, kai fono spalvos nusodrinamos. Suliejimas, paveikiantis viską, išskyrus veidą. Tokiems efektams tradiciškai reikėdavo rankinio rotoskopavimo After Effects.</p>
+
+  <h2>Technologijų pagrindas</h2>
+
+  <p>Besidomintiems technika: Metal skaičiavimo branduoliai gali perskaityti kadro tekstūrą, atlikti operacijas kiekvienam pikseliui ir įrašyti išvesties tekstūrą. Filtrus galima jungti į grandinę, o objektų kaukės gali tapti papildoma įvestimi. ByteWave FRC, judesio suliejimui ir laikiniam triukšmo mažinimui prieš peržiūrą reikia vietinio apdorojimo etapo.</p>
+
+  <p>ByteWave redagavimo efektus apdoroja įrenginyje. Našumas priklauso nuo įrenginio, klipo raiškos ir efektų nustatymų.</p>
+
+  <div class="callout">
+    <h3>Pamatykite kodą. Pakeiskite kodą. Pritaikykite sau.</h3>
+    <p>Skaitykite ir redaguokite ByteWave filtrų Metal kodą.</p>
+    <a href="/lt/#download" class="button">Atsisiųsti nemokamai</a>
+  </div>
+
+  <p>Taip pat skaitykite: <a href="/lt/blog/custom-video-filters-ai-tutorial.html">Kurkite savitus filtrus su DI</a> · <a href="/lt/blog/community-filters-bytewave.html">Bendruomenės filtrai</a></p>

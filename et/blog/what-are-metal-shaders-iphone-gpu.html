@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "et"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/et/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Avaldatud"
+display_date: "26. aprill 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. oktoober 2026"
+updated_label: "Uuendatud"
+publisher_note: "Tooteväited vaatas üle ByteWave; võrdlused kajastavad ByteWave’i ärihuvi ega ole sõltumatud arvustused."
+reading_time: "5 min lugemist"
+social_image: "/assets/og-image.jpg"
+image_alt: "ByteWave’i kaubamärgiga sotsiaalmeedia eelvaade"
+article_title: "Mis on Metal-varjutajad? Kuidas ByteWave kasutab sinu iPhone’i GPU-d"
+seo_title: "Mis on Metal-varjutajad? Kuidas ByteWave kasutab sinu iPhone’i GPU-d"
+description: "Metal-varjutajad on programmid, mis töötavad sinu iPhone’i GPU-l. Loe, kuidas ByteWave kasutab Apple’i Metal-raamistikku videoefektide töötlemiseks seadmes."
+---
+<p>Kui rakendad enamikus videotöötlusrakendustes filtri, toimub kulisside taga midagi, mida sa kunagi ei näe. Rakendus võtab iga videokaadri, töötleb seda mingi algoritmiga ning annab tulemuse. Enamikus rakendustes on see algoritm must kast. ByteWave’is on see Metal-varjutaja, mida saad päriselt lugeda ja muuta.</p>
+
+  <h2>Mis on Metal?</h2>
+
+  <p>Metal on Apple’i GPU-programmeerimise raamistik. Nii CPU-d kui ka GPU-d teevad tööd paralleelselt, kuid GPU-d sobivad eriti hästi sarnaste toimingute rakendamiseks paljudele pikslitele. 4K-kaadris on üle kaheksa miljoni piksli; GPU ajastab nende töötlemiseks lõimerühmi, mitte ei töötle kõiki piksleid üheaegselt.</p>
+
+  <p>Metal asendas Apple’i platvormidel OpenGL-i ja annab arendajatele palju otsesema kontrolli riistvara üle. Sama raamistik käitab Apple’i seadmetes tipptasemel mänge ja professionaalseid loometööriistu.</p>
+
+  <h2>Mis on varjutaja?</h2>
+
+  <p>Varjutaja on väike programm, mis töötab GPU-l. Videotöötluses võtab varjutaja sisendiks piksli värvi ja väljastab uue värvi. Kõige lihtsamal tasemel ongi kõik. Halltoonivarjutaja loeb piksli punase, rohelise ja sinise väärtuse ning arvutab neist ühe keskmise halli väärtuse. Tooniv varjutaja muudab värvitooni. Hägustav varjutaja võtab proove naaberpikslitest ja segab need kokku.</p>
+
+  <p>Siin on väike Metal-arvutuse näide. See eeldab sama suurusega sisend- ja väljundtekstuure ning illustreerib Metali süntaksit, mitte ByteWave’i oma filtrite liidest:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Iga lõim töötleb üht pikslit. See, kas efekt jõuab taasesitusega sammu pidada, sõltub seadmest, eraldusvõimest ja varjutajast. Apple’i <a href="https://developer.apple.com/metal/sample-code/">Metali näidiskood</a> sisaldab arvutuspõhise pilditöötluse näiteid.</p>
+
+  <h2>Miks see videotöötluses oluline on</h2>
+
+  <p>Enamik mobiilseid videotöötlusrakendusi rakendab filtreid eelkompileeritud koodiga, mida sa ei saa näha ega muuta. Saad filtri „Retro” või eelseadistuse „Soe” ning võib-olla reguleerida liuguriga selle tugevust. Ongi kõik. Sa ei tea, mida filter tegelikult teeb, ega saa selle aluseks olevat loogikat muuta.</p>
+
+  <p>ByteWave läheneb teisiti. Iga filter avaldab oma varjutaja lähtekoodi. Saad avada koodivaate ja näha täpselt, mida halltoonifilter, impressionistlik filter või mõni muu efekt pikslitasandil teeb. Veelgi tähtsam: saad seda muuta.</p>
+
+  <h2>Kuidas ByteWave teeb varjutajad kättesaadavaks</h2>
+
+  <p>Selle kasutamiseks ei pea olema graafikaprogrammeerija. ByteWave’i töövoog põhineb varjutaja lähteviite kopeerimisel ja kleepimisel AI-abilisse nagu ChatGPT või Claude. Kirjeldad lihtsas inglise keeles oma soovi, näiteks „muuda see pleekinud Kodachrome’i filmi sarnaseks sügavate kokkusurutud varjudega”, ning AI kirjutab varjutajakoodi. Kleebi see tagasi ByteWave’i, eelvaata oma salvestistel ja korda.</p>
+
+  <p>Samuti töötavad <a href="/et/blog/community-filters-bytewave.html">kogukonnafiltrid</a>. Kui keegi avaldab filtri, jagab ta varjutajakoodi. Saad seda kasutada muutmata või avada koodi ja võtta lähtepunktiks millelegi uuele.</p>
+
+  <h2>Objektiteadlikud varjutajad</h2>
+
+  <p>ByteWave läheb sammu edasi, andes varjutajatele juurdepääsu Vision-raamistiku andmetele. Rakendus saab tuvastada videos objekti ja anda varjutajale maski, mis tähendab, et saad kirjutada efekte, mis käsitlevad objekti ja tausta erinevalt. Impressionistlik maaliefekt taustal, samal ajal kui objekt jääb teravaks. Objekti värvitöötlus koos vähendatud värviküllastusega taustaga. Hägustus, mis mõjutab kõike peale näo. Need on efektid, mis nõudsid traditsiooniliselt After Effectsis käsitsi rotoskoopimist.</p>
+
+  <h2>Tehniline ülesehitus</h2>
+
+  <p>Tehnikahuvilistele: Metali arvutustuumad saavad lugeda kaadritekstuuri, teha pikslipõhiseid toiminguid ja kirjutada väljundtekstuuri. Filtreid saab ahelasse ühendada ning objektimaskid võivad anda lisasisendi. ByteWave’i FRC, liikumishägu ja ajaline müravähendus nõuavad enne eelvaadet kohalikku töötlusetappi.</p>
+
+  <p>ByteWave töötleb montaažiefekte seadmes. Jõudlus sõltub seadmest, klipi eraldusvõimest ja efekti seadetest.</p>
+
+  <div class="callout">
+    <h3>Vaata koodi. Muuda koodi. Tee see enda omaks.</h3>
+    <p>Loe ja muuda ByteWave’i filtrite Metal-koodi.</p>
+    <a href="/et/#download" class="button">Laadi tasuta alla</a>
+  </div>
+
+  <p>Loe ka: <a href="/et/blog/custom-video-filters-ai-tutorial.html">Loo AI abil oma filtreid</a> · <a href="/et/blog/community-filters-bytewave.html">Kogukonnafiltrid</a></p>

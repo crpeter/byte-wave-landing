@@ -26,7 +26,14 @@
     "tiktok-guide": "TikTok-leiðbeiningar",
     "ai-choice": "Gervigreind og val",
     "product-documentation": "Vöruskjöl",
-    "youtube-guide": "YouTube-leiðbeiningar"
+    "youtube-guide": "YouTube-leiðbeiningar",
+    "vs-capcut": "samanborið við CapCut",
+    "news": "Fréttir",
+    "comparison": "Samanburður",
+    "comparison-opinion": "Samanburður og skoðun",
+    "feature-guide": "Leiðbeiningar um eiginleika",
+    "new-feature": "Nýr eiginleiki",
+    "technical": "Tæknimál"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Manneskjan sem er að selja þér eitthvað gæti verið búin til með gervigreind.",
       "summary": "TikTok getur búið til kynninn og vörumyndskeiðið. Hvað sannar það í raun um vöruna?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Ókeypis valkostur við CapCut árið 2026: Klipptu þínar eigin upptökur",
+      "summary": "Klipptu eigin upptökur án ByteWave-áskriftar eða vatnsmerkis við útflutning. Með hagnýtum leiðbeiningum um að skipta og skýrum greinarmun á aðstoð við klippingu og mynduðum senum."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "Hleður CapCut myndskeiðunum þínum upp í skýið? Það sem þú ættir að vita",
+      "summary": "Hvenær skýjaeiginleikar CapCut hlaða upp upptökum, hvernig klipping í tækinu er frábrugðin og hvað ByteWave heldur í tækinu þínu."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "Er CapCut bannað? Hvað gerðist og hvað má nota í staðinn",
+      "summary": "Af hverju aðgengi að öppum breytist, hvernig á að staðfesta núverandi stöðu og hvernig höfundar geta dregið úr áhættu í vinnuferlinu."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave og VN Video Editor: Ókeypis eiginleikar, persónuvernd og þýðing (2026)",
+      "summary": "Berðu saman útflutning án vatnsmerkis, áskriftir, klippingu með lykilrömmum, eigin brellur og innbyggða þýðingu Apple á skjátextum."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Samanburður á myndskeiðaklippiforritum: ByteWave, CapCut, iMovie og InShot (2026)",
+      "summary": "Samanburður á vinnuferlum, eiginleikum, mörkum persónuverndar og kerfisstuðningi árið 2026, með upplýstum hagsmunum."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave og Meta: Þínar upptökur. Þitt tæki. Þín ákvörðun.",
+      "summary": "Klipping í tækinu, stjórn höfunda og spurningarnar sem gervigreindarauglýsingar Meta og endurskoðaðir viðskiptaskilmálar vekja."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Ítarleg myndskeiðaklipping á iPhone í ByteWave: Lykilrammar, þýðing skjátexta og Metal-brellur",
+      "summary": "Hvernig skjátextar með lykilrömmum, niðurhöluð þýðingartungumál Apple, breytanleg skyggingarforrit og hljóðstýrð form virka."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Hvernig á að búa til eigin myndskeiðasíur með gervigreind og skyggingarkóða",
+      "summary": "Skoðaðu kóðann á bak við síu, lýstu því sem þú vilt fyrir gervigreind og límdu hann aftur inn. Leiðbeiningar skref fyrir skref."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Samfélagssíur eru komnar: Birtu og uppgötvaðu sérsniðnar brellur",
+      "summary": "Deildu eigin skyggingarsíum með ByteWave-samfélaginu eða skoðaðu og sæktu brellur frá öðrum höfundum."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Hvað eru Metal-skyggingarforrit? Hvernig ByteWave notar GPU iPhone",
+      "summary": "Skoðaðu GPU-forritunarumgjörðina á bak við breytanlegt síukerfi ByteWave."
     }
   }
 }

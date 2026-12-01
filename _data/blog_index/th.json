@@ -26,7 +26,14 @@
     "tiktok-guide": "คู่มือ TikTok",
     "ai-choice": "AI และทางเลือก",
     "product-documentation": "เอกสารผลิตภัณฑ์",
-    "youtube-guide": "คู่มือ YouTube"
+    "youtube-guide": "คู่มือ YouTube",
+    "vs-capcut": "เทียบกับ CapCut",
+    "news": "ข่าว",
+    "comparison": "เปรียบเทียบ",
+    "comparison-opinion": "เปรียบเทียบและความคิดเห็น",
+    "feature-guide": "คู่มือฟีเจอร์",
+    "new-feature": "ฟีเจอร์ใหม่",
+    "technical": "เทคนิค"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "คนที่กำลังขายของให้คุณอาจถูกสร้างขึ้นมา",
       "summary": "TikTok สร้างได้ทั้งผู้นำเสนอและวิดีโอสินค้า แล้วสิ่งนั้นพิสูจน์อะไรเกี่ยวกับสินค้าจริง ๆ?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "ทางเลือกฟรีแทน CapCut ในปี 2026: ตัดต่อฟุตเทจของคุณเอง",
+      "summary": "ตัดต่อฟุตเทจของคุณเองโดยไม่ต้องสมัครสมาชิก ByteWave และไม่มีลายน้ำเมื่อส่งออก พร้อมคู่มือย้ายแอปที่ใช้ได้จริงและคำอธิบายความต่างระหว่างเครื่องมือช่วยตัดต่อกับฉากที่ AI สร้าง"
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "CapCut อัปโหลดวิดีโอของคุณขึ้นคลาวด์หรือไม่? สิ่งที่ควรรู้",
+      "summary": "ฟีเจอร์คลาวด์ของ CapCut อัปโหลดฟุตเทจเมื่อใด การตัดต่อบนอุปกรณ์ต่างกันอย่างไร และ ByteWave เก็บอะไรไว้บนอุปกรณ์ของคุณ"
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "CapCut ถูกแบนหรือไม่? เกิดอะไรขึ้นและควรใช้อะไรแทน",
+      "summary": "เหตุใดสถานะการให้บริการแอปจึงเปลี่ยนแปลงอยู่เสมอ วิธีตรวจสอบสถานะปัจจุบัน และวิธีลดความเสี่ยงในกระบวนการทำงานของผู้สร้าง"
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave เทียบกับ VN Video Editor: ฟีเจอร์ฟรี ความเป็นส่วนตัว และการแปล (2026)",
+      "summary": "เปรียบเทียบการส่งออกไม่มีลายน้ำ การสมัครสมาชิก การตัดต่อด้วยคีย์เฟรม เอฟเฟ็กต์เฉพาะตัว และการแปลคำบรรยายด้วยระบบของ Apple"
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "เปรียบเทียบแอปตัดต่อวิดีโอ: ByteWave, CapCut, iMovie และ InShot (2026)",
+      "summary": "การเปรียบเทียบที่เปิดเผยผลประโยชน์ด้านกระบวนการทำงาน ฟีเจอร์ ขอบเขตความเป็นส่วนตัว และแพลตฟอร์มที่รองรับในปี 2026"
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave เทียบกับ Meta: ฟุตเทจของคุณ อุปกรณ์ของคุณ การตัดสินใจของคุณ",
+      "summary": "การตัดต่อบนอุปกรณ์ การควบคุมของผู้สร้าง และคำถามจากโฆษณา AI กับข้อกำหนดเชิงพาณิชย์ฉบับปรับปรุงของ Meta"
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "ตัดต่อวิดีโอ iPhone ขั้นสูงใน ByteWave: คีย์เฟรม การแปลคำบรรยาย และเอฟเฟ็กต์ Metal",
+      "summary": "วิธีทำงานของคำบรรยายคีย์เฟรม ภาษาสำหรับแปลของ Apple ที่ดาวน์โหลดไว้ เชดเดอร์ที่แก้ไขได้ และรูปทรงตอบสนองต่อเสียง"
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "วิธีสร้างฟิลเตอร์วิดีโอของคุณเองด้วย AI และโค้ดเชดเดอร์",
+      "summary": "ดูโค้ดเบื้องหลังฟิลเตอร์ บอก AI ว่าต้องการอะไร แล้ววางโค้ดกลับ คู่มือทีละขั้น"
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "ฟิลเตอร์ชุมชนมาแล้ว: เผยแพร่และค้นพบเอฟเฟ็กต์เฉพาะตัว",
+      "summary": "แชร์ฟิลเตอร์เชดเดอร์เฉพาะตัวกับชุมชน ByteWave หรือเลือกดูและรับเอฟเฟ็กต์ที่ผู้สร้างคนอื่นทำไว้"
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "เชดเดอร์ Metal คืออะไร? ByteWave ใช้ GPU ของ iPhone อย่างไร",
+      "summary": "ทำความรู้จักเฟรมเวิร์กเขียนโปรแกรม GPU เบื้องหลังระบบฟิลเตอร์ที่แก้ไขโค้ดได้ของ ByteWave"
     }
   }
 }

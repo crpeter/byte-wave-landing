@@ -26,7 +26,14 @@
     "tiktok-guide": "TikToki juhend",
     "ai-choice": "AI ja valikuvabadus",
     "product-documentation": "Toote dokumentatsioon",
-    "youtube-guide": "YouTube’i juhend"
+    "youtube-guide": "YouTube’i juhend",
+    "vs-capcut": "vs CapCut",
+    "news": "Uudised",
+    "comparison": "Võrdlus",
+    "comparison-opinion": "Võrdlus ja arvamus",
+    "feature-guide": "Funktsioonide juhend",
+    "new-feature": "Uus funktsioon",
+    "technical": "Tehniline"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Inimene, kes sulle midagi müüb, võib olla genereeritud.",
       "summary": "TikTok saab genereerida esitleja ja tootevideo. Mida see toote kohta tegelikult tõestab?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Tasuta CapCuti alternatiiv 2026. aastal: töötle oma salvestisi",
+      "summary": "Töötle oma salvestisi ilma ByteWave’i tellimuse või ekspordi vesimärgita. Sisaldab praktilist üleminekujuhendit ning selget eristust töötlusabi ja genereeritud stseenide vahel."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "Kas CapCut laadib sinu videod pilve? Mida peaksid teadma",
+      "summary": "Millal CapCuti pilvefunktsioonid laadivad salvestisi üles, kuidas erineb kohalik töötlus ja mida ByteWave sinu seadmes hoiab."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "Kas CapCut on keelatud? Mis juhtus ja mida selle asemel kasutada",
+      "summary": "Miks rakenduste saadavus muutub, kuidas kontrollida praegust seisu ja kuidas saavad loojad vähendada töövoo riske."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave vs VN Video Editor: tasuta funktsioonid, privaatsus ja tõlkimine (2026)",
+      "summary": "Võrdle vesimärgita eksporti, tellimusi, võtmekaadritega töötlust, oma efekte ja Apple’i sisseehitatud subtiitrite tõlkimist."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Videotöötlusrakenduste võrdlus: ByteWave vs CapCut vs iMovie vs InShot (2026)",
+      "summary": "Avalikustatud ärihuviga võrdlus töövoogudest, funktsioonidest, privaatsuse piiridest ja platvormitoest 2026. aastal."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave vs Meta: sinu salvestised. Sinu seade. Sinu otsus.",
+      "summary": "Kohalik töötlus, loojate kontroll ning Meta AI-reklaami ja muudetud äritingimustega seotud küsimused."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Täiustatud iPhone’i videotöötlus ByteWave’is: võtmekaadrid, subtiitrite tõlkimine ja Metal-efektid",
+      "summary": "Kuidas töötavad võtmekaadritega subtiitrid, allalaaditud Apple’i tõlkekeeled, muudetavad varjutajad ja helile reageeriv geomeetria."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Kuidas luua oma videofiltreid AI ja varjutajakoodiga",
+      "summary": "Vaata filtri koodi, kirjelda AI-le oma soovi ja kleebi kood tagasi. Samm-sammuline juhend."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Kogukonnafiltrid on kohal: avalda ja avasta oma efekte",
+      "summary": "Jaga oma varjutajafiltreid ByteWave’i kogukonnaga või sirvi ja lisa teiste loojate efekte."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Mis on Metal-varjutajad? Kuidas ByteWave kasutab sinu iPhone’i GPU-d",
+      "summary": "Pilguheit GPU-programmeerimise raamistikku, millel põhineb ByteWave’i muudetava koodiga filtrisüsteem."
     }
   }
 }
