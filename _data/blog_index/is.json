@@ -15,7 +15,13 @@
     "provenance-guide": "Leiðarvísir um uppruna efnis",
     "ai-media": "Gervigreind og miðlar",
     "platform-control-opinion": "Stjórn vettvanga og skoðun",
-    "opinion": "Skoðun"
+    "opinion": "Skoðun",
+    "ai-media-guide": "Leiðarvísir um gervigreint myndefni",
+    "perspective": "Sjónarhorn",
+    "provenance": "Uppruni",
+    "newsroom-guide": "Leiðarvísir fyrir fréttastofur",
+    "privacy-opinion": "Skoðun á friðhelgi einkalífs",
+    "creator-opinion": "Skoðun höfunda"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Enginn kaus vélguðinn ykkar.",
       "summary": "Ummæli Max Tegmark um Anthropic samkvæmt fréttum, takmörk samráðs og hvers vegna loforð um örugga gervigreind koma ekki í stað lýðræðislegs aðhalds."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Geturðu kannað hvort myndband sé búið til með gervigreind án þess að hlaða því upp?",
+      "summary": "Skoðaðu studdar innfelldar Content Credentials-upprunaskrár í eigin tæki með ByteWave. Sjáðu hvað gögnin geta sýnt, hvað er enn óvíst og hvenær þú þarft upprunalegu skrána."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Hvers vegna þurfum við verkfæri til að kanna myndir og myndbönd sem eru búin til með gervigreind?",
+      "summary": "Auðvelt er að búa til gervigert myndefni. Fólk þarf aðgengileg verkfæri sem virða friðhelgi einkalífs til að skoða uppruna þess, skilja gögnin og átta sig á óvissu."
+    },
+    "/blog/provenance.html": {
+      "title": "Uppruni, ekki áberandi staðsetning",
+      "summary": "Hvað undirritaður útflutningur getur staðfest um uppruna og heilleika skrár — og hvers vegna upprunaupplýsingar geta ekki sannað að atburður sem er sýndur sé raunverulegur."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Hvaða verkfæri hjálpa fréttastofum að kanna hvort myndefni sé búið til með gervigreind?",
+      "summary": "Berðu saman ByteWave, Content Credentials Verify og InVID-WeVerify. Hvað geta þau sagt þér um mynd eða myndband?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Gervigreindarmerkingar Facebook: breytt eða alfarið gervigert?",
+      "summary": "Sía, skipt um andlit og uppspunnið atriði þurfa merkingar sem útskýra hvað breyttist."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Gervigreindarsíur Facebook: þegar breytingar breyta atriðinu",
+      "summary": "Að breyta stemningu myndar og skálda upp hverju einhver klæddist á skilið ólíkar skýringar."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Verndar tjákn í raun andlit barnsins þíns á Facebook?",
+      "summary": "Þú setur hjarta yfir andlit barnsins þíns. Fylgjendur þínir sjá hjartað. En hvað fékk Meta að sjá fyrst?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Hvað getur gervigreind lært af aðgangi að myndum?",
+      "summary": "Aðgangur að myndum getur gert gervigreind kleift að álykta meira en þú ætlaðir að deila. Hvað nýjar rannsóknir á snjallsímum sýna og hvers vegna staðbundin vinnsla skiptir máli."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Þú birtir hana ekki. Facebook getur samt greint hana.",
+      "summary": "Að birta ekki mynd og halda henni frá Meta eru ólíkar ákvarðanir. Hér er það sem tillögur úr myndasafni biðja þig um að heimila."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Þú bjóst það til. Eiga gervigreindarfyrirtæki að mega þjálfa á því?",
+      "summary": "OpenAI og Anthropic þrýsta á Ástralíu um reglur höfundaréttar við þjálfun gervigreindar. Afstaða ByteWave: höfundar eiga skilið raunveruleg áhrif á hvernig verk þeirra eru notuð."
     }
   }
 }

@@ -553,3 +553,6 @@ check_localized_product_previews()
 
 from test_expanded_blog_guides import main as check_expanded_blog_guides
 check_expanded_blog_guides()
+
+from test_expanded_provenance_batch import main as check_expanded_provenance_batch
+check_expanded_provenance_batch()

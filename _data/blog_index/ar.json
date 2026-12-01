@@ -15,7 +15,13 @@
     "provenance-guide": "دليل إثبات المصدر",
     "ai-media": "وسائط الذكاء الاصطناعي",
     "platform-control-opinion": "تحكّم المنصات ورأي",
-    "opinion": "رأي"
+    "opinion": "رأي",
+    "ai-media-guide": "دليل وسائط الذكاء الاصطناعي",
+    "perspective": "وجهة نظر",
+    "provenance": "توثيق المصدر",
+    "newsroom-guide": "دليل غرف الأخبار",
+    "privacy-opinion": "رأي حول الخصوصية",
+    "creator-opinion": "رأي المبدعين"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "لم ينتخب أحد إلهكم الآلي.",
       "summary": "تصريحات ماكس تيغمارك المنقولة عن Anthropic، وحدود التشاور العام، ولماذا لا تحل وعود سلامة الذكاء الاصطناعي محل الرقابة الديمقراطية."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "هل يمكنك التحقق مما إذا كان الفيديو مولّداً بالذكاء الاصطناعي دون رفعه؟",
+      "summary": "افحص سجلات Content Credentials المضمّنة والمدعومة محلياً باستخدام ByteWave. تعرّف على ما يمكن أن تكشفه الأدلة، وما يظل غير مؤكد، ومتى تحتاج إلى الملف الأصلي."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "لماذا نحتاج إلى أدوات لفحص الصور والفيديوهات المولّدة بالذكاء الاصطناعي",
+      "summary": "أصبح إنشاء الوسائط الاصطناعية سهلاً. يحتاج الناس إلى أدوات متاحة تحترم الخصوصية لفحص مصادرها وفهم الأدلة وإدراك مواطن عدم اليقين."
+    },
+    "/blog/provenance.html": {
+      "title": "توثيق المصدر، لا الصدارة",
+      "summary": "ما الذي يمكن أن تثبته الملفات المصدَّرة الموقَّعة عن منشأ الملف وسلامته، ولماذا لا يستطيع توثيق المصدر إثبات أن الحدث المصوَّر حقيقي."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "ما الأدوات التي تساعد غرف الأخبار على التحقق مما إذا كانت الوسائط مولّدة بالذكاء الاصطناعي؟",
+      "summary": "قارن بين ByteWave وContent Credentials Verify وInVID-WeVerify. ما الذي يمكن أن تخبرك به عن صورة أو فيديو؟"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "إذا كان كل شيء «مصنوعاً بالذكاء الاصطناعي»، فما الذي تخبرنا به التسمية فعلاً؟",
+      "summary": "الفلتر والوجه المستبدل والمشهد المختلَق تحتاج إلى تسميات تشرح ما الذي تغيّر."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "متى بدأ الفلتر يغيّر ما حدث؟",
+      "summary": "تغيير أجواء صورة واختلاق ما كان يرتديه شخص يستحقان شرحين مختلفين."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "هل يحمي الرمز التعبيري وجه طفلك فعلاً على فيسبوك؟",
+      "summary": "تضع قلباً فوق وجه طفلك. يرى متابعوك القلب. لكن ماذا أتيح لـMeta أن ترى أولاً؟"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "الوصول إلى الصور أكثر من مجرد وصول إلى الصور.",
+      "summary": "قد يتيح الوصول إلى الصور للذكاء الاصطناعي استنتاج أكثر مما قصدت مشاركته. ما الذي تكشفه أبحاث جديدة على الهواتف الذكية، ولماذا يهم التحرير المحلي."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "لم تنشرها. ومع ذلك يستطيع فيسبوك تحليلها.",
+      "summary": "عدم نشر صورة وإبقاؤها بعيداً عن Meta خياران مختلفان. إليك ما تطلب منك اقتراحات معرض الصور السماح به."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "أنت صنعته. هل ينبغي السماح لشركات الذكاء الاصطناعي بالتدريب عليه؟",
+      "summary": "تضغط OpenAI وAnthropic على أستراليا بشأن قواعد حقوق النشر لتدريب الذكاء الاصطناعي. موقف ByteWave: يستحق المبدعون رأياً مؤثراً في كيفية استخدام أعمالهم."
     }
   }
 }

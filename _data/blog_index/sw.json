@@ -15,7 +15,13 @@
     "provenance-guide": "Mwongozo wa asili ya maudhui",
     "ai-media": "AI na vyombo vya habari",
     "platform-control-opinion": "Udhibiti wa majukwaa na maoni",
-    "opinion": "Maoni"
+    "opinion": "Maoni",
+    "ai-media-guide": "Mwongozo wa picha na video za AI",
+    "perspective": "Mtazamo",
+    "provenance": "Asili na historia",
+    "newsroom-guide": "Mwongozo wa vyumba vya habari",
+    "privacy-opinion": "Maoni kuhusu faragha",
+    "creator-opinion": "Maoni ya wabunifu"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Hakuna aliyemchagua mungu wenu wa mashine.",
       "summary": "Madai yaliyoripotiwa ya Max Tegmark kuhusu Anthropic, mipaka ya mashauriano ya umma, na kwa nini ahadi za usalama wa AI hazichukui nafasi ya udhibiti wa kidemokrasia."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Je, Unaweza Kuangalia Kama Video Imetengenezwa kwa AI Bila Kuipakia?",
+      "summary": "Kagua Content Credentials zinazotumika na zilizopachikwa ndani ya faili kwenye kifaa chako kwa ByteWave. Jifunze ushahidi unaweza kuonyesha nini, nini kinabaki bila uhakika, na wakati unapohitaji faili asili."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Kwa Nini Tunahitaji Zana za Kukagua Picha na Video Zilizotengenezwa kwa AI",
+      "summary": "Kutengeneza picha na video bandia ni rahisi. Watu wanahitaji zana zinazopatikana kwa urahisi, zinazoheshimu faragha, ili kuchunguza asili yake, kuelewa ushahidi na kutambua kutokuwa na uhakika."
+    },
+    "/blog/provenance.html": {
+      "title": "Asili na historia, si kupewa kipaumbele",
+      "summary": "Faili zilizosafirishwa na kutiwa saini zinaweza kuthibitisha nini kuhusu asili na uadilifu wa faili—na kwa nini asili na historia haziwezi kuthibitisha kuwa tukio lililoonyeshwa ni halisi."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Ni Zana Gani Husaidia Vyumba vya Habari Kukagua Kama Maudhui Yametengenezwa kwa AI?",
+      "summary": "Linganisha ByteWave, Content Credentials Verify, na InVID-WeVerify. Zinaweza kukuambia nini kuhusu picha au video?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Ikiwa Kila Kitu “Kimetengenezwa kwa AI,” Lebo Inatuambia Nini Hasa?",
+      "summary": "Kichujio, uso uliobadilishwa, na tukio la kubuni vinahitaji lebo zinazoeleza kilichobadilika."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Kichujio Kilianza Lini Kubadilisha Kilichotokea?",
+      "summary": "Kubadilisha hisia ya picha na kubuni alichovaa mtu vinastahili maelezo tofauti."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Je, Emoji Inalinda Kweli Uso wa Mtoto Wako kwenye Facebook?",
+      "summary": "Unaweka moyo juu ya uso wa mtoto wako. Wafuasi wako wanaona moyo. Lakini Meta iliona nini kwanza?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Ufikiaji wa Picha Ni Zaidi ya Ufikiaji wa Picha.",
+      "summary": "Ufikiaji wa picha unaweza kuruhusu AI kubaini zaidi ya ulichokusudia kushiriki. Utafiti mpya wa simu mahiri unaonyesha nini, na kwa nini kuhariri kwenye kifaa chako ni muhimu."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Hukuichapisha. Facebook Bado Inaweza Kuichanganua.",
+      "summary": "Kutochapisha picha na kuiweka mbali na Meta ni chaguo tofauti. Haya ndiyo mapendekezo ya galeria yanakuomba uruhusu."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Uliitengeneza. Je, Kampuni za AI Zipate Kuitumia kwa Mafunzo?",
+      "summary": "OpenAI na Anthropic zinaishinikiza Australia kuhusu sheria za hakimiliki za mafunzo ya AI. Mtazamo wa ByteWave: wabunifu wanastahili kuwa na sauti yenye maana kuhusu jinsi kazi yao inavyotumika."
     }
   }
 }

@@ -1,0 +1,50 @@
+---
+layout: "localized-editorial"
+lang: "cs"
+translation_key: "provenance"
+permalink: "/cs/blog/provenance.html"
+published_on: "2026-07-04"
+updated_on: "2026-10-18"
+published_label: "Publikováno"
+display_date: "4. července 2026"
+section_tag: "provenance"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. října 2026"
+updated_label: "Aktualizováno"
+publisher_note: "Tento příspěvek vyjadřuje redakční stanovisko ByteWave, nejde o nezávislou analýzu."
+reading_time: "Čtení na 5 minut"
+social_image: "/assets/og-image.jpg"
+image_alt: "Náhled pro sociální sítě se značkou ByteWave"
+article_title: "Původ, ne přednostní viditelnost"
+seo_title: "Původ, ne přednostní viditelnost"
+description: "Co může podepsaný záznam původu exportů ByteWave doložit o původu a integritě souboru — a proč nemůže dokázat, že zobrazená událost je skutečná."
+---
+<h2 id="signed-exports">Jak ByteWave označuje vaše exporty</h2>
+<p><strong>Při každém uložení do Fotek přidává ByteWave vlastní značku původu.</strong> Obsahuje podepsanou historii ByteWave a posouzení zdrojů. Jde o metadata, nikoli o viditelný vodoznak.</p>
+<p>Chcete-li zkontrolovat uloženou kopii, importujte ji do ByteWave, vyberte její klip a klepněte na odznak původu. Pokud jsou odznaky skryté, použijte <strong>Zobrazit odznaky</strong>. Čtěte podrobnosti, nespoléhejte jen na barvu odznaku. <a href="/tutorials/check-c2pa-content-credentials/">Projděte si postup kontroly a výsledky.</a></p>
+<p>Značka ByteWave je oddělená od <strong>záznamů C2PA Content Credentials, které dokáže číst</strong> v importovaných souborech. Platný podpis pomáhá doložit původ podepsaného záznamu a odhalit změny podepsaného obsahu. Nedokazuje, že se scéna odehrála.</p>
+<h2 id="prominence">Náš pohled: původ, ne přednostní viditelnost</h2>
+<p>Snazší dohledatelnost vydavatele neznamená, že každý jeho klip je pravdivý.</p>
+<p>Britská <a href="https://www.gov.uk/government/consultations/watch-this-space-a-new-strategic-direction-for-uk-media-green-paper-and-public-consultation/watch-this-space-a-new-strategic-direction-for-uk-media-green-paper-and-public-consultation">zelená kniha Watch this Space</a> z června 2026 otevřela konzultaci o větší viditelnosti veřejnoprávních médií a dalších důvěryhodných zpráv na internetu. Sama nezavedla pravidlo, které by vysílatele povinně stavělo na první místa každého kanálu obsahu. Unijní <a href="https://digital-strategy.ec.europa.eu/en/library/guidelines-under-article-18-european-media-freedom-act-emfa">ochranná opatření pro média podle článku 18</a> se týkají moderace kvalifikovaných poskytovatelů médií, tedy jiného mechanismu.</p>
+<p>Naše výhrada k přednostní viditelnosti vydavatelů je jednoduchá: vyšší umístění instituce není důkazem o konkrétním souboru. Čtenáři stále potřebují možnosti, jak ověřit zdroj a historii úprav toho, co vidí.</p>
+<p>Tento přístup používá dohledatelnost jako zástupný ukazatel důvěryhodnosti. Jde ale o různé problémy. To, že něco snadno najdete, z toho nedělá pravdu. To, že se něco hledá obtížně, z toho nedělá lež.</p>
+<h2>Skutečný problém</h2>
+<p>Historii videa nelze spolehlivě určit pouhým pohledem. Syntetický klip a záznam z kamery mohou v kanálu obsahu vypadat podobně. Údaje o původu mohou přidat strojově ověřitelný signál o vzniku a úpravách, ale nemohou doložit, že se zobrazená událost stala.</p>
+<p>Identita vydavatele může být užitečným kontextem. Neměla by nahrazovat ověřování konkrétního tvrzení ani sloužit k odmítání záběrů jen proto, že je zveřejnil nezávislý tvůrce.</p>
+<h2>Co řeší údaje o původu</h2>
+<p>Dokládání původu obsahu volí jiný přístup. Místo pouhé otázky „kdo to zveřejnil?“ se ptá, co lze ověřit o původu souboru a historii jeho změn.</p>
+<p>ByteWave při ukládání do Fotek připojuje vlastní podepsanou značku. Praktický postup kontroly najdete <a href="#signed-exports">výše</a>. Vlastní značka ByteWave a importované záznamy C2PA jsou oddělené věci.</p>
+<p><a href="https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html">Standard C2PA</a> definuje způsob, jak připojit ověřitelnou historii obsahu. ByteWave čte podporované záznamy C2PA a také vytváří vlastní značku exportu. Jsou to dvě odlišné funkce.</p>
+<h2>Dva modely důvěry</h2>
+<p>Obáváme se, že přednostní umístění vybraných vydavatelů by mohlo omezit příležitosti pro nezávislé hlasy. To je argument v politické diskusi, nikoli změřený dopad britského návrhu.</p>
+<p>Systém pro dokládání původu poskytuje důkazy, které mohou čtenáři a platformy zkoumat. Stále závisí na důvěryhodných podpisových klíčích, bezpečných implementacích, jasně uvedených informacích a pečlivé interpretaci; samotná kryptografie nemůže potvrdit pravdivost scény.</p>
+<p>Vedle otázky přednostní viditelnosti vydavatelů je užitečné položit si i tuto: <strong>jak dát každému tvůrci nástroje k doložení původu souboru a historie jeho úprav?</strong></p>
+<p>Tato otázka má technickou odpověď. Pracujeme na ní.</p>
+<div class="callout">
+    <h3>Značka ByteWave na každém exportu přes Uložit do Fotek</h3>
+    <p>Ukládejte do Fotek se značkou původu ByteWave. Zdarma, bez viditelného vodoznaku ByteWave.</p>
+    <a href="https://apps.apple.com/us/app/bytewave/id6752225642" target="_blank" class="button">Stáhnout pro Apple</a>
+  </div>
+<p class="related">Čtěte také: <a href="/blog/your-feed.html" hreflang="en">Váš kanál obsahu patří vám</a> <small lang="en">(English)</small> · <a href="/cs/blog/best-free-video-editor-no-watermark.html">Nejlepší bezplatný videoeditor bez vodoznaku</a></p>

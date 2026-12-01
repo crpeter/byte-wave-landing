@@ -15,7 +15,13 @@
     "provenance-guide": "Sisu päritolu juhend",
     "ai-media": "Tehisintellekt ja meedia",
     "platform-control-opinion": "Platvormide kontroll ja arvamus",
-    "opinion": "Arvamus"
+    "opinion": "Arvamus",
+    "ai-media-guide": "Tehisintellektiga loodud meedia juhend",
+    "perspective": "Vaatenurk",
+    "provenance": "Päritolu",
+    "newsroom-guide": "Uudistetoimetuse juhend",
+    "privacy-opinion": "Arvamus privaatsusest",
+    "creator-opinion": "Looja arvamus"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Keegi ei valinud teie masinjumalat.",
       "summary": "Max Tegmarki vahendatud väited Anthropici kohta, avaliku kaasamise piirid ja miks tehisintellekti ohutuslubadused ei asenda demokraatlikku kontrolli."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Kas saad kontrollida, kas video on loodud tehisintellektiga, ilma seda üles laadimata?",
+      "summary": "Kontrolli toetatud manustatud Content Credentialsi päritoluandmeid ByteWave’iga kohapeal. Saa teada, mida tõendid näitavad, mis jääb ebaselgeks ja millal vajad algfaili."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Miks vajame vahendeid tehisintellektiga loodud fotode ja videote kontrollimiseks",
+      "summary": "Sünteetilist meediat on lihtne luua. Inimesed vajavad kättesaadavaid ja privaatsust austavaid vahendeid selle päritolu uurimiseks, tõendite mõistmiseks ja ebakindluse teadvustamiseks."
+    },
+    "/blog/provenance.html": {
+      "title": "Päritolu, mitte esiletõstmine",
+      "summary": "Mida allkirjastatud ekspordid suudavad faili päritolu ja tervikluse kohta tõendada ning miks päritoluandmed ei saa tõestada, et kujutatud sündmus on päris."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Millised vahendid aitavad uudistetoimetustel kontrollida, kas meedia on loodud tehisintellektiga?",
+      "summary": "Võrdle vahendeid ByteWave, Content Credentials Verify ja InVID-WeVerify. Mida need saavad foto või video kohta öelda?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Kui kõik on „Loodud tehisintellektiga“, siis mida märgis tegelikult ütleb?",
+      "summary": "Filter, asendatud nägu ja väljamõeldud stseen vajavad märgiseid, mis selgitavad, mis muutus."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Millal hakkas filter muutma seda, mis juhtus?",
+      "summary": "Foto meeleolu muutmine ja kellegi rõivaste väljamõtlemine väärivad erinevaid selgitusi."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Kas emotikon tõesti kaitseb sinu lapse nägu Facebookis?",
+      "summary": "Paned oma lapse näole südame. Sinu jälgijad näevad südant. Aga mida Meta enne näha sai?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Fotodele juurdepääs on enamat kui fotodele juurdepääs.",
+      "summary": "Fotodele juurdepääs võib võimaldada tehisintellektil järeldada rohkem, kui kavatsesid jagada. Mida näitab uus nutitelefoniuuring ja miks kohalik töötlus on oluline."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Sa ei postitanud seda. Facebook saab seda ikkagi analüüsida.",
+      "summary": "Foto postitamata jätmine ja selle Metast eemal hoidmine on eri valikud. Siin on see, mida fotokogu soovitused paluvad sul lubada."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Sina lõid selle. Kas tehisintellektiettevõtted peaksid saama seda treenimiseks kasutada?",
+      "summary": "OpenAI ja Anthropic survestavad Austraaliat tehisintellekti treenimise autoriõigusreeglite osas. ByteWave’i arvamus: loojad väärivad sisulist sõnaõigust oma töö kasutamise üle."
     }
   }
 }

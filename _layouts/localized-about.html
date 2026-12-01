@@ -1,3 +1,4 @@
+{%- assign provenance_article = site.pages | where: 'translation_key', 'provenance' | where: 'lang', page.lang | first -%}
 {%- assign locale_pages = site.pages | where: "lang", page.lang -%}
 {%- assign feed_page = locale_pages | where: "translation_key", "how-bytewave-feed-works-without-server-watch-history" | first -%}
 {%- assign press_page = locale_pages | where: "translation_key", "press" | first -%}
@@ -65,7 +66,7 @@
     <li><a href="{{ privacy_page.url | default: '/privacy.html' | relative_url }}">{{ a.privacy | escape }}</a></li>
     <li><a href="{{ press_page.url | relative_url }}">{{ a.press | escape }}</a></li>
     <li><a href="{{ feed_page.url | default: '/blog/how-bytewave-feed-works-without-server-watch-history.html' | relative_url }}"{% unless feed_page %} hreflang="en"{% endunless %}>{{ a.feed | escape }}</a></li>
-    <li><a href="/blog/provenance.html" hreflang="en">{{ a.provenance | escape }}</a></li>
+    <li><a href="{{ provenance_article.url | default: '/blog/provenance.html' | relative_url }}"{% unless provenance_article %} hreflang="en"{% endunless %}>{{ a.provenance | escape }}</a></li>
   </ul>
 </article></main>
 {% include localized-footer.html pages=locale_pages %}

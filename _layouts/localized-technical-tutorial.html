@@ -1,3 +1,5 @@
+{%- assign emoji_article = site.pages | where: 'translation_key', 'does-emoji-protect-child-face-facebook' | where: 'lang', page.lang | first -%}
+{%- assign local_check_article = site.pages | where: 'translation_key', 'check-ai-video-without-uploading' | where: 'lang', page.lang | first -%}
 {%- assign locale_pages = site.pages | where: "lang", page.lang -%}
 {%- assign tutorials_page = locale_pages | where: 'translation_key', 'tutorials' | first -%}
 {%- assign local_blog = locale_pages | where: 'translation_key', 'blog-index' | first -%}
@@ -123,7 +125,7 @@
     <p>{{ d.limitsP1 | escape }}</p>
     <p>{{ d.limitsP2 | escape }} <a href="https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html" hreflang="en">{{ d.specLink | escape }}</a>.</p>
     <p><a class="button" href="{{ page.store_url | escape }}">{{ t.get_free | escape }}</a></p>
-    <p>{{ d.localIntro | escape }} <a href="{{ blog_base | relative_url }}check-ai-video-without-uploading.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ d.localLink | escape }}</a>.</p>
+    <p>{{ d.localIntro | escape }} <a href="{{ local_check_article.url | default: '/blog/check-ai-video-without-uploading.html' | relative_url }}"{% unless local_check_article %} hreflang="en"{% endunless %}>{{ d.localLink | escape }}</a>.</p>
   {% else %}
     <p class="lead">{{ d.lead | escape }}</p>
     <p>{{ d.regulatorText | escape }} <a href="https://www.dataprotection.ie/en/news-media/latest-news/data-protection-commission-fines-google-eu403-million-following-inquiry-googles-processing-location" hreflang="en">{{ d.regulatorLink | escape }}</a>.</p>
@@ -141,7 +143,7 @@
     <p>{{ d.lockedP | escape }}</p>
     <p>{{ d.photosP | escape }}</p>
     <p>{{ d.credentialsP | escape }}</p>
-    <p>{{ d.visibleP | escape }} <a href="{{ blog_base | relative_url }}does-emoji-protect-child-face-facebook.html"{% unless local_blog %} hreflang="en"{% endunless %}>{{ d.emojiLink | escape }}</a>.</p>
+    <p>{{ d.visibleP | escape }} <a href="{{ emoji_article.url | default: '/blog/does-emoji-protect-child-face-facebook.html' | relative_url }}"{% unless emoji_article %} hreflang="en"{% endunless %}>{{ d.emojiLink | escape }}</a>.</p>
     <p>{{ d.beforeShare | escape }} <a href="{{ location_article.url | default: '/blog/can-photos-videos-reveal-your-address.html' | relative_url }}"{% unless location_article %} hreflang="en"{% endunless %}>{{ d.locationLink | escape }}</a> {{ d.and | escape }} <a href="{{ evidence_article.url | default: '/blog/does-removing-metadata-remove-ai-labels.html' | relative_url }}"{% unless evidence_article %} hreflang="en"{% endunless %}>{{ d.evidenceLink | escape }}</a>.</p>
   {% endif %}
 </article>

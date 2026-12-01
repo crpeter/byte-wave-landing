@@ -15,7 +15,13 @@
     "provenance-guide": "Vodič za porijeklo sadržaja",
     "ai-media": "AI i mediji",
     "platform-control-opinion": "Kontrola platformi i mišljenje",
-    "opinion": "Mišljenje"
+    "opinion": "Mišljenje",
+    "ai-media-guide": "Vodič za AI medije",
+    "perspective": "Perspektiva",
+    "provenance": "Porijeklo",
+    "newsroom-guide": "Vodič za redakcije",
+    "privacy-opinion": "Mišljenje o privatnosti",
+    "creator-opinion": "Mišljenje autora"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Niko nije izabrao vašeg mašinskog boga.",
       "summary": "Navodi Maxa Tegmarka o Anthropicu, granice javnih konsultacija i zašto obećanja o sigurnosti umjetne inteligencije ne zamjenjuju demokratsku kontrolu."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Možete li provjeriti je li video napravljen pomoću AI-ja bez slanja datoteke?",
+      "summary": "Provjerite podržane ugrađene zapise Content Credentials lokalno u ByteWaveu. Saznajte šta dokazi mogu pokazati, šta ostaje neizvjesno i kada vam treba izvorna datoteka."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Zašto nam trebaju alati za provjeru fotografija i videa generiranih pomoću AI-ja",
+      "summary": "Sintetičke medije lako je stvarati. Ljudima trebaju dostupni alati koji poštuju privatnost kako bi ispitali njihovo porijeklo, razumjeli dokaze i prepoznali neizvjesnost."
+    },
+    "/blog/provenance.html": {
+      "title": "Porijeklo, a ne istaknutost",
+      "summary": "Šta potpisani izvozi mogu utvrditi o porijeklu i cjelovitosti datoteke — i zašto porijeklo ne može dokazati da je prikazani događaj stvaran."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Koji alati pomažu redakcijama da provjere jesu li mediji generirani pomoću AI-ja?",
+      "summary": "Uporedite ByteWave, Content Credentials Verify i InVID-WeVerify. Šta vam mogu reći o fotografiji ili videu?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Ako je sve „napravljeno pomoću AI-ja“, šta nam oznaka zapravo govori?",
+      "summary": "Filter, zamijenjeno lice i izmišljena scena trebaju oznake koje objašnjavaju šta se promijenilo."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Kada je filter počeo mijenjati ono što se dogodilo?",
+      "summary": "Mijenjanje atmosfere fotografije i izmišljanje onoga što je neko nosio zaslužuju različita objašnjenja."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Štiti li emoji zaista lice vašeg djeteta na Facebooku?",
+      "summary": "Stavite srce preko lica svog djeteta. Vaši pratioci vide srce. Ali šta je Meta prvo mogla vidjeti?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Pristup fotografijama je više od pristupa fotografijama.",
+      "summary": "Pristup fotografijama može omogućiti AI-ju da zaključi više nego što ste namjeravali podijeliti. Šta pokazuje novo istraživanje pametnih telefona i zašto je lokalno uređivanje važno."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Niste to objavili. Facebook to ipak može analizirati.",
+      "summary": "Ne objaviti fotografiju i držati je dalje od Mete različiti su izbori. Evo šta prijedlozi iz galerije traže da dozvolite."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Vi ste to napravili. Trebaju li AI kompanije smjeti trenirati na tome?",
+      "summary": "OpenAI i Anthropic vrše pritisak na Australiju u vezi s autorskim pravilima za treniranje AI-ja. Stav ByteWavea: autori zaslužuju stvaran utjecaj na to kako se njihov rad koristi."
     }
   }
 }

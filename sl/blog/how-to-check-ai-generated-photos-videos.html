@@ -1,0 +1,55 @@
+---
+layout: "localized-editorial"
+lang: "sl"
+translation_key: "how-to-check-ai-generated-photos-videos"
+permalink: "/sl/blog/how-to-check-ai-generated-photos-videos.html"
+published_on: "2026-09-19"
+updated_on: "2026-09-19"
+published_label: "Objavljeno"
+display_date: "19. septembra 2026"
+section_tag: "perspective"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=seo_ai_media_check&mt=8"
+show_article_cta: false
+source_updated_on: "2026-09-19"
+display_source_update: "19. septembra 2026"
+updated_label: "Posodobljeno"
+publisher_note: "Objavil ByteWave, razvijalec aplikacije, obravnavane v tem prispevku."
+social_image: "/assets/social/how-to-check-ai-generated-photos-videos.jpg"
+image_alt: "Zakaj potrebujemo orodja za preverjanje medijskih vsebin, ustvarjenih z UI. Dostopni dokazi, jasne omejitve in zasebnost."
+article_title: "Zakaj potrebujemo orodja za preverjanje fotografij in videov, ustvarjenih z UI"
+seo_title: "Zakaj potrebujemo orodja za preverjanje medijskih vsebin, ustvarjenih z UI"
+description: "Ustvarjanje sintetičnih medijskih vsebin je preprosto. Ljudje potrebujejo dostopna orodja, ki spoštujejo zasebnost, da lahko pregledajo izvor, razumejo dokaze in prepoznajo negotovost."
+---
+<p class="lead">Lažje ustvarjanje sintetičnih medijskih vsebin bi morale spremljati ustrezne naložbe v pomoč ljudem pri razumevanju tega, kar prejmejo. Menimo, da bi morala biti orodja za pregledovanje medijskih vsebin dostopna, spoštovati zasebnost in jasno pojasnjevati dokaze, na katerih temeljijo. Tudi to je del tega, kar razvijamo v ByteWave.</p>
+    <p class="quick-links"><a href="#check">Zakaj je kontekst še vedno pomemben</a><a href="#tools">Zakaj so dostopna orodja za preverjanje pomembna</a><a href="#bytewave">Preizkusite vodič ByteWave</a></p>
+
+    <h2 id="check">Ljudje potrebujejo dokaze, ne še enega samozavestnega odgovora</h2>
+    <p>Predstavljajte si, da prejmete posnetek, predstavljen kot video včerajšnjega dogodka. Vprašanji sta dve: kako je bila datoteka ustvarjena in ali podpira zgodbo, ki jo spremlja? Orodje, ki obravnava le prvo, ne more razrešiti drugega. Tudi posnetek s kamero je lahko star posnetek, deljen z novim opisom.</p>
+    <p>Zato želimo, da orodja za preverjanje dopolnjujejo raziskovanje virov. Izvirni ustvarjalec, datum, kontekst in potrditveni dokazi so še vedno pomembni. Uporaben vmesnik bi moral človeku pomagati razumeti dokaze, ki jih ima, ne da bi se pretvarjal, da rešuje vprašanja, na katera ne more odgovoriti.</p>
+
+    <h2>Kaj vam lahko povedo zapisi C2PA Content Credentials</h2>
+    <p>C2PA Content Credentials vsebujejo podpisane izjave o izvoru datoteke in zgodovini njenega urejanja, ki lahko vključujejo uporabo UI. Validacija preverja celovitost zapisa o izvoru in njegovo povezavo z datoteko; ne potrjuje, da se je prizor zgodil. Zapisi o izvoru so neobvezni, zato njihova odsotnost ni dokaz niti za zajem s kamero niti za ustvarjanje z UI. <a href="https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html">Vir: razlaga C2PA</a>.</p>
+    <p>Uporaben rezultat odgovori na določeno vprašanje: kaj razkriva podpisani zapis in ali je prestal ustrezna preverjanja? »Ima zapise o izvoru« je preširoka oznaka, da bi odgovorila, ali je bila uporabljena generativna UI.</p>
+
+    <h2>Zakaj se detektor UI razlikuje od bralnika zapisov o izvoru</h2>
+    <p>Razvrstitev detektorja je ocena. Bralnik zapisov o izvoru pregleduje zabeležene trditve in stanje njihovega preverjanja. Pri izbiri orodja vprašajte, kakšno vrsto rezultata ponuja, ali je njegova ocena umerjena in kaj sporoči, kadar dokazi manjkajo. Odstotka ne spreminjajte v gotovost, ki je orodje ni dokazalo.</p>
+
+    <h2 id="tools">Ljudje potrebujejo dostopne načine pregledovanja medijskih vsebin</h2>
+    <p>Naše stališče je jasno: če orodja olajšujejo ustvarjanje sintetičnih medijskih vsebin, bi morali ljudje imeti tudi dostopne načine za pregled priloženih dokazov. To bi moralo vključevati tudi človeka, ki prejme družinsko sporočilo, ne le uredništva ali forenzičnega strokovnjaka.</p>
+    <p>Uporabno orodje za preverjanje bi moralo jasno pokazati tri stvari: kaj je pregledalo, kateri dokazi podpirajo rezultat in kaj ostaja neznano. Tudi nedoločen rezultat je koristna informacija. Skrivanje negotovosti za dramatično oznako »resnično« ali »lažno« bralcu otežuje naslednjo odločitev.</p>
+    <p>V ta pogovor sodi tudi zasebnost. Preden osebno sliko pošljete storitvi za preverjanje, vprašajte, ali je nalaganje potrebno, kaj storitev shranjuje in ali se datoteka lahko uporabi za učenje. Izberite postopek, pri katerem razumete ravnanje s podatki.</p>
+
+    <h2>Kaj, če so bili zapisi o izvoru odstranjeni med deljenjem?</h2>
+    <p>C2PA pojasnjuje, da se zapisi o izvoru lahko ločijo od medijske vsebine. Nekatere izvedbe jih lahko znova najdejo s podprtimi vodnimi žigi ali digitalnimi prstnimi odtisi, vendar ta zmožnost ni splošno prisotna. Običajnega preverjanja vdelanih zapisov ne smemo zamenjevati z iskanjem po vseh mogočih zunanjih zapisih. <a href="https://c2pa.org/faqs/">Vir: razlaga C2PA o odstranjenih metapodatkih</a>.</p>
+    <p>To je izziv pri načrtovanju orodij za preverjanje: manjkajoči dokazi zahtevajo iskreno pojasnilo. Datoteka ne bi smela dobiti pomirjujoče ocene samo zato, ker informacije, potrebne za presojo, niso na voljo.</p>
+
+    <h2 id="bytewave">Uresničevanje tega načela v ByteWave</h2>
+    <p>Ta <a href="/tutorials/check-c2pa-content-credentials/">vodič za C2PA Content Credentials</a> vas vodi skozi uvoz fotografije ali videa, odpiranje značke izvora in razlago rezultata. Pojasnjuje tudi, zakaj podpis izvoza ByteWave in izjava vira o ustvarjanju z UI odgovarjata na različni vprašanji.</p>
+    <div class="callout"><h2>Začnite z eno datoteko</h2><p>Pripravite fotografijo ali video, ki ga želite pregledati, in sledite napisanim korakom.</p><a class="button" href="/tutorials/check-c2pa-content-credentials/">Preverite Content Credentials v ByteWave</a></div>
+    <p>Za nastavitve vira objav si oglejte naš <a href="/blog/reduce-ai-videos-facebook-feed.html" hreflang="en">vodič za Facebook</a> <small lang="en">(English)</small> in <a href="/blog/reduce-ai-content-tiktok-feed.html" hreflang="en">vodič za TikTok</a> <small lang="en">(English)</small>. O vprašanjih glede dovoljenja agentu za dostop do vaših računov preberite naš <a href="/blog/meta-muse-privacy-security.html" hreflang="en">vodič o zasebnosti in varnosti Meta Muse</a> <small lang="en">(English)</small>.</p>
+
+    <div class="callout">
+        <h2>Raziščite ByteWave</h2>
+        <p>Brezplačna orodja za urejanje medijskih vsebin in preverjanje izvora za podprte naprave Apple.</p>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&amp;ct=seo_ai_media_check&amp;mt=8">Brezplačno pridobite ByteWave</a>
+    </div>

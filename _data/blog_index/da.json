@@ -15,7 +15,13 @@
     "provenance-guide": "Guide til indholdets oprindelse",
     "ai-media": "AI og medier",
     "platform-control-opinion": "Platformskontrol og holdning",
-    "opinion": "Holdning"
+    "opinion": "Holdning",
+    "ai-media-guide": "Guide til AI-medier",
+    "perspective": "Perspektiv",
+    "provenance": "Oprindelse",
+    "newsroom-guide": "Guide til redaktioner",
+    "privacy-opinion": "Holdning om privatliv",
+    "creator-opinion": "Skaberholdning"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Ingen har valgt jeres maskingud.",
       "summary": "Max Tegmarks omtalte udsagn om Anthropic, grænserne for offentlig inddragelse og hvorfor løfter om AI-sikkerhed ikke erstatter demokratisk kontrol."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Kan du undersøge, om en video er AI-genereret, uden at uploade den?",
+      "summary": "Undersøg understøttede, indlejrede Content Credentials lokalt med ByteWave. Lær, hvad dokumentationen kan vise, hvad der fortsat er usikkert, og hvornår du har brug for originalfilen."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Hvorfor vi har brug for værktøjer til at kontrollere AI-genererede billeder og videoer",
+      "summary": "Det er let at skabe syntetiske medier. Folk har brug for tilgængelige værktøjer, der respekterer privatlivet, til at undersøge deres oprindelse, forstå dokumentationen og erkende usikkerhed."
+    },
+    "/blog/provenance.html": {
+      "title": "Oprindelse, ikke fremtrædende placering",
+      "summary": "Hvad signerede eksporter kan fastslå om filers oprindelse og integritet — og hvorfor oprindelsesdokumentation ikke kan bevise, at en afbildet begivenhed er virkelig."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Hvilke værktøjer hjælper redaktioner med at kontrollere, om medier er AI-genererede?",
+      "summary": "Sammenlign ByteWave, Content Credentials Verify og InVID-WeVerify. Hvad kan de fortælle dig om et billede eller en video?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Hvis alt er »Lavet med AI«, hvad fortæller mærkningen os så egentlig?",
+      "summary": "Et filter, et udskiftet ansigt og en opdigtet scene kræver mærkninger, der forklarer, hvad der blev ændret."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Hvornår begyndte et filter at ændre, hvad der skete?",
+      "summary": "At ændre stemningen i et billede og opfinde, hvad nogen havde på, fortjener forskellige forklaringer."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Beskytter en emoji virkelig dit barns ansigt på Facebook?",
+      "summary": "Du sætter et hjerte over dit barns ansigt. Dine følgere ser hjertet. Men hvad fik Meta at se først?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Adgang til billeder er mere end adgang til billeder.",
+      "summary": "Adgang til billeder kan gøre det muligt for AI at udlede mere, end du havde til hensigt at dele. Hvad ny forskning i smartphones viser, og hvorfor lokal redigering betyder noget."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Du offentliggjorde det ikke. Facebook kan stadig analysere det.",
+      "summary": "Ikke at offentliggøre et billede og holde det væk fra Meta er forskellige valg. Her er det, kamerarulleforslag beder dig tillade."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Du skabte det. Skal AI-virksomheder have lov til at træne på det?",
+      "summary": "OpenAI og Anthropic presser Australien om ophavsretsregler for AI-træning. ByteWaves holdning: Skabere fortjener reel indflydelse på, hvordan deres arbejde bruges."
     }
   }
 }

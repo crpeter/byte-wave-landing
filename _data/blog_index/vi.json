@@ -15,7 +15,13 @@
     "provenance-guide": "Hướng dẫn về nguồn gốc nội dung",
     "ai-media": "AI và truyền thông",
     "platform-control-opinion": "Quyền kiểm soát của nền tảng và quan điểm",
-    "opinion": "Quan điểm"
+    "opinion": "Quan điểm",
+    "ai-media-guide": "Hướng dẫn về nội dung AI",
+    "perspective": "Góc nhìn",
+    "provenance": "Nguồn gốc",
+    "newsroom-guide": "Hướng dẫn cho tòa soạn",
+    "privacy-opinion": "Ý kiến về quyền riêng tư",
+    "creator-opinion": "Ý kiến của người sáng tạo"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Không ai bầu ra vị thần máy móc của các anh.",
       "summary": "Những phát biểu được đưa tin của Max Tegmark về Anthropic, giới hạn của tham vấn công chúng và vì sao lời hứa an toàn AI không thay thế quyền kiểm soát dân chủ."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Có thể kiểm tra video có do AI tạo ra mà không tải lên không?",
+      "summary": "Kiểm tra Content Credentials được nhúng thuộc các loại được hỗ trợ ngay trên thiết bị bằng ByteWave. Tìm hiểu bằng chứng có thể cho biết gì, điều gì còn chưa chắc chắn và khi nào cần tệp gốc."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Vì sao chúng ta cần công cụ kiểm tra ảnh và video do AI tạo ra",
+      "summary": "Tạo nội dung tổng hợp rất dễ dàng. Mọi người cần các công cụ dễ tiếp cận, tôn trọng quyền riêng tư để kiểm tra nguồn gốc, hiểu bằng chứng và nhận biết điều chưa chắc chắn."
+    },
+    "/blog/provenance.html": {
+      "title": "Nguồn gốc, không phải vị trí nổi bật",
+      "summary": "Tệp xuất có chữ ký số có thể xác lập điều gì về nguồn gốc và tính toàn vẹn của tệp—và vì sao nguồn gốc không thể chứng minh sự kiện được thể hiện là có thật."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Công cụ nào giúp tòa soạn kiểm tra nội dung có do AI tạo ra không?",
+      "summary": "So sánh ByteWave, Content Credentials Verify và InVID-WeVerify. Chúng có thể cho bạn biết gì về một bức ảnh hoặc video?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Nếu mọi thứ đều “Được tạo bằng AI”, nhãn đó thực sự cho biết gì?",
+      "summary": "Một bộ lọc, một gương mặt bị thay thế và một cảnh bịa đặt cần những nhãn giải thích điều gì đã thay đổi."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Từ khi nào bộ lọc bắt đầu thay đổi điều đã xảy ra?",
+      "summary": "Thay đổi sắc thái của ảnh và bịa ra thứ ai đó đã mặc cần những lời giải thích khác nhau."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Biểu tượng cảm xúc có thực sự bảo vệ khuôn mặt con bạn trên Facebook?",
+      "summary": "Bạn đặt hình trái tim lên mặt con mình. Người theo dõi nhìn thấy trái tim. Nhưng Meta đã được thấy gì trước đó?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Quyền truy cập ảnh không chỉ là quyền truy cập ảnh.",
+      "summary": "Quyền truy cập ảnh có thể giúp AI suy ra nhiều hơn điều bạn định chia sẻ. Nghiên cứu mới về điện thoại thông minh cho thấy gì, và vì sao chỉnh sửa trên thiết bị lại quan trọng."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Bạn chưa đăng. Facebook vẫn có thể phân tích.",
+      "summary": "Không đăng ảnh và giữ ảnh ngoài tầm truy cập của Meta là hai lựa chọn khác nhau. Đây là những gì tính năng gợi ý từ thư viện ảnh yêu cầu bạn cho phép."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Bạn tạo ra nó. Công ty AI có nên được dùng nó để huấn luyện?",
+      "summary": "OpenAI và Anthropic đang thúc ép Úc về quy định bản quyền trong huấn luyện AI. Quan điểm của ByteWave: người sáng tạo xứng đáng có tiếng nói thực chất về cách tác phẩm được sử dụng."
     }
   }
 }
