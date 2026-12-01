@@ -15,7 +15,13 @@
     "provenance-guide": "Průvodce původem obsahu",
     "ai-media": "AI a média",
     "platform-control-opinion": "Kontrola platforem a názor",
-    "opinion": "Názor"
+    "opinion": "Názor",
+    "ai-media-guide": "Průvodce médii s AI",
+    "perspective": "Pohled",
+    "provenance": "Původ",
+    "newsroom-guide": "Průvodce pro redakce",
+    "privacy-opinion": "Názor na soukromí",
+    "creator-opinion": "Názor tvůrců"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Vašeho strojového boha nikdo nezvolil.",
       "summary": "Tvrzení Maxe Tegmarka o Anthropic, meze veřejných konzultací a proč sliby bezpečné AI nenahrazují demokratickou kontrolu."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Lze zjistit, zda video vytvořila AI, bez jeho nahrávání?",
+      "summary": "Zkontrolujte podporované vložené záznamy Content Credentials místně v ByteWave. Zjistěte, co mohou důkazy ukázat, co zůstává nejisté a kdy potřebujete původní soubor."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Proč potřebujeme nástroje pro kontrolu fotografií a videí vytvořených AI",
+      "summary": "Vytváření syntetických médií je snadné. Lidé potřebují dostupné nástroje, které respektují soukromí, umožňují zkoumat jejich původ, rozumět důkazům a rozpoznat nejistotu."
+    },
+    "/blog/provenance.html": {
+      "title": "Původ, ne přednostní viditelnost",
+      "summary": "Co mohou podepsané exporty doložit o původu a integritě souboru — a proč údaje o původu nemohou dokázat, že zobrazená událost je skutečná."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Jaké nástroje pomáhají redakcím zjistit, zda média vytvořila AI?",
+      "summary": "Porovnejte ByteWave, Content Credentials Verify a InVID-WeVerify. Co vám mohou říct o fotografii nebo videu?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Pokud je vše „vytvořeno pomocí AI“, co nám označení vlastně říká?",
+      "summary": "Filtr, vyměněný obličej a smyšlená scéna potřebují označení, která vysvětlují, co se změnilo."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Kdy začal filtr měnit to, co se stalo?",
+      "summary": "Změna atmosféry fotografie a vymýšlení toho, co měl někdo na sobě, si zaslouží různá vysvětlení."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Opravdu emoji chrání obličej vašeho dítěte na Facebooku?",
+      "summary": "Dáte přes obličej svého dítěte srdíčko. Vaši sledující vidí srdíčko. Co ale Meta viděla předtím?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Přístup k fotografiím je víc než přístup k fotografiím.",
+      "summary": "Přístup k fotografiím může AI umožnit odvodit víc, než jste chtěli sdílet. Co ukazuje nový výzkum chytrých telefonů a proč záleží na místních úpravách."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Nezveřejnili jste to. Facebook to přesto může analyzovat.",
+      "summary": "Nezveřejnit fotografii a uchovat ji mimo dosah společnosti Meta jsou různá rozhodnutí. Zde je, co po vás žádají návrhy z galerie."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Vytvořili jste to. Mají na tom firmy vyvíjející AI smět trénovat?",
+      "summary": "OpenAI a Anthropic tlačí na Austrálii ohledně autorských pravidel pro trénování AI. Pohled ByteWave: tvůrci mají mít skutečný vliv na to, jak se jejich dílo používá."
     }
   }
 }

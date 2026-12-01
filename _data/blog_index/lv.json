@@ -15,7 +15,13 @@
     "provenance-guide": "Satura izcelsmes ceļvedis",
     "ai-media": "MI un mediji",
     "platform-control-opinion": "Platformu kontrole un viedoklis",
-    "opinion": "Viedoklis"
+    "opinion": "Viedoklis",
+    "ai-media-guide": "MI mediju ceļvedis",
+    "perspective": "Skatījums",
+    "provenance": "Izcelsme",
+    "newsroom-guide": "Ceļvedis ziņu redakcijām",
+    "privacy-opinion": "Viedoklis par privātumu",
+    "creator-opinion": "Autoru viedoklis"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Neviens nav ievēlējis jūsu mašīnu dievu.",
       "summary": "Maksa Tegmarka izteikumi par Anthropic, sabiedriskās apspriešanas robežas un kāpēc MI drošības solījumi neaizstāj demokrātisku kontroli."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Vai var pārbaudīt, vai video ir radīts ar MI, to neaugšupielādējot?",
+      "summary": "Pārbaudiet atbalstītos iegultos Content Credentials izcelsmes ierakstus savā ierīcē ar ByteWave. Uzziniet, ko pierādījumi var atklāt, kas paliek neskaidrs un kad vajadzīgs oriģinālais fails."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Kāpēc mums vajadzīgi rīki ar MI ģenerētu fotoattēlu un video pārbaudei",
+      "summary": "Sintētiskus medijus ir viegli radīt. Cilvēkiem vajadzīgi pieejami, privātumu ievērojoši rīki, lai pētītu to izcelsmi, saprastu pierādījumus un atpazītu nenoteiktību."
+    },
+    "/blog/provenance.html": {
+      "title": "Izcelsme, nevis pamanāmība",
+      "summary": "Ko parakstīti eksporti var apliecināt par faila izcelsmi un integritāti un kāpēc izcelsmes dati nevar pierādīt, ka attēlotais notikums ir īsts."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Kādi rīki palīdz ziņu redakcijām pārbaudīt, vai mediji ir ģenerēti ar MI?",
+      "summary": "Salīdziniet ByteWave, Content Credentials Verify un InVID-WeVerify. Ko tie var pastāstīt par fotoattēlu vai video?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Facebook MI apzīmējumi: rediģēts vai pilnībā ģenerēts?",
+      "summary": "Filtram, aizstātai sejai un izdomātai ainai vajadzīgi apzīmējumi, kas izskaidro, kas mainījies."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Facebook MI filtri: kad labojumi maina ainu",
+      "summary": "Fotoattēla noskaņas maiņa un cilvēka apģērba izdomāšana pelna atšķirīgus skaidrojumus."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Vai emocijzīme tiešām aizsargā jūsu bērna seju Facebook?",
+      "summary": "Jūs uzliekat sirsniņu pār bērna seju. Sekotāji redz sirsniņu. Bet ko Meta varēja redzēt vispirms?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Ko MI var uzzināt, piekļūstot fotoattēliem?",
+      "summary": "Piekļuve fotoattēliem var ļaut MI izsecināt vairāk, nekā vēlējāties atklāt. Ko rāda jauns viedtālruņu pētījums un kāpēc svarīga lokāla rediģēšana."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Jūs to nepublicējāt. Facebook to joprojām var analizēt.",
+      "summary": "Nepublicēt fotoattēlu un neļaut Meta tam piekļūt ir atšķirīgas izvēles. Lūk, ko galerijas ieteikumi lūdz atļaut."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Jūs to radījāt. Vai MI uzņēmumiem būtu jāļauj ar to apmācīt modeļus?",
+      "summary": "OpenAI un Anthropic izdara spiedienu uz Austrāliju par autortiesību noteikumiem MI apmācībai. ByteWave skatījumā autori ir pelnījuši reālu teikšanu par savu darbu izmantošanu."
     }
   }
 }

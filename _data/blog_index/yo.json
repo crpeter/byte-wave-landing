@@ -15,7 +15,13 @@
     "provenance-guide": "Ìtọ́sọ́nà nípa orísun àkóónú",
     "ai-media": "AI àti àwọn ilé iṣẹ́ ìròyìn",
     "platform-control-opinion": "Ìṣàkóso àwọn pẹpẹ àti èrò",
-    "opinion": "Èrò"
+    "opinion": "Èrò",
+    "ai-media-guide": "Ìtọ́sọ́nà fún àwòrán àti fídíò AI",
+    "perspective": "Ojú ìwòye",
+    "provenance": "Orísun àti ìtàn fáìlì",
+    "newsroom-guide": "Ìtọ́sọ́nà fún ilé iṣẹ́ ìròyìn",
+    "privacy-opinion": "Èrò nípa àṣírí",
+    "creator-opinion": "Èrò àwọn aṣẹ̀dá"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Kò sí ẹni tó yan ọlọ́run ẹ̀rọ yín.",
       "summary": "Àwọn ẹ̀sùn Max Tegmark nípa Anthropic tí ìròyìn gbé jáde, ààlà ìgbìmọ̀ pẹ̀lú aráàlú, àti ìdí tí ìlérí ààbò AI kò fi lè rọ́pò àkóso tiwántíwá."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Ṣé O Lè Ṣàyẹ̀wò Bóyá AI Ló Ṣe Fídíò Láì Gbé E Sórí Íńtánẹ́ẹ̀tì?",
+      "summary": "Lo ByteWave láti ṣàyẹ̀wò Content Credentials tí ó ń ṣe àtìlẹ́yìn fún, tí a fi sínú fáìlì, lórí ẹ̀rọ rẹ. Kọ́ ohun tí ẹ̀rí lè fihàn, ohun tí kò dájú, àti ìgbà tí o nílò fáìlì ìpilẹ̀ṣẹ̀."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Ìdí Tí A Fi Nílò Ohun Èlò Láti Ṣàyẹ̀wò Àwòrán àti Fídíò Tí AI Ṣe",
+      "summary": "Ó rọrùn láti ṣẹ̀dá àwòrán àti fídíò alátọwọ́dá. Àwọn ènìyàn nílò ohun èlò tó rọrùn láti rí, tó bọ̀wọ̀ fún àṣírí, láti ṣàyẹ̀wò orísun wọn, lóye ẹ̀rí, kí wọ́n sì mọ ohun tí kò dájú."
+    },
+    "/blog/provenance.html": {
+      "title": "Orísun àti ìtàn, kì í ṣe ìṣáájú ní ojú ènìyàn",
+      "summary": "Ohun tí fáìlì àgbéjáde tí a fọwọ́ sí lè fìdí múlẹ̀ nípa orísun àti àìyípadà fáìlì—àti ìdí tí orísun àti ìtàn kò fi lè fi hàn pé ìṣẹ̀lẹ̀ tí a ṣàfihàn jẹ́ òótọ́."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Àwọn ohun èlò wo ló ń ran ilé iṣẹ́ ìròyìn lọ́wọ́ láti ṣàyẹ̀wò bóyá AI ló ṣe àwòrán tàbí fídíò?",
+      "summary": "Fi ByteWave, Content Credentials Verify, àti InVID-WeVerify wéra. Kí ni wọ́n lè sọ fún ọ nípa àwòrán tàbí fídíò?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Tí gbogbo nǹkan bá jẹ́ “A Fi AI Ṣe É,” kí ni àmì náà ń sọ fún wa gan-an?",
+      "summary": "Àlẹ̀mọ́, ojú tí a rọ́pò, àti ìran àròsọ nílò àwọn àmì tó ṣàlàyé ohun tí ó yí padà."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Ìgbà wo ni àlẹ̀mọ́ bẹ̀rẹ̀ sí í yí ohun tí ó ṣẹlẹ̀ padà?",
+      "summary": "Yíyí bí àwòrán ṣe ń múni lára padà àti dídá ohun tí ẹnìkan wọ sílẹ̀ nílò àlàyé ọ̀tọ̀ọ̀tọ̀."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Ṣé Emoji Ń Dáàbò Bo Ojú Ọmọ Rẹ Lórí Facebook Lóòótọ́?",
+      "summary": "O fi àmì ọkàn bo ojú ọmọ rẹ. Àwọn ọmọlẹ́yìn rẹ rí àmì ọkàn náà. Ṣùgbọ́n kí ni Meta rí lákọ̀ọ́kọ́?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Àyè Sí Àwòrán Ju Àyè Sí Àwòrán Lọ.",
+      "summary": "Àyè sí àwòrán lè jẹ́ kí AI fa àwọn ìparí nípa rẹ ju ohun tí o fẹ́ pín lọ. Ohun tí ìwádìí tuntun nípa fóònù ọlọ́gbọ́n fihàn, àti ìdí tí àtúnṣe lórí ẹ̀rọ rẹ fi ṣe pàtàkì."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "O Kò Tẹ̀ Ẹ́ Jáde. Facebook Ṣì Lè Ṣàyẹ̀wò Rẹ̀.",
+      "summary": "Àìtẹ àwòrán jáde àti pípa á mọ́ kúrò lọ́dọ̀ Meta jẹ́ àṣàyàn ọ̀tọ̀ọ̀tọ̀. Èyí ni ohun tí àwọn àbá láti ibi ìkójọpọ̀ àwòrán ń béèrè kí o yọ̀ǹda."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Ìwọ Ló Ṣe É. Ṣé Ó Yẹ Kí Ilé Iṣẹ́ AI Lè Lo Ó Fún Ìdálẹ́kọ̀ọ́?",
+      "summary": "OpenAI àti Anthropic ń tẹ Australia lórí àwọn òfin ẹ̀tọ́ àdàkọ fún ìdálẹ́kọ̀ọ́ AI. Èrò ByteWave: àwọn aṣẹ̀dá yẹ kí wọ́n ní ohùn tó ní ìtumọ̀ nínú bí a ṣe ń lo iṣẹ́ wọn."
     }
   }
 }

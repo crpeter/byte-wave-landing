@@ -1,0 +1,55 @@
+---
+layout: "localized-editorial"
+lang: "da"
+translation_key: "how-to-check-ai-generated-photos-videos"
+permalink: "/da/blog/how-to-check-ai-generated-photos-videos.html"
+published_on: "2026-09-19"
+updated_on: "2026-09-19"
+published_label: "Udgivet"
+display_date: "19. september 2026"
+section_tag: "perspective"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=seo_ai_media_check&mt=8"
+show_article_cta: false
+source_updated_on: "2026-09-19"
+display_source_update: "19. september 2026"
+updated_label: "Opdateret"
+publisher_note: "Udgivet af ByteWave, som udvikler den app, der omtales her."
+social_image: "/assets/social/how-to-check-ai-generated-photos-videos.jpg"
+image_alt: "Hvorfor vi har brug for værktøjer til at kontrollere AI-medier. Tilgængelig dokumentation, tydelige begrænsninger og privatliv."
+article_title: "Hvorfor vi har brug for værktøjer til at kontrollere AI-genererede billeder og videoer"
+seo_title: "Hvorfor vi har brug for værktøjer til at kontrollere AI-medier"
+description: "Det er let at skabe syntetiske medier. Folk har brug for tilgængelige værktøjer, der respekterer privatlivet, til at undersøge deres oprindelse, forstå dokumentationen og erkende usikkerhed."
+---
+<p class="lead">Når man gør syntetiske medier lette at skabe, bør man investere tilsvarende i at hjælpe folk med at forstå det, de modtager. Vi mener, at værktøjer til at undersøge medier bør være tilgængelige, respektere privatlivet og forklare deres dokumentation tydeligt. Det er en del af det, vi bygger i ByteWave.</p>
+    <p class="quick-links"><a href="#check">Hvorfor kontekst stadig betyder noget</a><a href="#tools">Hvorfor tilgængelige kontrolværktøjer er vigtige</a><a href="#bytewave">Prøv ByteWave-vejledningen</a></p>
+
+    <h2 id="check">Folk har brug for dokumentation, ikke endnu et skråsikkert svar</h2>
+    <p>Forestil dig, at du modtager et klip, der præsenteres som optagelser af en begivenhed i går. Der er to spørgsmål: Hvordan blev filen lavet, og understøtter den den historie, den ledsages af? Et værktøj, der kun besvarer det første, kan ikke afgøre det andet. Selv en kameraoptagelse kan være gamle optagelser delt med en ny billedtekst.</p>
+    <p>Derfor ønsker vi, at kontrolværktøjer supplerer kildeundersøgelser. Den oprindelige skaber, datoen, konteksten og understøttende dokumentation har stadig betydning. En nyttig brugerflade bør hjælpe nogen med at forstå den dokumentation, de har, uden at foregive at afklare spørgsmål, den ikke kan besvare.</p>
+
+    <h2>Hvad C2PA Content Credentials kan fortælle dig</h2>
+    <p>C2PA Content Credentials indeholder signerede erklæringer om en fils oprindelse og redigeringshistorik, som kan omfatte brug af AI. Validering kontrollerer oplysningernes integritet og forbindelse til mediefilen; den bekræfter ikke, at en scene fandt sted. Content Credentials er valgfrie, så deres fravær beviser hverken kameraoptagelse eller AI-generering. <a href="https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html">Kilde: C2PA's forklaring</a>.</p>
+    <p>Et nyttigt resultat besvarer et bestemt spørgsmål: Hvad oplyser den signerede registrering, og bestod den de relevante kontroller? »Har Content Credentials« er for bred en betegnelse til at besvare, om generativ AI blev brugt.</p>
+
+    <h2>Hvorfor en AI-detektor og en læser af Content Credentials er forskellige</h2>
+    <p>En detektors klassifikation er en vurdering. En læser af Content Credentials undersøger registrerede påstande og deres verificeringsstatus. Når du vælger et værktøj, så spørg, hvilken type resultat det giver, om dets score er kalibreret, og hvad det rapporterer, når dokumentation mangler. Gør ikke en procentsats til en sikkerhed, som værktøjet ikke har fastslået.</p>
+
+    <h2 id="tools">Folk har brug for tilgængelige måder at undersøge medier på</h2>
+    <p>Vores holdning er enkel: Hvis værktøjer gør det let at skabe syntetiske medier, bør folk også have tilgængelige måder at undersøge den vedhæftede dokumentation på. Det bør også gælde den, der modtager en besked fra familien, ikke kun en nyhedsredaktion eller en forensisk specialist.</p>
+    <p>Et nyttigt kontrolværktøj bør gøre tre ting tydelige: Hvad det undersøgte, hvilken dokumentation der understøtter resultatet, og hvad der stadig er ukendt. Et resultat uden en sikker konklusion er nyttig information. At skjule usikkerhed bag en dramatisk betegnelse som »ægte« eller »falsk« gør læserens næste beslutning vanskeligere.</p>
+    <p>Privatliv hører også til i den diskussion. Før du sender et personligt billede til en kontroltjeneste, bør du spørge, om upload er nødvendigt, hvad tjenesten gemmer, og om filen kan bruges til træning. Vælg en arbejdsgang, hvor du forstår datahåndteringen.</p>
+
+    <h2>Hvad hvis deling fjernede Content Credentials?</h2>
+    <p>C2PA dokumenterer, at Content Credentials kan blive adskilt fra medierne. Nogle implementeringer kan genfinde dem ved hjælp af understøttede vandmærker eller digitale fingeraftryk, men den mulighed findes ikke overalt. En almindelig kontrol af indlejrede Content Credentials bør ikke forveksles med en søgning efter alle mulige eksterne registreringer. <a href="https://c2pa.org/faqs/">Kilde: C2PA's forklaring af fjernede metadata</a>.</p>
+    <p>Det er en designudfordring for kontrolværktøjer: Manglende dokumentation kræver en ærlig forklaring. En fil bør ikke få en beroligende vurdering, blot fordi de oplysninger, der skal bruges til at vurdere den, ikke er tilgængelige.</p>
+
+    <h2 id="bytewave">Sådan omsætter vi princippet i ByteWave</h2>
+    <p>Vores <a href="/tutorials/check-c2pa-content-credentials/">vejledning til C2PA Content Credentials</a> gennemgår import af et billede eller en video, åbning af oprindelsesbadget og fortolkning af resultatet. Den forklarer også, hvorfor en ByteWave-eksportsignatur og en kildes erklæring om AI-generering besvarer forskellige spørgsmål.</p>
+    <div class="callout"><h2>Start med én fil</h2><p>Find et billede eller en video, du vil undersøge, og følg de skriftlige trin.</p><a class="button" href="/tutorials/check-c2pa-content-credentials/">Kontrollér Content Credentials i ByteWave</a></div>
+    <p>Se vores <a href="/blog/reduce-ai-videos-facebook-feed.html" hreflang="en">Facebook-guide</a> <small lang="en">(English)</small> og <a href="/blog/reduce-ai-content-tiktok-feed.html" hreflang="en">TikTok-guide</a> <small lang="en">(English)</small>for indstillinger til dit feed. Ved spørgsmål om at give en agent adgang til dine konti kan du læse vores <a href="/blog/meta-muse-privacy-security.html" hreflang="en">guide til privatliv og sikkerhed i Meta Muse</a> <small lang="en">(English)</small>.</p>
+
+    <div class="callout">
+        <h2>Udforsk ByteWave</h2>
+        <p>Gratis værktøjer til medieredigering og dokumentation af oprindelse til understøttede Apple-enheder.</p>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&amp;ct=seo_ai_media_check&amp;mt=8">Hent ByteWave gratis</a>
+    </div>

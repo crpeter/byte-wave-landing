@@ -15,7 +15,13 @@
     "provenance-guide": "Udhëzues për prejardhjen e përmbajtjes",
     "ai-media": "AI dhe media",
     "platform-control-opinion": "Kontrolli i platformave dhe opinion",
-    "opinion": "Opinion"
+    "opinion": "Opinion",
+    "ai-media-guide": "Udhëzues për përmbajtjen mediatike me IA",
+    "perspective": "Këndvështrim",
+    "provenance": "Prejardhje",
+    "newsroom-guide": "Udhëzues për redaksitë",
+    "privacy-opinion": "Opinion për privatësinë",
+    "creator-opinion": "Opinion i krijuesve"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Askush nuk e zgjodhi zotin tuaj makinë.",
       "summary": "Pretendimet e raportuara të Max Tegmark për Anthropic, kufijtë e konsultimit publik dhe pse premtimet për sigurinë e IA-së nuk zëvendësojnë kontrollin demokratik."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "A mund të kontrolloni nëse një video është krijuar me IA pa e ngarkuar?",
+      "summary": "Kontrolloni lokalisht me ByteWave regjistrimet Content Credentials të integruara dhe të mbështetura. Mësoni çfarë mund të tregojnë provat, çfarë mbetet e pasigurt dhe kur ju duhet skedari origjinal."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Pse na duhen mjete për të kontrolluar fotot dhe videot e krijuara me IA",
+      "summary": "Krijimi i përmbajtjes mediatike sintetike është i lehtë. Njerëzve u duhen mjete të arritshme që respektojnë privatësinë për të shqyrtuar origjinën, për të kuptuar provat dhe për të dalluar pasigurinë."
+    },
+    "/blog/provenance.html": {
+      "title": "Prejardhje, jo pozicion i privilegjuar",
+      "summary": "Çfarë mund të përcaktojnë eksportet e nënshkruara për origjinën dhe integritetin e skedarit — dhe pse prejardhja nuk mund të provojë se një ngjarje e paraqitur është e vërtetë."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Cilat mjete i ndihmojnë redaksitë të kontrollojnë nëse përmbajtja mediatike është krijuar me IA?",
+      "summary": "Krahasoni ByteWave, Content Credentials Verify dhe InVID-WeVerify. Çfarë mund t’ju tregojnë për një foto ose video?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Nëse gjithçka është “Krijuar me IA”, çfarë na tregon vërtet etiketa?",
+      "summary": "Një filtër, një fytyrë e zëvendësuar dhe një skenë e sajuar kanë nevojë për etiketa që shpjegojnë çfarë ka ndryshuar."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Kur filloi një filtër të ndryshonte atë që ndodhi?",
+      "summary": "Ndryshimi i atmosferës së një fotoje dhe shpikja e veshjes së dikujt meritojnë shpjegime të ndryshme."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "A e mbron vërtet një emoji fytyrën e fëmijës suaj në Facebook?",
+      "summary": "Vendosni një zemër mbi fytyrën e fëmijës suaj. Ndjekësit shohin zemrën. Por çfarë pa Meta fillimisht?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Aksesi në foto është më shumë sesa akses në foto.",
+      "summary": "Aksesi në foto mund t’i lejojë IA-së të nxjerrë më shumë përfundime sesa keni synuar të ndani. Çfarë tregon kërkimi i ri për telefonat inteligjentë dhe pse redaktimi lokal ka rëndësi."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Nuk e postuat. Facebook përsëri mund ta analizojë.",
+      "summary": "Të mos postosh një foto dhe ta mbash larg Meta-s janë zgjedhje të ndryshme. Ja çfarë ju kërkojnë të lejoni sugjerimet nga galeria."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Ju e krijuat. A duhet të lejohen kompanitë e IA-së ta përdorin për trajnim?",
+      "summary": "OpenAI dhe Anthropic po ushtrojnë presion ndaj Australisë për rregullat e së drejtës së autorit në trajnimin e IA-së. Qëndrimi i ByteWave: krijuesit meritojnë të kenë një zë real në mënyrën si përdoret puna e tyre."
     }
   }
 }

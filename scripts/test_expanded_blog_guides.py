@@ -11,6 +11,16 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'check-ai-video-without-uploading',
+    'how-to-check-ai-generated-photos-videos',
+    'provenance',
+    'tools-newsrooms-check-ai-generated-media',
+    'facebook-ai-labels-filters-generated-images',
+    'when-ai-filters-change-what-happened',
+    'does-emoji-protect-child-face-facebook',
+    'photo-access-ai-privacy-inferences',
+    'facebook-camera-roll-unposted-photos',
+    'ai-training-creator-consent',
     'anthropic-tegmark-democratic-control',
     'google-schools-ai-search-access',
     'edit-videos-no-account-iphone',
@@ -74,7 +84,8 @@ def main():
             for link in Article(raw).links:
                 href = link.get('href', '')
                 if href.startswith(f'/{lang}/blog/'):
-                    assert href == f'/{lang}/blog/' or href in urls, (lang, href)
+                    target = urlsplit(href).path
+                    assert target == f'/{lang}/blog/' or target in urls, (lang, href)
         for slug in SLUGS:
             source = SOURCE / lang / 'blog' / f'{slug}.html'
             translated = Article(body(source))
@@ -147,7 +158,8 @@ def main():
                 article_links = {a.get('href') for a in article.links}
                 assert f'/{lang}/tutorials/check-c2pa-content-credentials/' in article_links, (lang, 'English C2PA tutorial')
                 assert f'/{lang}/blog/does-removing-metadata-remove-ai-labels.html' in article_links, (lang, 'English metadata guide')
-                assert '/blog/check-ai-video-without-uploading.html' in article_links, (lang, 'missing related-reading fallback')
+                assert f'/{lang}/blog/check-ai-video-without-uploading.html' in article_links, (lang, 'missing localized related guide')
+                assert '/blog/check-ai-video-without-uploading.html' not in article_links, (lang, 'stale English related guide')
             if slug == 'slow-motion-video-iphone-free':
                 assert len(re.findall(r'<div class="step">', body(source))) == 5, (lang, 'missing slow-motion step')
                 assert translated.counts['div'] == english[slug].counts['div'], (lang, 'incomplete step/callout structure')

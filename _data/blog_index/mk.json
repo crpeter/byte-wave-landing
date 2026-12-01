@@ -15,7 +15,13 @@
     "provenance-guide": "Водич за потеклото на содржината",
     "ai-media": "ВИ и медиуми",
     "platform-control-opinion": "Контрола на платформите и мислење",
-    "opinion": "Мислење"
+    "opinion": "Мислење",
+    "ai-media-guide": "Водич за медиуми создадени со ВИ",
+    "perspective": "Гледиште",
+    "provenance": "Потекло",
+    "newsroom-guide": "Водич за редакции",
+    "privacy-opinion": "Мислење за приватноста",
+    "creator-opinion": "Мислење на автори"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Никој не го избрал вашиот машински бог.",
       "summary": "Наводите на Макс Тегмарк за Anthropic, границите на јавните консултации и зошто ветувањата за безбедна ВИ не ја заменуваат демократската контрола."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Можете ли да проверите дали видеото е создадено со ВИ без да го прикачите?",
+      "summary": "Проверете ги поддржаните вградени записи за потекло Content Credentials локално со ByteWave. Дознајте што можат да покажат доказите, што останува неизвесно и кога ви треба оригиналната датотека."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Зошто ни требаат алатки за проверка на фотографии и видеа генерирани со ВИ",
+      "summary": "Создавањето синтетички медиуми е лесно. На луѓето им требаат достапни алатки што ја почитуваат приватноста за да го испитаат нивното потекло, да ги разберат доказите и да ја препознаат неизвесноста."
+    },
+    "/blog/provenance.html": {
+      "title": "Потекло, а не истакнатост",
+      "summary": "Што можат да утврдат потпишаните извози за потеклото и интегритетот на датотеката — и зошто записот за потекло не може да докаже дека прикажаниот настан е вистински."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Кои алатки им помагаат на редакциите да проверат дали медиумите се генерирани со ВИ?",
+      "summary": "Споредете ги ByteWave, Content Credentials Verify и InVID-WeVerify. Што можат да ви кажат за фотографија или видео?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Ознаките за ВИ на Facebook: уредено или целосно генерирано?",
+      "summary": "Филтер, заменето лице и измислена сцена бараат ознаки што објаснуваат што се променило."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Филтрите со ВИ на Facebook: кога измените ја менуваат сцената",
+      "summary": "Менувањето на расположението на фотографијата и измислувањето што некој носел заслужуваат различни објаснувања."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Дали емоџито навистина го штити лицето на вашето дете на Facebook?",
+      "summary": "Ставате срце врз лицето на вашето дете. Следбениците го гледаат срцето. Но што успеа Meta да види претходно?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Што може да научи ВИ од пристапот до фотографии?",
+      "summary": "Пристапот до фотографии може да ѝ овозможи на ВИ да заклучи повеќе отколку што сте сакале да споделите. Што покажува новото истражување за паметни телефони и зошто е важно локалното уредување."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Не го објавивте. Facebook сепак може да го анализира.",
+      "summary": "Да не објавите фотографија и да ја држите подалеку од Meta се различни избори. Еве што бараат да дозволите предлозите од галеријата."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Вие го создадовте. Дали компаниите за ВИ треба да смеат да обучуваат со него?",
+      "summary": "OpenAI и Anthropic вршат притисок врз Австралија за правилата за авторски права при обука на ВИ. Ставот на ByteWave: авторите заслужуваат вистински глас за тоа како се користат нивните дела."
     }
   }
 }

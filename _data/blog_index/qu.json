@@ -15,7 +15,13 @@
     "provenance-guide": "Maymanta hamusqanmanta yachachiq",
     "ai-media": "AI hinaspa willakuykuna",
     "platform-control-opinion": "Plataformakunapa kamachiynin hinaspa yuyay",
-    "opinion": "Yuyay"
+    "opinion": "Yuyay",
+    "ai-media-guide": "AI wankikunamanta pusaq",
+    "perspective": "Qhawariy",
+    "provenance": "Maymanta hamusqan",
+    "newsroom-guide": "Willakuy ruraqkunapaq pusaq",
+    "privacy-opinion": "Sapanchasqa willakuykunamanta yuyay",
+    "creator-opinion": "Ruraqkunapa yuyaynin"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Mana pipas makina diosniykichikta akllarqanchu.",
       "summary": "Max Tegmarkpa Anthropicmanta nisqankuna, llaqtapa rimayninta uyarinapaq saywakuna, hinallataq imarayku AI waqaychaymanta promesakuna demokratiku kamachiyta mana rantiyta atinkuchu."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "¿Mana Internetman Apachispa Huk Videota AI Ruwasqanchu Kaqta Qhawariyta Atinkichu?",
+      "summary": "ByteWavewan dispositivoykipi yanapasqa, fayil ukhupi kaq Content Credentials nisqakunata qhawariy. Yachay imatachus prueban rikuchiyta atin, imachus mana yachasqa kachkan, hayk'aqchus qallariy fayilta munanki."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Imaraykutaq AI Ruwasqan Fotokunata Videokunatapas Qhawariq Ruwanakunata Munanchik",
+      "summary": "Rurasqa wankikunata paqarichiyqa facilmi. Runakunaqa mana sasa tariy, sapanchasqa willakuykunata yupaychaq ruwanakunata munanku, maymanta hamusqanta qhawarinankupaq, pruebata entiendenankupaq, mana yachasqata riqsinankupaq."
+    },
+    "/blog/provenance.html": {
+      "title": "Maymanta hamusqan, mana ñawpaqpi rikuriyllanchu",
+      "summary": "Firmasqa lluqsichiykuna fayilpa maymanta hamusqanmanta, mana tikrasqa kasqanmanta imata takyachiyta atinku—hinaspa imarayku maymanta hamusqan mana rikuchisqa suceso chiqap kasqanta takyachinchu."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "¿Ima Ruwanakunataq Willakuy Ruraqkunata Wankikuna AIwan Ruwasqachu Kaqta Qhawarinankupaq Yanapan?",
+      "summary": "ByteWave, Content Credentials Verify, InVID-WeVerify nisqakunata tupachiy. ¿Huk fotomanta utaq videomanta imata willasuyta atinku?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Llapa Ima “AIwan Ruwasqa” Kaptinqa, ¿Sutichaqqa Imatataq Chiqapta Willawanchik?",
+      "summary": "Huk filtro, huk rantichisqa uya, huk rurasqa escenapas ima tikrasqanta sut'inchaq sutichaqkunata munanku."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "¿Hayk'aqmanta Huk Filtro Pasasqata Tikrayta Qallarirqan?",
+      "summary": "Fotopa imayna rikukuyninta tikray, huk runapa p'achasqanta musuqmanta ruraywanqa huk sut'inchaykunata munanku."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "¿Huk Emoji Wawaykipa Uyanta Facebookpi Chiqapta Hark'anchu?",
+      "summary": "Wawaykipa uyan patapi huk sunquta churanki. Qatiqniykikunaqa sunquta rikunku. Ichaqa ¿Meta imatataq ñawpaqta rikuyta atirqan?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Fotokunaman Yaykuyqa Fotokunaman Yaykuyllamanta Aswanmi.",
+      "summary": "Fotokunaman yaykuyqa AIta rakiyta munasqaykimanta aswan yuyaykunaman chayanapaq yanapanman. Ima musuq smartphone investigacion rikuchin, imarayku dispositivoykipi allichay chaniyuq."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Mana Willarqankichu. Facebookqa Chayta Qhawariyta Atinraq.",
+      "summary": "Fotota mana willay, Metamanta karupi waqaychaywanqa huk akllaykunam. Kaymi telefonopa fotokunamanta propuestakuna saqinaykipaq mañakusqanku."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Qan Ruwarqanki. ¿AI Empresakuna Chaywan Yachachinankupaq Atiyniyuq Kanankuchu?",
+      "summary": "OpenAI, Anthropicpas Australiata tanqachkanku AI yachachinapaq ruraqpa derechonmanta kamachiykunata tikrananpaq. ByteWavepa yuyaynin: ruraqkunaqa llamk'asqanku imayna llamk'achisqa kananpi chiqap chaniyuq rimayniyuq kananku."
     }
   }
 }

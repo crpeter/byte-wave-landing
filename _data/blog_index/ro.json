@@ -15,7 +15,13 @@
     "provenance-guide": "Ghid despre proveniență",
     "ai-media": "AI și media",
     "platform-control-opinion": "Controlul platformelor și opinie",
-    "opinion": "Opinie"
+    "opinion": "Opinie",
+    "ai-media-guide": "Ghid pentru conținut media generat de IA",
+    "perspective": "Perspectivă",
+    "provenance": "Proveniență",
+    "newsroom-guide": "Ghid pentru redacții",
+    "privacy-opinion": "Opinie despre confidențialitate",
+    "creator-opinion": "Opinia creatorilor"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Nimeni nu v-a ales zeul-mașină.",
       "summary": "Afirmațiile relatate ale lui Max Tegmark despre Anthropic, limitele consultării publice și de ce promisiunile de siguranță a IA nu înlocuiesc controlul democratic."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Poți verifica dacă un videoclip este generat de IA fără să-l încarci?",
+      "summary": "Verifică local înregistrările Content Credentials încorporate și acceptate de ByteWave. Află ce pot arăta dovezile, ce rămâne incert și când ai nevoie de fișierul original."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "De ce avem nevoie de instrumente pentru verificarea fotografiilor și videoclipurilor generate de IA",
+      "summary": "Crearea conținutului media sintetic este ușoară. Oamenii au nevoie de instrumente accesibile, care respectă confidențialitatea, pentru a-i examina originea, a înțelege dovezile și a recunoaște incertitudinea."
+    },
+    "/blog/provenance.html": {
+      "title": "Proveniență, nu vizibilitate privilegiată",
+      "summary": "Ce pot stabili exporturile semnate despre originea și integritatea fișierelor — și de ce proveniența nu poate dovedi că un eveniment reprezentat este real."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Ce instrumente ajută redacțiile să verifice dacă un conținut media este generat de IA?",
+      "summary": "Compară ByteWave, Content Credentials Verify și InVID-WeVerify. Ce îți pot spune despre o fotografie sau un videoclip?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Dacă totul este „Creat cu IA”, ce ne spune de fapt eticheta?",
+      "summary": "Un filtru, o față înlocuită și o scenă inventată au nevoie de etichete care să explice ce s-a schimbat."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Când a început un filtru să schimbe ceea ce s-a întâmplat?",
+      "summary": "Schimbarea atmosferei unei fotografii și inventarea hainelor purtate de cineva merită explicații diferite."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Un emoji chiar protejează fața copilului tău pe Facebook?",
+      "summary": "Pui o inimă peste fața copilului tău. Urmăritorii văd inima. Dar ce a putut vedea Meta mai întâi?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Accesul la fotografii înseamnă mai mult decât acces la fotografii.",
+      "summary": "Accesul la fotografii îi poate permite IA să deducă mai mult decât ai intenționat să împărtășești. Ce arată noile cercetări despre smartphone-uri și de ce contează editarea locală."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Nu ai publicat-o. Facebook o poate analiza totuși.",
+      "summary": "A nu publica o fotografie și a o ține departe de Meta sunt alegeri diferite. Iată ce îți cer să permiți sugestiile din galerie."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Tu ai creat-o. Ar trebui companiile de IA să o poată folosi la antrenare?",
+      "summary": "OpenAI și Anthropic fac presiuni asupra Australiei în privința regulilor de drepturi de autor pentru antrenarea IA. Opinia ByteWave: creatorii merită un cuvânt real de spus în felul în care le este folosită munca."
     }
   }
 }

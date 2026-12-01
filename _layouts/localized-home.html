@@ -1,3 +1,4 @@
+{%- assign provenance_article = site.pages | where: 'translation_key', 'provenance' | where: 'lang', page.lang | first -%}
 {%- assign locale_pages = site.pages | where: "lang", page.lang -%}
 {%- assign local_blog = locale_pages | where: 'translation_key', 'blog-index' | first -%}
 {%- if local_blog.blog_coverage == 'partial' -%}
@@ -590,7 +591,7 @@
         <div>
             <h3>{{ h.credentials.signed | escape }}</h3>
             <p>{{ h.credentials.signed_desc | escape }}</p>
-            <a href="{{ blog_base | relative_url }}provenance.html#signed-exports"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.credentials.signed_link | escape }}</a>
+            <a href="{{ provenance_article.url | default: '/blog/provenance.html' | relative_url }}#signed-exports"{% unless provenance_article %} hreflang="en"{% endunless %}>{{ h.credentials.signed_link | escape }}</a>
         </div>
     </div>
     <p class="credentials-note">{{ h.credentials.caveat | escape }}</p>
@@ -636,7 +637,7 @@
         {{ h.privacy.local | escape }} <strong>{{ h.privacy.sharing | escape }}</strong>
     </p>
     <p>
-        {{ h.privacy.stamp | escape }} <a href="{{ blog_base | relative_url }}provenance.html#signed-exports"{% unless local_blog %} hreflang="en"{% endunless %}>{{ h.privacy.stamp_link | escape }}</a>
+        {{ h.privacy.stamp | escape }} <a href="{{ provenance_article.url | default: '/blog/provenance.html' | relative_url }}#signed-exports"{% unless provenance_article %} hreflang="en"{% endunless %}>{{ h.privacy.stamp_link | escape }}</a>
     </p>
     <p><a href="{{ guide.url | default: '/blog/best-video-editor-privacy-no-upload.html' | relative_url }}">{{ h.privacy.guide | escape }} →</a></p>
 </section>

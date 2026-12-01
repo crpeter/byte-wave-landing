@@ -15,7 +15,13 @@
     "provenance-guide": "Jagorar asalin abun ciki",
     "ai-media": "AI da kafofin watsa labarai",
     "platform-control-opinion": "Ikon dandamali da ra’ayi",
-    "opinion": "Ra’ayi"
+    "opinion": "Ra’ayi",
+    "ai-media-guide": "Jagorar kafofin AI",
+    "perspective": "Ra'ayi",
+    "provenance": "Asalin fayil",
+    "newsroom-guide": "Jagorar ɗakunan labarai",
+    "privacy-opinion": "Ra’ayi kan sirri",
+    "creator-opinion": "Ra’ayin masu ƙirƙira"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Babu wanda ya zaɓi allahn na’urarku.",
       "summary": "Zargin Max Tegmark game da Anthropic da aka ruwaito, iyakokin neman ra’ayin jama’a, da dalilin da alkawarin tsaron AI ba ya maye gurbin ikon dimokuraɗiyya."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Za Ka Iya Bincika Ko AI Ne Ya Samar da Bidiyo Ba Tare da Loda Shi Ba?",
+      "summary": "Bincika Content Credentials masu goyon baya da ke cikin fayil a kan na'urarka da ByteWave. Koyi abin da shaidar za ta nuna, abin da ba a tabbatar ba, da lokacin da kake buƙatar fayil na asali."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Dalilin da Muke Buƙatar Kayan Binciken Hotuna da Bidiyoyin da AI Ya Samar",
+      "summary": "Ƙirƙirar kafofin roba abu ne mai sauƙi. Mutane suna buƙatar kayan aiki masu sauƙin samu waɗanda suke mutunta sirri don bincika asalinsu, fahimtar shaidar, da gane rashin tabbaci."
+    },
+    "/blog/provenance.html": {
+      "title": "Asalin abu, ba shahararsa ba",
+      "summary": "Abin da fitarwar da aka sanya wa hannu za ta iya tabbatarwa game da asalin fayil da sahihancinsa—da dalilin da tarihin asali ba zai tabbatar da cewa abin da aka nuna na gaske ne ba."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Waɗanne Kayan Aiki Ne Ke Taimaka wa Ɗakunan Labarai Su Bincika Ko AI Ne Ya Samar da Hotuna da Bidiyo?",
+      "summary": "Kwatanta ByteWave, Content Credentials Verify, da InVID-WeVerify. Me za su iya gaya maka game da hoto ko bidiyo?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Alamomin AI na Facebook: An Gyara Ne Ko An Samar da Shi Gaba Ɗaya?",
+      "summary": "Tace hoto, maye gurbin fuska, da yanayin da aka ƙirƙira suna buƙatar alamomin da ke bayyana abin da aka canja."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Matatun AI na Facebook: Lokacin da Gyare-gyare Suke Canja Yanayin Hoton",
+      "summary": "Canja yanayin hoto da ƙirƙirar abin da wani ya saka sun cancanci bayanai daban-daban."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Shin Emoji Yana Kare Fuskar Ɗanka da Gaske a Facebook?",
+      "summary": "Ka sa zuciya a kan fuskar ɗanka. Masu bibiyarka suna ganin zuciyar. Amma me Meta ta fara gani?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Me AI Zai Iya Koya Daga Samun Damar Shiga Hotuna?",
+      "summary": "Damar shiga hotuna na iya ba AI damar gano fiye da abin da ka yi niyyar rabawa. Abin da sabon binciken wayoyin hannu yake nunawa, da dalilin muhimmancin gyara a na'urarka."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Ba Ka Wallafa Shi Ba. Facebook Zai Iya Nazarinsa Duk da Haka.",
+      "summary": "Rashin wallafa hoto da nisanta shi daga Meta zaɓuɓɓuka ne daban. Ga abin da shawarwarin kundin hotuna suke neman ka ba da izini a yi."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Kai Ka Ƙirƙire Shi. Shin Ya Kamata Kamfanonin AI Su Sami Damar Yin Horo da Shi?",
+      "summary": "OpenAI da Anthropic suna matsa wa Australiya kan ƙa'idodin haƙƙin mallaka na horar da AI. Ra'ayin ByteWave: masu ƙirƙira sun cancanci samun muhimmiyar magana kan yadda ake amfani da aikinsu."
     }
   }
 }

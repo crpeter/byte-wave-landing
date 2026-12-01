@@ -15,7 +15,13 @@
     "provenance-guide": "មគ្គុទ្ទេសក៍អំពីប្រភពមាតិកា",
     "ai-media": "AI និងប្រព័ន្ធផ្សព្វផ្សាយ",
     "platform-control-opinion": "ការគ្រប់គ្រងរបស់វេទិកា និងមតិយោបល់",
-    "opinion": "មតិ"
+    "opinion": "មតិ",
+    "ai-media-guide": "មគ្គុទ្ទេសក៍ស្តីពីមេឌៀ AI",
+    "perspective": "ទស្សនៈ",
+    "provenance": "ប្រភពដើម",
+    "newsroom-guide": "មគ្គុទ្ទេសក៍សម្រាប់បន្ទប់ព័ត៌មាន",
+    "privacy-opinion": "មតិយោបល់អំពីឯកជនភាព",
+    "creator-opinion": "មតិយោបល់របស់អ្នកបង្កើត"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "គ្មាននរណាបោះឆ្នោតជ្រើសរើសព្រះម៉ាស៊ីនរបស់អ្នកទេ។",
       "summary": "ការអះអាងរបស់ Max Tegmark អំពី Anthropic តាមសារព័ត៌មាន ដែនកំណត់នៃការពិគ្រោះជាមួយសាធារណជន និងមូលហេតុដែលសន្យាសុវត្ថិភាព AI មិនអាចជំនួសការត្រួតពិនិត្យតាមបែបប្រជាធិបតេយ្យ។"
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "តើអាចពិនិត្យថាវីដេអូត្រូវបានបង្កើតដោយ AI ដោយមិនបង្ហោះវាបានទេ?",
+      "summary": "ពិនិត្យ Content Credentials ដែលបានបង្កប់ និងមានទម្រង់ដែលគាំទ្រ នៅលើឧបករណ៍ផ្ទាល់ដោយប្រើ ByteWave។ ស្វែងយល់ថាភស្តុតាងអាចបង្ហាញអ្វី អ្វីនៅមិនទាន់ច្បាស់ និងពេលណាដែលអ្នកត្រូវការឯកសារដើម។"
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "ហេតុអ្វីយើងត្រូវការឧបករណ៍ពិនិត្យរូបថត និងវីដេអូដែលបង្កើតដោយ AI",
+      "summary": "ការបង្កើតមេឌៀសំយោគគឺងាយស្រួល។ មនុស្សត្រូវការឧបករណ៍ដែលងាយប្រើប្រាស់ និងគោរពឯកជនភាព ដើម្បីពិនិត្យប្រភពដើម យល់ពីភស្តុតាង និងស្គាល់ភាពមិនប្រាកដប្រជា។"
+    },
+    "/blog/provenance.html": {
+      "title": "ប្រភពដើម មិនមែនការលេចធ្លោ",
+      "summary": "អ្វីដែលឯកសារនាំចេញមានហត្ថលេខាអាចបញ្ជាក់អំពីប្រភព និងភាពពេញលេញមិនត្រូវបានកែប្រែរបស់ឯកសារ និងហេតុអ្វីប្រភពដើមមិនអាចបញ្ជាក់ថាព្រឹត្តិការណ៍ដែលបង្ហាញជាការពិត។"
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "តើឧបករណ៍ណាខ្លះជួយបន្ទប់ព័ត៌មានពិនិត្យថាមេឌៀត្រូវបានបង្កើតដោយ AI ឬទេ?",
+      "summary": "ប្រៀបធៀប ByteWave, Content Credentials Verify និង InVID-WeVerify។ តើវាអាចប្រាប់អ្នកអ្វីអំពីរូបថត ឬវីដេអូមួយ?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "បើអ្វីៗទាំងអស់ «បង្កើតដោយ AI» តើស្លាកនោះពិតជាប្រាប់យើងអ្វី?",
+      "summary": "តម្រង មុខដែលត្រូវបានជំនួស និងឈុតឆាកប្រឌិត ត្រូវការស្លាកដែលពន្យល់ថាអ្វីបានផ្លាស់ប្តូរ។"
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "តើតម្រងចាប់ផ្តើមផ្លាស់ប្តូរអ្វីដែលបានកើតឡើងតាំងពីពេលណា?",
+      "summary": "ការផ្លាស់ប្តូរអារម្មណ៍របស់រូបថត និងការប្រឌិតថានរណាម្នាក់បានពាក់អ្វី គួរតែមានការពន្យល់ខុសគ្នា។"
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "តើអ៊ីមូជីពិតជាការពារមុខកូនរបស់អ្នកនៅលើ Facebook ឬទេ?",
+      "summary": "អ្នកដាក់រូបបេះដូងលើមុខកូនរបស់អ្នក។ អ្នកតាមដានឃើញរូបបេះដូង។ ប៉ុន្តែតើ Meta បានឃើញអ្វីមុននោះ?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "ការចូលប្រើរូបថតគឺលើសពីការចូលប្រើរូបថត។",
+      "summary": "ការចូលប្រើរូបថតអាចឱ្យ AI សន្និដ្ឋានបានច្រើនជាងអ្វីដែលអ្នកមានបំណងចែករំលែក។ អ្វីដែលការស្រាវជ្រាវថ្មីអំពីស្មាតហ្វូនបង្ហាញ និងហេតុអ្វីការកែសម្រួលលើឧបករណ៍ផ្ទាល់សំខាន់។"
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "អ្នកមិនបានបង្ហោះវាទេ។ Facebook នៅតែអាចវិភាគវាបាន។",
+      "summary": "ការមិនបង្ហោះរូបថត និងការទុកវាឱ្យផុតពីការចូលប្រើរបស់ Meta ជាជម្រើសខុសគ្នា។ នេះជាអ្វីដែលការណែនាំពីវិចិត្រសាលរូបថតសុំឱ្យអ្នកអនុញ្ញាត។"
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "អ្នកបានបង្កើតវា។ តើក្រុមហ៊ុន AI គួរមានសិទ្ធិប្រើវាបណ្តុះបណ្តាលម៉ូដែលឬទេ?",
+      "summary": "OpenAI និង Anthropic កំពុងជំរុញអូស្ត្រាលីលើបទប្បញ្ញត្តិសិទ្ធិអ្នកនិពន្ធសម្រាប់ការបណ្តុះបណ្តាល AI។ ទស្សនៈរបស់ ByteWave៖ អ្នកបង្កើតសមនឹងមានសំឡេងសម្រេចដ៏មានន័យអំពីការប្រើប្រាស់ស្នាដៃរបស់ខ្លួន។"
     }
   }
 }

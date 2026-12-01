@@ -15,7 +15,13 @@
     "provenance-guide": "Vodnik po izvoru vsebine",
     "ai-media": "UI in mediji",
     "platform-control-opinion": "Nadzor platform in mnenje",
-    "opinion": "Mnenje"
+    "opinion": "Mnenje",
+    "ai-media-guide": "Vodič po medijskih vsebinah z UI",
+    "perspective": "Pogled",
+    "provenance": "Izvor",
+    "newsroom-guide": "Vodič za uredništva",
+    "privacy-opinion": "Mnenje o zasebnosti",
+    "creator-opinion": "Mnenje ustvarjalcev"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Nihče ni izvolil vašega strojnega boga.",
       "summary": "Navedbe Maxa Tegmarka o Anthropicu, meje javnega posvetovanja in zakaj obljube o varnosti umetne inteligence ne nadomestijo demokratičnega nadzora."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Ali lahko preverite, ali je video ustvarila UI, ne da bi ga naložili?",
+      "summary": "S programom ByteWave lokalno preverite podprte vdelane zapise Content Credentials. Spoznajte, kaj lahko pokažejo dokazi, kaj ostaja negotovo in kdaj potrebujete izvirno datoteko."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Zakaj potrebujemo orodja za preverjanje fotografij in videov, ustvarjenih z UI",
+      "summary": "Ustvarjanje sintetičnih medijskih vsebin je preprosto. Ljudje potrebujejo dostopna orodja, ki spoštujejo zasebnost, da lahko pregledajo izvor, razumejo dokaze in prepoznajo negotovost."
+    },
+    "/blog/provenance.html": {
+      "title": "Izvor, ne izpostavljenost",
+      "summary": "Kaj lahko podpisani izvozi ugotovijo o izvoru in celovitosti datoteke — in zakaj podatki o izvoru ne morejo dokazati, da je prikazani dogodek resničen."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Katera orodja pomagajo uredništvom preveriti, ali je medijsko vsebino ustvarila UI?",
+      "summary": "Primerjajte ByteWave, Content Credentials Verify in InVID-WeVerify. Kaj vam lahko povedo o fotografiji ali videu?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "Če je vse »Ustvarjeno z UI«, kaj nam oznaka sploh pove?",
+      "summary": "Filter, zamenjan obraz in izmišljen prizor potrebujejo oznake, ki pojasnijo, kaj se je spremenilo."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "Kdaj je filter začel spreminjati to, kar se je zgodilo?",
+      "summary": "Spreminjanje vzdušja fotografije in izmišljanje tega, kaj je nekdo nosil, si zaslužita različni pojasnili."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Ali emoji res zaščiti obraz vašega otroka na Facebooku?",
+      "summary": "Čez otrokov obraz postavite srček. Vaši sledilci vidijo srček. Toda kaj je Meta videla najprej?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Dostop do fotografij je več kot le dostop do fotografij.",
+      "summary": "Dostop do fotografij lahko UI omogoči sklepanje o več stvareh, kot ste jih nameravali deliti. Kaj kaže nova raziskava pametnih telefonov in zakaj je lokalno urejanje pomembno."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Niste je objavili. Facebook jo lahko vseeno analizira.",
+      "summary": "Neobjava fotografije in onemogočanje dostopa Meti sta različni odločitvi. Poglejte, kaj od vas zahtevajo predlogi iz galerije."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Vi ste ustvarili. Bi smela podjetja za UI to uporabiti za učenje?",
+      "summary": "OpenAI in Anthropic pritiskata na Avstralijo glede pravil avtorskih pravic pri učenju UI. Stališče ByteWave: ustvarjalci si zaslužijo dejanski vpliv na uporabo svojega dela."
     }
   }
 }

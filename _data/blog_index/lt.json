@@ -15,7 +15,13 @@
     "provenance-guide": "Turinio kilmės vadovas",
     "ai-media": "DI ir medijos",
     "platform-control-opinion": "Platformų kontrolė ir nuomonė",
-    "opinion": "Nuomonė"
+    "opinion": "Nuomonė",
+    "ai-media-guide": "DI medijos vadovas",
+    "perspective": "Požiūris",
+    "provenance": "Kilmė",
+    "newsroom-guide": "Vadovas redakcijoms",
+    "privacy-opinion": "Nuomonė apie privatumą",
+    "creator-opinion": "Kūrėjų nuomonė"
   },
   "card_order": [
     {
@@ -66,6 +72,46 @@
     {
       "href": "/blog/no-ai-label-does-not-mean-real.html",
       "tag": "ai-media"
+    },
+    {
+      "href": "/blog/check-ai-video-without-uploading.html",
+      "tag": "ai-media-guide"
+    },
+    {
+      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
+      "tag": "perspective"
+    },
+    {
+      "href": "/blog/provenance.html",
+      "tag": "provenance"
+    },
+    {
+      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
+      "tag": "newsroom-guide"
+    },
+    {
+      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/when-ai-filters-change-what-happened.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/does-emoji-protect-child-face-facebook.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/photo-access-ai-privacy-inferences.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/facebook-camera-roll-unposted-photos.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/ai-training-creator-consent.html",
+      "tag": "creator-opinion"
     }
   ],
   "cards": {
@@ -112,6 +158,46 @@
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Jūsų mašinų dievo niekas neišrinko.",
       "summary": "Pranešti Maxo Tegmarko teiginiai apie Anthropic, viešų konsultacijų ribos ir kodėl DI saugumo pažadai nepakeičia demokratinės kontrolės."
+    },
+    "/blog/check-ai-video-without-uploading.html": {
+      "title": "Ar galima patikrinti, ar vaizdo įrašas sukurtas DI, jo neįkeliant?",
+      "summary": "Naudodami „ByteWave“ savo įrenginyje patikrinkite palaikomus įterptus „Content Credentials“ kilmės įrašus. Sužinokite, ką gali parodyti duomenys, kas lieka neaišku ir kada reikia originalaus failo."
+    },
+    "/blog/how-to-check-ai-generated-photos-videos.html": {
+      "title": "Kodėl mums reikia įrankių DI sugeneruotoms nuotraukoms ir vaizdo įrašams tikrinti",
+      "summary": "Kurti sintetinę mediją paprasta. Žmonėms reikia prieinamų, privatumą gerbiančių įrankių jos kilmei tirti, duomenims suprasti ir neapibrėžtumui atpažinti."
+    },
+    "/blog/provenance.html": {
+      "title": "Kilmė, o ne matomumas",
+      "summary": "Ką pasirašyti eksportai gali patvirtinti apie failo kilmę ir vientisumą ir kodėl kilmės duomenys negali įrodyti, kad vaizduojamas įvykis tikras."
+    },
+    "/blog/tools-newsrooms-check-ai-generated-media.html": {
+      "title": "Kokie įrankiai padeda redakcijoms patikrinti, ar medija sugeneruota DI?",
+      "summary": "Palyginkite „ByteWave“, „Content Credentials Verify“ ir „InVID-WeVerify“. Ką jie gali pasakyti apie nuotrauką ar vaizdo įrašą?"
+    },
+    "/blog/facebook-ai-labels-filters-generated-images.html": {
+      "title": "„Facebook“ DI žymos: redaguota ar visiškai sugeneruota?",
+      "summary": "Filtrui, pakeistam veidui ir išgalvotai scenai reikia žymų, paaiškinančių, kas pasikeitė."
+    },
+    "/blog/when-ai-filters-change-what-happened.html": {
+      "title": "„Facebook“ DI filtrai: kai redagavimas pakeičia sceną",
+      "summary": "Nuotraukos nuotaikos keitimas ir išgalvojimas, ką žmogus vilkėjo, verti skirtingų paaiškinimų."
+    },
+    "/blog/does-emoji-protect-child-face-facebook.html": {
+      "title": "Ar jaustukas tikrai apsaugo jūsų vaiko veidą „Facebook“?",
+      "summary": "Uždėjote širdelę ant vaiko veido. Jūsų sekėjai mato širdelę. Bet ką „Meta“ pamatė pirmiau?"
+    },
+    "/blog/photo-access-ai-privacy-inferences.html": {
+      "title": "Ką DI gali sužinoti gavęs prieigą prie nuotraukų?",
+      "summary": "Prieiga prie nuotraukų gali leisti DI padaryti daugiau išvadų, nei ketinote atskleisti. Ką rodo naujas išmaniųjų telefonų tyrimas ir kodėl svarbus vietinis redagavimas."
+    },
+    "/blog/facebook-camera-roll-unposted-photos.html": {
+      "title": "Jūs to nepaskelbėte. „Facebook“ vis tiek gali tai analizuoti.",
+      "summary": "Nepaskelbti nuotraukos ir neleisti „Meta“ jos pasiekti — skirtingi pasirinkimai. Štai ką prašo leisti galerijos pasiūlymai."
+    },
+    "/blog/ai-training-creator-consent.html": {
+      "title": "Jūs tai sukūrėte. Ar DI bendrovėms turėtų būti leidžiama tuo mokyti modelius?",
+      "summary": "„OpenAI“ ir „Anthropic“ spaudžia Australiją dėl autorių teisių taisyklių DI mokymui. „ByteWave“ požiūriu, kūrėjai nusipelno realios įtakos tam, kaip naudojami jų darbai."
     }
   }
 }
