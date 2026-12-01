@@ -26,7 +26,14 @@
     "tiktok-guide": "Mwongozo wa TikTok",
     "ai-choice": "AI na uchaguzi",
     "product-documentation": "Nyaraka za bidhaa",
-    "youtube-guide": "Mwongozo wa YouTube"
+    "youtube-guide": "Mwongozo wa YouTube",
+    "vs-capcut": "dhidi ya CapCut",
+    "news": "Habari",
+    "comparison": "Ulinganisho",
+    "comparison-opinion": "Ulinganisho na maoni",
+    "feature-guide": "Mwongozo wa vipengele",
+    "new-feature": "Kipengele kipya",
+    "technical": "Kiufundi"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Huenda mtu huyo anayekuuzia kitu amezalishwa.",
       "summary": "TikTok inaweza kuzalisha mtangazaji na video ya bidhaa. Hilo kwa kweli linathibitisha nini kuhusu bidhaa?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Mbadala wa bure wa CapCut mwaka 2026: Hariri video ulizorekodi mwenyewe",
+      "summary": "Hariri video zako mwenyewe bila usajili wa ByteWave au alama ya maji kwenye video zinazohamishwa. Mwongozo wa kuhamia na tofauti iliyo wazi kati ya usaidizi wa uhariri na matukio yanayozalishwa."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "Je, CapCut hupakia video zako kwenye wingu? Unachopaswa kujua",
+      "summary": "Wakati vipengele vya wingu vya CapCut hupakia video, jinsi uhariri kwenye kifaa unavyotofautiana, na kile ByteWave huhifadhi kwenye kifaa chako."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "Je, CapCut imepigwa marufuku? Kilichotokea na mbadala wa kutumia",
+      "summary": "Kwa nini upatikanaji wa programu hubadilika, jinsi ya kuthibitisha hali ya sasa, na jinsi wabunifu wanavyoweza kupunguza hatari kwa utaratibu wa kazi."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave dhidi ya VN Video Editor: Vipengele vya bure, faragha na tafsiri (2026)",
+      "summary": "Linganisha video zinazohamishwa bila alama ya maji, usajili, uhariri wa fremu muhimu, madoido maalumu na tafsiri ya manukuu ya mfumo wa Apple."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Ulinganisho wa programu za uhariri wa video: ByteWave, CapCut, iMovie na InShot (2026)",
+      "summary": "Ulinganisho unaoweka wazi maslahi kuhusu taratibu za kazi, vipengele, mipaka ya faragha na majukwaa yanayotumika mwaka 2026."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave dhidi ya Meta: Video zako. Kifaa chako. Uamuzi wako.",
+      "summary": "Uhariri kwenye kifaa, udhibiti wa mbunifu na maswali yanayotokana na matangazo ya AI ya Meta na masharti yake ya kibiashara yaliyorekebishwa."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Uhariri wa video wa hali ya juu wa iPhone katika ByteWave: Fremu muhimu, tafsiri ya manukuu na madoido ya Metal",
+      "summary": "Jinsi manukuu yenye fremu muhimu, lugha za tafsiri za Apple zilizopakuliwa, shader zinazoweza kuhaririwa na jiometria inayoitikia sauti vinavyofanya kazi."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Jinsi ya kutengeneza vichujio maalumu vya video kwa AI na msimbo wa shader",
+      "summary": "Tazama msimbo wa kichujio chochote, eleza unachotaka kwa AI, kisha ubandike tena. Mwongozo wa hatua kwa hatua."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Vichujio vya jamii vimefika: Chapisha na ugundue madoido maalumu",
+      "summary": "Shiriki vichujio vyako maalumu vya shader na jamii ya ByteWave, au vinjari na uchukue madoido yaliyotengenezwa na wabunifu wengine."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Metal shader ni nini? Jinsi ByteWave inavyotumia GPU ya iPhone yako",
+      "summary": "Mtazamo wa mfumo wa kuandika programu za GPU unaoendesha vichujio vya ByteWave vinavyoweza kubadilishwa kwa msimbo."
     }
   }
 }

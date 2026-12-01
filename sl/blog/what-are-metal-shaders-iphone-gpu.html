@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "sl"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/sl/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Objavljeno"
+display_date: "26. aprila 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. oktobra 2026"
+updated_label: "Posodobljeno"
+publisher_note: "Trditve o izdelkih je pregledal ByteWave; primerjave odražajo njegov poslovni interes in niso neodvisne ocene."
+reading_time: "5 min branja"
+social_image: "/assets/og-image.jpg"
+image_alt: "Predogled za družbena omrežja z znamko ByteWave"
+article_title: "Kaj so senčila Metal? Kako ByteWave uporablja GPU vašega iPhona"
+seo_title: "Kaj so senčila Metal? Kako ByteWave uporablja GPU vašega iPhona"
+description: "Senčila Metal so programi, ki tečejo na GPU iPhona. Spoznajte, kako ByteWave z Applovim ogrodjem Metal obdeluje video učinke na napravi."
+---
+<p>Ko v večini urejevalnikov videa uporabite filter, se v ozadju zgodi nekaj, česar nikoli ne vidite. Aplikacija vzame vsako sličico videa, jo obdela z nekim algoritmom in vam pokaže rezultat. V večini aplikacij je ta algoritem črna skrinjica. V ByteWave je senčilo Metal, ki ga lahko dejansko berete in urejate.</p>
+
+  <h2>Kaj je Metal?</h2>
+
+  <p>Metal je Applovo ogrodje za programiranje GPU. Tako CPU kot GPU izvajata delo vzporedno, vendar je GPU posebej primeren za izvajanje podobnih operacij na številnih slikovnih pikah. Sličica 4K ima več kot osem milijonov slikovnih pik; GPU razporeja skupine niti za njihovo obdelavo, namesto da bi obdelal vsako slikovno piko hkrati.</p>
+
+  <p>Metal je na Applovih platformah nadomestil OpenGL in razvijalcem daje precej neposrednejši nadzor nad strojno opremo. Isto ogrodje poganja vrhunske igre in profesionalna ustvarjalna orodja na napravah Apple.</p>
+
+  <h2>Kaj je senčilo?</h2>
+
+  <p>Senčilo je majhen program, ki teče na GPU. Pri urejanju videa prejme barvo slikovne pike in vrne novo barvo. To je najosnovnejše načelo. Senčilo sivin prebere rdečo, zeleno in modro vrednost slikovne pike ter jih povpreči v eno sivo vrednost. Senčilo barvnega tona premakne odtenek. Senčilo zameglitve vzorči sosednje slikovne pike in jih združi.</p>
+
+  <p>Tukaj je majhen primer računske kode Metal. Predpostavlja vhodne in izhodne teksture enake velikosti; ponazarja sintakso Metal, ne vmesnika za lastne filtre ByteWave:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Vsaka nit obdela slikovno piko. Ali učinek dohaja predvajanje, je odvisno od naprave, ločljivosti in senčila. Applova <a href="https://developer.apple.com/metal/sample-code/">vzorčna koda Metal</a> vključuje primere obdelave slik z računskimi operacijami.</p>
+
+  <h2>Zakaj je to pomembno za urejanje videa</h2>
+
+  <p>Večina mobilnih urejevalnikov videa uporablja filtre z vnaprej prevedeno kodo, ki je ne morete videti ali spremeniti. Dobite filter »Starinsko« ali prednastavitev »Toplo« in morda z drsnikom prilagodite intenzivnost. To je vse. Ne veste, kaj filter dejansko dela, in ne morete spremeniti njegove osnovne logike.</p>
+
+  <p>ByteWave uporablja drugačen pristop. Vsak filter razkriva izvorno kodo senčila. Odprete lahko pogled kode in natančno vidite, kaj sivinski, impresionistični ali kateri koli drug filter dela na ravni slikovnih pik. Še pomembneje: to lahko spremenite.</p>
+
+  <h2>Kako ByteWave približa senčila uporabnikom</h2>
+
+  <p>Za uporabo ne potrebujete znanja grafičnega programiranja. Postopek ByteWave temelji na kopiranju reference senčila in lepljenju v asistenta UI, kot sta ChatGPT ali Claude. V preprosti angleščini opišete želeno, na primer »naj bo videti kot obledel film Kodachrome z zelo temnimi sencami«, UI pa napiše kodo senčila. Prilepite jo nazaj v ByteWave, predoglejte na svojih posnetkih in ponovite.</p>
+
+  <p>Tako delujejo tudi <a href="/sl/blog/community-filters-bytewave.html">filtri skupnosti</a>. Ko nekdo objavi filter, deli kodo senčila. Uporabite jo lahko nespremenjeno ali odprete kodo in jo vzamete za izhodišče za nekaj novega.</p>
+
+  <h2>Senčila, ki upoštevajo motiv</h2>
+
+  <p>ByteWave gre korak dlje in senčilom omogoča dostop do podatkov ogrodja Vision. Aplikacija lahko zazna motiv v videu in senčilu posreduje masko, zato lahko napišete učinke, ki motiv in ozadje obravnavajo različno. Učinek impresionistične slike na ozadju, medtem ko motiv ostane oster. Barvna obdelava motiva, medtem ko je ozadje razbarvano. Zameglitev, ki vpliva na vse razen obraza. Ti učinki so tradicionalno zahtevali ročno rotoskopiranje v After Effects.</p>
+
+  <h2>Tehnološka osnova</h2>
+
+  <p>Za tehnično radovedne: računska jedra Metal lahko berejo teksturo sličice, izvajajo operacije po slikovnih pikah in zapisujejo izhodno teksturo. Filtre je mogoče verižno povezati, maske motivov pa lahko zagotavljajo dodaten vhod. FRC, zameglitev gibanja in časovno zmanjševanje šuma v ByteWave pred predogledom zahtevajo korak lokalne obdelave.</p>
+
+  <p>ByteWave obdeluje učinke urejanja na napravi. Zmogljivost je odvisna od naprave, ločljivosti izseka in nastavitev učinkov.</p>
+
+  <div class="callout">
+    <h3>Oglejte si kodo. Spremenite kodo. Prilagodite jo sebi.</h3>
+    <p>Berite in urejajte kodo Metal filtrov ByteWave.</p>
+    <a href="/sl/#download" class="button">Prenesite brezplačno</a>
+  </div>
+
+  <p>Preberite tudi: <a href="/sl/blog/custom-video-filters-ai-tutorial.html">Ustvarite lastne filtre z UI</a> · <a href="/sl/blog/community-filters-bytewave.html">Filtri skupnosti</a></p>

@@ -559,3 +559,6 @@ check_expanded_provenance_batch()
 
 from test_expanded_feed_batch import main as check_expanded_feed_batch
 check_expanded_feed_batch()
+
+from test_expanded_editor_batch import main as check_expanded_editor_batch
+check_expanded_editor_batch()

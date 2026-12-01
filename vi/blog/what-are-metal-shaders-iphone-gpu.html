@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "vi"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/vi/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Đăng ngày"
+display_date: "26 tháng 4, 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18 tháng 10, 2026"
+updated_label: "Cập nhật ngày"
+publisher_note: "Các tuyên bố về sản phẩm đã được ByteWave xem xét; các so sánh phản ánh lợi ích thương mại của ByteWave và không phải đánh giá độc lập."
+reading_time: "5 phút đọc"
+social_image: "/assets/og-image.jpg"
+image_alt: "Ảnh xem trước trên mạng xã hội mang thương hiệu ByteWave"
+article_title: "Shader Metal là gì? Cách ByteWave dùng GPU iPhone của bạn"
+seo_title: "Shader Metal là gì? Cách ByteWave dùng GPU iPhone của bạn"
+description: "Shader Metal là chương trình chạy trên GPU iPhone. Tìm hiểu cách ByteWave dùng khung Metal của Apple để xử lý hiệu ứng video trên thiết bị."
+---
+<p>Khi bạn áp dụng bộ lọc trong phần lớn trình biên tập video, có điều diễn ra phía sau mà bạn không bao giờ thấy. Ứng dụng lấy từng khung hình video, xử lý qua một thuật toán rồi trả kết quả. Trong phần lớn ứng dụng, thuật toán đó là hộp đen. Trong ByteWave, nó là shader Metal mà bạn thực sự có thể đọc và chỉnh sửa.</p>
+
+  <h2>Metal là gì?</h2>
+
+  <p>Metal là khung lập trình GPU của Apple. CPU và GPU đều thực hiện công việc song song, nhưng GPU đặc biệt phù hợp để áp dụng thao tác tương tự trên nhiều điểm ảnh. Một khung hình 4K có hơn tám triệu điểm ảnh; GPU lập lịch các nhóm luồng để xử lý chúng, thay vì thực thi mọi điểm ảnh cùng một lúc.</p>
+
+  <p>Metal thay thế OpenGL trên nền tảng Apple và cho nhà phát triển quyền kiểm soát phần cứng trực tiếp hơn nhiều. Đây cũng là khung vận hành các trò chơi cao cấp và công cụ sáng tạo chuyên nghiệp trên thiết bị Apple.</p>
+
+  <h2>Shader là gì?</h2>
+
+  <p>Shader là chương trình nhỏ chạy trên GPU. Trong biên tập video, shader nhận màu của điểm ảnh làm đầu vào và xuất ra màu mới. Ở mức cơ bản nhất chỉ có vậy. Shader thang xám đọc các giá trị đỏ, lục và lam của điểm ảnh rồi lấy trung bình thành một giá trị xám. Shader nhuộm màu dịch chuyển sắc độ. Shader làm mờ lấy mẫu điểm ảnh lân cận rồi trộn chúng.</p>
+
+  <p>Sau đây là một ví dụ tính toán Metal nhỏ. Ví dụ giả định texture đầu vào và đầu ra có cùng kích thước; nó minh họa cú pháp Metal, không phải giao diện bộ lọc tùy chỉnh của ByteWave:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Mỗi luồng xử lý một điểm ảnh. Hiệu ứng có theo kịp phát lại hay không phụ thuộc vào thiết bị, độ phân giải và shader. <a href="https://developer.apple.com/metal/sample-code/">Mã mẫu Metal</a> của Apple có ví dụ xử lý ảnh bằng tính toán.</p>
+
+  <h2>Vì sao điều này quan trọng với biên tập video</h2>
+
+  <p>Phần lớn trình biên tập video di động áp dụng bộ lọc bằng mã biên dịch sẵn mà bạn không thể xem hoặc thay đổi. Bạn có bộ lọc “Cổ điển” hay mẫu “Ấm”, và có thể chỉnh cường độ bằng thanh trượt. Chỉ vậy thôi. Bạn không biết bộ lọc thực sự làm gì và không thể sửa logic bên dưới.</p>
+
+  <p>ByteWave có cách tiếp cận khác. Mỗi bộ lọc đều cho xem mã nguồn shader. Bạn có thể mở chế độ xem mã và thấy chính xác bộ lọc thang xám, bộ lọc ấn tượng hay bất kỳ hiệu ứng nào đang làm gì ở mức điểm ảnh. Quan trọng hơn, bạn có thể thay đổi nó.</p>
+
+  <h2>Cách ByteWave giúp mọi người tiếp cận shader</h2>
+
+  <p>Bạn không cần là lập trình viên đồ họa để sử dụng. Quy trình ByteWave được thiết kế quanh việc sao chép tài liệu tham chiếu shader và dán vào trợ lý AI như ChatGPT hoặc Claude. Bạn mô tả điều muốn bằng tiếng Anh thông thường, chẳng hạn “làm hình ảnh giống phim Kodachrome phai màu với vùng tối sâu mất chi tiết”, và AI viết mã shader. Dán lại vào ByteWave, xem trước trên cảnh quay rồi tiếp tục chỉnh.</p>
+
+  <p>Đó cũng là cách <a href="/vi/blog/community-filters-bytewave.html">bộ lọc cộng đồng</a> hoạt động. Khi ai đó đăng bộ lọc, họ chia sẻ mã shader. Bạn có thể dùng nguyên bản, hoặc mở mã và lấy đó làm điểm khởi đầu cho điều mới.</p>
+
+  <h2>Shader nhận biết chủ thể</h2>
+
+  <p>ByteWave tiến thêm một bước bằng cách cho shader truy cập dữ liệu khung Vision. Ứng dụng có thể phát hiện chủ thể trong video và truyền mặt nạ vào shader, để bạn viết hiệu ứng xử lý chủ thể và nền khác nhau. Hiệu ứng tranh ấn tượng ở nền trong khi chủ thể vẫn sắc nét. Chỉnh màu chủ thể trong khi nền giảm độ bão hòa. Làm mờ mọi thứ trừ khuôn mặt. Đây là những hiệu ứng trước kia thường đòi hỏi tách đối tượng thủ công theo từng khung hình trong After Effects.</p>
+
+  <h2>Nền tảng kỹ thuật</h2>
+
+  <p>Dành cho người tò mò về kỹ thuật: nhân tính toán Metal có thể đọc texture của khung hình, áp dụng thao tác theo từng điểm ảnh và ghi texture đầu ra. Có thể nối chuỗi bộ lọc, còn mặt nạ chủ thể cung cấp thêm đầu vào. FRC, làm mờ chuyển động và giảm nhiễu theo thời gian của ByteWave cần một bước xử lý cục bộ trước khi xem trước.</p>
+
+  <p>ByteWave xử lý hiệu ứng biên tập trên thiết bị. Hiệu năng phụ thuộc vào thiết bị, độ phân giải đoạn phim và cài đặt hiệu ứng.</p>
+
+  <div class="callout">
+    <h3>Xem mã. Chỉnh mã. Biến thành của riêng bạn.</h3>
+    <p>Đọc và chỉnh mã Metal bên trong bộ lọc ByteWave.</p>
+    <a href="/vi/#download" class="button">Tải miễn phí</a>
+  </div>
+
+  <p>Đọc thêm: <a href="/vi/blog/custom-video-filters-ai-tutorial.html">Tạo bộ lọc tùy chỉnh bằng AI</a> · <a href="/vi/blog/community-filters-bytewave.html">Bộ lọc cộng đồng</a></p>

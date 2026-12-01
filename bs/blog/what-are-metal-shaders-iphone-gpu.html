@@ -1,0 +1,56 @@
+---
+layout: "localized-editorial"
+lang: "bs"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/bs/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Objavljeno"
+display_date: "26. aprila 2026."
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. oktobra 2026."
+updated_label: "Ažurirano"
+publisher_note: "Tvrdnje o proizvodima pregledao je ByteWave; poređenja odražavaju komercijalni interes ByteWavea i nisu nezavisne recenzije."
+reading_time: "5 min čitanja"
+social_image: "/assets/og-image.jpg"
+image_alt: "ByteWave pregled za društvene mreže"
+article_title: "Šta su Metal shaderi? Kako ByteWave koristi grafički procesor vašeg iPhonea"
+seo_title: "Šta su Metal shaderi? Kako ByteWave koristi grafički procesor vašeg iPhonea"
+description: "Metal shaderi su programi koji rade na grafičkom procesoru iPhonea. Saznajte kako ByteWave koristi Appleov okvir Metal za obradu videoefekata na uređaju."
+---
+<p>Kada primijenite filter u većini videoeditora, u pozadini se događa nešto što nikada ne vidite. Aplikacija uzima svaku sličicu videa, obrađuje je nekim algoritmom i daje vam rezultat. U većini aplikacija taj algoritam je crna kutija. U ByteWaveu to je Metal shader koji zaista možete čitati i uređivati.</p>
+<h2>Šta je Metal?</h2>
+<p>Metal je Appleov okvir za GPU programiranje. I centralni i grafički procesori izvršavaju zadatke paralelno, ali GPU je posebno pogodan za primjenu sličnih operacija na mnogo piksela. Jedna 4K sličica ima više od osam miliona piksela; GPU raspoređuje grupe niti da ih obrade, umjesto da sve piksele obrađuje istovremeno.</p>
+<p>Metal je zamijenio OpenGL na Appleovim platformama i programerima daje mnogo direktniju kontrolu nad hardverom. To je isti okvir koji pokreće vrhunske igre i profesionalne kreativne alate na Apple uređajima.</p>
+<h2>Šta je shader?</h2>
+<p>Shader je mali program koji radi na GPU-u. U kontekstu uređivanja videa shader uzima boju piksela kao ulaz i daje novu boju kao izlaz. To je najosnovniji opis. Shader za sive tonove čita crvenu, zelenu i plavu vrijednost piksela i izračunava njihov prosjek kao jednu sivu vrijednost. Shader za toniranje pomjera nijansu. Shader za zamućenje uzorkuje susjedne piksele i miješa ih.</p>
+<p>Evo kratkog primjera računskog koda u Metalu. Pretpostavlja ulaznu i izlaznu teksturu iste veličine i ilustruje Metal sintaksu, a ne ByteWaveov interfejs za vlastite filtere:</p>
+<pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+<p>Svaka nit obrađuje jedan piksel. Može li efekat pratiti brzinu reprodukcije zavisi od uređaja, rezolucije i shadera. Appleovi <a href="https://developer.apple.com/metal/sample-code/">primjeri Metal koda</a> uključuju primjere obrade slika pomoću računskog koda.</p>
+<h2>Zašto je ovo važno za uređivanje videa</h2>
+<p>Većina mobilnih videoeditora primjenjuje filtere koristeći prethodno kompajliran kod koji ne možete vidjeti ili mijenjati. Dobijete filter „Starinski“ ili postavku „Toplo“ i možda možete prilagoditi jačinu klizačem. To je sve. Ne znate šta filter zapravo radi i ne možete izmijeniti njegovu osnovnu logiku.</p>
+<p>ByteWave koristi drugačiji pristup. Svaki filter otkriva izvorni shader kod. Možete otvoriti prikaz koda i vidjeti tačno šta filter sivih tonova, impresionistički filter ili bilo koji drugi efekat radi na nivou piksela. Još važnije, možete to promijeniti.</p>
+<h2>Kako ByteWave čini shadere pristupačnim</h2>
+<p>Ne morate biti grafički programer da biste ovo koristili. ByteWaveov postupak osmišljen je oko kopiranja reference shadera i njenog lijepljenja u AI asistenta poput ChatGPT-a ili Claudea. Jednostavnim engleskim opišete šta želite, poput „napravi da ovo izgleda kao izblijedjeli Kodachrome film s dubokim sjenama bez detalja“, a AI napiše shader kod. Zalijepite ga nazad u ByteWave, pregledajte na svojim snimcima i ponavljajte izmjene.</p>
+<p>Tako rade i <a href="/bs/blog/community-filters-bytewave.html">filteri zajednice</a>. Kada neko objavi filter, dijeli shader kod. Možete ga koristiti kakav jeste ili otvoriti kod i uzeti ga kao polazište za nešto novo.</p>
+<h2>Shaderi koji uzimaju subjekt u obzir</h2>
+<p>ByteWave ide korak dalje omogućavajući shaderima pristup podacima okvira Vision. Aplikacija može otkriti subjekt u videu i proslijediti masku shaderu, što omogućava pisanje efekata koji različito obrađuju subjekt i pozadinu. Efekat impresionističke slike na pozadini dok subjekt ostaje oštar. Obrada boja na subjektu dok je pozadina bez zasićenja. Zamućenje koje utiče na sve osim lica. Takvi efekti tradicionalno su zahtijevali ručno rotoskopiranje u After Effectsu.</p>
+<h2>Tehnička osnova</h2>
+<p>Za tehnički radoznale: računske funkcije (kerneli) u Metalu mogu pročitati teksturu sličice, primijeniti operacije na svaki piksel i zapisati izlaznu teksturu. Filteri se mogu vezati u niz, a maske subjekta mogu pružiti dodatni ulaz. ByteWaveov FRC, zamućenje pokreta i vremensko smanjenje šuma zahtijevaju lokalni korak obrade prije pregleda.</p>
+<p>ByteWave obrađuje efekte uređivanja na uređaju. Performanse zavise od uređaja, rezolucije isječka i postavki efekta.</p>
+<div class="callout"><h3>Pogledajte kod. Promijenite kod. Učinite ga svojim.</h3><p>Čitajte i uređujte Metal kod ByteWaveovih filtera.</p><a href="/bs/#download" class="button">Preuzmite besplatno</a></div>
+<p>Pročitajte i: <a href="/bs/blog/custom-video-filters-ai-tutorial.html">Stvorite vlastite filtere uz AI</a> · <a href="/bs/blog/community-filters-bytewave.html">Filteri zajednice</a></p>

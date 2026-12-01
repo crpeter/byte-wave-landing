@@ -26,7 +26,14 @@
     "tiktok-guide": "Hướng dẫn TikTok",
     "ai-choice": "AI và lựa chọn",
     "product-documentation": "Tài liệu sản phẩm",
-    "youtube-guide": "Hướng dẫn YouTube"
+    "youtube-guide": "Hướng dẫn YouTube",
+    "vs-capcut": "So với CapCut",
+    "news": "Tin tức",
+    "comparison": "So sánh",
+    "comparison-opinion": "So sánh và quan điểm",
+    "feature-guide": "Hướng dẫn tính năng",
+    "new-feature": "Tính năng mới",
+    "technical": "Kỹ thuật"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Người đang bán hàng cho bạn có thể được tạo bằng AI.",
       "summary": "TikTok có thể tạo cả người giới thiệu lẫn video sản phẩm. Điều đó thực sự chứng minh gì về sản phẩm?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Giải pháp thay thế CapCut miễn phí năm 2026: Biên tập cảnh quay của bạn",
+      "summary": "Biên tập cảnh quay của bạn mà không cần thuê bao ByteWave hoặc hình mờ khi xuất. Có hướng dẫn chuyển đổi thực tế và phân biệt rõ giữa công cụ hỗ trợ biên tập với cảnh do AI tạo."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "CapCut có tải video của bạn lên đám mây không? Những điều cần biết",
+      "summary": "Khi nào tính năng đám mây của CapCut tải cảnh quay lên, biên tập cục bộ khác thế nào và ByteWave giữ những gì trên thiết bị của bạn."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "CapCut có bị cấm không? Chuyện gì đã xảy ra và nên dùng gì thay thế",
+      "summary": "Vì sao tình trạng cung cấp ứng dụng luôn thay đổi, cách xác minh hiện trạng và cách nhà sáng tạo giảm rủi ro quy trình."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave và VN Video Editor: Tính năng miễn phí, quyền riêng tư và dịch thuật (2026)",
+      "summary": "So sánh xuất không hình mờ, thuê bao, biên tập bằng khung hình chính, hiệu ứng tùy chỉnh và dịch phụ đề bằng công nghệ gốc của Apple."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "So sánh ứng dụng biên tập video: ByteWave, CapCut, iMovie và InShot (2026)",
+      "summary": "So sánh có công bố lợi ích thương mại về quy trình, tính năng, ranh giới quyền riêng tư và nền tảng hỗ trợ năm 2026."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave và Meta: Cảnh quay của bạn. Thiết bị của bạn. Quyết định của bạn.",
+      "summary": "Biên tập cục bộ, quyền kiểm soát của nhà sáng tạo và những câu hỏi từ quảng cáo AI cùng điều khoản thương mại sửa đổi của Meta."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Biên tập video iPhone nâng cao trong ByteWave: Khung hình chính, dịch phụ đề và hiệu ứng Metal",
+      "summary": "Cách hoạt động của phụ đề có khung hình chính, ngôn ngữ dịch Apple đã tải, shader có thể chỉnh sửa và hình học phản ứng với âm thanh."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Cách tạo bộ lọc video tùy chỉnh bằng AI và mã shader",
+      "summary": "Xem mã bên trong bộ lọc, mô tả điều bạn muốn cho AI rồi dán mã trở lại. Hướng dẫn từng bước."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Bộ lọc cộng đồng đã có mặt: Đăng và khám phá hiệu ứng tùy chỉnh",
+      "summary": "Chia sẻ bộ lọc shader tùy chỉnh với cộng đồng ByteWave hoặc duyệt và lấy hiệu ứng do nhà sáng tạo khác làm."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Shader Metal là gì? Cách ByteWave dùng GPU iPhone của bạn",
+      "summary": "Tìm hiểu khung lập trình GPU bên trong hệ thống bộ lọc có thể chỉnh mã của ByteWave."
     }
   }
 }

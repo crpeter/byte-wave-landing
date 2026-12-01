@@ -26,7 +26,14 @@
     "tiktok-guide": "دليل TikTok",
     "ai-choice": "الذكاء الاصطناعي والاختيار",
     "product-documentation": "وثائق المنتج",
-    "youtube-guide": "دليل YouTube"
+    "youtube-guide": "دليل YouTube",
+    "vs-capcut": "مقارنة مع CapCut",
+    "news": "أخبار",
+    "comparison": "مقارنة",
+    "comparison-opinion": "مقارنة ورأي",
+    "feature-guide": "دليل الميزات",
+    "new-feature": "ميزة جديدة",
+    "technical": "تقني"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "الشخص الذي يبيع لك شيئاً قد يكون مولّداً.",
       "summary": "يمكن لـ TikTok توليد المقدم وفيديو المنتج. ما الذي يثبته ذلك فعلاً عن المنتج؟"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "بديل مجاني لـ CapCut في 2026: حرّر لقطاتك الخاصة",
+      "summary": "حرّر لقطاتك الخاصة دون اشتراك في ByteWave أو علامة مائية عند التصدير. يتضمن دليلًا عمليًا للانتقال وتوضيحًا للفرق بين المساعدة في التحرير والمشاهد المولّدة."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "هل يرفع CapCut فيديوهاتك إلى السحابة؟ ما ينبغي أن تعرفه",
+      "summary": "متى ترفع ميزات CapCut السحابية لقطاتك، وكيف يختلف التحرير المحلي، وما الذي يُبقيه ByteWave على جهازك."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "هل CapCut محظور؟ ماذا حدث وماذا تستخدم بدلًا منه",
+      "summary": "لماذا تتغير إتاحة التطبيقات، وكيف تتحقق من الوضع الحالي، وكيف يمكن للمبدعين تقليل مخاطر سير العمل."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave مقابل VN Video Editor: الميزات المجانية والخصوصية والترجمة (2026)",
+      "summary": "قارن التصدير دون علامة مائية والاشتراكات والتحرير بالإطارات الرئيسية والتأثيرات المخصصة وترجمة التسميات التوضيحية باستخدام تقنيات Apple المدمجة."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "مقارنة تطبيقات تحرير الفيديو: ByteWave وCapCut وiMovie وInShot (2026)",
+      "summary": "مقارنة مع الإفصاح عن المصلحة التجارية بين سير العمل والميزات وحدود الخصوصية ودعم المنصات في 2026."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave مقابل Meta: لقطاتك. جهازك. قرارك.",
+      "summary": "التحرير المحلي وتحكم المبدع والأسئلة التي تثيرها إعلانات Meta بالذكاء الاصطناعي وشروطها التجارية المعدّلة."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "تحرير فيديو متقدم على iPhone باستخدام ByteWave: الإطارات الرئيسية وترجمة التسميات التوضيحية وتأثيرات Metal",
+      "summary": "كيف تعمل التسميات التوضيحية ذات الإطارات الرئيسية ولغات الترجمة المنزّلة من Apple وبرامج التظليل القابلة للتعديل والأشكال الهندسية المتفاعلة مع الصوت."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "كيفية إنشاء فلاتر فيديو مخصصة باستخدام الذكاء الاصطناعي وشيفرة التظليل",
+      "summary": "اعرض الشيفرة وراء أي فلتر، وصف للذكاء الاصطناعي ما تريده، ثم الصق النتيجة من جديد. دليل خطوة بخطوة."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "وصلت فلاتر المجتمع: انشر تأثيرات مخصصة واكتشفها",
+      "summary": "شارك فلاتر التظليل المخصصة مع مجتمع ByteWave، أو تصفح وأضف تأثيرات صنعها مبدعون آخرون."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "ما برامج تظليل Metal؟ وكيف يستخدم ByteWave وحدة معالجة الرسومات في iPhone؟",
+      "summary": "نظرة إلى إطار برمجة وحدات معالجة الرسومات الذي يقوم عليه نظام الفلاتر القابلة لتعديل الشيفرة في ByteWave."
     }
   }
 }

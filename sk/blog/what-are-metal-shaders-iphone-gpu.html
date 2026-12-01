@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "sk"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/sk/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Zverejnené"
+display_date: "26. apríla 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. októbra 2026"
+updated_label: "Aktualizované"
+publisher_note: "Tvrdenia o produktoch preverila spoločnosť ByteWave; porovnania odrážajú jej obchodný záujem a nejde o nezávislé recenzie."
+reading_time: "5 min čítania"
+social_image: "/assets/og-image.jpg"
+image_alt: "Ukážka pre sociálne siete so značkou ByteWave"
+article_title: "Čo sú shadery Metal? Ako ByteWave využíva GPU vášho iPhonu"
+seo_title: "Čo sú shadery Metal? Ako ByteWave využíva GPU vášho iPhonu"
+description: "Shadery Metal sú programy bežiace na GPU iPhonu. Zistite, ako ByteWave používa framework Metal od Apple na spracovanie videoefektov priamo v zariadení."
+---
+<p>Keď vo väčšine video editorov použijete filter, v pozadí sa udeje niečo, čo nikdy nevidíte. Aplikácia vezme každú snímku videa, spracuje ju určitým algoritmom a poskytne vám výsledok. Vo väčšine aplikácií je tento algoritmus čiernou skrinkou. V ByteWave je to shader Metal, ktorý si môžete skutočne prečítať a upraviť.</p>
+
+  <h2>Čo je Metal?</h2>
+
+  <p>Metal je framework Apple na programovanie GPU. CPU aj GPU vykonávajú prácu paralelne, no GPU sú obzvlášť vhodné na aplikovanie podobných operácií na veľké množstvo pixelov. Snímka 4K má viac než osem miliónov pixelov; GPU plánuje skupiny vlákien na ich spracovanie, nie vykonávanie každého pixelu naraz.</p>
+
+  <p>Metal nahradil OpenGL na platformách Apple a poskytuje vývojárom oveľa priamejšiu kontrolu nad hardvérom. Je to ten istý framework, ktorý poháňa špičkové hry a profesionálne tvorivé nástroje v zariadeniach Apple.</p>
+
+  <h2>Čo je shader?</h2>
+
+  <p>Shader je malý program, ktorý beží na GPU. Pri úprave videa prijíma farbu pixelu ako vstup a vytvára novú farbu. To je jeho najzákladnejší princíp. Shader odtieňov sivej číta červenú, zelenú a modrú hodnotu pixelu a spriemeruje ich do jedinej sivej hodnoty. Shader farebného tónovania posúva odtieň. Shader rozmazania vzorkuje susedné pixely a zmiešava ich.</p>
+
+  <p>Tu je malý príklad výpočtového kódu Metal. Predpokladá vstupné a výstupné textúry rovnakej veľkosti; ilustruje syntax Metal, nie rozhranie vlastných filtrov ByteWave:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Každé vlákno spracuje jeden pixel. To, či efekt stíha prehrávanie, závisí od zariadenia, rozlíšenia a shaderu. <a href="https://developer.apple.com/metal/sample-code/">Ukážkový kód Metal od Apple</a> obsahuje príklady spracovania obrazu pomocou výpočtových operácií.</p>
+
+  <h2>Prečo na tom záleží pri úprave videa</h2>
+
+  <p>Väčšina mobilných video editorov používa filtre cez vopred skompilovaný kód, ktorý nemôžete vidieť ani meniť. Dostanete filter „Retro“ alebo predvoľbu „Teplý“ a možno môžete posuvníkom upraviť intenzitu. To je všetko. Netušíte, čo filter skutočne robí, a nemôžete zmeniť jeho základnú logiku.</p>
+
+  <p>ByteWave volí iný prístup. Každý filter sprístupňuje zdrojový kód shaderu. Môžete otvoriť zobrazenie kódu a presne vidieť, čo filter odtieňov sivej, impresionistický filter alebo iný efekt robí na úrovni pixelov. A čo je dôležitejšie, môžete ho zmeniť.</p>
+
+  <h2>Ako ByteWave sprístupňuje shadery</h2>
+
+  <p>Na používanie nemusíte byť grafický programátor. Postup ByteWave je navrhnutý okolo skopírovania referenčných údajov shaderu a ich vloženia do asistenta AI, napríklad ChatGPT alebo Claude. Bežnou angličtinou opíšete, čo chcete, napríklad „nech to vyzerá ako vyblednutý film Kodachrome s veľmi tmavými tieňmi“, a AI napíše kód shaderu. Vložte ho späť do ByteWave, zobrazte náhľad na svojich záberoch a opakujte úpravy.</p>
+
+  <p>Takto fungujú aj <a href="/sk/blog/community-filters-bytewave.html">komunitné filtre</a>. Keď niekto publikuje filter, zdieľa kód shaderu. Môžete ho použiť bez zmien alebo otvoriť kód a využiť ho ako východisko pre niečo nové.</p>
+
+  <h2>Shadery pracujúce s objektom</h2>
+
+  <p>ByteWave ide o krok ďalej a umožňuje shaderom prístup k údajom frameworku Vision. Aplikácia dokáže rozpoznať objekt vo videu a odovzdať shaderu masku, takže môžete písať efekty, ktoré odlišne spracúvajú objekt a pozadie. Impresionistická maľba na pozadí, zatiaľ čo objekt zostáva ostrý. Farebná úprava objektu pri odfarbenom pozadí. Rozmazanie, ktoré zasiahne všetko okrem tváre. Tieto efekty tradične vyžadovali ručnú rotoskopiu v After Effects.</p>
+
+  <h2>Použité technológie</h2>
+
+  <p>Pre technicky zvedavých: výpočtové jadrá Metal môžu čítať textúru snímky, vykonávať operácie pre jednotlivé pixely a zapisovať výstupnú textúru. Filtre možno reťaziť a masky objektov môžu poskytovať ďalší vstup. FRC, rozmazanie pohybu a časová redukcia šumu v ByteWave vyžadujú pred náhľadom krok lokálneho spracovania.</p>
+
+  <p>ByteWave spracúva efekty úprav v zariadení. Výkon závisí od zariadenia, rozlíšenia klipu a nastavenia efektov.</p>
+
+  <div class="callout">
+    <h3>Pozrite si kód. Zmeňte kód. Prispôsobte si ho.</h3>
+    <p>Čítajte a upravujte kód Metal filtrov ByteWave.</p>
+    <a href="/sk/#download" class="button">Stiahnuť zadarmo</a>
+  </div>
+
+  <p>Prečítajte si aj: <a href="/sk/blog/custom-video-filters-ai-tutorial.html">Vytvárajte vlastné filtre pomocou AI</a> · <a href="/sk/blog/community-filters-bytewave.html">Komunitné filtre</a></p>

@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "yo"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/yo/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "A tẹ̀ ẹ́ jáde"
+display_date: "26 Apreli 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18 Ọ̀kítọ́bà 2026"
+updated_label: "A ṣe àfikún tuntun"
+publisher_note: "ByteWave ṣàyẹ̀wò àwọn ẹ̀sùn nípa ọja; àwọn ìfiwéra ń fi èrè òwò ByteWave hàn, wọn kì í ṣe àyẹ̀wò olómìnira."
+reading_time: "Ìṣẹ́jú 5 láti kà á"
+social_image: "/assets/og-image.jpg"
+image_alt: "Àwòkọ́ṣe ByteWave fún ìkànnì àjọṣepọ̀"
+article_title: "Kí ni Metal shader? Bí ByteWave ṣe ń lo GPU iPhone rẹ"
+seo_title: "Kí ni Metal shader? Bí ByteWave ṣe ń lo GPU iPhone rẹ"
+description: "Metal shader jẹ́ ètò tó ń ṣiṣẹ́ lórí GPU iPhone rẹ. Kọ́ bí ByteWave ṣe ń lo ètò Metal Apple láti ṣe ipa àwòrán fídíò lórí ẹ̀rọ."
+---
+<p>Nígbà tí o bá fi àlẹ̀mọ́ sí fídíò nínú ọ̀pọ̀ olóòtú, ohun kan máa ń ṣẹlẹ̀ lẹ́yìn ìran tí o kì í rí. Ètò náà gba férémù fídíò rẹ kọ̀ọ̀kan, ó ṣiṣẹ́ lórí rẹ̀ nípasẹ̀ ọ̀nà ìṣirò kan, ó sì fún ọ ní àbájáde. Nínú ọ̀pọ̀ ètò, ọ̀nà ìṣirò yẹn wà ní ìkọ̀kọ̀. Ní ByteWave, ó jẹ́ Metal shader tí o lè kà, tí o sì lè ṣàtúnṣe gan-an.</p>
+
+  <h2>Kí ni Metal?</h2>
+
+  <p>Metal jẹ́ ètò kíkọ GPU ti Apple. CPU àti GPU méjèèjì ń ṣe ọ̀pọ̀ iṣẹ́ ní àkókò kan, ṣùgbọ́n GPU yẹ ní pàtàkì fún ṣíṣe iṣẹ́ tó jọra lórí ọ̀pọ̀ píkísẹ́lì. Férémù 4K ní píkísẹ́lì tó ju mílíọ̀nù mẹ́jọ lọ; GPU ń ṣètò ẹgbẹ́ àwọn ọ̀nà ìṣiṣẹ́ láti ṣiṣẹ́ lórí wọn, dípò ṣíṣe iṣẹ́ lórí gbogbo píkísẹ́lì lẹ́ẹ̀kan náà.</p>
+
+  <p>Metal gba ipò OpenGL lórí pèpéle Apple, ó sì fún àwọn olùdásílẹ̀ ní àṣẹ tààrà púpọ̀ síi lórí ẹ̀rọ. Ètò kan náà ló ń ṣiṣẹ́ fún eré tó lágbára àti irinṣẹ́ ìṣẹ̀dá àwọn akọ́ṣẹ́mọṣẹ́ lórí ẹ̀rọ Apple.</p>
+
+  <h2>Kí ni shader?</h2>
+
+  <p>Shader jẹ́ ètò kékeré tó ń ṣiṣẹ́ lórí GPU. Nínú àtúnṣe fídíò, shader gba àwọ̀ píkísẹ́lì wọlé, ó sì mú àwọ̀ tuntun jáde. Ìpìlẹ̀ rẹ̀ nìyẹn. Shader àwọ̀ eérú ka iye pupa, ewé àti búlúù píkísẹ́lì, ó sì ṣe àpapọ̀ àárín wọn sí iye eérú kan. Shader fífi àwọ̀ sí ń yí irú àwọ̀ padà. Shader bàìbàì ń gba àpẹẹrẹ àwọn píkísẹ́lì tó sún mọ́ ara wọn, ó sì ń dà wọ́n pọ̀.</p>
+
+  <p>Èyí ni àpẹẹrẹ ìṣirò Metal kékeré kan. Ó gbà pé àwòrán texture tó wọlé àti èyí tó jáde ní ìwọ̀n kan náà; ó ń fi bí a ṣe ń kọ Metal hàn, kì í ṣe ojú àlẹ̀mọ́ àdáni ByteWave:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Ọ̀nà ìṣiṣẹ́ kọ̀ọ̀kan ń ṣiṣẹ́ lórí píkísẹ́lì kan. Bóyá ipa kan lè máa bá fídíò lọ nígbà tí ó ń ṣiṣẹ́ dá lórí ẹ̀rọ, ìpele kedere àwòrán àti shader. <a href="https://developer.apple.com/metal/sample-code/">Kóòdù àpẹẹrẹ Metal ti Apple</a> ní àpẹẹrẹ ṣíṣe àwòrán nípasẹ̀ ìṣirò.</p>
+
+  <h2>Ìdí tí èyí fi ṣe pàtàkì fún àtúnṣe fídíò</h2>
+
+  <p>Ọ̀pọ̀ olóòtú fídíò fóònù ń fi àlẹ̀mọ́ sí fídíò pẹ̀lú kóòdù tí a ti pèsè fún ẹ̀rọ tẹ́lẹ̀ tí o kò lè rí tàbí yí padà. O rí àlẹ̀mọ́ “Àtijọ́” tàbí àwòṣe “Gbígbóná”, ó sì ṣeé ṣe kí o lè ṣètò agbára rẹ̀ pẹ̀lú bọ́tìnì fífà. Òun nìyẹn. O kò mọ ohun tí àlẹ̀mọ́ ń ṣe gan-an, o kò sì lè yí ọgbọ́n tó wà lábẹ́ rẹ̀ padà.</p>
+
+  <p>ByteWave ń lo ọ̀nà tó yàtọ̀. Gbogbo àlẹ̀mọ́ ń fi kóòdù orísun shader rẹ̀ hàn. O lè ṣí ojú kóòdù kí o sì rí ohun tí àlẹ̀mọ́ eérú, àlẹ̀mọ́ impressionism tàbí ipa míì èyíkéyìí ń ṣe gan-an ní ìpele píkísẹ́lì. Ohun tó ṣe pàtàkì jù ni pé o lè yí i padà.</p>
+
+  <h2>Bí ByteWave ṣe jẹ́ kí shader rọrùn láti lò</h2>
+
+  <p>Kò pọn dandan kí o jẹ́ akọ̀wé ètò àwòrán láti lo èyí. Ọ̀nà iṣẹ́ ByteWave dá lórí dídà àlàyé àpẹẹrẹ shader kọ àti lílẹ̀ ẹ́ sínú olùrànlọ́wọ́ AI bí ChatGPT tàbí Claude. O ṣàlàyé ohun tí o fẹ́ ní Gẹ̀ẹ́sì tó rọrùn, bí “jẹ́ kí èyí dà bí fíìmù Kodachrome tó ti rẹ̀ pẹ̀lú òjìji tó dúdú gan-an tí àlàyé rẹ̀ dín kù”, AI sì kọ kóòdù shader. Lẹ̀ ẹ́ padà sínú ByteWave, wo àwòkọ́ṣe rẹ̀ lórí fídíò rẹ, kí o sì tún un ṣe.</p>
+
+  <p>Bí <a href="/yo/blog/community-filters-bytewave.html">àlẹ̀mọ́ àwùjọ</a> ṣe ń ṣiṣẹ́ náà nìyẹn. Nígbà tí ẹnikan bá tẹ àlẹ̀mọ́ jáde, kóòdù shader ló ń pín. O lè lò ó bí ó ṣe rí, tàbí ṣí kóòdù kí o sì lo ó gẹ́gẹ́ bí ìbẹ̀rẹ̀ ohun tuntun.</p>
+
+  <h2>Shader tó mọ ohun pàtàkì nínú àwòrán</h2>
+
+  <p>ByteWave tẹ̀ síwájú síi nípa jíjẹ́ kí shader rí dátà ètò Vision. Ètò náà lè rí ohun pàtàkì nínú fídíò rẹ, kí ó sì fi iboju yíyan rẹ̀ fún shader, èyí túmọ̀ sí pé o lè kọ ipa tó ń ṣe ohun tó yàtọ̀ sí ohun pàtàkì àti abẹ́lẹ̀. Ipa bí kikun impressionism lórí abẹ́lẹ̀ nígbà tí ohun pàtàkì ṣì hàn kedere. Àtúnṣe àwọ̀ lórí ohun pàtàkì nígbà tí àwọ̀ abẹ́lẹ̀ dín kù. Bàìbàì tó kan gbogbo ohun yàtọ̀ sí ojú. Àwọn ipa wọ̀nyí ni ó sábà máa ń nílò títọ ẹ̀gbẹ́ ohun kan lẹ́yìn pẹ̀lú ọwọ́ ní férémù kọ̀ọ̀kan nínú After Effects.</p>
+
+  <h2>Àkójọpọ̀ ìmọ̀ ẹ̀rọ</h2>
+
+  <p>Fún ẹni tó fẹ́ mọ ìmọ̀ ẹ̀rọ: àwọn kẹ́ńẹ́lì ìṣirò Metal lè ka àwòrán texture férémù, ṣe iṣẹ́ lórí píkísẹ́lì kọ̀ọ̀kan, kí wọ́n sì kọ àwòrán texture àbájáde. A lè so àwọn àlẹ̀mọ́ pọ̀ ní ìtẹ̀lé, iboju yíyan ohun pàtàkì sì lè jẹ́ ohun míì tó wọlé. FRC, ṣíṣe ìṣípò ní bàìbàì àti dídín ariwo àwòrán kù nípasẹ̀ àwọn férémù tó tẹ̀ lé ara wọn nínú ByteWave nílò ìgbésẹ̀ iṣẹ́ lórí ẹ̀rọ kí a tó wo àwòkọ́ṣe.</p>
+
+  <p>ByteWave ń ṣe ipa àwòrán àtúnṣe lórí ẹ̀rọ. Bí ó ṣe ń ṣiṣẹ́ dá lórí ẹ̀rọ, ìpele kedere abala fídíò àti ètò ipa àwòrán.</p>
+
+  <div class="callout">
+    <h3>Wo kóòdù. Yí kóòdù padà. Sọ ọ́ di tìrẹ.</h3>
+    <p>Ka kóòdù Metal lẹ́yìn àwọn àlẹ̀mọ́ ByteWave kí o sì ṣàtúnṣe rẹ̀.</p>
+    <a href="/yo/#download" class="button">Gba á ọ̀fẹ́</a>
+  </div>
+
+  <p>Ka èyí pẹ̀lú: <a href="/yo/blog/custom-video-filters-ai-tutorial.html">Ṣẹ̀dá àlẹ̀mọ́ tirẹ pẹ̀lú AI</a> · <a href="/yo/blog/community-filters-bytewave.html">Àlẹ̀mọ́ àwùjọ</a></p>

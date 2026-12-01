@@ -26,7 +26,14 @@
     "tiktok-guide": "TikTok vadovas",
     "ai-choice": "DI ir pasirinkimas",
     "product-documentation": "Produkto dokumentacija",
-    "youtube-guide": "YouTube vadovas"
+    "youtube-guide": "YouTube vadovas",
+    "vs-capcut": "Palyginimas su CapCut",
+    "news": "Naujienos",
+    "comparison": "Palyginimas",
+    "comparison-opinion": "Palyginimas ir nuomonė",
+    "feature-guide": "Funkcijų vadovas",
+    "new-feature": "Nauja funkcija",
+    "technical": "Technologijos"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Kažką jums parduodantis žmogus gali būti sugeneruotas.",
       "summary": "TikTok gali sugeneruoti vedėją ir produkto vaizdo įrašą. Ką tai iš tiesų įrodo apie produktą?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Nemokama CapCut alternatyva 2026 m.: montuokite savo filmuotą medžiagą",
+      "summary": "Montuokite savo medžiagą be ByteWave prenumeratos ar vandens ženklo eksportuose. Praktinis perėjimo vadovas ir aiškus skirtumas tarp redagavimo pagalbos ir generuotų scenų."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "Ar CapCut įkelia jūsų vaizdo įrašus į debesį? Ką verta žinoti",
+      "summary": "Kada CapCut debesies funkcijos įkelia medžiagą, kuo skiriasi vietinis redagavimas ir ką ByteWave palieka jūsų įrenginyje."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "Ar CapCut uždrausta? Kas nutiko ir ką naudoti vietoj jos",
+      "summary": "Kodėl programėlių prieinamumas kinta, kaip patikrinti dabartinę būklę ir kaip kūrėjai gali mažinti darbo proceso riziką."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave ir VN Video Editor: nemokamos funkcijos, privatumas ir vertimas (2026)",
+      "summary": "Palyginkite eksportą be vandens ženklų, prenumeratas, redagavimą pagrindiniais kadrais, savitus efektus ir integruotą Apple subtitrų vertimą."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Vaizdo redagavimo programėlių palyginimas: ByteWave, CapCut, iMovie ir InShot (2026)",
+      "summary": "Darbo procesų, funkcijų, privatumo ribų ir platformų palaikymo palyginimas 2026 m., atskleidžiant interesus."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave ir Meta: jūsų medžiaga. Jūsų įrenginys. Jūsų sprendimas.",
+      "summary": "Vietinis redagavimas, kūrėjų kontrolė ir klausimai, kuriuos kelia Meta DI reklama bei atnaujintos komercinės sąlygos."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Išplėstinis iPhone vaizdo redagavimas su ByteWave: pagrindiniai kadrai, subtitrų vertimas ir Metal efektai",
+      "summary": "Kaip veikia subtitrai su pagrindiniais kadrais, atsisiųstos Apple vertimo kalbos, redaguojami šešėliuokliai ir į garsą reaguojanti geometrija."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Kaip kurti savitus vaizdo filtrus naudojant DI ir šešėliuoklių kodą",
+      "summary": "Peržiūrėkite bet kurio filtro kodą, apibūdinkite DI, ko norite, ir įklijuokite rezultatą. Nuoseklus vadovas."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Bendruomenės filtrai jau čia: publikuokite ir atraskite savitus efektus",
+      "summary": "Bendrinkite savo šešėliuoklių filtrus su ByteWave bendruomene arba naršykite ir pasiimkite kitų kūrėjų efektus."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Kas yra Metal šešėliuokliai? Kaip ByteWave naudoja jūsų iPhone GPU",
+      "summary": "Žvilgsnis į GPU programavimo sistemą, kuria paremti modifikuojami ByteWave filtrai."
     }
   }
 }

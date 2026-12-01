@@ -26,7 +26,14 @@
     "tiktok-guide": "Udhëzues për TikTok",
     "ai-choice": "IA dhe zgjedhja",
     "product-documentation": "Dokumentacion i produktit",
-    "youtube-guide": "Udhëzues për YouTube"
+    "youtube-guide": "Udhëzues për YouTube",
+    "vs-capcut": "kundrejt CapCut",
+    "news": "Lajme",
+    "comparison": "Krahasim",
+    "comparison-opinion": "Krahasim dhe opinion",
+    "feature-guide": "Udhëzues veçorish",
+    "new-feature": "Veçori e re",
+    "technical": "Teknike"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Personi që po ju shet diçka mund të jetë i gjeneruar.",
       "summary": "TikTok mund të gjenerojë prezantuesin dhe videon e produktit. Çfarë provon kjo në të vërtetë për produktin?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Alternativë falas ndaj CapCut në 2026: redaktoni pamjet tuaja",
+      "summary": "Redaktoni pamjet tuaja pa abonim ByteWave dhe pa shenjë uji në eksport. Përfshin një udhëzues praktik për kalimin dhe dallimin e qartë mes ndihmës në redaktim dhe skenave të gjeneruara."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "A i ngarkon CapCut videot tuaja në re? Çfarë duhet të dini",
+      "summary": "Kur veçoritë në re të CapCut ngarkojnë pamjet, si ndryshon redaktimi lokal dhe çfarë mban ByteWave në pajisjen tuaj."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "A është ndaluar CapCut? Çfarë ndodhi dhe çfarë të përdorni në vend të tij",
+      "summary": "Pse ndryshon disponueshmëria e aplikacioneve, si të verifikoni statusin aktual dhe si mund ta ulin krijuesit rrezikun për procesin e tyre të punës."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave kundrejt VN Video Editor: veçori falas, privatësi dhe përkthim (2026)",
+      "summary": "Krahasoni eksportet pa shenjë uji, abonimet, redaktimin me kuadro kyçe, efektet e personalizuara dhe përkthimin e titrave me teknologjinë e integruar Apple."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Krahasimi i aplikacioneve për redaktim videosh: ByteWave, CapCut, iMovie dhe InShot (2026)",
+      "summary": "Një krahasim me interes tregtar të deklaruar i proceseve, veçorive, kufijve të privatësisë dhe platformave të mbështetura në 2026."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave kundrejt Meta: pamjet tuaja. Pajisja juaj. Vendimi juaj.",
+      "summary": "Redaktimi lokal, kontrolli i krijuesve dhe pyetjet që ngrenë reklamat me IA të Meta dhe kushtet tregtare të rishikuara."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Redaktim i avancuar videosh në iPhone me ByteWave: kuadro kyçe, përkthim titrash dhe efekte Metal",
+      "summary": "Si funksionojnë titrat me kuadro kyçe, gjuhët e shkarkuara të përkthimit Apple, shader-ët e redaktueshëm dhe gjeometria që reagon ndaj audios."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Si të krijoni filtra videosh të personalizuar me IA dhe kod shader",
+      "summary": "Shihni kodin pas çdo filtri, përshkruani IA çfarë dëshironi dhe ngjiteni përsëri. Udhëzues hap pas hapi."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Filtrat e komunitetit mbërritën: publikoni dhe zbuloni efekte të personalizuara",
+      "summary": "Ndani filtrat tuaj shader të personalizuar me komunitetin ByteWave ose shfletoni dhe merrni efekte të krijuara nga të tjerët."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Çfarë janë shader-ët Metal? Si e përdor ByteWave GPU e iPhone tuaj",
+      "summary": "Një vështrim te kuadri i programimit GPU pas sistemit të filtrave të modifikueshëm ByteWave."
     }
   }
 }

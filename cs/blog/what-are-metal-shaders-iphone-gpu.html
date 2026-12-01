@@ -1,0 +1,60 @@
+---
+layout: "localized-editorial"
+lang: "cs"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/cs/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Publikováno"
+display_date: "26. dubna 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. října 2026"
+updated_label: "Aktualizováno"
+publisher_note: "Produktová tvrzení zkontroloval ByteWave; srovnání odrážejí obchodní zájem ByteWave a nejsou nezávislými recenzemi."
+reading_time: "Čtení na 5 minut"
+social_image: "/assets/og-image.jpg"
+image_alt: "Náhled pro sociální sítě se značkou ByteWave"
+article_title: "Co jsou shadery v Metalu? Jak ByteWave využívá GPU vašeho iPhonu"
+seo_title: "Co jsou shadery v Metalu? Jak ByteWave využívá GPU iPhonu"
+description: "Shadery v Metalu jsou programy běžící na GPU iPhonu. Zjistěte, jak ByteWave využívá framework Metal od Applu ke zpracování videoefektů na zařízení."
+---
+<p>Když ve většině videoeditorů použijete filtr, v pozadí se odehraje něco, co nikdy neuvidíte. Aplikace vezme každý snímek videa, zpracuje ho nějakým algoritmem a předloží výsledek. Ve většině aplikací je tento algoritmus černá skříňka. V ByteWave je to shader v Metalu, který si můžete skutečně přečíst a upravit.</p>
+<h2>Co je Metal?</h2>
+<p>Metal je framework Applu pro programování GPU. CPU i GPU provádějí práci paralelně, ale GPU se zvlášť dobře hodí k provádění podobných operací nad velkým množstvím pixelů. Snímek ve 4K má více než osm milionů pixelů; GPU plánuje skupiny vláken, které je zpracují, místo aby všechny pixely zpracovávalo současně.</p>
+<p>Metal na platformách Apple nahradil OpenGL a vývojářům poskytuje mnohem přímější kontrolu nad hardwarem. Je to tentýž framework, který pohání špičkové hry a profesionální kreativní nástroje na zařízeních Apple.</p>
+<h2>Co je shader?</h2>
+<p>Shader je malý program, který běží na GPU. Při střihu videa shader přijímá barvu pixelu jako vstup a vrací novou barvu. Na nejzákladnější úrovni je to vše. Shader pro odstíny šedi přečte červenou, zelenou a modrou složku pixelu a zprůměruje je do jediné hodnoty šedi. Tónovací shader posouvá barevný odstín. Rozostřovací shader vzorkuje sousední pixely a smíchá je.</p>
+<p>Zde je krátký příklad výpočetního programu v Metalu. Předpokládá vstupní a výstupní textury stejné velikosti; ukazuje syntaxi Metalu, nikoli rozhraní vlastních filtrů ByteWave:</p>
+<pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+<p>Každé vlákno zpracovává jeden pixel. Zda efekt stíhá přehrávání, závisí na zařízení, rozlišení a shaderu. <a href="https://developer.apple.com/metal/sample-code/">Ukázkový kód Metalu</a> od Applu zahrnuje příklady zpracování obrazu pomocí výpočetních programů.</p>
+<h2>Proč na tom při střihu videa záleží</h2>
+<p>Většina mobilních videoeditorů používá filtry s předem zkompilovaným kódem, který nemůžete vidět ani změnit. Dostanete filtr „Vintage“ nebo předvolbu „Teplý“ a možná můžete posuvníkem upravit intenzitu. To je vše. Netušíte, co filtr ve skutečnosti dělá, a nemůžete měnit jeho vnitřní logiku.</p>
+<p>ByteWave volí jiný přístup. Každý filtr zpřístupňuje svůj shaderový zdrojový kód. Můžete otevřít zobrazení kódu a přesně zjistit, co filtr odstínů šedi, impresionistický filtr nebo jiný efekt dělá na úrovni pixelů. A především to můžete změnit.</p>
+<h2>Jak ByteWave zpřístupňuje shadery</h2>
+<p>Nemusíte být grafický programátor. Postup v ByteWave je navržen kolem zkopírování podkladů shaderu a jejich vložení do AI asistenta, jako je ChatGPT nebo Claude. Běžnou angličtinou popíšete, co chcete, například „vytvoř vzhled vybledlého filmu Kodachrome se slitými stíny“, a AI napíše shaderový kód. Vložte ho zpět do ByteWave, zobrazte náhled na svých záběrech a dále ho upravujte.</p>
+<p>Tak fungují i <a href="/cs/blog/community-filters-bytewave.html">komunitní filtry</a>. Když někdo publikuje filtr, sdílí shaderový kód. Můžete ho použít beze změn nebo kód otevřít a využít jako výchozí bod pro něco nového.</p>
+<h2>Shadery pracující s objekty</h2>
+<p>ByteWave jde o krok dál a umožňuje shaderům přístup k datům frameworku Vision. Aplikace dokáže ve videu rozpoznat objekt a předat shaderu masku, takže můžete psát efekty, které zacházejí s objektem a pozadím různě. Impresionistická malba na pozadí, zatímco objekt zůstává ostrý. Barevné ladění objektu, zatímco pozadí ztrácí sytost. Rozostření, které ovlivní vše kromě obličeje. Takové efekty tradičně vyžadovaly ruční rotoskopii v After Effects.</p>
+<h2>Použité technologie</h2>
+<p>Pro technicky zvídavé: výpočetní jádra Metalu mohou číst texturu snímku, provádět operace po pixelech a zapisovat výstupní texturu. Filtry lze řetězit a masky objektů mohou představovat další vstup. Převod snímkové frekvence (FRC), pohybové rozostření a časové odšumování v ByteWave vyžadují před náhledem krok lokálního zpracování.</p>
+<p>ByteWave zpracovává efekty při střihu na zařízení. Výkon závisí na zařízení, rozlišení klipu a nastavení efektu.</p>
+<div class="callout">
+<h3>Prohlédněte si kód. Změňte kód. Vytvořte vlastní podobu.</h3>
+<p>Čtěte a upravujte kód filtrů ByteWave v Metalu.</p>
+<a href="/cs/#download" class="button">Stáhnout zdarma</a>
+</div>
+<p>Čtěte také: <a href="/cs/blog/custom-video-filters-ai-tutorial.html">Vytváření vlastních filtrů pomocí AI</a> · <a href="/cs/blog/community-filters-bytewave.html">Komunitní filtry</a></p>

@@ -26,7 +26,14 @@
     "tiktok-guide": "Ìtọ́sọ́nà TikTok",
     "ai-choice": "AI àti àṣàyàn",
     "product-documentation": "Àwọn ìwé àlàyé ọja",
-    "youtube-guide": "Ìtọ́sọ́nà YouTube"
+    "youtube-guide": "Ìtọ́sọ́nà YouTube",
+    "vs-capcut": "ní ìfiwéra pẹ̀lú CapCut",
+    "news": "Ìròyìn",
+    "comparison": "Ìfiwéra",
+    "comparison-opinion": "Ìfiwéra àti èrò",
+    "feature-guide": "Ìtọ́sọ́nà iṣẹ́",
+    "new-feature": "Iṣẹ́ tuntun",
+    "technical": "Ìmọ̀ ẹ̀rọ"
   },
   "card_order": [
     {
@@ -157,6 +164,46 @@
     {
       "href": "/blog/tiktok-ai-avatars-product-ads.html",
       "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-capcut-alternative-2026.html",
+      "tag": "vs-capcut"
+    },
+    {
+      "href": "/blog/capcut-privacy-video-upload.html",
+      "tag": "privacy"
+    },
+    {
+      "href": "/blog/is-capcut-banned-2026.html",
+      "tag": "news"
+    },
+    {
+      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/video-editing-app-comparison-2026.html",
+      "tag": "comparison"
+    },
+    {
+      "href": "/blog/bytewave-vs-meta-creative-control.html",
+      "tag": "comparison-opinion"
+    },
+    {
+      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
+      "tag": "feature-guide"
+    },
+    {
+      "href": "/blog/custom-video-filters-ai-tutorial.html",
+      "tag": "tutorial"
+    },
+    {
+      "href": "/blog/community-filters-bytewave.html",
+      "tag": "new-feature"
+    },
+    {
+      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
+      "tag": "technical"
     }
   ],
   "cards": {
@@ -283,6 +330,46 @@
     "/blog/tiktok-ai-avatars-product-ads.html": {
       "title": "Ó ṣeé ṣe kí ẹni tó ń ta ohun kan fún ọ jẹ́ ẹni tí a dá sílẹ̀.",
       "summary": "TikTok lè dá olùfihàn àti fídíò ọja sílẹ̀. Kí ni ìyẹn fi hàn gan-an nípa ọja náà?"
+    },
+    "/blog/free-capcut-alternative-2026.html": {
+      "title": "Àṣàyàn ọ̀fẹ́ dípò CapCut ní 2026: Ṣàtúnṣe fídíò tí o yà fúnra rẹ",
+      "summary": "Ṣàtúnṣe fídíò rẹ láìsí ìforúkọsílẹ̀ ìsanwó ByteWave tàbí àmì omi nígbà gbígbé jáde. Ó ní ìtọ́sọ́nà yíyí olóòtú padà àti ìyàtọ̀ kedere láàárín ìrànlọ́wọ́ àtúnṣe àti àwọn ìran tí a dá sílẹ̀."
+    },
+    "/blog/capcut-privacy-video-upload.html": {
+      "title": "Ṣé CapCut máa ń gbé fídíò rẹ sókè sí àwọsánmà? Ohun tí o yẹ kí o mọ̀",
+      "summary": "Ìgbà tí iṣẹ́ àwọsánmà CapCut ń gbé fídíò sókè, bí àtúnṣe lórí ẹ̀rọ ṣe yàtọ̀ àti ohun tí ByteWave ń pa mọ́ lórí ẹ̀rọ rẹ."
+    },
+    "/blog/is-capcut-banned-2026.html": {
+      "title": "Ṣé a ti fòfin de CapCut? Ohun tó ṣẹlẹ̀ àti ohun tí o lè lò dípò rẹ̀",
+      "summary": "Ìdí tí ìwàláàyè ètò fún lílo fi ń yí padà, bí a ṣe lè jẹ́rìí ipò ìsinsìnyí àti bí àwọn ẹlẹ́dàá ṣe lè dín ewu ọ̀nà iṣẹ́ kù."
+    },
+    "/blog/bytewave-vs-vn-video-editor-2026.html": {
+      "title": "ByteWave àti VN Video Editor: Àwọn iṣẹ́ ọ̀fẹ́, àṣírí àti ìtumọ̀ (2026)",
+      "summary": "Fi gbígbé jáde láìsí àmì omi, ìforúkọsílẹ̀ ìsanwó, àtúnṣe férémù pàtàkì, ipa àwòrán tirẹ àti ìtumọ̀ àkọlé ìsọ̀rọ̀ inú ètò Apple wéra."
+    },
+    "/blog/video-editing-app-comparison-2026.html": {
+      "title": "Ìfiwéra àwọn ètò àtúnṣe fídíò: ByteWave, CapCut, iMovie àti InShot (2026)",
+      "summary": "Ìfiwéra tó sọ ìfẹ́ òwò ní gbangba nípa ọ̀nà iṣẹ́, àwọn iṣẹ́, ààlà àṣírí àti àtìlẹ́yìn pèpéle ní 2026."
+    },
+    "/blog/bytewave-vs-meta-creative-control.html": {
+      "title": "ByteWave àti Meta: Fídíò rẹ. Ẹ̀rọ rẹ. Ìpinnu rẹ.",
+      "summary": "Àtúnṣe lórí ẹ̀rọ, àṣẹ ẹlẹ́dàá àti ìbéèrè tó dìde nítorí ìpolówó AI àti àdéhùn òwò Meta tí a tún ṣe."
+    },
+    "/blog/bytewave-advanced-editing-keyframes-translation.html": {
+      "title": "Àtúnṣe fídíò iPhone tó ti ní ìlọsíwájú ní ByteWave: Férémù pàtàkì, ìtumọ̀ àkọlé ìsọ̀rọ̀ àti ipa Metal",
+      "summary": "Bí àkọlé pẹ̀lú férémù pàtàkì, èdè ìtumọ̀ Apple tí a gbà sílẹ̀, shader tí a lè ṣàtúnṣe àti ìrísí tó ń dáhùn sí ohùn ṣe ń ṣiṣẹ́."
+    },
+    "/blog/custom-video-filters-ai-tutorial.html": {
+      "title": "Bí o ṣe lè ṣẹ̀dá àlẹ̀mọ́ fídíò tirẹ pẹ̀lú AI àti kóòdù shader",
+      "summary": "Wo kóòdù lẹ́yìn àlẹ̀mọ́ èyíkéyìí, ṣàlàyé ohun tí o fẹ́ fún AI, kí o sì lẹ̀ ẹ́ padà. Ìtọ́sọ́nà ìgbésẹ̀ kọ̀ọ̀kan."
+    },
+    "/blog/community-filters-bytewave.html": {
+      "title": "Àlẹ̀mọ́ àwùjọ ti dé: Tẹ jáde kí o sì ṣàwárí ipa àwòrán tirẹ",
+      "summary": "Pín àlẹ̀mọ́ shader tirẹ pẹ̀lú àwùjọ ByteWave, tàbí ṣàwárí kí o sì gba ipa àwòrán tí àwọn ẹlẹ́dàá míì ṣe."
+    },
+    "/blog/what-are-metal-shaders-iphone-gpu.html": {
+      "title": "Kí ni Metal shader? Bí ByteWave ṣe ń lo GPU iPhone rẹ",
+      "summary": "Àyẹ̀wò ètò kíkọ GPU tó wà lẹ́yìn ètò àlẹ̀mọ́ ByteWave tí a lè yí kóòdù rẹ̀ padà."
     }
   }
 }

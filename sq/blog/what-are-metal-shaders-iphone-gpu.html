@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "sq"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/sq/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Botuar"
+display_date: "26 prill 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18 tetor 2026"
+updated_label: "Përditësuar"
+publisher_note: "Pretendimet për produktet u shqyrtuan nga ByteWave; krahasimet pasqyrojnë interesin tregtar të ByteWave dhe nuk janë vlerësime të pavarura."
+reading_time: "5 min lexim"
+social_image: "/assets/og-image.jpg"
+image_alt: "Pamje paraprake për rrjetet sociale me markën ByteWave"
+article_title: "Çfarë janë shader-ët Metal? Si e përdor ByteWave GPU e iPhone tuaj"
+seo_title: "Çfarë janë shader-ët Metal? Si e përdor ByteWave GPU e iPhone tuaj"
+description: "Shader-ët Metal janë programe që punojnë në GPU e iPhone. Mësoni si e përdor ByteWave kuadrin Metal të Apple për të përpunuar efekte video në pajisje."
+---
+<p>Kur aplikoni një filtër në shumicën e redaktorëve të videos, në prapaskenë ndodh diçka që nuk e shihni kurrë. Aplikacioni merr çdo kuadër të videos, e përpunon me një algoritëm dhe ju jep rezultatin. Në shumicën e aplikacioneve, ai algoritëm është një kuti e zezë. Në ByteWave, është një shader Metal që mund ta lexoni dhe ta redaktoni realisht.</p>
+
+  <h2>Çfarë është Metal?</h2>
+
+  <p>Metal është kuadri i programimit GPU i Apple. Si CPU, ashtu edhe GPU kryejnë punë paralelisht, por GPU-të janë veçanërisht të përshtatshme për të aplikuar operacione të ngjashme mbi shumë pikselë. Një kuadër 4K ka më shumë se tetë milionë pikselë; GPU planifikon grupe fijesh ekzekutimi për t’i përpunuar, në vend që të ekzekutojë çdo piksel njëkohësisht.</p>
+
+  <p>Metal zëvendësoi OpenGL në platformat Apple dhe u jep zhvilluesve kontroll shumë më të drejtpërdrejtë mbi harduerin. Është i njëjti kuadër që fuqizon lojërat e nivelit të lartë dhe mjetet krijuese profesionale në pajisjet Apple.</p>
+
+  <h2>Çfarë është një shader?</h2>
+
+  <p>Një shader është një program i vogël që punon në GPU. Në redaktimin e videos, shader-i merr si hyrje ngjyrën e një pikseli dhe jep një ngjyrë të re. Ky është parimi më bazë. Një shader me shkallë gri lexon vlerat e kuqe, të gjelbra dhe blu të pikselit dhe llogarit mesataren e tyre në një vlerë të vetme gri. Një shader ngjyrimi ndryshon nuancën. Një shader mjegullimi merr mostra nga pikselët fqinjë dhe i përzien.</p>
+
+  <p>Ja një shembull i vogël kodi llogaritës Metal. Ai supozon tekstura hyrëse dhe dalëse me të njëjtën madhësi; ilustron sintaksën Metal, jo ndërfaqen e filtrave të personalizuar ByteWave:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Çdo fije ekzekutimi përpunon një piksel. Nëse një efekt mund ta ndjekë ritmin e riprodhimit varet nga pajisja, rezolucioni dhe shader-i. <a href="https://developer.apple.com/metal/sample-code/">Kodi shembull Metal i Apple</a> përfshin shembuj përpunimi imazhesh të bazuara në llogaritje.</p>
+
+  <h2>Pse ka rëndësi kjo për redaktimin e videos</h2>
+
+  <p>Shumica e redaktorëve celularë të videos aplikojnë filtra me kod të parakompiluar që nuk mund ta shihni ose ta ndryshoni. Merrni një filtër “Retro” ose paracaktim “I ngrohtë” dhe ndoshta mund t’ia rregulloni intensitetin me një rrëshqitës. Kaq. Nuk e dini çfarë bën realisht filtri dhe nuk mund ta ndryshoni logjikën e tij bazë.</p>
+
+  <p>ByteWave ndjek një qasje tjetër. Çdo filtër shfaq kodin e tij burimor shader. Mund të hapni pamjen e kodit dhe të shihni saktësisht çfarë bën filtri gri, filtri impresionist ose çdo efekt tjetër në nivel pikseli. Më e rëndësishmja, mund ta ndryshoni.</p>
+
+  <h2>Si i bën ByteWave shader-ët të arritshëm</h2>
+
+  <p>Nuk keni nevojë të jeni programues grafik për ta përdorur këtë. Procesi ByteWave është ndërtuar rreth kopjimit të referencës së shader-it dhe ngjitjes së saj në një asistent IA si ChatGPT ose Claude. Përshkruani në anglishte të thjeshtë çfarë dëshironi, për shembull “bëje të duket si film Kodachrome i zbehur me hije shumë të errëta”, dhe IA shkruan kodin shader. Ngjiteni përsëri në ByteWave, shikojeni paraprakisht në pamjet tuaja dhe përsëriteni.</p>
+
+  <p>Kështu funksionojnë edhe <a href="/sq/blog/community-filters-bytewave.html">filtrat e komunitetit</a>. Kur dikush publikon një filtër, po ndan kodin shader. Mund ta përdorni siç është ose ta hapni kodin dhe ta përdorni si pikënisje për diçka të re.</p>
+
+  <h2>Shader-ë që marrin parasysh subjektin</h2>
+
+  <p>ByteWave shkon një hap më tej duke u lejuar shader-ëve të përdorin të dhënat e kuadrit Vision. Aplikacioni mund të zbulojë subjektin në video dhe t’i kalojë një maskë shader-it, që do të thotë se mund të shkruani efekte që trajtojnë ndryshe subjektin dhe sfondin. Një efekt pikture impresioniste në sfond ndërsa subjekti mbetet i qartë. Një përpunim ngjyrash në subjekt ndërsa sfondi çngjyroset. Një mjegullim që prek gjithçka përveç fytyrës. Këto janë efekte që tradicionalisht kërkonin rotoskopim manual në After Effects.</p>
+
+  <h2>Teknologjitë e përdorura</h2>
+
+  <p>Për ata që janë kureshtarë për teknikën: bërthamat llogaritëse Metal mund të lexojnë teksturën e një kuadri, të aplikojnë operacione për çdo piksel dhe të shkruajnë një teksturë dalëse. Filtrat mund të lidhen në varg dhe maskat e subjektit mund të japin një hyrje tjetër. FRC, mjegullimi i lëvizjes dhe zvogëlimi kohor i zhurmës në ByteWave kërkojnë një hap përpunimi lokal përpara pamjes paraprake.</p>
+
+  <p>ByteWave përpunon efektet e redaktimit në pajisje. Performanca varet nga pajisja, rezolucioni i klipit dhe cilësimet e efekteve.</p>
+
+  <div class="callout">
+    <h3>Shihni kodin. Ndryshoni kodin. Bëjeni tuajin.</h3>
+    <p>Lexoni dhe redaktoni kodin Metal pas filtrave ByteWave.</p>
+    <a href="/sq/#download" class="button">Shkarkojeni falas</a>
+  </div>
+
+  <p>Lexoni edhe: <a href="/sq/blog/custom-video-filters-ai-tutorial.html">Krijoni filtra të personalizuar me IA</a> · <a href="/sq/blog/community-filters-bytewave.html">Filtrat e komunitetit</a></p>

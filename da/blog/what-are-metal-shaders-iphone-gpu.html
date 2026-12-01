@@ -1,0 +1,81 @@
+---
+layout: "localized-editorial"
+lang: "da"
+translation_key: "what-are-metal-shaders-iphone-gpu"
+permalink: "/da/blog/what-are-metal-shaders-iphone-gpu.html"
+published_on: "2026-04-26"
+updated_on: "2026-10-18"
+published_label: "Udgivet"
+display_date: "26. april 2026"
+section_tag: "technical"
+store_url: "https://apps.apple.com/us/app/bytewave/id6752225642"
+show_article_cta: false
+source_updated_on: "2026-10-18"
+display_source_update: "18. oktober 2026"
+updated_label: "Opdateret"
+publisher_note: "Produktpåstandene er gennemgået af ByteWave; sammenligningerne afspejler ByteWaves kommercielle interesse og er ikke uafhængige anmeldelser."
+reading_time: "5 min. læsning"
+social_image: "/assets/og-image.jpg"
+image_alt: "ByteWave-forhåndsvisning til sociale medier"
+article_title: "Hvad er Metal-shaders? Sådan bruger ByteWave din iPhones GPU"
+seo_title: "Hvad er Metal-shaders? Sådan bruger ByteWave din iPhones GPU"
+description: "Metal-shaders er programmer, der kører på din iPhones GPU. Lær, hvordan ByteWave bruger Apples Metal-framework til at behandle videoeffekter på enheden."
+---
+<p>Når du anvender et filter i de fleste videoeditorer, sker der noget bag kulisserne, som du aldrig ser. Appen tager hver frame i videoen, behandler den med en algoritme og viser resultatet. I de fleste apps er denne algoritme en sort boks. I ByteWave er det en Metal-shader, du faktisk kan læse og redigere.</p>
+
+  <h2>Hvad er Metal?</h2>
+
+  <p>Metal er Apples framework til GPU-programmering. Både CPU'er og GPU'er udfører arbejde parallelt, men GPU'er er særligt velegnede til at anvende lignende operationer på mange pixels. En 4K-frame har mere end otte millioner pixels; GPU'en planlægger grupper af tråde til at behandle dem frem for at udføre alle pixels samtidig.</p>
+
+  <p>Metal erstattede OpenGL på Apples platforme og giver udviklere langt mere direkte kontrol over hardwaren. Det er det samme framework, der driver avancerede spil og professionelle kreative værktøjer på Apple-enheder.</p>
+
+  <h2>Hvad er en shader?</h2>
+
+  <p>En shader er et lille program, der kører på GPU'en. I videoredigering modtager en shader en pixels farve som input og leverer en ny farve som output. Så enkelt er det på det mest grundlæggende niveau. En gråtoneshader læser en pixels røde, grønne og blå værdier og beregner en enkelt grå værdi som gennemsnit. En farvetoningsshader flytter farvetonen. En sløringsshader tager prøver af nabopixels og blander dem.</p>
+
+  <p>Her er et lille Metal-beregningseksempel. Det forudsætter input- og outputteksturer med samme størrelse; det illustrerer Metal-syntaks, ikke ByteWaves grænseflade til egne filtre:</p>
+
+  <pre class="code-block"><code>#include &lt;metal_stdlib&gt;
+using namespace metal;
+
+kernel void grayscale(
+    texture2d&lt;float, access::read&gt; input [[texture(0)]],
+    texture2d&lt;float, access::write&gt; output [[texture(1)]],
+    uint2 pixel [[thread_position_in_grid]]) {
+    if (pixel.x &gt;= input.get_width() || pixel.y &gt;= input.get_height()) return;
+    float4 color = input.read(pixel);
+    float gray = dot(color.rgb, float3(0.2126, 0.7152, 0.0722));
+    output.write(float4(gray, gray, gray, color.a), pixel);
+}</code></pre>
+
+  <p>Hver tråd behandler en pixel. Om en effekt kan følge med afspilningen, afhænger af enheden, opløsningen og shaderen. Apples <a href="https://developer.apple.com/metal/sample-code/">Metal-kodeeksempler</a> indeholder eksempler på beregningsbaseret billedbehandling.</p>
+
+  <h2>Hvorfor det betyder noget for videoredigering</h2>
+
+  <p>De fleste mobile videoeditorer anvender filtre med forudkompileret kode, som du ikke kan se eller ændre. Du får et »Vintage«-filter eller en »Varm«-forudindstilling og kan måske justere intensiteten med en skyder. Det er det hele. Du aner ikke, hvad filtret faktisk gør, og kan ikke ændre den underliggende logik.</p>
+
+  <p>ByteWave har en anden tilgang. Hvert filter viser sin shaderkildekode. Du kan åbne kodevisningen og se præcis, hvad gråtonefiltret, det impressionistiske filter eller en anden effekt gør på pixelniveau. Og vigtigere: Du kan ændre det.</p>
+
+  <h2>Sådan gør ByteWave shaders tilgængelige</h2>
+
+  <p>Du behøver ikke være grafikprogrammør for at bruge dette. ByteWaves arbejdsgang er bygget op omkring at kopiere shaderreferencen og indsætte den i en AI-assistent som ChatGPT eller Claude. Du beskriver dit ønske på almindeligt engelsk, eksempelvis »få dette til at ligne falmet Kodachrome-film med sammenpressede skygger«, og AI'en skriver shaderkoden. Indsæt den i ByteWave, forhåndsvis den på dine optagelser, og gentag.</p>
+
+  <p>Sådan fungerer <a href="/da/blog/community-filters-bytewave.html">fællesskabsfiltre</a> også. Når nogen udgiver et filter, deler de shaderkoden. Du kan bruge den, som den er, eller åbne koden og bruge den som udgangspunkt for noget nyt.</p>
+
+  <h2>Shaders med kendskab til motivet</h2>
+
+  <p>ByteWave går et skridt videre ved at give shaders adgang til data fra Vision-frameworket. Appen kan registrere motivet i din video og overføre en maske til shaderen, så du kan skrive effekter, der behandler motiv og baggrund forskelligt. En impressionistisk malerieffekt på baggrunden, mens motivet forbliver skarpt. En farvejustering på motivet, mens baggrunden mister farvemætningen. En sløring, der påvirker alt undtagen ansigtet. Disse effekter krævede traditionelt manuel rotoskopering i After Effects.</p>
+
+  <h2>Den tekniske opbygning</h2>
+
+  <p>Til de teknisk nysgerrige: Metal-beregningskerner kan læse en frametekstur, anvende operationer pr. pixel og skrive en outputtekstur. Filtre kan kædes sammen, og motivmasker kan levere endnu et input. ByteWaves FRC, bevægelsessløring og tidslige støjreduktion kræver et lokalt behandlingstrin før forhåndsvisning.</p>
+
+  <p>ByteWave behandler redigeringseffekter på enheden. Ydelsen afhænger af enheden, klippets opløsning og effektindstillingerne.</p>
+
+  <div class="callout">
+    <h3>Se koden. Ændr koden. Gør den til din egen.</h3>
+    <p>Læs og rediger Metal-koden bag ByteWaves filtre.</p>
+    <a href="/da/#download" class="button">Download gratis</a>
+  </div>
+
+  <p>Læs også: <a href="/da/blog/custom-video-filters-ai-tutorial.html">Lav dine egne filtre med AI</a> · <a href="/da/blog/community-filters-bytewave.html">Fællesskabsfiltre</a></p>
