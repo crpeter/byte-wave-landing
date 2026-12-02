@@ -568,3 +568,6 @@ check_expanded_muse_batch()
 
 from test_expanded_control_batch import main as check_expanded_control_batch
 check_expanded_control_batch()
+
+from test_expanded_ai_batch import main as check_expanded_ai_batch
+check_expanded_ai_batch()

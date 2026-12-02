@@ -11,6 +11,16 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'adobe-firefly-partner-models-creative-control',
+    'ai-investment-oracle-fed-hedge-fund-risk',
+    'anthropic-claude-public-trust',
+    'california-openai-agent-testing-lawsuit',
+    'chatgpt-fake-artist-signatures',
+    'chatgpt-image-generation-ads',
+    'openai-sora-deepfakes-public-trust',
+    'whatsapp-ai-support-hidden-instructions',
+    'youtube-likeness-detection-privacy',
+    'gta-online-anger-scores-player-privacy',
     'meta-angie-nixon-instagram-suspension',
     'meta-no-kings-instagram-suspension',
     'meta-technical-errors-political-accounts',

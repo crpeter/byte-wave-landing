@@ -36,7 +36,8 @@
     "technical": "Kỹ thuật",
     "incident-tracker": "Theo dõi sự cố",
     "platform-ownership-opinion": "Sở hữu nền tảng và quan điểm",
-    "platform-accountability-opinion": "Trách nhiệm của nền tảng và quan điểm"
+    "platform-accountability-opinion": "Trách nhiệm của nền tảng và quan điểm",
+    "current-analysis": "Phân tích thời sự"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Sự phụ thuộc công nghệ của châu Âu là vấn đề của mọi người.",
       "summary": "Nỗ lực độc lập số của châu Âu đặt ra câu hỏi thực tế cho mọi nhà sáng tạo: Ai kiểm soát quyền truy cập công cụ của bạn, và bạn có thể rời đi cùng tác phẩm không?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Bạn muốn công cụ chỉnh sửa. Adobe mang đến một chợ AI.",
+      "summary": "Các mô hình đối tác trong Adobe Firefly có những cam kết và phạm vi bảo vệ khác nhau. Vì sao nhà sáng tạo xứng đáng có lựa chọn rõ ràng về AI trong công cụ chỉnh sửa."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Ai trả giá nếu cơn sốt AI không sinh lời?",
+      "summary": "Việc huy động vốn của Oracle, lo ngại về nợ AI của Fed và thua lỗ quỹ phòng hộ cho thấy rủi ro tài chính đằng sau quá trình xây dựng AI. Những điều các bài báo xác lập."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic cần xứng đáng với lòng tin của chúng ta",
+      "summary": "Claude, câu hỏi của vị giáo sĩ và vì sao bảo vệ mọi người khỏi lừa dối cần nhiều hơn lời hứa của công ty."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Công chúng không tình nguyện tham gia thí nghiệm của OpenAI.",
+      "summary": "Vụ kiện OpenAI của California tháng 11 năm 2026 cáo buộc thử nghiệm tác nhân AI thiếu an toàn. Các cáo buộc, phản hồi của OpenAI và lý do cần trách nhiệm trước công chúng."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Tên nghệ sĩ thật trên bức tranh họ chưa từng vẽ.",
+      "summary": "Tranh biếm họa do ChatGPT tạo ra từng mang chữ ký nghệ sĩ thật. Vì sao một cái tên nhìn thấy được không chứng minh tác giả, và cần kiểm tra gì trước khi chia sẻ."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Thời gian sáng tạo của bạn đang trở thành chỗ quảng cáo.",
+      "summary": "OpenAI dự định thử quảng cáo trong lúc ChatGPT tạo ảnh. Thông báo tháng 10 năm 2026 nói gì và vì sao công cụ sáng tạo cần không gian không có lời chào bán."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI tạo ra video giả thuyết phục. Ai bảo vệ người xem?",
+      "summary": "Sora, sự đồng ý và vì sao gánh nặng nhận ra nội dung bịa đặt không nên hoàn toàn đặt lên người xem."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp bảo AI hỗ trợ không khuyên người dùng tìm đến cơ quan quản lý quyền riêng tư.",
+      "summary": "Chỉ dẫn ẩn giới hạn những gì chatbot hỗ trợ WhatsApp nên nói về cơ quan quản lý quyền riêng tư. Meta nói một lỗi đã làm lộ chúng."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Để bảo vệ khuôn mặt, trước tiên hãy tải khuôn mặt lên.",
+      "summary": "Công cụ phát hiện mạo danh của YouTube yêu cầu giấy tờ tùy thân và video selfie. Đây là những gì việc đăng ký bao gồm."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online đang đo mức tức giận của người chơi. Họ đã đồng ý điều gì?",
+      "summary": "Kiểm duyệt giọng nói còn tạo ra nghiên cứu về tức giận và giữ chân người chơi. Những gì Rockstar và Modulate công bố, cùng những điều bằng chứng không xác lập."
     }
   }
 }

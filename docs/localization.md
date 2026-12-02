@@ -14,7 +14,7 @@ strings; existing locales retain their YAML files.
 Gallery, About, Press, Privacy Policy, and Free Expression / Appeals also cover
 all 40 locale variants. The 23 additional locales include the full source text,
 metadata, gallery descriptions, press copy controls, and policy/appeal details.
-Each additional language has a partial blog index with 61 complete articles.
+Each additional language has a partial blog index with 71 complete articles.
 The original nine guides cover:
 editing without an account, the airplane-mode editing test, private editing without
 cloud uploads, free video editors without watermarks, free slow-motion editing
@@ -38,6 +38,9 @@ fine, Ray-Ban recordings, and the New Mexico privacy judgment.
 The next ten cover Meta account suspensions, X enforcement, TikTok ownership,
 Russian influence operations and geographic restrictions, Starlink, payment processors,
 Adobe’s Venezuela restriction, and European technology dependence.
+Ten more cover Adobe Firefly partner models, AI investment risk, Anthropic,
+California’s OpenAI lawsuit, generated artist signatures and image-generation ads,
+Sora, WhatsApp support instructions, YouTube likeness detection, and GTA Online analytics.
 The indexes retain an explicit link to the full English archive.
 Links to available translations stay in the selected language; links to untranslated articles use labelled English
 destinations. Language menus and hreflang alternates list only real translations
@@ -73,7 +76,7 @@ checks do not certify linguistic or legal equivalence. Source policy and press
 fact dates are retained; page modification dates record the translation update.
 
 Run `python3 scripts/test_expanded_blog_guides.py` after building to check the
-23 partial blog indexes and 1403 translated articles. It checks source-complete
+23 partial blog indexes and 1633 translated articles. It checks source-complete
 article structure, preserved source dates and product links, same-language
 navigation and related reading, labelled English fallbacks, reciprocal language
 alternates, and Arabic RTL. Slow-motion checks also retain all five steps, frame-rate
@@ -102,7 +105,7 @@ Run `python3 scripts/test_expanded_feed_batch.py` after building for the next
 230 feed and creator-control translations. It checks complete source structure,
 localized accessibility text, original publication/update/source-check dates,
 company-list coverage, poll figures, internal anchors and incoming homepage/About
-links. All 61 articles per expanded language remain covered by the blog suite.
+links. All 71 articles per expanded language remain covered by the blog suite.
 
 Run `python3 scripts/test_expanded_editor_batch.py` after building for the
 230 editor comparison and feature-guide translations. It preserves complete
@@ -122,3 +125,9 @@ Run `python3 scripts/test_expanded_control_batch.py` after building for the
 original dates, numerical facts, local policy/tutorial links and incoming reading
 links. Historical reporting, company responses and editorial qualifications are
 translated without refreshing the source dates. Native-speaker review remains pending.
+
+Run `python3 scripts/test_expanded_ai_batch.py` after building for the
+230 AI-trust and privacy translations. It checks complete source structure, citations,
+original dates, numerical facts, brand-logo metadata, local tutorial links and incoming
+reading links. Company responses, allegations, historical examples and limits of the
+evidence remain part of each full translation. Native-speaker review remains pending.

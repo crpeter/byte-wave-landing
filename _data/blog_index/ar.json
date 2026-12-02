@@ -36,7 +36,8 @@
     "technical": "تقني",
     "incident-tracker": "متابعة الحوادث",
     "platform-ownership-opinion": "ملكية المنصات ورأي",
-    "platform-accountability-opinion": "مساءلة المنصات ورأي"
+    "platform-accountability-opinion": "مساءلة المنصات ورأي",
+    "current-analysis": "تحليل راهن"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "اعتماد أوروبا التقني مشكلة الجميع.",
       "summary": "يثير سعي أوروبا للاستقلال الرقمي سؤالاً عملياً لكل مبدع: مَن يتحكم في الوصول إلى أدواتك، وهل تستطيع المغادرة ومعك عملك؟"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "أردت أدوات تحرير. فجاءت Adobe بسوق للذكاء الاصطناعي.",
+      "summary": "تأتي نماذج شركاء Adobe Firefly بتطمينات وتغطيات مختلفة. لماذا يستحق المبدعون خيارات واضحة بشأن الذكاء الاصطناعي في أدوات التحرير."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "مَن يدفع إذا لم تؤتِ طفرة الذكاء الاصطناعي ثمارها؟",
+      "summary": "يكشف جمع Oracle للتمويل ومخاوف الاحتياطي الفيدرالي بشأن ديون الذكاء الاصطناعي وخسائر صناديق التحوط المخاطر المالية وراء التوسع. ما الذي تثبته التقارير."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "على Anthropic أن تكسب ثقتنا",
+      "summary": "Claude وسؤال الحاخام ولماذا تحتاج حماية الناس من الخداع إلى أكثر من وعود شركة."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "لم يتطوع الجمهور لتجارب OpenAI.",
+      "summary": "تزعم دعوى كاليفورنيا ضد OpenAI في نوفمبر 2026 إجراء اختبارات غير آمنة لوكلاء الذكاء الاصطناعي. الادعاءات ورد OpenAI والحاجة إلى المساءلة أمام الجمهور."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "اسم فنان حقيقي على صورة لم يصنعها قط.",
+      "summary": "حملت رسوم كاريكاتورية مولدة بـ ChatGPT توقيعات فنانين حقيقيين. لماذا لا يثبت الاسم الظاهر التأليف، وما الذي ينبغي فحصه قبل المشاركة."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "وقتك الإبداعي يتحول إلى مساحة إعلانية.",
+      "summary": "تخطط OpenAI لاختبار إعلانات أثناء توليد الصور في ChatGPT. ما يقوله إعلان أكتوبر 2026 ولماذا تحتاج الأدوات الإبداعية إلى مساحة دون عرض تجاري."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "صنعت OpenAI فيديوهات زائفة مقنعة. مَن يحمي المشاهدين؟",
+      "summary": "Sora والموافقة ولماذا لا ينبغي أن يقع عبء كشف الوسائط المختلقة كله على المشاهد."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "أمر WhatsApp ذكاء الدعم الاصطناعي بألا يوصي بجهة تنظيم للخصوصية.",
+      "summary": "قيّدت تعليمات مخفية ما ينبغي لروبوت دعم WhatsApp قوله عن جهات تنظيم الخصوصية. تقول Meta إن خللاً كشفها."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "لحماية وجهك، ارفع وجهك أولاً.",
+      "summary": "تطلب أداة YouTube لكشف انتحال الهوية وثيقة هوية وفيديو سيلفي. إليك ما يتضمنه الانضمام."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online تقيس غضب اللاعبين. على ماذا وافق اللاعبون؟",
+      "summary": "ينتج الإشراف على الصوت أيضاً بحثاً في الغضب والاحتفاظ باللاعبين. ما تفصح عنه Rockstar وModulate، وما الذي لا تثبته الأدلة."
     }
   }
 }

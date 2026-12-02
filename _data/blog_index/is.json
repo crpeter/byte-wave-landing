@@ -36,7 +36,8 @@
     "technical": "Tæknimál",
     "incident-tracker": "Atvikaskrá",
     "platform-ownership-opinion": "Eignarhald vettvanga og skoðun",
-    "platform-accountability-opinion": "Ábyrgð vettvanga og skoðun"
+    "platform-accountability-opinion": "Ábyrgð vettvanga og skoðun",
+    "current-analysis": "Greining á stöðunni"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Tæknilegt ósjálfstæði Evrópu er vandamál allra.",
       "summary": "Viðleitni Evrópu til stafræns sjálfstæðis vekur hagnýta spurningu fyrir alla höfunda: hver stjórnar aðgangi að verkfærunum þínum og geturðu farið með verkin þín?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Þú vildir klippiverkfæri. Adobe kom með gervigreindarmarkað.",
+      "summary": "Samstarfslíkön Adobe Firefly hafa ólíkar tryggingar og vernd. Hvers vegna höfundar eiga skilið skýrt val um gervigreind í klippiverkfærum sínum."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Hver borgar ef gervigreindaruppsveiflan borgar sig ekki?",
+      "summary": "Fjáröflun Oracle, áhyggjur seðlabankans af gervigreindarskuldum og tap vogunarsjóða sýna fjárhagsáhættuna á bak við gervigreindaruppbygginguna. Hvað fréttirnar staðfesta."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic þarf að ávinna sér traust okkar",
+      "summary": "Claude, spurning rabbínans og hvers vegna vernd fólks gegn blekkingum krefst meira en loforða fyrirtækis."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Almenningur bauð sig ekki fram í tilraunir OpenAI.",
+      "summary": "Í máli Kaliforníu gegn OpenAI frá nóvember 2026 er haldið fram að prófanir á gervigreindargerendum hafi verið óöruggar. Ásakanirnar, svar OpenAI og rökin fyrir ábyrgð gagnvart almenningi."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Nafn raunverulegs listamanns á mynd sem hann gerði aldrei.",
+      "summary": "Teiknimyndir frá ChatGPT hafa borið undirskriftir raunverulegra listamanna. Hvers vegna sýnilegt nafn sannar ekki höfund og hvað á að athuga áður en deilt er."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Sköpunartíminn þinn er að verða auglýsingapláss.",
+      "summary": "OpenAI ætlar að prófa auglýsingar við myndgerð í ChatGPT. Hvað tilkynningin frá október 2026 segir og hvers vegna sköpunarverkfæri þurfa rými án söluræðu."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI bjó til sannfærandi fölsuð myndskeið. Hver verndar áhorfendur?",
+      "summary": "Sora, samþykki og hvers vegna byrðin af því að greina falsað efni ætti ekki eingöngu að falla á áhorfandann."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp sagði stuðningsgervigreind sinni að mæla ekki með persónuverndaryfirvöldum.",
+      "summary": "Falin fyrirmæli takmörkuðu það sem stuðningsspjallmenni WhatsApp ætti að segja um persónuverndaryfirvöld. Meta segir villu hafa afhjúpað þau."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Til að vernda andlitið þitt þarftu fyrst að hlaða því upp.",
+      "summary": "Eftirlíkingagreining YouTube biður um skilríki og sjálfsmyndarmyndskeið. Hér er það sem skráning felur í sér."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online mælir reiði leikmanna. Hverju samþykktu þeir?",
+      "summary": "Raddstjórnun skilar líka rannsóknum á reiði og því hvað heldur leikmönnum. Hvað Rockstar og Modulate upplýsa og hvað gögnin staðfesta ekki."
     }
   }
 }

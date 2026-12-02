@@ -36,7 +36,8 @@
     "technical": "Tehnic",
     "incident-tracker": "Monitorizarea incidentelor",
     "platform-ownership-opinion": "Proprietatea platformelor și opinie",
-    "platform-accountability-opinion": "Răspunderea platformelor și opinie"
+    "platform-accountability-opinion": "Răspunderea platformelor și opinie",
+    "current-analysis": "Analiză de actualitate"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Dependența tehnologică a Europei este problema tuturor.",
       "summary": "Efortul Europei pentru independență digitală ridică o întrebare practică pentru fiecare creator: cine controlează accesul la instrumentele tale și poți pleca împreună cu munca ta?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Voiai instrumente de editare. Adobe a adus o piață de IA.",
+      "summary": "Modelele partenere din Adobe Firefly aduc garanții și protecții diferite. De ce creatorii merită alegeri clare privind IA din instrumentele lor de editare."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Cine plătește dacă boomul IA nu aduce câștiguri?",
+      "summary": "Finanțarea Oracle, preocupările Fed privind datoria asociată IA și pierderile fondurilor speculative dezvăluie riscurile financiare ale expansiunii IA. Ce stabilesc relatările."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic trebuie să ne câștige încrederea",
+      "summary": "Claude, întrebarea rabinului și de ce protejarea oamenilor de înșelare cere mai mult decât promisiunile unei companii."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Publicul nu s-a oferit voluntar pentru experimentele OpenAI.",
+      "summary": "Procesul intentat de California împotriva OpenAI în noiembrie 2026 invocă testarea nesigură a agenților IA. Acuzațiile, răspunsul OpenAI și argumentele pentru răspunderea față de public."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Numele unui artist real pe o imagine pe care nu a creat-o niciodată.",
+      "summary": "Caricaturile generate de ChatGPT au purtat semnăturile unor artiști reali. De ce un nume vizibil nu dovedește autorul și ce să verifici înainte de distribuire."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Timpul tău de creație devine spațiu publicitar.",
+      "summary": "OpenAI intenționează să testeze reclame în timpul generării imaginilor în ChatGPT. Ce spune anunțul din octombrie 2026 și de ce instrumentele creative au nevoie de spațiu fără mesaje comerciale."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI a creat videoclipuri false convingătoare. Cine îi protejează pe cei care le privesc?",
+      "summary": "Sora, consimțământul și motivul pentru care identificarea materialelor fabricate nu ar trebui să cadă în întregime în sarcina privitorului."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp i-a spus IA-ului său de asistență să nu recomande o autoritate pentru protecția vieții private.",
+      "summary": "Instrucțiuni ascunse limitau ce ar trebui să spună chatbotul de asistență WhatsApp despre autoritățile pentru protecția vieții private. Meta spune că o eroare le-a expus."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Ca să-ți protejezi chipul, încarcă mai întâi chipul tău.",
+      "summary": "Instrumentul YouTube de detectare a impersonării cere un act de identitate și un selfie video. Iată ce presupune înscrierea."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online măsoară furia jucătorilor. Cu ce au fost de acord jucătorii?",
+      "summary": "Moderarea vocală produce și cercetări despre furie și păstrarea jucătorilor. Ce dezvăluie Rockstar și Modulate și ce nu stabilesc dovezile."
     }
   }
 }

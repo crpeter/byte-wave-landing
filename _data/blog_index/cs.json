@@ -36,7 +36,8 @@
     "technical": "Technické téma",
     "incident-tracker": "Přehled incidentů",
     "platform-ownership-opinion": "Vlastnictví platforem a názor",
-    "platform-accountability-opinion": "Odpovědnost platforem a názor"
+    "platform-accountability-opinion": "Odpovědnost platforem a názor",
+    "current-analysis": "Aktuální analýza"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Technologická závislost Evropy je problém všech.",
       "summary": "Evropská snaha o digitální nezávislost klade každému tvůrci praktickou otázku: kdo ovládá přístup k vašim nástrojům a můžete odejít se svou prací?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Chtěli jste nástroje pro úpravy. Adobe přineslo tržiště AI.",
+      "summary": "Partnerské modely Adobe Firefly nabízejí různé záruky a ochranu. Proč si tvůrci zaslouží jasnou volbu ohledně AI v nástrojích pro úpravy."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Kdo zaplatí, pokud se boom AI nevyplatí?",
+      "summary": "Získávání financí společností Oracle, obavy Fedu z dluhu kolem AI a ztráty hedgeových fondů odhalují finanční rizika rozmachu AI. Co zprávy dokládají."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic si musí zasloužit naši důvěru",
+      "summary": "Claude, rabínova otázka a proč ochrana lidí před klamáním vyžaduje víc než sliby jedné společnosti."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Veřejnost se k experimentům OpenAI dobrovolně nepřihlásila.",
+      "summary": "Kalifornská žaloba proti OpenAI z listopadu 2026 tvrdí, že testování AI agentů nebylo bezpečné. Tvrzení žaloby, reakce OpenAI a důvody pro veřejnou odpovědnost."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Jméno skutečného umělce na obrázku, který nikdy nevytvořil.",
+      "summary": "Karikatury vytvořené ChatGPT nesly podpisy skutečných umělců. Proč viditelné jméno není důkazem autorství a co zkontrolovat před sdílením."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Váš tvůrčí čas se mění v reklamní prostor.",
+      "summary": "OpenAI plánuje testovat reklamy při generování obrázků v ChatGPT. Co říká oznámení z října 2026 a proč tvůrčí nástroje potřebují prostor bez prodejních nabídek."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI vytvořilo přesvědčivá falešná videa. Kdo chrání jejich diváky?",
+      "summary": "Sora, souhlas a proč by břemeno rozpoznávání smyšlených médií nemělo ležet zcela na divákovi."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp své AI podpoře přikázal nedoporučovat regulátora ochrany soukromí.",
+      "summary": "Skryté pokyny omezovaly, co má chatbot podpory WhatsAppu říkat o regulátorech ochrany soukromí. Meta říká, že je odhalila chyba."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Chcete-li chránit svou tvář, nejdřív ji nahrajte.",
+      "summary": "Nástroj YouTube pro odhalování napodobování vyžaduje průkaz totožnosti a video selfie. Tohle obnáší registrace."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online měří hněv hráčů. S čím hráči souhlasili?",
+      "summary": "Moderování hlasového chatu vytváří i výzkum hněvu a udržení hráčů. Co Rockstar a Modulate zveřejňují a co důkazy nedokládají."
     }
   }
 }
