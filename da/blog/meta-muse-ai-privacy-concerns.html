@@ -1,0 +1,63 @@
+---
+layout: "localized-editorial"
+lang: "da"
+translation_key: "meta-muse-ai-privacy-concerns"
+permalink: "/da/blog/meta-muse-ai-privacy-concerns.html"
+published_on: "2026-11-19"
+updated_on: "2026-11-23"
+published_label: "Udgivet"
+display_date: "19. november 2026"
+section_tag: "privacy-opinion"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_muse_hallucinations&mt=8"
+show_article_cta: false
+publisher_note: "Udgivet af ByteWave, som udvikler et videofeed, redigeringsværktøjer og værktøjer til dokumentation af oprindelse."
+social_image: "/assets/og-image.jpg"
+image_alt: "Forhåndsvisning til sociale medier med ByteWave-branding"
+article_title: "Bekymringer om privatliv i Meta Muse: Dine beskeder er ikke en invitation"
+seo_title: "Privatliv i Meta Muse: »Hallucination« kræver dokumentation"
+description: "Rapporter om Meta Muse rejser spørgsmål om adgang til Signal og uforklarede bankindeståender. Hvorfor hallucinationsforklaringen kræver dokumentation, og samtykke kræver klare grænser."
+article_logo: "/assets/brands/meta.svg"
+article_logo_alt: "Meta"
+article_logo_width: 128
+article_logo_height: 72
+source_updated_on: "2026-11-23"
+display_source_update: "23. november 2026"
+updated_label: "Opdateret"
+---
+<p class="lead">Dine private beskeder bør ikke uventet blive en AI-funktion. Og når en assistent frembringer følsomme oplysninger, bør »den hallucinerede« være begyndelsen på en undersøgelse, ikke afslutningen.</p>
+<h2 id="reporting">Hvad journalistikken dokumenterer</h2>
+<p>Reuters rapporterede den 18. november, at Meta-medarbejdere rejste bekymringer om uventet adgang til Signal-beskeder og uopfordrede svar med tilsyneladende bankindeståender. Meta sagde, at mange formodede sammenblandinger af konti var hallucinationer, og at der var taget hånd om dem; virksomheden beskrev eksemplerne som enkeltstående hændelser. Reuters kunne ikke fastslå, om de økonomiske oplysninger var lækket eller opdigtet.</p>
+<p>Tests udført sammen med Signal og AI Now Institute genskabte adgang til beskeder gennem Androids notifikationstilladelser og macOS-værktøjer til tilgængelighed og skærmbilleder. De samme anmodninger blev blokeret på en iPhone. Ifølge den opdaterede artikel lukkede Apples efterfølgende ændringer i macOS den testede adgangsvej. Resultaterne beskriver adgang gennem enhedstilladelser, ikke et påvist brud på Signals kryptering.</p>
+<p><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a></p>
+<h2 id="malicious-webpage">20. november: En ondsindet webside blotlagde samtaler i en forskningsdemonstration</h2>
+<p><a href="https://nebusec.ai/research/meta-muse-credential-exposure/">NebuSec · 2026-11-20</a>: NebuSec viste, at en anmodning til Muse om at eksportere en ondsindet webside kunne blotlægge samtalehistorik og gemte minder uden at bede om godkendelse. Forskerne kunne også ændre oplysningerne. En yderligere udnyttelse af en sårbarhed i Linux-kernen gav dem kontrol over brugerens virtuelle maskine i skyen og adgang til dens lager af loginoplysninger.</p>
+<p>NebuSec oplyser, at alle de beskrevne sårbarheder blev rettet før offentliggørelsen. Demonstrationen foregik inden for én brugers virtuelle maskine; den dokumenterer ikke angreb på faktiske brugere eller adgang til andre brugeres maskiner.</p>
+<p><a href="https://nebusec.ai/research/inside-meta-muse/">Læs NebuSecs tekniske forskning</a></p>
+<p><a href="/da/blog/meta-muse-privacy-security-incidents.html#malicious-webpage">Se tidslinjen med daterede Muse-hændelser</a></p>
+<h2 id="consent">Tilladelse skal betyde noget</h2>
+<p>En bred tilladelse under opsætningen er en dårlig erstatning for en klar forklaring på, hvad en agent vil læse. Den, der beder om hjælp til én opgave, bør ikke skulle forudse alle de andre formål, en virksomhed kan finde på at bruge adgangen til. Meningsfuldt samtykke bør angive oplysningerne, formålet og grænserne. Disse grænser bør forblive synlige, og tilladelserne bør være lette at trække tilbage.</p>
+<h2 id="hallucination-defense">»Den hallucinerede« er en påstand, der kræver dokumentation</h2>
+<p>Vi bør ikke tage hallucinationsforklaringen for gode varer. Et AI-system kan opdigte oplysninger, men den mulighed fastslår ikke, hvor et bestemt svar kom fra. Virksomheden, der driver systemet, bør forklare, hvordan den undersøgte hændelsen og udelukkede uberettiget adgang eller overførsel af oplysninger mellem konti. En betegnelse alene besvarer ingen af de spørgsmål.</p>
+<p class="callout">Forestil dig et hypotetisk tilfælde: En assistent viser et bankindestående, som viser sig at svare til en persons rigtige konto. »Den gættede bare tilfældigvis rigtigt« ville kræve nærmere undersøgelse, ikke et skuldertræk. Et sammenfaldende tal alene ville ikke bevise en lækage, men at kalde det en hallucination ville heller ikke bevise, at der ikke var en. Ellers kunne enhver videregivelse afvises med en forklaring, som brugerne ikke har mulighed for at efterprøve.</p>
+<p>Dette hypotetiske tilfælde er ikke et fastslået faktum om de rapporterede bankindeståender. Usikkerheden skal fortsat fremgå tydeligt. Den er en grund til at kræve dokumentation, ikke en tilladelse til at erklære hverken et bekræftet databrud eller en fuldstændig frifindelse.</p>
+<h2 id="evidence">Hvad en troværdig forklaring bør indeholde</h2>
+<p>Et troværdigt svar bør give brugerne tilstrækkelige oplysninger til at vurdere konklusionen og samtidig beskytte de involverede personer:</p>
+<ul>
+  <li>Hvilke oplysninger og tilladelser havde agenten adgang til, da svaret blev frembragt?</li>
+  <li>Hvilke registreringer blev undersøgt for at skelne opdigtet indhold fra hentede data eller en sammenblanding af konti?</li>
+  <li>Hvad blev rettet, hvad er fortsat usikkert, og hvordan blev rettelsen kontrolleret?</li>
+</ul>
+<p>Vi efterlyser en forklaring, virksomheden kan stå til ansvar for, ikke offentliggørelse af andres private oplysninger. Selv en påvist opdigtning efterlader et problem med pålideligheden: Brugere bør ikke skulle undersøge opdigtede økonomiske opdateringer fra et værktøj, der sælges for at gøre deres liv lettere.</p>
+<h2 id="recommendation">Vores anbefaling: Brug ikke Muse</h2>
+<p>Vores redaktionelle anbefaling er at undgå Muse. Vi mener ikke, at bekvemmeligheden opvejer denne usikkerhed om adgang og adfærd. Hvis du allerede bruger tjenesten, så gennemgå og tilbagekald dens tilladelser og kontoforbindelser. Vores eksisterende vejledning forklarer, hvordan du afbryder forbindelsen til Muse; at afinstallere en app og slette data, som en tjeneste allerede har, er separate trin.</p>
+<p><a href="/da/blog/disconnect-meta-muse.html">Afbryd forbindelsen til Muse, og tilbagekald adgangen</a></p>
+<h2 id="creative-tools">Kreative værktøjer bør bede om mindre</h2>
+<p>Det samme princip er vigtigt for upublicerede optagelser, privat lyd og familievideoer: Vælg værktøjer, der behøver mindre adgang for at løse opgaven. ByteWave tilbyder videoredigering på selve enheden til iPhone, iPad og understøttede Mac-computere. Det er en konkret redigeringsfunktion, ikke et løfte om, at alle valgfrie onlinefunktioner fungerer offline. Hold beslutningen om at dele adskilt fra beslutningen om at skabe.</p>
+<p><a href="/da/blog/best-video-editor-privacy-no-upload.html">Rediger videoer på din enhed</a></p>
+<p><a href="/da/blog/meta-muse-shared-chats-exposed.html">Tidligere omtale af blotlagte delte Muse-samtaler</a></p>
+<h2 id="sources">Journalistik og kilder</h2>
+<ul class="source-list">
+  <li><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a></li>
+  <li><a href="https://9to5mac.com/2026/11/19/major-privacy-breaches-reported-in-muse-ai-including-bank-balances/">9to5Mac · 2026-11-19</a></li>
+</ul>
+<p>Dette er ByteWaves kommentar til offentliggjort journalistik. Vi har ikke uafhængigt reproduceret hændelserne.</p>

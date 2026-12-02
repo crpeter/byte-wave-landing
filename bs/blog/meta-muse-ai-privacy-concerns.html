@@ -1,0 +1,63 @@
+---
+layout: "localized-editorial"
+lang: "bs"
+translation_key: "meta-muse-ai-privacy-concerns"
+permalink: "/bs/blog/meta-muse-ai-privacy-concerns.html"
+published_on: "2026-11-19"
+updated_on: "2026-11-23"
+published_label: "Objavljeno"
+display_date: "19. novembra 2026."
+section_tag: "privacy-opinion"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_muse_hallucinations&mt=8"
+show_article_cta: false
+publisher_note: "Objavio ByteWave, koji razvija video tok, alate za uređivanje i provjeru porijekla."
+social_image: "/assets/og-image.jpg"
+image_alt: "Pregled za društvene mreže s brendom ByteWave"
+article_title: "Zabrinutost za privatnost u Meta Museu: vaše poruke nisu pozivnica"
+seo_title: "Privatnost u Meta Museu: „halucinacija“ zahtijeva dokaze"
+description: "Izvještaji o Meta Museu otvaraju pitanja o pristupu Signalu i neobjašnjenim bankovnim saldima. Zašto opravdanje halucinacijama traži dokaze, a pristanak jasne granice."
+article_logo: "/assets/brands/meta.svg"
+article_logo_alt: "Meta"
+article_logo_width: 128
+article_logo_height: 72
+source_updated_on: "2026-11-23"
+display_source_update: "23. novembra 2026."
+updated_label: "Ažurirano"
+---
+<p class="lead">Vaše privatne poruke ne bi se smjele iznenada pretvoriti u funkciju AI-ja. A kada asistent prikaže osjetljive informacije, „halucinirao je“ treba biti početak istrage, a ne njen kraj.</p>
+<h2 id="reporting">Šta izvještaji utvrđuju</h2>
+<p>Reuters je 18. novembra izvijestio da su zaposlenici Mete izrazili zabrinutost zbog neočekivanog pristupa porukama u Signalu i netraženih odgovora koji su sadržavali navodna bankovna salda. Meta je rekla da su mnoge sumnje na miješanje računa bile halucinacije i da su otklonjene; primjere je opisala kao izolovane incidente. Reuters nije mogao utvrditi jesu li finansijske informacije procurile ili su izmišljene.</p>
+<p>Testovi provedeni sa Signalom i institutom AI Now ponovili su pristup porukama putem dozvola za obavijesti na Androidu te alata za pristupačnost i snimke ekrana na macOS-u. Isti zahtjevi bili su blokirani na iPhoneu. Ažurirani izvještaj navodi da su naknadne Appleove promjene na macOS-u zatvorile testirani put pristupa. Ovi nalazi opisuju pristup putem dozvola uređaja, a ne dokazano probijanje Signalove enkripcije.</p>
+<p><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a></p>
+<h2 id="malicious-webpage">20. novembar: zlonamjerna web-stranica otkrila razgovore u istraživačkoj demonstraciji</h2>
+<p><a href="https://nebusec.ai/research/meta-muse-credential-exposure/">NebuSec · 2026-11-20</a>: NebuSec je demonstrirao da zahtjev Museu da izveze zlonamjernu web-stranicu može otkriti historiju razgovora i sačuvana sjećanja bez zahtjeva za odobrenje. Istraživači su mogli i mijenjati te informacije. Dodatno iskorištavanje ranjivosti Linux kernela dalo im je kontrolu nad korisnikovom virtuelnom mašinom u oblaku i pristup njenom spremištu pristupnih podataka.</p>
+<p>NebuSec kaže da su sve opisane iskorištene ranjivosti zakrpljene prije objavljivanja. Demonstracija je ostala unutar virtuelne mašine jednog korisnika; ona ne dokazuje napade na stvarne korisnike ili pristup mašinama drugih korisnika.</p>
+<p><a href="https://nebusec.ai/research/inside-meta-muse/">Pročitajte tehničko istraživanje NebuSeca</a></p>
+<p><a href="/bs/blog/meta-muse-privacy-security-incidents.html#malicious-webpage">Pogledajte hronologiju incidenata s Museom po datumima</a></p>
+<h2 id="consent">Dozvola mora nešto značiti</h2>
+<p>Široka dozvola pri postavljanju loša je zamjena za jasno objašnjenje onoga što će agent čitati. Osoba koja traži pomoć za jedan zadatak ne bi trebala predviđati svaku drugu upotrebu koju kompanija može pronaći za taj pristup. Smislen pristanak treba utvrditi informacije, svrhu i granice. Te granice trebaju ostati vidljive, a dozvole lako opozive.</p>
+<h2 id="hallucination-defense">„Halucinirao je“ tvrdnja je koja zahtijeva dokaze</h2>
+<p>Opravdanje halucinacijama ne bismo trebali prihvatiti na povjerenje. AI sistem može izmisliti informacije, ali ta mogućnost ne utvrđuje porijeklo određenog odgovora. Kompanija koja upravlja sistemom treba objasniti kako je istražila incident i isključila neprimjeren pristup ili prelazak informacija između računa. Sama oznaka ne odgovara ni na jedno od tih pitanja.</p>
+<p class="callout">Razmotrimo hipotetički slučaj: asistent prikaže bankovni saldo koji se poklopi s nečijim stvarnim računom. „Samo je slučajno pogodio“ zahtijevalo bi provjeru, a ne slijeganje ramenima. Sam broj koji se poklapa ne bi dokazao curenje, ali ni nazivanje tog broja halucinacijom ne bi dokazalo da curenja nije bilo. Inače bi se svako otkrivanje moglo odbaciti objašnjenjem koje korisnici ne mogu provjeriti.</p>
+<p>Taj hipotetički slučaj nije utvrđena činjenica o saldima iz izvještaja. Neizvjesnost mora ostati izričita. Ona je razlog da se traže dokazi, a ne dozvola da se proglasi potvrđeni upad ili potpuna sigurnost.</p>
+<h2 id="evidence">Šta vjerodostojno objašnjenje treba sadržavati</h2>
+<p>Vjerodostojan odgovor treba korisnicima dati dovoljno informacija da procijene zaključak, uz zaštitu uključenih osoba:</p>
+<ul>
+  <li>Koje informacije i dozvole su agentu bile dostupne kada je odgovor nastao?</li>
+  <li>Koji zapisi su pregledani kako bi se izmišljeni sadržaj razlikovao od preuzetih podataka ili miješanja računa?</li>
+  <li>Šta je popravljeno, šta je još neizvjesno i kako je popravka provjerena?</li>
+</ul>
+<p>Tražimo objašnjenje za koje kompanija preuzima odgovornost, a ne objavljivanje tuđih privatnih zapisa. Čak i dokazana izmišljotina ostavlja problem pouzdanosti: korisnici ne bi trebali istraživati izmišljena finansijska obavještenja iz alata koji se prodaje da im olakša život.</p>
+<h2 id="recommendation">Naša preporuka: ne koristite Muse</h2>
+<p>Naša urednička preporuka je da izbjegavate Muse. Ne mislimo da praktičnost opravdava ovu neizvjesnost u vezi s pristupom i ponašanjem. Ako ga već koristite, pregledajte njegove dozvole i povezane račune te opozovite pristup. Naš postojeći vodič objašnjava kako prekinuti vezu s Museom; deinstaliranje aplikacije i brisanje podataka koje usluga već posjeduje odvojeni su koraci.</p>
+<p><a href="/bs/blog/disconnect-meta-muse.html">Prekinite vezu s Museom i opozovite pristup</a></p>
+<h2 id="creative-tools">Kreativni alati trebaju tražiti manje</h2>
+<p>Isti princip važan je za neobjavljene snimke, privatni audio i porodične videe: birajte alate kojima treba manje pristupa da obave posao. ByteWave nudi uređivanje videa na uređaju za iPhone, iPad i podržane Mac računare. To je konkretna mogućnost uređivanja, a ne obećanje da svaka opcionalna online funkcija radi bez interneta. Odluku o dijeljenju držite odvojenom od odluke o stvaranju.</p>
+<p><a href="/bs/blog/best-video-editor-privacy-no-upload.html">Uređujte videe na svom uređaju</a></p>
+<p><a href="/bs/blog/meta-muse-shared-chats-exposed.html">Ranije izvještavanje o otkrivenim dijeljenim razgovorima u Museu</a></p>
+<h2 id="sources">Izvještaji i izvori</h2>
+<ul class="source-list">
+  <li><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a></li>
+  <li><a href="https://9to5mac.com/2026/11/19/major-privacy-breaches-reported-in-muse-ai-including-bank-balances/">9to5Mac · 2026-11-19</a></li>
+</ul>
+<p>Ovo je ByteWaveov komentar objavljenih izvještaja. Nismo nezavisno ponovili ove incidente.</p>

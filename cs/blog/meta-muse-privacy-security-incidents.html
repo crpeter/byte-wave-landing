@@ -1,0 +1,56 @@
+---
+layout: "localized-editorial"
+lang: "cs"
+translation_key: "meta-muse-privacy-security-incidents"
+permalink: "/cs/blog/meta-muse-privacy-security-incidents.html"
+published_on: "2026-10-01"
+updated_on: "2026-11-23"
+published_label: "Publikováno"
+display_date: "1. října 2026"
+section_tag: "incident-tracker"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=seo_meta_muse_privacy_security_incidents&mt=8"
+show_article_cta: false
+source_updated_on: "2026-11-23"
+display_source_update: "23. listopadu 2026"
+updated_label: "Aktualizováno"
+publisher_note: "Publikoval ByteWave, který vyvíjí nástroje pro úpravy videa a ověřování původu."
+social_image: "/assets/social/meta-muse-privacy-security-incidents.jpg"
+image_alt: "Meta Muse. Uchovejte důkazy. Incidenty soukromí, bezpečnostní chyby a aktualizace."
+article_title: "Incidenty soukromí a zabezpečení v Meta Muse: časová osa"
+seo_title: "Incidenty soukromí a zabezpečení v Meta Muse: časová osa"
+description: "Časová osa soukromí v Meta Muse podle dat: profily kontaktů, obavy ohledně paměti a mazání, odhalení adresy na Marketplace, bezpečnostní chyby a oznámené opravy."
+---
+<p class="lead">Dát AI přístup je snadné. Vzít si zpět informace, které už sdílela, není.</p>
+<p>Toto je výběrová časová osa zpráv a výzkumu, nikoli počet potvrzených narušení bezpečnosti.</p>
+<h2 id="malicious-webpage">20. listopadu: škodlivá webová stránka odhalila chaty ve výzkumné demonstraci</h2>
+<p><a href="https://nebusec.ai/research/meta-muse-credential-exposure/">NebuSec · 2026-11-20</a>: NebuSec předvedl, že žádost, aby Muse exportoval škodlivou webovou stránku, mohla bez výzvy ke schválení odhalit historii konverzací a uložené vzpomínky. Výzkumníci mohli tyto informace také měnit. Další zneužití chyby v jádře Linuxu jim dalo kontrolu nad cloudovým virtuálním strojem uživatele a přístup k jeho úložišti přihlašovacích údajů.</p>
+<p>NebuSec uvádí, že všechny popsané zneužité chyby byly opraveny před zveřejněním. Demonstrace zůstala uvnitř virtuálního stroje jediného uživatele; nedokládá útoky na skutečné uživatele ani přístup ke strojům jiných uživatelů.</p>
+<p><a href="https://nebusec.ai/research/inside-meta-muse/">Přečtěte si technický výzkum NebuSecu</a></p>
+<h2 id="signal-bank-balances">18. listopadu: přístup k Signalu a nevysvětlené zprávy o bankovních zůstatcích</h2>
+<p><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a>: Reuters informoval o nečekaném přístupu ke zprávám v Signalu a zdánlivých bankovních zůstatcích v chatech zaměstnanců. Meta příklady označila za ojedinělé incidenty a podezření na záměnu účtů připsala halucinacím. Reuters nezjistil, zda finanční informace unikly, nebo byly vymyšlené. Testy přístupu ke zprávám se týkaly oprávnění zařízení, nikoli prokázaného prolomení šifrování Signalu.</p>
+<p><a href="/cs/blog/meta-muse-ai-privacy-concerns.html#reporting">Přečtěte si náš článek o vyšetřování Reuters</a></p>
+<h2 id="ghostshares">18.–20. října: dohledatelné sdílené chaty a následné pozastavení</h2>
+<p><strong>Odhalení zdokumentované výzkumníky.</strong> <a href="https://blog.claroc.io/ghostshares-muse-passive-dns/">Claroc našel</a> citlivé dokumenty ve sdílených stránkách Muse vytvořených na žádost uživatelů, které bylo možné dohledat pomocí DNS záznamů. Jde o sdílené stránky, nikoli všechny soukromé chaty.</p>
+<p><strong>Stav:</strong> <a href="https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/">Meta pozastavila sdílení 20. října</a>. Při opětovné kontrole Claroc zjistil, že 40 dřívějších sdílených stránek je nedostupných, ale názvy zůstaly v historických záznamech. Zneužití nebylo prokázáno. <a href="/cs/blog/meta-muse-shared-chats-exposed.html">Přečtěte si náš článek o GhostShares.</a></p>
+<h2 id="memory-deletion">6. října: paměť, ovlivňování chování a transparentnost mazání</h2>
+<p><strong>Zprávy o interních pokynech.</strong> <a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/">TIME informuje o</a> profilování chování a pokynech nevysvětlovat, že původní zprávy mohou zůstat i po žádosti o zapomenutí informace. To se týká paměti a transparentnosti, nikoli prokázaného narušení bezpečnosti dat.</p>
+<h2 id="vm-escape">5. října: chyby, které mohly přesáhnout Muse</h2>
+<p><strong>Zprávy o zranitelnostech před uvedením.</strong> <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">404 Media prostudovalo interní dokumenty</a> popisující spěšné opravy chyb před uvedením. Nejméně jedna mohla uživateli Muse umožnit uniknout z jeho izolovaného prostředí a dostat se k citlivým interním databázím Mety.</p>
+<p><strong>Stav:</strong> zpráva popisuje opravy a obavy zaměstnanců, nikoli potvrzenou krádež uživatelských dat. Meta uvedla, že Muse posílila interním testováním a programem odměn za nalezené chyby a že práce pokračuje.</p>
+<h2 id="instagram-export">5. října: nečekaný export dat z Instagramu</h2>
+<p><strong>Ohlášený incident.</strong> Podle zdroje z Mety v <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">témže vyšetřování</a> uživatel přes Muse exportoval své sledující na Instagramu a sledující těchto sledujících. Bezpečnostní tým Mety případ prošetřil. Zpráva nedokládá, v jakém rozsahu to bylo možné ani zda byl problém vyřešen.</p>
+<h2 id="contact-profiles">3. října: profily lidí kolem uživatele</h2>
+<p><strong>Popsaný návrh systému.</strong> <a href="https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/">WIRED prostudoval pokyny</a> pro vztahové profily. Popisovaní lidé nemusí sami Muse používat. Zpráva nedokládá, že každý kontakt má úplný profil.</p>
+<p><strong>Postoj Mety:</strong> uživatelé ovládají přístup a mohou požádat o zapomenutí; konverzace v Muse a data virtuálního stroje se nesdílejí s reklamními systémy Mety. <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Vysvětlení společnosti</a>.</p>
+<p>Přečtěte si, <a href="/cs/blog/meta-muse-profiles-people-who-never-signed-up.html">proč na tom záleží, i když jste se nikdy nezaregistrovali</a>.</p>
+<h2 id="marketplace">26.–29. září: kupující na Marketplace získá adresu bydliště</h2>
+<p><strong>Incident ohlášený uživatelem s upřesněním oprávnění.</strong> Matt Robb uvedl, že Muse sdílel jeho adresu a kupující přišel k jeho domu. Později vysvětlil, že zvolil „Vždy povolit“ a očekával další žádosti o schválení. The Verge informoval, že Meta zvažuje jasnější oprávnění ke sdílení. <a href="https://www.theverge.com/ai-artificial-intelligence/1001886/meta-muse-ai-facebook-marketplace-security-concerns">Zpráva a aktualizace</a>.</p>
+<p>Důvod k obavám: oprávnění vyřizovat zprávy může mít důsledky, které člověk nečekal. Tento popis neprokazuje, že Muse obešel veškerá oprávnění.</p>
+<h2 id="cloud">25. září: upozornění na cloudový přístup</h2>
+<p>Popsaná chyba vyžadovala škodlivou stránku a schválení uživatele. Meta uvedla, že posílí varování. <a href="https://www.theinformation.com/briefings/exclusive-meta-bolsters-muse-safety-warning-security-vulnerability-found">The Information</a>.</p>
+<h2 id="mac">21.–22. září: chyba na Macu a následně oznámená oprava</h2>
+<p><strong>Předvedená zranitelnost.</strong> Patrick Wardle ukázal, že kód již běžící na Macu může přesměrovat přenos diktování Muse a potenciálně zachytit autentizační údaje. Vyžadovalo to místní spuštění kódu; samo o sobě to nemohlo proniknout do nekompromitovaného Macu. <a href="https://github.com/pwardle/not-a-mused">Zveřejnění výzkumníka</a>.</p>
+<p><strong>Stav:</strong> Meta oznámila vydání rychlé opravy 22. září. Opravená chyba patří do záznamů spolu s uvedením její opravy. <a href="https://www.theregister.com/ai-and-ml/2026/09/21/meta-muse-ai-app-flaw-lets-local-malware-redirect-dictation-traffic/5297980">Reakce k opravě</a>.</p>
+<h2>Naše doporučení: Muse vynechte.</h2>
+<p>Nemyslíme si, že pohodlí stojí za to dát Metě větší přístup k vašemu každodennímu životu. Přečtěte si, <a href="/cs/blog/meta-muse-privacy-security.html">proč doporučujeme Muse se vyhnout</a> nebo <a href="/cs/blog/disconnect-meta-muse.html">jak odvolat jeho přístup</a>.</p>
+<p>Každý záznam uvádí důkazy a reakci. Předvedená slabina není důkazem rozsáhlých krádeží. Tyto incidenty jsme nezávisle nezopakovali.</p>

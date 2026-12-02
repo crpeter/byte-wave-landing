@@ -33,7 +33,8 @@
     "comparison-opinion": "Σύγκριση και άποψη",
     "feature-guide": "Οδηγός δυνατοτήτων",
     "new-feature": "Νέα δυνατότητα",
-    "technical": "Τεχνικά"
+    "technical": "Τεχνικά",
+    "incident-tracker": "Παρακολούθηση περιστατικών"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Τι είναι οι shader Metal; Πώς το ByteWave χρησιμοποιεί τη GPU του iPhone σας",
       "summary": "Μια ματιά στο πλαίσιο προγραμματισμού GPU πίσω από το σύστημα επεξεργάσιμων φίλτρων του ByteWave."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Ανησυχίες για την ιδιωτικότητα στο Meta Muse: Τα μηνύματά σας δεν είναι πρόσκληση",
+      "summary": "Τα δημοσιεύματα για το Meta Muse θέτουν ερωτήματα για την πρόσβαση στο Signal και τα ανεξήγητα τραπεζικά υπόλοιπα. Γιατί η επίκληση «παραισθήσεων» χρειάζεται στοιχεία και η συγκατάθεση σαφή όρια."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Ιδιωτικότητα στο Meta Muse: Γιατί συνιστούμε να μην το χρησιμοποιείτε",
+      "summary": "Η σύστασή μας: μη χρησιμοποιείτε το Meta Muse και μη συνδέετε τους λογαριασμούς σας. Γιατί η τεκμηριωμένη πρόσβαση σε δεδομένα και οι πολιτικές εκπαίδευσης δεν πληρούν τα κριτήριά μας για την ιδιωτικότητα."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Περιστατικά ιδιωτικότητας και ασφάλειας στο Meta Muse: Χρονολόγιο",
+      "summary": "Χρονολόγιο ιδιωτικότητας του Meta Muse με ημερομηνίες: εκτεθειμένοι σύνδεσμοι κοινοποίησης, προφίλ επαφών, ανησυχίες για διαγραφή, αποκάλυψη διεύθυνσης στο Marketplace και αναφερόμενες διορθώσεις."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Δεν εγγραφήκατε εσείς. Εγγράφηκε ο φίλος σας.",
+      "summary": "Η άδεια κάποιου άλλου μπορεί να εκθέσει την ιδιωτική σας ζωή. Γιατί η μνήμη σχέσεων του Muse θέτει ερωτήματα για ανθρώπους που δεν εγγράφηκαν ποτέ."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Κοινοποιήσατε μια συνομιλία του Muse. Άγνωστοι μπορούσαν να τη βρουν.",
+      "summary": "Το GhostShares, η απάντηση της Meta και οι λόγοι που συνιστούμε να κρατάτε ιδιωτικές πληροφορίες μακριά από το Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Πώς να αποσυνδέσετε το Meta Muse και να ανακαλέσετε την πρόσβασή του",
+      "summary": "Αποχωρείτε από το Meta Muse; Αποσυνδέστε υπηρεσίες, ανακαλέστε άδειες λογαριασμών και εξετάστε χωριστά τα αποθηκευμένα δεδομένα. Η διαγραφή της εφαρμογής από μόνη της δεν αρκεί."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Ρωτήσατε ένα chatbot. Γιατί άλλαξε η ροή σας;",
+      "summary": "Μια συνομιλία με chatbot μπορεί να γίνει ένδειξη για αναρτήσεις, reels και διαφημίσεις. Το έχει πει η ίδια η Meta."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Οι φωτογραφίες του κινητού σας δεν ήταν μέρος της συμφωνίας.",
+      "summary": "Η Ιταλία επέβαλε στη Meta πρόστιμο €805 εκατομμυρίων για την πρόσβαση του Facebook σε φωτογραφίες στο Android. Τι διαπίστωσε η αρχή, γιατί προσφεύγει η Meta και τι πρέπει να σημαίνει η συγκατάθεση."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Κανείς δεν είπε «Hey Meta». Η συνομιλία καταγράφηκε παρ' όλα αυτά.",
+      "summary": "Κάτοχοι Ray-Ban Meta ανέφεραν απροσδόκητες καταγραφές. Η Meta λέει ότι διόρθωσε το πρόβλημα. Ποια επιλογή είχαν όσοι βρίσκονταν κοντά;"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "Τα $25 δισεκατομμύρια δεν είναι ούτε κατά διάνοια αρκετά.",
+      "summary": "Η άποψή μας για την απόφαση κατά της Meta στο Νέο Μεξικό σχετικά με την ιδιωτικότητα, τις χωριστές υποθέσεις ασφάλειας παιδιών και γιατί η λογοδοσία πρέπει να ξεπερνά έναν τίτλο."
     }
   }
 }

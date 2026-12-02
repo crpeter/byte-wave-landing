@@ -33,7 +33,8 @@
     "comparison-opinion": "Palyginimas ir nuomonė",
     "feature-guide": "Funkcijų vadovas",
     "new-feature": "Nauja funkcija",
-    "technical": "Technologijos"
+    "technical": "Technologijos",
+    "incident-tracker": "Incidentų stebėjimas"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Kas yra Metal šešėliuokliai? Kaip ByteWave naudoja jūsų iPhone GPU",
       "summary": "Žvilgsnis į GPU programavimo sistemą, kuria paremti modifikuojami ByteWave filtrai."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Nuogąstavimai dėl Meta Muse privatumo: jūsų žinutės nėra kvietimas",
+      "summary": "Pranešimai apie Meta Muse kelia klausimų dėl prieigos prie Signal ir nepaaiškintų banko sąskaitų likučių. Kodėl pasiteisinimui haliucinacijomis reikia įrodymų, o sutikimui – aiškių ribų."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Meta Muse privatumas: kodėl rekomenduojame jo nenaudoti",
+      "summary": "Mūsų rekomendacija: nenaudokite Meta Muse ir neprijunkite savo paskyrų. Sužinokite, kodėl dokumentuota prieigos prie duomenų ir mokymo politika neatitinka mūsų privatumo standarto."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Meta Muse privatumo ir saugumo incidentai: chronologija",
+      "summary": "Meta Muse privatumo chronologija su datomis: atskleistos bendrinimo nuorodos, kontaktų profiliai, ištrynimo klausimai, adreso atskleidimas Marketplace ir pranešti pataisymai."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Jūs neužsiregistravote. Jūsų draugas – taip.",
+      "summary": "Kito žmogaus leidimas gali atskleisti jūsų asmeninį gyvenimą. Kodėl Muse santykių atmintis kelia klausimų žmonėms, kurie niekada nesiregistravo."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Pasidalijote Muse pokalbiu. Nepažįstamieji galėjo jį rasti.",
+      "summary": "GhostShares, Meta atsakymas ir priežastys, kodėl rekomenduojame neteikti Muse asmeninės informacijos."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Kaip atjungti Meta Muse ir atšaukti jo prieigą",
+      "summary": "Atsisakote Meta Muse? Atjunkite paslaugas, atšaukite paskyrų leidimus ir atskirai peržiūrėkite saugomus duomenis. Vien programėlės ištrynimas nėra visiškas pasitraukimas."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Paklausėte pokalbių roboto. Kodėl pasikeitė jūsų srautas?",
+      "summary": "Pokalbis su robotu gali tapti signalu įrašams, Reels ir reklamai. Pati Meta taip yra sakiusi."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Jūsų nuotraukų galerija nebuvo susitarimo dalis.",
+      "summary": "Italija skyrė Meta €805 mln. baudą dėl Facebook prieigos prie Android nuotraukų. Ką nustatė priežiūros institucija, kodėl Meta skundžia sprendimą ir ką turėtų reikšti sutikimas."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Niekas nepasakė „Hey Meta“. Pokalbis vis tiek buvo įrašytas.",
+      "summary": "Ray-Ban Meta savininkai pranešė apie netikėtus įrašus. Meta teigia ištaisiusi problemą. Kokį pasirinkimą gavo šalia buvę žmonės?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 mlrd. nė iš tolo nepakanka.",
+      "summary": "Mūsų požiūris į Meta privatumo bylos sprendimą Naujojoje Meksikoje, atskiras vaikų saugumo bylas ir kodėl atsakomybė turi siekti daugiau nei antraštę."
     }
   }
 }

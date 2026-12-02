@@ -562,3 +562,6 @@ check_expanded_feed_batch()
 
 from test_expanded_editor_batch import main as check_expanded_editor_batch
 check_expanded_editor_batch()
+
+from test_expanded_muse_batch import main as check_expanded_muse_batch
+check_expanded_muse_batch()

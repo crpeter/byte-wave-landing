@@ -33,7 +33,8 @@
     "comparison-opinion": "Porovnanie a názor",
     "feature-guide": "Sprievodca funkciami",
     "new-feature": "Nová funkcia",
-    "technical": "Technické"
+    "technical": "Technické",
+    "incident-tracker": "Prehľad incidentov"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Čo sú shadery Metal? Ako ByteWave využíva GPU vášho iPhonu",
       "summary": "Pohľad na framework programovania GPU, na ktorom stojí systém upraviteľných filtrov ByteWave."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Obavy o súkromie v Meta Muse: tvoje správy nie sú pozvánka",
+      "summary": "Správy o Meta Muse vyvolávajú otázky o prístupe k Signalu a nevysvetlených bankových zostatkoch. Prečo obhajoba halucináciami potrebuje dôkazy a súhlas jasné hranice."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Súkromie v Meta Muse: prečo odporúčame nepoužívať ho",
+      "summary": "Naše odporúčanie: nepoužívaj Meta Muse ani nepripájaj svoje účty. Zisti, prečo jeho zdokumentované pravidlá prístupu k údajom a trénovania nespĺňajú náš štandard súkromia."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Incidenty súkromia a bezpečnosti Meta Muse: časová os",
+      "summary": "Časová os súkromia Meta Muse s dátumami: odhalené odkazy na zdieľanie, profily kontaktov, obavy o vymazanie, zverejnenie adresy cez Marketplace a hlásené opravy."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Ty si sa nezaregistroval. Tvoj priateľ áno.",
+      "summary": "Povolenie niekoho iného môže odhaliť tvoj súkromný život. Prečo pamäť vzťahov v Muse vyvoláva otázky aj pre ľudí, ktorí sa nikdy nezaregistrovali."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Zdieľal si rozhovor Muse. Cudzí ľudia ho mohli nájsť.",
+      "summary": "GhostShares, reakcia Mety a dôvod, prečo odporúčame držať súkromné informácie mimo Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Ako odpojiť Meta Muse a odvolať jeho prístup",
+      "summary": "Odchádzaš z Meta Muse? Odpoj služby, odvolaj oprávnenia účtov a uložené údaje skontroluj osobitne. Samotné vymazanie aplikácie nie je úplný odchod."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Spýtal si sa chatbota. Prečo sa zmenil tvoj kanál?",
+      "summary": "Rozhovor s chatbotom sa môže stať signálom pre príspevky, reels a reklamu. Povedala to samotná Meta."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Tvoja galéria nebola súčasťou dohody.",
+      "summary": "Taliansko udelilo Mete pokutu 805 miliónov € za prístup Facebooku k fotkám v Androide. Čo zistil regulátor, prečo sa Meta odvoláva a čo by mal znamenať súhlas."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Nikto nepovedal „Hey Meta“. Rozhovor sa aj tak nahral.",
+      "summary": "Majitelia Ray-Ban Meta hlásili nečakané nahrávky. Meta tvrdí, že problém opravila. Akú možnosť voľby mali ľudia nablízku?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "25 miliárd $ ani zďaleka nestačí.",
+      "summary": "Náš pohľad na rozsudok proti Mete v Novom Mexiku, samostatné prípady bezpečnosti detí a dôvod, prečo zodpovednosť musí znamenať viac než titulok."
     }
   }
 }

@@ -33,7 +33,8 @@
     "comparison-opinion": "Ìfiwéra àti èrò",
     "feature-guide": "Ìtọ́sọ́nà iṣẹ́",
     "new-feature": "Iṣẹ́ tuntun",
-    "technical": "Ìmọ̀ ẹ̀rọ"
+    "technical": "Ìmọ̀ ẹ̀rọ",
+    "incident-tracker": "Ìtọpinpin ìṣẹ̀lẹ̀"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Kí ni Metal shader? Bí ByteWave ṣe ń lo GPU iPhone rẹ",
       "summary": "Àyẹ̀wò ètò kíkọ GPU tó wà lẹ́yìn ètò àlẹ̀mọ́ ByteWave tí a lè yí kóòdù rẹ̀ padà."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Ìdààmú nípa àṣírí Meta Muse: Àwọn ìfiránṣẹ́ rẹ kì í ṣe ìkésíni",
+      "summary": "Àwọn ìròyìn Meta Muse gbé ìbéèrè dìde nípa ìwọlé sí Signal àti iye owó banki tí kò ní àlàyé. Ìdí tí àlàyé àròsọ fi nílò ẹ̀rí àti tí ìfọwọ́sí fi nílò ààlà tó ṣe kedere."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Àṣírí Meta Muse: Ìdí tí a fi dábàá pé kí o má lò ó",
+      "summary": "Àbá wa: má lo Meta Muse, má sì so àwọn àkọọ́lẹ̀ rẹ mọ́ ọn. Mọ ìdí tí àwọn ìlànà ìwọlé dátà àti ìdánilẹ́kọ̀ọ́ rẹ̀ tí a kọ sílẹ̀ kò fi bá ìlànà àṣírí wa mu."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Àwọn ìṣẹ̀lẹ̀ àṣírí àti ààbò Meta Muse: Àtòjọ ọjọ́",
+      "summary": "Àtòjọ àṣírí Meta Muse pẹ̀lú ọjọ́: àwọn ọ̀nà asopọ̀ pípín tí ó tú síta, àkọsílẹ̀ nípa àwọn olùbánisọ̀rọ̀, àníyàn nípa píparẹ́, fífi àdírẹ́sì hàn lórí Marketplace àti àtúnṣe tí a ròyìn."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Ìwọ kò forúkọ sílẹ̀. Ọ̀rẹ́ rẹ ṣe bẹ́ẹ̀.",
+      "summary": "Ìyọ̀nda ẹlòmíràn lè tú ìgbésí ayé àṣírí rẹ síta. Ìdí tí ìrántí ìbáṣepọ̀ Muse fi gbé ìbéèrè dìde fún àwọn tí kò forúkọ sílẹ̀ rí."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "O pín ìjíròrò Muse kan. Àjèjì lè wá a rí.",
+      "summary": "GhostShares, ìdáhùn Meta àti ìdí tí a fi dábàá pé kí o pa ìwífún àṣírí mọ́ kúrò lọ́dọ̀ Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Bí a ṣe lè yọ ìsopọ̀ Meta Muse kúrò kí a sì fagilé àṣẹ àyè rẹ̀",
+      "summary": "Ṣé o fẹ́ fi Meta Muse sílẹ̀? Yọ ìsopọ̀ àwọn iṣẹ́ kúrò, fagilé àwọn àṣẹ àkáǹtì, kí o sì ṣàyẹ̀wò dátà tí a ti fi pamọ́ lọ́tọ̀. Pípa app náà rẹ́ nìkan kì í ṣe fífi iṣẹ́ náà sílẹ̀ pátápátá."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "O béèrè lọ́wọ́ chatbot. Kí ló dé tí ìṣàn àkóónú rẹ fi yí padà?",
+      "summary": "Ìjíròrò pẹ̀lú chatbot lè di àmì fún àwọn àtẹ̀jáde, Reels àti ìpolówó. Meta fúnra rẹ̀ ti sọ bẹ́ẹ̀."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Ibi ìkójọpọ̀ àwòrán rẹ kò sí lára àdéhùn náà.",
+      "summary": "Ítálì fi ìtanràn €805 mílíọ̀nù kan Meta nítorí àyè Facebook sí àwòrán lórí Android. Ohun tí alábòójútó rí, ìdí tí Meta fi ń pe ẹjọ́ kòtẹ́milọ́rùn àti ohun tí ìfọwọ́sí yẹ kí ó túmọ̀ sí."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Kò sí ẹni tó sọ „Hey Meta.” Síbẹ̀, a ṣe àkọsílẹ̀ ìjíròrò náà.",
+      "summary": "Àwọn tó ní Ray-Ban Meta ròyìn àwọn àkọsílẹ̀ ohùn tí wọn kò retí. Meta sọ pé òun ti tún ìṣòro náà ṣe. Àṣàyàn wo ni àwọn tó wà nítòsí ní?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 bílíọ̀nù kò tilẹ̀ sún mọ́ iye tó yẹ.",
+      "summary": "Èrò wa nípa ìdájọ́ ìpamọ́ Meta ní New Mexico, àwọn ẹjọ́ ọ̀tọ̀ nípa ààbò àwọn ọmọdé àti ìdí tí jíjíhìn gbọ́dọ̀ ju àkọlé ìròyìn lọ."
     }
   }
 }

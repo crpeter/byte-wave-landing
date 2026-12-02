@@ -33,7 +33,8 @@
     "comparison-opinion": "Споредба и мислење",
     "feature-guide": "Водич за функции",
     "new-feature": "Нова функција",
-    "technical": "Технологија"
+    "technical": "Технологија",
+    "incident-tracker": "Следење инциденти"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Што се Metal шејдери? Како ByteWave го користи GPU на вашиот iPhone",
       "summary": "Поглед во рамката за GPU програмирање зад системот на променливи филтри на ByteWave."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Загриженост за приватноста на Meta Muse: вашите пораки не се покана",
+      "summary": "Извештаите за Meta Muse отвораат прашања за пристапот до Signal и необјаснетите банкарски салда. Зошто оправдувањето со халуцинација бара докази, а согласноста јасни граници."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Приватноста на Meta Muse: зошто препорачуваме да не го користите",
+      "summary": "Наша препорака: не користете Meta Muse и не поврзувајте ги вашите сметки. Дознајте зошто неговите документирани политики за пристап до податоци и обука не го исполнуваат нашиот стандард за приватност."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Инциденти со приватноста и безбедноста на Meta Muse: хронологија",
+      "summary": "Хронологија на приватноста на Meta Muse со датуми: откриени врски за споделување, профили на контакти, загриженост за бришењето, откривањето адреса преку Marketplace и пријавени поправки."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Вие не се регистриравте. Вашиот пријател се регистрира.",
+      "summary": "Туѓа дозвола може да го открие вашиот приватен живот. Зошто меморијата за односи на Muse отвора прашања за луѓето што никогаш не се регистрирале."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Споделивте разговор од Muse. Непознати можеа да го најдат.",
+      "summary": "GhostShares, одговорот на Meta и зошто препорачуваме приватните информации да ги држите подалеку од Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Како да го исклучите Meta Muse и да го отповикате неговиот пристап",
+      "summary": "Го напуштате Meta Muse? Исклучете ги услугите, отповикајте ги дозволите за сметките и одделно прегледајте ги зачуваните податоци. Самото бришење на апликацијата не е целосно напуштање."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Прашавте четбот. Зошто ви се промени доводот?",
+      "summary": "Разговор со четбот може да стане сигнал за објави, reels и рекламирање. Самата Meta го кажа тоа."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Вашата збирка фотографии не беше дел од договорот.",
+      "summary": "Италија ја казни Meta со 805 милиони € за пристапот на Facebook до фотографии на Android. Што утврди регулаторот, зошто Meta се жали и што треба да значи согласноста."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Никој не рече „Hey Meta“. Разговорот сепак беше снимен.",
+      "summary": "Сопственици на Ray-Ban Meta пријавиле неочекувани снимки. Meta вели дека го поправила проблемот. Каков избор имале луѓето во близина?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "25 милијарди $ не се ни приближно доволни.",
+      "summary": "Нашиот став за пресудата против Meta во Ново Мексико, одделните случаи за безбедноста на децата и зошто одговорноста мора да оди подалеку од насловите."
     }
   }
 }

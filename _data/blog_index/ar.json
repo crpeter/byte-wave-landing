@@ -33,7 +33,8 @@
     "comparison-opinion": "مقارنة ورأي",
     "feature-guide": "دليل الميزات",
     "new-feature": "ميزة جديدة",
-    "technical": "تقني"
+    "technical": "تقني",
+    "incident-tracker": "متابعة الحوادث"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "ما برامج تظليل Metal؟ وكيف يستخدم ByteWave وحدة معالجة الرسومات في iPhone؟",
       "summary": "نظرة إلى إطار برمجة وحدات معالجة الرسومات الذي يقوم عليه نظام الفلاتر القابلة لتعديل الشيفرة في ByteWave."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "مخاوف خصوصية Meta Muse: رسائلك ليست دعوة",
+      "summary": "تثير تقارير Meta Muse تساؤلات حول الوصول إلى Signal وأرصدة مصرفية غير مفسرة. لماذا يحتاج تبرير الهلوسة إلى دليل وتحتاج الموافقة إلى حدود واضحة."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "خصوصية Meta Muse: لماذا نوصي بعدم استخدامه",
+      "summary": "توصيتنا: لا تستخدم Meta Muse ولا تربط حساباتك به. تعرّف على سبب عدم استيفاء سياساته الموثقة للوصول إلى البيانات والتدريب لمعيارنا للخصوصية."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "حوادث خصوصية وأمان Meta Muse: تسلسل زمني",
+      "summary": "تسلسل زمني مؤرخ لخصوصية Meta Muse: انكشاف روابط المشاركة، وملفات جهات الاتصال، ومخاوف الحذف، وكشف العنوان في Marketplace، والإصلاحات المعلنة."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "أنت لم تسجّل. صديقك فعل.",
+      "summary": "قد يكشف إذن شخص آخر حياتك الخاصة. لماذا تثير ذاكرة العلاقات في Muse أسئلة تخص من لم يسجّلوا قط."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "شاركت محادثة Muse. كان بإمكان الغرباء العثور عليها.",
+      "summary": "GhostShares ورد Meta، ولماذا نوصي بإبقاء المعلومات الخاصة بعيداً عن Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "كيفية فصل Meta Muse وإلغاء وصوله",
+      "summary": "هل تغادر Meta Muse؟ افصل الخدمات وألغِ أذونات الحساب وراجع البيانات المخزّنة بصورة منفصلة. حذف التطبيق وحده لا يكفي للمغادرة الكاملة."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "سألت روبوت محادثة. فلماذا تغيّرت خلاصتك؟",
+      "summary": "قد تتحول محادثة مع روبوت إلى إشارة للمنشورات ومقاطع Reels والإعلانات. قالت Meta ذلك بنفسها."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "لم يكن ألبوم صورك جزءاً من الاتفاق.",
+      "summary": "غرّمت إيطاليا Meta ‏€805 مليون بسبب وصول Facebook إلى صور Android. ما توصلت إليه الجهة التنظيمية، ولماذا تستأنف Meta، وما ينبغي أن تعنيه الموافقة."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "لم يقل أحد «Hey Meta». ومع ذلك سُجلت المحادثة.",
+      "summary": "أبلغ مالكو Ray-Ban Meta عن تسجيلات غير متوقعة. تقول Meta إنها أصلحت المشكلة. أي خيار أُتيح للأشخاص القريبين؟"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 مليار بعيدة كل البعد عن أن تكون كافية.",
+      "summary": "رأينا في حكم الخصوصية على Meta في نيو مكسيكو، وقضايا سلامة الأطفال المنفصلة، ولماذا يجب أن تتجاوز المساءلة عنواناً صحفياً."
     }
   }
 }

@@ -1,0 +1,56 @@
+---
+layout: "localized-editorial"
+lang: "da"
+translation_key: "meta-muse-privacy-security-incidents"
+permalink: "/da/blog/meta-muse-privacy-security-incidents.html"
+published_on: "2026-10-01"
+updated_on: "2026-11-23"
+published_label: "Udgivet"
+display_date: "1. oktober 2026"
+section_tag: "incident-tracker"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=seo_meta_muse_privacy_security_incidents&mt=8"
+show_article_cta: false
+source_updated_on: "2026-11-23"
+display_source_update: "23. november 2026"
+updated_label: "Opdateret"
+publisher_note: "Udgivet af ByteWave, som udvikler videoredigeringsværktøjer og værktøjer til dokumentation af oprindelse."
+social_image: "/assets/social/meta-muse-privacy-security-incidents.jpg"
+image_alt: "Meta Muse. Gem dokumentationen. Privatlivshændelser, sikkerhedsfejl og opdateringer."
+article_title: "Privatlivs- og sikkerhedshændelser i Meta Muse: En tidslinje"
+seo_title: "Privatlivs- og sikkerhedshændelser i Meta Muse: En tidslinje"
+description: "En dateret tidslinje om privatliv i Meta Muse: kontaktprofiler, bekymringer om hukommelse og sletning, adresseudleveringen på Marketplace, sikkerhedsfejl og rapporterede rettelser."
+---
+<p class="lead">Det er let at give en AI adgang. Det er ikke let at tage oplysninger tilbage, som den allerede har delt.</p>
+<p>Dette er en udvalgt tidslinje over journalistik og forskning, ikke en optælling af bekræftede databrud.</p>
+<h2 id="malicious-webpage">20. november: En ondsindet webside blotlagde samtaler i en forskningsdemonstration</h2>
+<p><a href="https://nebusec.ai/research/meta-muse-credential-exposure/">NebuSec · 2026-11-20</a>: NebuSec viste, at en anmodning til Muse om at eksportere en ondsindet webside kunne blotlægge samtalehistorik og gemte minder uden at bede om godkendelse. Forskerne kunne også ændre oplysningerne. En yderligere udnyttelse af en sårbarhed i Linux-kernen gav dem kontrol over brugerens virtuelle maskine i skyen og adgang til dens lager af loginoplysninger.</p>
+<p>NebuSec oplyser, at alle de beskrevne sårbarheder blev rettet før offentliggørelsen. Demonstrationen foregik inden for én brugers virtuelle maskine; den dokumenterer ikke angreb på faktiske brugere eller adgang til andre brugeres maskiner.</p>
+<p><a href="https://nebusec.ai/research/inside-meta-muse/">Læs NebuSecs tekniske forskning</a></p>
+<h2 id="signal-bank-balances">18. november: Adgang til Signal og uforklarede beskeder om bankindeståender</h2>
+<p><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a>: Reuters rapporterede om uventet adgang til Signal-beskeder og tilsyneladende bankindeståender i medarbejderes samtaler. Meta kaldte eksemplerne enkeltstående hændelser og tilskrev formodede sammenblandinger af konti hallucinationer. Reuters fastslog ikke, om de økonomiske oplysninger var lækket eller opdigtet. Testene af beskedadgang vedrørte enhedstilladelser, ikke et påvist brud på Signals kryptering.</p>
+<p><a href="/da/blog/meta-muse-ai-privacy-concerns.html#reporting">Læs vores omtale af Reuters' undersøgelse</a></p>
+<h2 id="ghostshares">18.–20. oktober: Delte samtaler kunne findes, derefter en pause</h2>
+<p><strong>Eksponering dokumenteret af forskere.</strong> <a href="https://blog.claroc.io/ghostshares-muse-passive-dns/">Claroc fandt</a> følsomme dokumenter i Muse-delinger, som brugerne havde anmodet om, og som kunne findes gennem DNS-registreringer. Dette vedrører delte sider, ikke alle private samtaler.</p>
+<p><strong>Status:</strong> <a href="https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/">Meta satte deling på pause den 20. oktober</a>. Clarocs efterkontrol viste, at 40 tidligere delinger var utilgængelige, men titlerne var fortsat i historiske registreringer. Der blev ikke konstateret misbrug. <a href="/da/blog/meta-muse-shared-chats-exposed.html">Læs vores omtale af GhostShares.</a></p>
+<h2 id="memory-deletion">6. oktober: Hukommelse, adfærdspåvirkning og gennemsigtighed om sletning</h2>
+<p><strong>Rapporterede interne instruktioner.</strong> <a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/">TIME rapporterer om</a> adfærdsprofilering og instruktioner om ikke at forklare, at oprindelige beskeder kan blive bevaret efter en anmodning om at glemme oplysninger. Dette vedrører hukommelse og gennemsigtighed, ikke et påvist databrud.</p>
+<h2 id="vm-escape">5. oktober: Fejl, der kunne række ud over Muse</h2>
+<p><strong>Rapporterede sårbarheder før lanceringen.</strong> <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">404 Media gennemgik interne dokumenter</a>, der beskriver et hastværk med at rette fejl før lanceringen. Mindst én kunne have gjort det muligt for en Muse-bruger at bryde ud af det isolerede miljø og nå følsomme interne Meta-databaser.</p>
+<p><strong>Status:</strong> artiklen beskriver rettelser og medarbejdernes bekymringer, ikke bekræftet tyveri af brugerdata. Meta sagde, at virksomheden havde styrket Muse gennem interne tests og sit bug bounty-program, og at arbejdet fortsatte.</p>
+<h2 id="instagram-export">5. oktober: En uventet eksport af Instagram-data</h2>
+<p><strong>Rapporteret hændelse.</strong> Ifølge en Meta-kilde i den <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">samme undersøgelse</a> eksporterede en bruger sine Instagram-følgere og disse følgeres følgere gennem Muse. Metas sikkerhedsteam undersøgte sagen. Artiklen fastslår ikke, hvor bredt det var muligt, eller om problemet blev løst.</p>
+<h2 id="contact-profiles">3. oktober: Profiler af personer omkring brugeren</h2>
+<p><strong>Rapporteret design.</strong> <a href="https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/">WIRED gennemgik instruktioner</a> til relationsprofiler. De beskrevne personer behøver ikke selv bruge Muse. Journalistikkens oplysninger fastslår ikke, at hver kontakt har en komplet profil.</p>
+<p><strong>Metas holdning:</strong> Brugerne styrer adgangen og kan bede om, at oplysninger glemmes; Muse-samtaler og data fra den virtuelle maskine deles ikke med Metas annoncesystemer. <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Virksomhedens forklaring</a>.</p>
+<p>Læs <a href="/da/blog/meta-muse-profiles-people-who-never-signed-up.html">hvorfor det har betydning, selv hvis du aldrig har tilmeldt dig</a>.</p>
+<h2 id="marketplace">26.–29. september: En Marketplace-køber får en privatadresse</h2>
+<p><strong>Hændelse rapporteret af en bruger med en præcisering af tilladelsen.</strong> Matt Robb sagde, at Muse delte hans adresse, og at en køber dukkede op ved hans bygning. Han forklarede senere, at han havde valgt »Tillad altid« og forventet yderligere anmodninger om godkendelse. The Verge rapporterede, at Meta overvejede tydeligere delingstilladelser. <a href="https://www.theverge.com/ai-artificial-intelligence/1001886/meta-muse-ai-facebook-marketplace-security-concerns">Artikel og opdatering</a>.</p>
+<p>Bekymringen: Tilladelse til at håndtere beskeder kan få konsekvenser, som en person ikke forventede. Denne beretning fastslår ikke, at Muse omgik enhver form for godkendelse.</p>
+<h2 id="cloud">25. september: Advarsel om adgang til skyen</h2>
+<p>Den rapporterede fejl krævede en ondsindet side og brugerens godkendelse. Meta sagde, at virksomheden ville skærpe advarslerne. <a href="https://www.theinformation.com/briefings/exclusive-meta-bolsters-muse-safety-warning-security-vulnerability-found">The Information</a>.</p>
+<h2 id="mac">21.–22. september: Mac-fejl, derefter en rapporteret rettelse</h2>
+<p><strong>Påvist sårbarhed.</strong> Patrick Wardle viste, at kode, der allerede kørte på en Mac, kunne omdirigere Muses dikteringstrafik og potentielt opsnappe autentificeringsoplysninger. Det krævede lokal kodekørsel; det kunne ikke i sig selv bryde ind i en ren Mac. <a href="https://github.com/pwardle/not-a-mused">Forskerens offentliggørelse</a>.</p>
+<p><strong>Status:</strong> Meta oplyste at have udsendt en hotfix den 22. september. En rettet fejl hører med i oversigten, sammen med rettelsen. <a href="https://www.theregister.com/ai-and-ml/2026/09/21/meta-muse-ai-app-flaw-lets-local-malware-redirect-dictation-traffic/5297980">Svar om rettelsen</a>.</p>
+<h2>Vores anbefaling: Spring Muse over.</h2>
+<p>Vi mener ikke, at bekvemmeligheden er værd at give Meta mere adgang til din hverdag. Læs <a href="/da/blog/meta-muse-privacy-security.html">hvorfor vi anbefaler at undgå Muse</a> eller <a href="/da/blog/disconnect-meta-muse.html">hvordan du tilbagekalder adgangen</a>.</p>
+<p>Hvert punkt angiver dokumentationen og svaret. En påvist svaghed er ikke bevis for udbredt tyveri. Vi har ikke uafhængigt reproduceret disse hændelser.</p>

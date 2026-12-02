@@ -1,0 +1,56 @@
+---
+layout: "localized-editorial"
+lang: "hr"
+translation_key: "meta-muse-privacy-security-incidents"
+permalink: "/hr/blog/meta-muse-privacy-security-incidents.html"
+published_on: "2026-10-01"
+updated_on: "2026-11-23"
+published_label: "Objavljeno"
+display_date: "1. listopada 2026."
+section_tag: "incident-tracker"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=seo_meta_muse_privacy_security_incidents&mt=8"
+show_article_cta: false
+source_updated_on: "2026-11-23"
+display_source_update: "23. studenoga 2026."
+updated_label: "Ažurirano"
+publisher_note: "Objavljuje ByteWave, koji razvija alate za uređivanje videozapisa i provjeru podrijetla."
+social_image: "/assets/social/meta-muse-privacy-security-incidents.jpg"
+image_alt: "Meta Muse. Sačuvajte dokaze. Incidenti privatnosti, sigurnosni propusti i novosti."
+article_title: "Incidenti privatnosti i sigurnosti u Meta Museu: vremenski pregled"
+seo_title: "Incidenti privatnosti i sigurnosti u Meta Museu: vremenski pregled"
+description: "Vremenski pregled privatnosti Meta Musea s datumima: profili kontakata, pitanja pamćenja i brisanja, otkrivanje adrese na Marketplaceu, sigurnosni propusti i prijavljeni popravci."
+---
+<p class="lead">Dati pristup umjetnoj inteligenciji lako je. Vratiti informacije koje je već podijelila nije.</p>
+<p>Ovo je vremenski pregled odabranih izvještaja i istraživanja, a ne brojanje potvrđenih povreda podataka.</p>
+<h2 id="malicious-webpage">20. studenoga: zlonamjerna web-stranica izložila je razgovore u istraživačkoj demonstraciji</h2>
+<p><a href="https://nebusec.ai/research/meta-muse-credential-exposure/">NebuSec · 2026-11-20</a>: NebuSec je pokazao da je zahtjev Museu za izvoz zlonamjerne web-stranice mogao izložiti povijest razgovora i pohranjena sjećanja bez upita za odobrenje. Istraživači su te informacije mogli i mijenjati. Iskorištavanje dodatne ranjivosti Linuxove jezgre dalo im je kontrolu nad korisnikovim virtualnim strojem u oblaku i pristup njegovoj pohrani vjerodajnica.</p>
+<p>NebuSec kaže da su sve opisane ranjivosti zakrpane prije objave. Demonstracija je ostala unutar virtualnog stroja jednog korisnika; ne potvrđuje napade na stvarne korisnike ni pristup strojevima drugih korisnika.</p>
+<p><a href="https://nebusec.ai/research/inside-meta-muse/">Pročitajte NebuSecovo tehničko istraživanje</a></p>
+<h2 id="signal-bank-balances">18. studenoga: pristup Signalu i neobjašnjene poruke s bankovnim saldima</h2>
+<p><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a>: Reuters je izvijestio o neočekivanom pristupu porukama na Signalu i naizgled bankovnim saldima u razgovorima zaposlenika. Meta je primjere nazvala izoliranim incidentima i sumnje na miješanje računa pripisala halucinacijama. Reuters nije utvrdio jesu li financijske informacije procurile ili bile izmišljene. Testovi pristupa porukama odnosili su se na dopuštenja uređaja, a ne na dokazano probijanje Signalova šifriranja.</p>
+<p><a href="/hr/blog/meta-muse-ai-privacy-concerns.html#reporting">Pročitajte naše izvještavanje o Reutersovoj istrazi</a></p>
+<h2 id="ghostshares">18.–20. listopada: dijeljeni razgovori mogli su se pronaći, a zatim je dijeljenje pauzirano</h2>
+<p><strong>Izloženost koju su dokumentirali istraživači.</strong> <a href="https://blog.claroc.io/ghostshares-muse-passive-dns/">Claroc je pronašao</a> osjetljive dokumente u dijeljenim sadržajima Musea koje su korisnici zatražili i koji su se mogli pronaći putem DNS zapisa. To se odnosi na dijeljene stranice, ne na sve privatne razgovore.</p>
+<p><strong>Status:</strong> <a href="https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/">Meta je pauzirala dijeljenje 20. listopada</a>. Clarocova ponovna provjera utvrdila je da je 40 ranijih dijeljenih sadržaja nedostupno, ali naslovi su ostali u povijesnim zapisima. Zlouporaba nije utvrđena. <a href="/hr/blog/meta-muse-shared-chats-exposed.html">Pročitajte naše izvještavanje o GhostSharesu.</a></p>
+<h2 id="memory-deletion">6. listopada: pamćenje, poticanje ponašanja i transparentnost brisanja</h2>
+<p><strong>Interne upute prema izvještajima.</strong> <a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/">TIME izvještava o</a> profiliranju ponašanja i uputama da se ne objašnjava kako izvorne poruke mogu ostati nakon zahtjeva za zaboravljanje informacija. To se odnosi na pamćenje i transparentnost, a ne na dokazanu povredu podataka.</p>
+<h2 id="vm-escape">5. listopada: propusti koji su mogli dosegnuti izvan Musea</h2>
+<p><strong>Prijavljene ranjivosti prije predstavljanja.</strong> <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">404 Media pregledao je interne dokumente</a> koji opisuju žurbu s ispravljanjem propusta prije predstavljanja. Najmanje jedan mogao je korisniku Musea omogućiti izlazak iz izoliranog okruženja i pristup osjetljivim internim Metinim bazama podataka.</p>
+<p><strong>Status:</strong> izvještaj opisuje popravke i zabrinutost zaposlenika, a ne potvrđenu krađu korisničkih podataka. Meta je rekla da je ojačala Muse internim testiranjem i svojim programom nagrađivanja prijava propusta te da se rad nastavlja.</p>
+<h2 id="instagram-export">5. listopada: neočekivan izvoz podataka s Instagrama</h2>
+<p><strong>Prijavljeni incident.</strong> Prema Metinu izvoru u <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">istoj istrazi</a>, korisnik je putem Musea izvezao svoje pratitelje na Instagramu i pratitelje tih pratitelja. Metin sigurnosni tim istražio je slučaj. Izvještaj ne utvrđuje koliko je široko to bilo moguće ni je li riješeno.</p>
+<h2 id="contact-profiles">3. listopada: profili ljudi oko korisnika</h2>
+<p><strong>Dizajn prema izvještajima.</strong> <a href="https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/">WIRED je pregledao upute</a> za profile odnosa. Opisane osobe ne moraju same koristiti Muse. Izvještavanje ne potvrđuje da svaki kontakt ima potpun profil.</p>
+<p><strong>Metin stav:</strong> korisnici kontroliraju pristup i mogu zatražiti zaboravljanje; razgovori u Museu i podaci virtualnog stroja ne dijele se s Metinim oglašivačkim sustavima. <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Objašnjenje tvrtke</a>.</p>
+<p>Pročitajte <a href="/hr/blog/meta-muse-profiles-people-who-never-signed-up.html">zašto je to važno čak i ako se nikada niste prijavili</a>.</p>
+<h2 id="marketplace">26.–29. rujna: kupac na Marketplaceu dobiva kućnu adresu</h2>
+<p><strong>Incident koji je prijavio korisnik, uz pojašnjenje dopuštenja.</strong> Matt Robb rekao je da je Muse podijelio njegovu adresu i da je kupac stigao pred njegovu zgradu. Kasnije je objasnio da je odabrao „Uvijek dopusti”, očekujući daljnje zahtjeve za odobrenje. The Verge izvijestio je da Meta razmatra jasnija dopuštenja za dijeljenje. <a href="https://www.theverge.com/ai-artificial-intelligence/1001886/meta-muse-ai-facebook-marketplace-security-concerns">Izvještaj i ažuriranje</a>.</p>
+<p>Razlog za zabrinutost: dopuštenje za upravljanje porukama može imati posljedice koje osoba nije očekivala. Ovaj opis ne potvrđuje da je Muse zaobišao svako odobrenje.</p>
+<h2 id="cloud">25. rujna: upozorenje o pristupu oblaku</h2>
+<p>Prijavljeni propust zahtijevao je zlonamjernu stranicu i korisnikovo odobrenje. Meta je rekla da će pojačati upozorenja. <a href="https://www.theinformation.com/briefings/exclusive-meta-bolsters-muse-safety-warning-security-vulnerability-found">The Information</a>.</p>
+<h2 id="mac">21.–22. rujna: propust na Macu, zatim prijavljeni popravak</h2>
+<p><strong>Dokazana ranjivost.</strong> Patrick Wardle pokazao je da kod koji se već izvršava na Macu može preusmjeriti Museov promet diktiranja i potencijalno presresti podatke za autentifikaciju. Zahtijevao je lokalno izvršavanje koda; nije mogao samostalno provaliti u nezaražen Mac. <a href="https://github.com/pwardle/not-a-mused">Objava istraživača</a>.</p>
+<p><strong>Status:</strong> Meta je izvijestila da je izdala hitnu zakrpu 22. rujna. Zakrpani propust pripada u evidenciju, uz njegov popravak. <a href="https://www.theregister.com/ai-and-ml/2026/09/21/meta-muse-ai-app-flaw-lets-local-malware-redirect-dictation-traffic/5297980">Odgovor o zakrpi</a>.</p>
+<h2>Naša preporuka: preskočite Muse.</h2>
+<p>Ne mislimo da praktičnost vrijedi davanja Meti većeg pristupa vašoj svakodnevici. Pročitajte <a href="/hr/blog/meta-muse-privacy-security.html">zašto preporučujemo izbjegavanje Musea</a> ili <a href="/hr/blog/disconnect-meta-muse.html">kako opozvati njegov pristup</a>.</p>
+<p>Svaka stavka navodi dokaze i odgovor. Dokazana slabost nije dokaz raširene krađe. Nismo neovisno reproducirali ove incidente.</p>

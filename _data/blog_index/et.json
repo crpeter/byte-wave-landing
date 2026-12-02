@@ -33,7 +33,8 @@
     "comparison-opinion": "Võrdlus ja arvamus",
     "feature-guide": "Funktsioonide juhend",
     "new-feature": "Uus funktsioon",
-    "technical": "Tehniline"
+    "technical": "Tehniline",
+    "incident-tracker": "Juhtumite ülevaade"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Mis on Metal-varjutajad? Kuidas ByteWave kasutab sinu iPhone’i GPU-d",
       "summary": "Pilguheit GPU-programmeerimise raamistikku, millel põhineb ByteWave’i muudetava koodiga filtrisüsteem."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Meta Muse'i privaatsusmured: sinu sõnumid ei ole kutse",
+      "summary": "Meta Muse'i käsitlevad lood tõstatavad küsimusi Signali ligipääsu ja seletamatute pangakontojääkide kohta. Miks hallutsinatsiooniväide vajab tõendeid ja nõusolek selgeid piire."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Meta Muse'i privaatsus: miks soovitame seda mitte kasutada",
+      "summary": "Meie soovitus: ära kasuta Meta Muse'i ega ühenda sellega oma kontosid. Loe, miks selle dokumenteeritud andmeligipääs ja treenimispõhimõtted ei vasta meie privaatsusnõuetele."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Meta Muse'i privaatsus- ja turvaintsidendid: ajajoon",
+      "summary": "Meta Muse'i privaatsuse kuupäevadega ajajoon: avaldunud jagamislingid, kontaktiprofiilid, kustutamismured, Marketplace'i aadressi avaldamine ja teatatud parandused."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Sina ei registreerunud. Sinu sõber registreerus.",
+      "summary": "Kellegi teise luba võib paljastada sinu eraelu. Miks Muse'i suhtemälu tekitab küsimusi inimestele, kes pole kunagi registreerunud."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Jagasid Muse'i vestlust. Võõrad võisid selle leida.",
+      "summary": "GhostShares, Meta vastus ja põhjused, miks soovitame hoida privaatse teabe Muse'ist eemal."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Kuidas Meta Muse lahti ühendada ja selle ligipääs tühistada",
+      "summary": "Loobud Meta Muse'ist? Ühenda teenused lahti, tühista kontoload ja vaata salvestatud andmed eraldi üle. Ainult rakenduse kustutamisest ei piisa täielikuks lahkumiseks."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Küsisid vestlusrobotilt. Miks sinu voog muutus?",
+      "summary": "Vestlus vestlusrobotiga võib saada signaaliks postituste, reelside ja reklaamide jaoks. Meta on seda ise öelnud."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Sinu fotokogu ei olnud kokkuleppe osa.",
+      "summary": "Itaalia trahvis Metat €805 miljoniga Facebooki Androidi fotoligipääsu eest. Mida järelevalveasutus leidis, miks Meta kaebab ja mida nõusolek peaks tähendama."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Keegi ei öelnud „Hey Meta”. Vestlus salvestati ikkagi.",
+      "summary": "Ray-Ban Meta omanikud teatasid ootamatutest salvestustest. Meta sõnul on probleem parandatud. Millise valiku said läheduses olnud inimesed?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 miljardist ei piisa kaugeltki.",
+      "summary": "Meie vaade Meta New Mexico privaatsusotsusele, eraldi laste turvalisuse kohtuasjadele ja sellele, miks vastutus peab ulatuma pealkirjast kaugemale."
     }
   }
 }

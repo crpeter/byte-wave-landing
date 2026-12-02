@@ -33,7 +33,8 @@
     "comparison-opinion": "So sánh và quan điểm",
     "feature-guide": "Hướng dẫn tính năng",
     "new-feature": "Tính năng mới",
-    "technical": "Kỹ thuật"
+    "technical": "Kỹ thuật",
+    "incident-tracker": "Theo dõi sự cố"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Shader Metal là gì? Cách ByteWave dùng GPU iPhone của bạn",
       "summary": "Tìm hiểu khung lập trình GPU bên trong hệ thống bộ lọc có thể chỉnh mã của ByteWave."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Lo ngại về quyền riêng tư với Meta Muse: Tin nhắn của bạn không phải lời mời",
+      "summary": "Các bài báo về Meta Muse đặt ra câu hỏi về quyền truy cập Signal và số dư ngân hàng không rõ nguồn gốc. Vì sao lời biện hộ bằng ảo giác cần bằng chứng và sự đồng ý cần giới hạn rõ ràng."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Quyền riêng tư với Meta Muse: Vì sao chúng tôi khuyến nghị không sử dụng",
+      "summary": "Khuyến nghị của chúng tôi: Đừng dùng Meta Muse hoặc kết nối tài khoản của bạn. Tìm hiểu vì sao các chính sách truy cập dữ liệu và huấn luyện đã được công bố của nó không đáp ứng tiêu chuẩn về quyền riêng tư của chúng tôi."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Các sự cố quyền riêng tư và bảo mật của Meta Muse: Dòng thời gian",
+      "summary": "Dòng thời gian về quyền riêng tư của Meta Muse kèm ngày tháng: liên kết chia sẻ bị lộ, hồ sơ người liên hệ, lo ngại về việc xóa, tiết lộ địa chỉ qua Marketplace và các bản sửa được đưa tin."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Bạn không đăng ký. Bạn của bạn thì có.",
+      "summary": "Việc người khác cấp quyền có thể làm lộ đời tư của bạn. Vì sao bộ nhớ về mối quan hệ của Muse đặt ra câu hỏi cho những người chưa từng đăng ký."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Bạn đã chia sẻ cuộc trò chuyện Muse. Người lạ có thể tìm thấy nó.",
+      "summary": "GhostShares, phản hồi của Meta và lý do chúng tôi khuyên không đưa thông tin riêng tư vào Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Cách ngắt kết nối Meta Muse và thu hồi quyền truy cập",
+      "summary": "Muốn rời Meta Muse? Hãy ngắt kết nối dịch vụ, thu hồi quyền tài khoản và xem lại dữ liệu đã lưu như một việc riêng. Chỉ xóa ứng dụng chưa phải là rời đi hoàn toàn."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Bạn đã hỏi chatbot. Vì sao bảng tin lại thay đổi?",
+      "summary": "Một cuộc trò chuyện với chatbot có thể trở thành tín hiệu cho bài đăng, reels và quảng cáo. Chính Meta đã nói như vậy."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Thư viện ảnh của bạn không nằm trong thỏa thuận.",
+      "summary": "Ý phạt Meta 805 triệu € vì quyền truy cập ảnh của Facebook trên Android. Cơ quan quản lý phát hiện gì, vì sao Meta kháng cáo và sự đồng ý nên có ý nghĩa gì."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Không ai nói ‘Hey Meta.’ Cuộc trò chuyện vẫn bị ghi lại.",
+      "summary": "Chủ sở hữu Ray-Ban Meta báo cáo những bản ghi ngoài dự kiến. Meta nói đã sửa lỗi. Những người ở gần đã có lựa chọn gì?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "25 tỷ $ còn xa mới đủ.",
+      "summary": "Góc nhìn của chúng tôi về phán quyết đối với Meta tại New Mexico, các vụ kiện riêng về an toàn trẻ em và lý do trách nhiệm giải trình phải vượt xa một dòng tít."
     }
   }
 }
