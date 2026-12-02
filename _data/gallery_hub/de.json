@@ -1,8 +1,8 @@
 {
   "title": "Mit ByteWave erstellt",
   "seo_title": "ByteWave Galerie mit Videos und Effekten",
-  "description": "Entdecke mit ByteWave erstellte Videos: horizontale Bildläufe, Möbius- und Welleneffekte, Sonnenuntergänge, Zeitlupe und mehr.",
-  "aria_label": "Mit ByteWave erstellt",
+  "description": "Entdecke mit ByteWave erstellte Videos und Bilder: horizontale Bildläufe, Möbius- und Welleneffekte, Sonnenuntergänge, Zeitlupe und mehr.",
+  "aria_label": "Mit ByteWave erstellte Videos und Bilder",
   "open_video": "Video öffnen",
   "download": "ByteWave kostenlos laden",
   "credit": "Apple-Beispielmaterial, bearbeitet mit ByteWave.",
@@ -10,7 +10,7 @@
     {
       "id": "ocean-carousel",
       "title": "Ozean-Karussell",
-      "effect": "Layout from ByteWave · Ozean-Karussell",
+      "effect": "Layout von ByteWave · Ozean-Karussell",
       "action": "Layout entdecken",
       "alt": "Ein tatsächlicher ByteWave-Export: rotierende Telefonrahmen vor Meeresaufnahmen. Der vollständige 55-Sekunden-Schnitt hat kein sichtbares ByteWave-Wasserzeichen."
     },

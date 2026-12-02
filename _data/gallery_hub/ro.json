@@ -1,7 +1,7 @@
 {
   "title": "Realizat cu ByteWave",
   "seo_title": "Galerie de creații realizate cu ByteWave",
-  "description": "Explorați videoclipuri și imagini realizate cu ByteWave: machete de derulare orizontală, Möbius și deformări de undă, grile de apus de soare, mișcare lentă și multe altele.",
+  "description": "Explorați videoclipuri și imagini realizate cu ByteWave: compoziții cu derulare orizontală, deformări Möbius și de tip undă, grile de apus de soare, mișcare lentă și multe altele.",
   "aria_label": "Videoclipuri şi imagini realizate cu ByteWave",
   "open_video": "Deschideți videoclipul",
   "download": "Descarcă ByteWave gratuit",
@@ -10,37 +10,37 @@
     {
       "id": "ocean-carousel",
       "title": "Carusel pe ocean",
-      "effect": "Layout from ByteWave · Carusel pe ocean",
-      "action": "Explorează Layout din ByteWave",
+      "effect": "Compoziție din ByteWave · Carusel pe ocean",
+      "action": "Explorează compozițiile din ByteWave",
       "alt": "Un export real din ByteWave: rame de telefon care se rotesc peste imagini cu oceanul. Montajul complet de 55 de secunde nu are filigran ByteWave vizibil."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
-      "effect": "Derularea coloanelor de apusuri de soare, coaste, și momente de zi cu zi.",
-      "action": "Explorează Layout din ByteWave",
-      "alt": "The All Scroll. Derularea coloanelor de apusuri de soare, coaste, și momente de zi cu zi."
+      "effect": "Coloane derulante cu apusuri de soare, linii de coastă și momente de zi cu zi.",
+      "action": "Explorează compozițiile din ByteWave",
+      "alt": "The All Scroll. Coloane derulante cu apusuri de soare, linii de coastă și momente de zi cu zi."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Apus de soare deformat",
-      "effect": "Layout din ByteWave · benzi curbate de apus de soare",
-      "action": "Explorează Layout din ByteWave",
-      "alt": "Apus de soare deformat. Layout din ByteWave · benzi curbate de apus de soare"
+      "effect": "Compoziție din ByteWave · benzi curbate de apus de soare",
+      "action": "Explorează compozițiile din ByteWave",
+      "alt": "Apus de soare deformat. Compoziție din ByteWave · benzi curbate de apus de soare"
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Grila de la malul mării la plajă",
-      "effect": "Layout de la ByteWave · grilă cu șase panouri la cadru întreg",
-      "action": "Explorează Layout din ByteWave",
-      "alt": "Grila de la malul mării la plajă. Layout de la ByteWave · grilă cu șase panouri la cadru întreg"
+      "title": "De la grila de la malul mării la plajă",
+      "effect": "Compoziție din ByteWave · de la o grilă cu șase panouri la un cadru întreg",
+      "action": "Explorează compozițiile din ByteWave",
+      "alt": "De la grila de la malul mării la plajă. Compoziție din ByteWave · de la o grilă cu șase panouri la un cadru întreg"
     },
     {
       "id": "sunset-hexagons",
       "title": "Hexagoane de apus (portret)",
-      "effect": "Layout din ByteWave · Portret",
+      "effect": "Compoziție din ByteWave · Portret",
       "action": "Explorați ambele orientări",
-      "alt": "Hexagoane de apus (portret). Layout din ByteWave · Portret"
+      "alt": "Hexagoane de apus (portret). Compoziție din ByteWave · Portret"
     },
     {
       "id": "air-show",
@@ -53,7 +53,7 @@
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
       "effect": "Viteza originală → mișcare lentă",
-      "action": "Încercați acest efect: conversia frecvenței cadrelor",
+      "action": "Încercați acest efect: conversia ratei cadrelor",
       "alt": "The Quadruple Dive. Viteza originală → mișcare lentă"
     },
     {
@@ -67,7 +67,7 @@
       "id": "hummingbird",
       "title": "Colibri, încetinit",
       "effect": "0,1× viteză · 8× FRC",
-      "action": "Încercați acest efect: conversia frecvenței cadrelor",
+      "action": "Încercați acest efect: conversia ratei cadrelor",
       "alt": "Colibri, încetinit. 0,1× viteză · 8× FRC"
     },
     {
@@ -81,29 +81,29 @@
       "id": "horizontal-scroll-mobius-warp",
       "title": "Derulare orizontală · Deformare Möbius",
       "effect": "Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius.",
-      "action": "Explorează Layout din ByteWave",
+      "action": "Explorează compozițiile din ByteWave",
       "alt": "Derulare orizontală · Deformare Möbius. Primul nostru aranjament cu derulare orizontală, înfășurat într-o deformare Möbius."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Derulare orizontală · Valuri",
-      "effect": "Derulare orizontală cu o răsucire a valului.",
-      "action": "Explorează Layout din ByteWave",
-      "alt": "Derulare orizontală · Valuri. Derulare orizontală cu o răsucire a valului."
+      "effect": "Derulare orizontală cu o deformare de tip undă.",
+      "action": "Explorează compozițiile din ByteWave",
+      "alt": "Derulare orizontală · Valuri. Derulare orizontală cu o deformare de tip undă."
     },
     {
       "id": "sunset-hexagons-landscape",
-      "title": "Apus de soare hexagoane (peisaj)",
-      "effect": "Layout din ByteWave · Peisaj",
+      "title": "Hexagoane de apus (peisaj)",
+      "effect": "Compoziție din ByteWave · Peisaj",
       "action": "Explorați ambele orientări",
-      "alt": "Apus de soare hexagoane (peisaj). Layout din ByteWave · Peisaj"
+      "alt": "Hexagoane de apus (peisaj). Compoziție din ByteWave · Peisaj"
     },
     {
       "id": "red-leaves",
       "title": "Frunze roșii",
-      "effect": "Reducerea zgomotului temporal",
-      "action": "Încercați acest efect: reducerea zgomotului temporal",
-      "alt": "Frunze roșii. Reducerea zgomotului temporal"
+      "effect": "Reducerea temporală a zgomotului",
+      "action": "Încercați acest efect: reducerea temporală a zgomotului",
+      "alt": "Frunze roșii. Reducerea temporală a zgomotului"
     }
   ]
 }

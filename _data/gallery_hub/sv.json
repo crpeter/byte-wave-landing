@@ -1,8 +1,8 @@
 {
   "title": "Skapat med ByteWave",
-  "seo_title": "Galleri med videor skapade i ByteWave",
-  "description": "Se videor från ByteWave: horisontellt rullande layouter, Möbius- och vågeffekter, solnedgångsrutnät, slowmotion och mer.",
-  "aria_label": "Skapat med ByteWave",
+  "seo_title": "Galleri med videor och bilder skapade i ByteWave",
+  "description": "Se videor och bilder från ByteWave: horisontellt rullande layouter, Möbius- och vågeffekter, solnedgångsrutnät, slowmotion och mer.",
+  "aria_label": "Videor och bilder skapade med ByteWave",
   "open_video": "Öppna video",
   "download": "Hämta ByteWave gratis",
   "credit": "Apples exempelmaterial, redigerat med ByteWave.",
@@ -10,29 +10,29 @@
     {
       "id": "ocean-carousel",
       "title": "Havskarusell",
-      "effect": "Layout from ByteWave · Havskarusell",
-      "action": "Utforska Layout",
+      "effect": "Layout från ByteWave · Havskarusell",
+      "action": "Utforska Layout från ByteWave",
       "alt": "En verklig ByteWave-export: roterande telefonramar över havsbilder. Hela redigeringen på 55 sekunder saknar synlig ByteWave-vattenstämpel."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Rullande kolumner med solnedgångar, kust och vardagliga ögonblick.",
-      "action": "Utforska Layout",
+      "action": "Utforska Layout från ByteWave",
       "alt": "The All Scroll. Rullande kolumner med solnedgångar, kust och vardagliga ögonblick."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Förvrängd solnedgång",
       "effect": "ByteWave Layout · Böjda solnedgångsband.",
-      "action": "Utforska Layout",
+      "action": "Utforska Layout från ByteWave",
       "alt": "Förvrängd solnedgång. ByteWave Layout · Böjda solnedgångsband."
     },
     {
       "id": "seaside-grid-to-beach",
       "title": "Rutnät vid havet till strand",
       "effect": "ByteWave Layout · Sex paneler som blir helbild.",
-      "action": "Utforska Layout",
+      "action": "Utforska Layout från ByteWave",
       "alt": "Rutnät vid havet till strand. ByteWave Layout · Sex paneler som blir helbild."
     },
     {
@@ -46,49 +46,49 @@
       "id": "air-show",
       "title": "Flyguppvisning i 3D",
       "effect": "Animerad 3D-text.",
-      "action": "Prova effekten",
+      "action": "Prova effekten: texteffekter för undertexter",
       "alt": "Flyguppvisning i 3D. Animerad 3D-text."
     },
     {
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
       "effect": "Originalhastighet → slowmotion.",
-      "action": "Prova effekten",
+      "action": "Prova effekten: bildfrekvensomvandling",
       "alt": "The Quadruple Dive. Originalhastighet → slowmotion."
     },
     {
       "id": "free-as-in-geese",
       "title": "Free as in Geese",
       "effect": "Animerad text.",
-      "action": "Prova effekten",
+      "action": "Prova effekten: texteffekter för undertexter",
       "alt": "Free as in Geese. Animerad text."
     },
     {
       "id": "hummingbird",
       "title": "Kolibri i slowmotion",
       "effect": "0,1× hastighet · 8× bildfrekvensomvandling.",
-      "action": "Prova effekten",
+      "action": "Prova effekten: bildfrekvensomvandling",
       "alt": "Kolibri i slowmotion. 0,1× hastighet · 8× bildfrekvensomvandling."
     },
     {
       "id": "harbor",
       "title": "I hamnen",
       "effect": "Rörelseoskärpa.",
-      "action": "Prova effekten",
+      "action": "Prova effekten: rörelseoskärpa",
       "alt": "I hamnen. Rörelseoskärpa."
     },
     {
       "id": "horizontal-scroll-mobius-warp",
       "title": "Horisontell rullning · Möbius",
       "effect": "Vår första horisontellt rullande layout med Möbius-effekt.",
-      "action": "Utforska Layout",
+      "action": "Utforska Layout från ByteWave",
       "alt": "Horisontell rullning · Möbius. Vår första horisontellt rullande layout med Möbius-effekt."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Horisontell rullning · Vågor",
       "effect": "Horisontell rullning med vågförvrängning.",
-      "action": "Utforska Layout",
+      "action": "Utforska Layout från ByteWave",
       "alt": "Horisontell rullning · Vågor. Horisontell rullning med vågförvrängning."
     },
     {
@@ -102,7 +102,7 @@
       "id": "red-leaves",
       "title": "Röda löv",
       "effect": "Tidsbaserad brusreducering.",
-      "action": "Prova effekten",
+      "action": "Prova effekten: tidsbaserad brusreducering",
       "alt": "Röda löv. Tidsbaserad brusreducering."
     }
   ]

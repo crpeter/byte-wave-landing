@@ -1,7 +1,7 @@
 {
   "title": "An yi da ByteWave",
   "seo_title": "Tarin bidiyon da aka yi da ByteWave",
-  "description": "Duba bidiyo da hotunan da aka yi da ByteWave: tsarin gungurawa a kwance, lanƙwasawar Möbius da raƙuma, tsarin faɗuwar rana, motsi a hankali da ƙari.",
+  "description": "Duba bidiyo da hotunan da aka yi da ByteWave: tsarin gungurawa a kwance, lanƙwasawar Möbius da raƙuman ruwa, tsarin faɗuwar rana, motsi a hankali da ƙari.",
   "aria_label": "Bidiyo da hotunan da aka yi da ByteWave",
   "open_video": "Buɗe bidiyo",
   "download": "Sauke ByteWave kyauta",
@@ -10,37 +10,37 @@
     {
       "id": "ocean-carousel",
       "title": "Karusel na teku",
-      "effect": "Layout from ByteWave · Karusel na teku",
-      "action": "Duba Layout na ByteWave",
+      "effect": "Tsarin shimfiɗa na ByteWave · Karusel na teku",
+      "action": "Duba tsarin shimfiɗa na ByteWave",
       "alt": "Ainihin fitarwar ByteWave: firam ɗin wayoyi suna juyawa a kan hotunan teku. Cikakken gyaran na daƙiƙa 55 ba shi da alamar ruwa ta ByteWave da ake gani."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Ginshikan hotunan faɗuwar rana, bakin teku da al'amuran yau da kullum suna gungurawa.",
-      "action": "Duba Layout na ByteWave",
+      "action": "Duba tsarin shimfiɗa na ByteWave",
       "alt": "The All Scroll. Ginshikan hotunan faɗuwar rana, bakin teku da al'amuran yau da kullum suna gungurawa."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Faɗuwar rana mai lanƙwasa",
-      "effect": "Layout na ByteWave · Lanƙwasassun tsirin faɗuwar rana.",
-      "action": "Duba Layout na ByteWave",
-      "alt": "Faɗuwar rana mai lanƙwasa. Layout na ByteWave · Lanƙwasassun tsirin faɗuwar rana."
+      "effect": "Tsarin shimfiɗa na ByteWave · Lanƙwasassun tsirorin faɗuwar rana.",
+      "action": "Duba tsarin shimfiɗa na ByteWave",
+      "alt": "Faɗuwar rana mai lanƙwasa. Tsarin shimfiɗa na ByteWave · Lanƙwasassun tsirorin faɗuwar rana."
     },
     {
       "id": "seaside-grid-to-beach",
       "title": "Daga tsarin bakin teku zuwa rairayin bakin teku",
-      "effect": "Layout na ByteWave · Daga allo shida zuwa cikakken firam.",
-      "action": "Duba Layout na ByteWave",
-      "alt": "Daga tsarin bakin teku zuwa rairayin bakin teku. Layout na ByteWave · Daga allo shida zuwa cikakken firam."
+      "effect": "Tsarin shimfiɗa na ByteWave · Daga tsarin sassa shida da aka jera zuwa cikakken firam.",
+      "action": "Duba tsarin shimfiɗa na ByteWave",
+      "alt": "Daga tsarin bakin teku zuwa rairayin bakin teku. Tsarin shimfiɗa na ByteWave · Daga tsarin sassa shida da aka jera zuwa cikakken firam."
     },
     {
       "id": "sunset-hexagons",
       "title": "Siffofi masu kusurwa shida na faɗuwar rana (a tsaye)",
-      "effect": "Layout na ByteWave · A tsaye.",
+      "effect": "Tsarin shimfiɗa na ByteWave · A tsaye.",
       "action": "Duba dukkan alkibla biyu",
-      "alt": "Siffofi masu kusurwa shida na faɗuwar rana (a tsaye). Layout na ByteWave · A tsaye."
+      "alt": "Siffofi masu kusurwa shida na faɗuwar rana (a tsaye). Tsarin shimfiɗa na ByteWave · A tsaye."
     },
     {
       "id": "air-show",
@@ -53,7 +53,7 @@
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
       "effect": "Gudun asali → motsi a hankali.",
-      "action": "Gwada sauya yawan firam",
+      "action": "Gwada sauya yawan firam a kowace daƙiƙa",
       "alt": "The Quadruple Dive. Gudun asali → motsi a hankali."
     },
     {
@@ -67,36 +67,36 @@
       "id": "hummingbird",
       "title": "Tsuntsun hummingbird a hankali",
       "effect": "Gudun 0.1× · FRC 8×.",
-      "action": "Gwada sauya yawan firam",
+      "action": "Gwada sauya yawan firam a kowace daƙiƙa",
       "alt": "Tsuntsun hummingbird a hankali. Gudun 0.1× · FRC 8×."
     },
     {
       "id": "harbor",
       "title": "A tashar jiragen ruwa",
-      "effect": "Tasirin motion blur.",
-      "action": "Gwada motion blur",
-      "alt": "A tashar jiragen ruwa. Tasirin motion blur."
+      "effect": "Tasirin dishewar motsi.",
+      "action": "Gwada dishewar motsi",
+      "alt": "A tashar jiragen ruwa. Tasirin dishewar motsi."
     },
     {
       "id": "horizontal-scroll-mobius-warp",
       "title": "Gungurawa a kwance · Lanƙwasawar Möbius",
       "effect": "Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius.",
-      "action": "Duba Layout na ByteWave",
+      "action": "Duba tsarin shimfiɗa na ByteWave",
       "alt": "Gungurawa a kwance · Lanƙwasawar Möbius. Tsarinmu na farko mai gungurawa a kwance, tare da lanƙwasawar Möbius."
     },
     {
       "id": "horizontal-scroll-waves",
-      "title": "Gungurawa a kwance · Raƙuma",
-      "effect": "Gungurawa a kwance tare da lanƙwasawar raƙuma.",
-      "action": "Duba Layout na ByteWave",
-      "alt": "Gungurawa a kwance · Raƙuma. Gungurawa a kwance tare da lanƙwasawar raƙuma."
+      "title": "Gungurawa a kwance · Raƙuman ruwa",
+      "effect": "Gungurawa a kwance tare da lanƙwasawar raƙuman ruwa.",
+      "action": "Duba tsarin shimfiɗa na ByteWave",
+      "alt": "Gungurawa a kwance · Raƙuman ruwa. Gungurawa a kwance tare da lanƙwasawar raƙuman ruwa."
     },
     {
       "id": "sunset-hexagons-landscape",
       "title": "Siffofi masu kusurwa shida na faɗuwar rana (a kwance)",
-      "effect": "Layout na ByteWave · A kwance.",
+      "effect": "Tsarin shimfiɗa na ByteWave · A kwance.",
       "action": "Duba dukkan alkibla biyu",
-      "alt": "Siffofi masu kusurwa shida na faɗuwar rana (a kwance). Layout na ByteWave · A kwance."
+      "alt": "Siffofi masu kusurwa shida na faɗuwar rana (a kwance). Tsarin shimfiɗa na ByteWave · A kwance."
     },
     {
       "id": "red-leaves",

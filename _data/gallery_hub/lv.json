@@ -1,109 +1,109 @@
 {
   "title": "Izgatavots ar ByteWave",
-  "seo_title": "Izgatavots ar ByteWave Galerija",
-  "description": "Izpētiet videoklipus un attēlus, kas izveidoti ar ByteWave: horizontālās ritināšanas izkārtojumi, Möbius un viļņu līknes, saulrieta režģi, lēna kustība un daudz kas cits.",
-  "aria_label": "Video un attēli, kas uzņemti ar ByteWave",
+  "seo_title": "Ar ByteWave izveidoto darbu galerija",
+  "description": "Izpētiet videoklipus un attēlus, kas izveidoti ar ByteWave: horizontālās ritināšanas izkārtojumi, Möbius un viļņu deformācijas, saulrieta režģi, palēnināta kustība un daudz kas cits.",
+  "aria_label": "Video un attēli, kas izveidoti ar ByteWave",
   "open_video": "Atvērt videoklipu",
-  "download": "Lejupielādēt ByteWave Bezmaksas",
+  "download": "Lejupielādēt ByteWave bez maksas",
   "credit": "Apple parauga video, rediģēts ByteWave.",
   "cards": [
     {
       "id": "ocean-carousel",
       "title": "Okeāna karuselis",
-      "effect": "Layout from ByteWave · Okeāna karuselis",
-      "action": "Izpētīt Layout no ByteWave",
+      "effect": "ByteWave izkārtojums · Okeāna karuselis",
+      "action": "Izpētīt ByteWave izkārtojumus",
       "alt": "Īsts ByteWave eksports: rotējoši tālruņu rāmji virs okeāna kadriem. Pilnajā 55 sekunžu montāžā nav redzamas ByteWave ūdenszīmes."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
-      "effect": "Ritinot kolonnas saulrietu, krasta līnijas, un ikdienas mirkļus.",
-      "action": "Izpētīt Layout no ByteWave",
-      "alt": "The All Scroll. Ritinot kolonnas saulrietu, krasta līnijas, un ikdienas mirkļus."
+      "effect": "Ritinās kolonnas ar saulrietiem, piekrastes līnijām un ikdienas mirkļiem.",
+      "action": "Izpētīt ByteWave izkārtojumus",
+      "alt": "The All Scroll. Ritinās kolonnas ar saulrietiem, piekrastes līnijām un ikdienas mirkļiem."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Savērpts saulriets",
-      "effect": "Layout no ByteWave · izliektas saulrieta joslas",
-      "action": "Izpētīt Layout no ByteWave",
-      "alt": "Savērpts saulriets. Layout no ByteWave · izliektas saulrieta joslas"
+      "effect": "ByteWave izkārtojums · izliektas saulrieta joslas",
+      "action": "Izpētīt ByteWave izkārtojumus",
+      "alt": "Savērpts saulriets. ByteWave izkārtojums · izliektas saulrieta joslas"
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Piejūras režģis līdz pludmalei",
-      "effect": "Layout no ByteWave · sešu paneļu režģis uz pilnu rāmi",
-      "action": "Izpētīt Layout no ByteWave",
-      "alt": "Piejūras režģis līdz pludmalei. Layout no ByteWave · sešu paneļu režģis uz pilnu rāmi"
+      "title": "No piejūras režģa līdz pludmalei",
+      "effect": "ByteWave izkārtojums · no sešu paneļu režģa līdz pilnam kadram",
+      "action": "Izpētīt ByteWave izkārtojumus",
+      "alt": "No piejūras režģa līdz pludmalei. ByteWave izkārtojums · no sešu paneļu režģa līdz pilnam kadram"
     },
     {
       "id": "sunset-hexagons",
-      "title": "Saulrieta sešstūri (portrets)",
-      "effect": "Layout no ByteWave · Portrets",
+      "title": "Saulrieta sešstūri (vertikāli)",
+      "effect": "ByteWave izkārtojums · Vertikāli",
       "action": "Izpētiet abas orientācijas",
-      "alt": "Saulrieta sešstūri (portrets). Layout no ByteWave · Portrets"
+      "alt": "Saulrieta sešstūri (vertikāli). ByteWave izkārtojums · Vertikāli"
     },
     {
       "id": "air-show",
       "title": "Gaisa šovs 3D",
       "effect": "Animēts 3D teksts",
-      "action": "Izmēģiniet šo efektu: paraksta teksta efekti",
+      "action": "Izmēģiniet šo efektu: subtitru teksta efekti",
       "alt": "Gaisa šovs 3D. Animēts 3D teksts"
     },
     {
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
-      "effect": "Sākotnējais ātrums → lēna kustība",
-      "action": "Izmēģiniet šo efektu: kadru nomaiņas ātruma konvertēšana",
-      "alt": "The Quadruple Dive. Sākotnējais ātrums → lēna kustība"
+      "effect": "Sākotnējais ātrums → palēnināta kustība",
+      "action": "Izmēģiniet šo efektu: kadru ātruma pārveidošana",
+      "alt": "The Quadruple Dive. Sākotnējais ātrums → palēnināta kustība"
     },
     {
       "id": "free-as-in-geese",
       "title": "Free as in Geese",
       "effect": "Animēts teksts",
-      "action": "Izmēģiniet šo efektu: paraksta teksta efekti",
+      "action": "Izmēģiniet šo efektu: subtitru teksta efekti",
       "alt": "Free as in Geese. Animēts teksts"
     },
     {
       "id": "hummingbird",
-      "title": "Kolibri, palēnināja",
+      "title": "Kolibri palēninājumā",
       "effect": "0,1× ātrums · 8× FRC",
-      "action": "Izmēģiniet šo efektu: kadru nomaiņas ātruma konvertēšana",
-      "alt": "Kolibri, palēnināja. 0,1× ātrums · 8× FRC"
+      "action": "Izmēģiniet šo efektu: kadru ātruma pārveidošana",
+      "alt": "Kolibri palēninājumā. 0,1× ātrums · 8× FRC"
     },
     {
       "id": "harbor",
       "title": "Pie ostas",
-      "effect": "Kustības izplūdums",
-      "action": "Izmēģiniet šo efektu: kustības izplūdums",
-      "alt": "Pie ostas. Kustības izplūdums"
+      "effect": "Kustības izpludinājums",
+      "action": "Izmēģiniet šo efektu: kustības izpludinājums",
+      "alt": "Pie ostas. Kustības izpludinājums"
     },
     {
       "id": "horizontal-scroll-mobius-warp",
-      "title": "Horizontālā ritināšana · Möbius Izliekums",
-      "effect": "Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp.",
-      "action": "Izpētīt Layout no ByteWave",
-      "alt": "Horizontālā ritināšana · Möbius Izliekums. Mūsu pirmais horizontāla ritināšana izkārtojums, ietīts Möbius warp."
+      "title": "Horizontālā ritināšana · Möbius deformācija",
+      "effect": "Mūsu pirmais horizontālās ritināšanas izkārtojums, ietīts Möbius deformācijā.",
+      "action": "Izpētīt ByteWave izkārtojumus",
+      "alt": "Horizontālā ritināšana · Möbius deformācija. Mūsu pirmais horizontālās ritināšanas izkārtojums, ietīts Möbius deformācijā."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Horizontālā ritināšana · Viļņi",
-      "effect": "Horizontālā ritināšana ar viļņu vērpjot.",
-      "action": "Izpētīt Layout no ByteWave",
-      "alt": "Horizontālā ritināšana · Viļņi. Horizontālā ritināšana ar viļņu vērpjot."
+      "effect": "Horizontālā ritināšana ar viļņu deformāciju.",
+      "action": "Izpētīt ByteWave izkārtojumus",
+      "alt": "Horizontālā ritināšana · Viļņi. Horizontālā ritināšana ar viļņu deformāciju."
     },
     {
       "id": "sunset-hexagons-landscape",
-      "title": "Saulrieta sešstūri (ainava)",
-      "effect": "Layout no ByteWave · Ainava",
+      "title": "Saulrieta sešstūri (horizontāli)",
+      "effect": "ByteWave izkārtojums · Horizontāli",
       "action": "Izpētiet abas orientācijas",
-      "alt": "Saulrieta sešstūri (ainava). Layout no ByteWave · Ainava"
+      "alt": "Saulrieta sešstūri (horizontāli). ByteWave izkārtojums · Horizontāli"
     },
     {
       "id": "red-leaves",
       "title": "Sarkanas lapas",
-      "effect": "Temporāla trokšņa samazināšana",
-      "action": "Izmēģiniet šo efektu: laika trokšņa samazināšana",
-      "alt": "Sarkanas lapas. Temporāla trokšņa samazināšana"
+      "effect": "Temporālā trokšņu samazināšana",
+      "action": "Izmēģiniet šo efektu: temporālā trokšņu samazināšana",
+      "alt": "Sarkanas lapas. Temporālā trokšņu samazināšana"
     }
   ]
 }

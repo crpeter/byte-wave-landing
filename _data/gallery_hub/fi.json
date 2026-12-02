@@ -1,8 +1,8 @@
 {
   "title": "Tehty ByteWavella",
-  "seo_title": "ByteWavella tehtyjen videoiden galleria",
-  "description": "Tutustu ByteWavella tehtyihin videoihin: vaakasuuntaiset vieritykset, Möbius- ja aaltotehosteet, auringonlaskuruudukot, hidastukset ja muuta.",
-  "aria_label": "Tehty ByteWavella",
+  "seo_title": "ByteWavella tehtyjen videoiden ja kuvien galleria",
+  "description": "Tutustu ByteWavella tehtyihin videoihin ja kuviin: vaakasuuntaiset vieritysasettelut, Möbius- ja aaltotehosteet, auringonlaskuruudukot, hidastukset ja muuta.",
+  "aria_label": "ByteWavella tehtyjä videoita ja kuvia",
   "open_video": "Avaa video",
   "download": "Lataa ByteWave maksutta",
   "credit": "Applen esimerkkimateriaalia, muokattu ByteWavella.",
@@ -10,30 +10,30 @@
     {
       "id": "ocean-carousel",
       "title": "Merikaruselli",
-      "effect": "Layout from ByteWave · Merikaruselli",
-      "action": "Tutustu Layoutiin",
+      "effect": "ByteWave Layout · Merikaruselli",
+      "action": "Tutustu ByteWave Layoutiin",
       "alt": "Aito ByteWave-vienti: pyöriviä puhelinkehyksiä merivideon päällä. Koko 55 sekunnin editissä ei ole näkyvää ByteWave-vesileimaa."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
-      "effect": "Vierittäviä sarakkeita, joissa näkyy auringonlaskuja, rantoja ja arjen hetkiä.",
-      "action": "Tutustu Layoutiin",
-      "alt": "The All Scroll. Vierittäviä sarakkeita, joissa näkyy auringonlaskuja, rantoja ja arjen hetkiä."
+      "effect": "Vieriviä sarakkeita, joissa näkyy auringonlaskuja, rannikkoja ja arjen hetkiä.",
+      "action": "Tutustu ByteWave Layoutiin",
+      "alt": "The All Scroll. Vieriviä sarakkeita, joissa näkyy auringonlaskuja, rannikkoja ja arjen hetkiä."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Vääristynyt auringonlasku",
       "effect": "ByteWave Layout · Kaarevat auringonlaskukaistat.",
-      "action": "Tutustu Layoutiin",
+      "action": "Tutustu ByteWave Layoutiin",
       "alt": "Vääristynyt auringonlasku. ByteWave Layout · Kaarevat auringonlaskukaistat."
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Rantaruudukosta kokoruutuiseksi",
-      "effect": "ByteWave Layout · Kuuden paneelin ruudukosta kokoruutuiseksi.",
-      "action": "Tutustu Layoutiin",
-      "alt": "Rantaruudukosta kokoruutuiseksi. ByteWave Layout · Kuuden paneelin ruudukosta kokoruutuiseksi."
+      "title": "Rantaruudukosta rantakuvaan",
+      "effect": "ByteWave Layout · Kuuden paneelin ruudukosta koko kuva-alan täyttävään kuvaan.",
+      "action": "Tutustu ByteWave Layoutiin",
+      "alt": "Rantaruudukosta rantakuvaan. ByteWave Layout · Kuuden paneelin ruudukosta koko kuva-alan täyttävään kuvaan."
     },
     {
       "id": "sunset-hexagons",
@@ -46,49 +46,49 @@
       "id": "air-show",
       "title": "Lentonäytös 3D:nä",
       "effect": "Animoitu 3D-teksti.",
-      "action": "Kokeile tehostetta",
+      "action": "Kokeile tehostetta: tekstitysten tekstitehosteet",
       "alt": "Lentonäytös 3D:nä. Animoitu 3D-teksti."
     },
     {
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
       "effect": "Alkuperäinen nopeus → hidastus.",
-      "action": "Kokeile tehostetta",
+      "action": "Kokeile tehostetta: ruutunopeuden muunnos",
       "alt": "The Quadruple Dive. Alkuperäinen nopeus → hidastus."
     },
     {
       "id": "free-as-in-geese",
       "title": "Free as in Geese",
       "effect": "Animoitu teksti.",
-      "action": "Kokeile tehostetta",
+      "action": "Kokeile tehostetta: tekstitysten tekstitehosteet",
       "alt": "Free as in Geese. Animoitu teksti."
     },
     {
       "id": "hummingbird",
       "title": "Kolibri hidastettuna",
       "effect": "0,1× nopeus · 8× ruutunopeuden muunnos.",
-      "action": "Kokeile tehostetta",
+      "action": "Kokeile tehostetta: ruutunopeuden muunnos",
       "alt": "Kolibri hidastettuna. 0,1× nopeus · 8× ruutunopeuden muunnos."
     },
     {
       "id": "harbor",
       "title": "Satamassa",
       "effect": "Liike-epäterävyys.",
-      "action": "Kokeile tehostetta",
+      "action": "Kokeile tehostetta: liike-epäterävyys",
       "alt": "Satamassa. Liike-epäterävyys."
     },
     {
       "id": "horizontal-scroll-mobius-warp",
       "title": "Vaakavieritys · Möbius",
       "effect": "Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä.",
-      "action": "Tutustu Layoutiin",
+      "action": "Tutustu ByteWave Layoutiin",
       "alt": "Vaakavieritys · Möbius. Ensimmäinen vaakavierityslayoutimme Möbius-vääristymällä."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Vaakavieritys · Aallot",
       "effect": "Vaakavieritys aaltovääristymällä.",
-      "action": "Tutustu Layoutiin",
+      "action": "Tutustu ByteWave Layoutiin",
       "alt": "Vaakavieritys · Aallot. Vaakavieritys aaltovääristymällä."
     },
     {
@@ -102,7 +102,7 @@
       "id": "red-leaves",
       "title": "Punaiset lehdet",
       "effect": "Ajallinen kohinanpoisto.",
-      "action": "Kokeile tehostetta",
+      "action": "Kokeile tehostetta: ajallinen kohinanpoisto",
       "alt": "Punaiset lehdet. Ajallinen kohinanpoisto."
     }
   ]

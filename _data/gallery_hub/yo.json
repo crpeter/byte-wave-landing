@@ -10,37 +10,37 @@
     {
       "id": "ocean-carousel",
       "title": "Kárúsẹ́lì òkun",
-      "effect": "Layout from ByteWave · Kárúsẹ́lì òkun",
-      "action": "Ṣàwárí Layout láti ByteWave",
-      "alt": "Ìgbéjáde gidi láti ByteWave: àwọn férémù fóònù ń yí lórí àwòrán òkun. Gbogbo àtúnṣe iṣẹ́jú-àáyá 55 kò ní àmì omi ByteWave tó hàn."
+      "effect": "Ìṣètò láti ByteWave · Kárúsẹ́lì òkun",
+      "action": "Ṣàwárí ìṣètò láti ByteWave",
+      "alt": "Ìgbéjáde gidi láti ByteWave: àwọn férémù fóònù ń yí lórí àwòrán òkun. Gbogbo àtúnṣe ìṣẹ́jú-àáyá 55 kò ní àmì omi ByteWave tó hàn."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Àwọn ọ̀wọ́ àwòrán ìwọ̀ oòrùn, etí òkun àti ìṣẹ̀lẹ̀ ojoojúmọ́ tó ń yí.",
-      "action": "Ṣàwárí Layout láti ByteWave",
+      "action": "Ṣàwárí ìṣètò láti ByteWave",
       "alt": "The All Scroll. Àwọn ọ̀wọ́ àwòrán ìwọ̀ oòrùn, etí òkun àti ìṣẹ̀lẹ̀ ojoojúmọ́ tó ń yí."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Ìwọ̀ oòrùn tí a tẹ̀",
-      "effect": "Layout láti ByteWave · Àwọn ọ̀wọ́ ìwọ̀ oòrùn tí a tẹ̀",
-      "action": "Ṣàwárí Layout láti ByteWave",
-      "alt": "Ìwọ̀ oòrùn tí a tẹ̀. Layout láti ByteWave · Àwọn ọ̀wọ́ ìwọ̀ oòrùn tí a tẹ̀"
+      "effect": "Ìṣètò láti ByteWave · Àwọn ọ̀wọ́ ìwọ̀ oòrùn tí a tẹ̀",
+      "action": "Ṣàwárí ìṣètò láti ByteWave",
+      "alt": "Ìwọ̀ oòrùn tí a tẹ̀. Ìṣètò láti ByteWave · Àwọn ọ̀wọ́ ìwọ̀ oòrùn tí a tẹ̀"
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Láti àkójọpọ̀ etí òkun sí etí òkun",
-      "effect": "Layout láti ByteWave · Láti apá mẹ́fà sí àwòrán kíkún",
-      "action": "Ṣàwárí Layout láti ByteWave",
-      "alt": "Láti àkójọpọ̀ etí òkun sí etí òkun. Layout láti ByteWave · Láti apá mẹ́fà sí àwòrán kíkún"
+      "title": "Láti àtòjọ onígun etí òkun sí etí òkun",
+      "effect": "Ìṣètò láti ByteWave · Láti àtòjọ onígun tó ní apá mẹ́fà sí àwòrán kíkún",
+      "action": "Ṣàwárí ìṣètò láti ByteWave",
+      "alt": "Láti àtòjọ onígun etí òkun sí etí òkun. Ìṣètò láti ByteWave · Láti àtòjọ onígun tó ní apá mẹ́fà sí àwòrán kíkún"
     },
     {
       "id": "sunset-hexagons",
       "title": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní gíga)",
-      "effect": "Layout láti ByteWave · Ní gíga",
+      "effect": "Ìṣètò láti ByteWave · Ní gíga",
       "action": "Wo ìtọ́sọ́nà méjèèjì",
-      "alt": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní gíga). Layout láti ByteWave · Ní gíga"
+      "alt": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní gíga). Ìṣètò láti ByteWave · Ní gíga"
     },
     {
       "id": "air-show",
@@ -53,7 +53,7 @@
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
       "effect": "Ìyára àkọ́kọ́ → ìṣípò lọ́ra",
-      "action": "Gbìyànjú yíyí iye férémù padà",
+      "action": "Gbìyànjú ìyípadà iye férémù ní ìṣẹ́jú-àáyá kan",
       "alt": "The Quadruple Dive. Ìyára àkọ́kọ́ → ìṣípò lọ́ra"
     },
     {
@@ -67,36 +67,36 @@
       "id": "hummingbird",
       "title": "Ẹyẹ hummingbird ní ìṣípò lọ́ra",
       "effect": "Ìyára 0.1× · 8× FRC",
-      "action": "Gbìyànjú yíyí iye férémù padà",
+      "action": "Gbìyànjú ìyípadà iye férémù ní ìṣẹ́jú-àáyá kan",
       "alt": "Ẹyẹ hummingbird ní ìṣípò lọ́ra. Ìyára 0.1× · 8× FRC"
     },
     {
       "id": "harbor",
       "title": "Ní èbúté",
-      "effect": "Blur ìṣípò",
-      "action": "Gbìyànjú blur ìṣípò",
-      "alt": "Ní èbúté. Blur ìṣípò"
+      "effect": "Ìríru ìṣípò",
+      "action": "Gbìyànjú ìríru ìṣípò",
+      "alt": "Ní èbúté. Ìríru ìṣípò"
     },
     {
       "id": "horizontal-scroll-mobius-warp",
       "title": "Yíyí sí ẹ̀gbẹ́ · Yíyí Möbius",
       "effect": "Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká.",
-      "action": "Ṣàwárí Layout láti ByteWave",
+      "action": "Ṣàwárí ìṣètò láti ByteWave",
       "alt": "Yíyí sí ẹ̀gbẹ́ · Yíyí Möbius. Ìṣètò àkọ́kọ́ wa tó ń yí sí ẹ̀gbẹ́, tí a fi yíyí Möbius yí ká."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Yíyí sí ẹ̀gbẹ́ · Ìgbì",
       "effect": "Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì.",
-      "action": "Ṣàwárí Layout láti ByteWave",
+      "action": "Ṣàwárí ìṣètò láti ByteWave",
       "alt": "Yíyí sí ẹ̀gbẹ́ · Ìgbì. Yíyí sí ẹ̀gbẹ́ pẹ̀lú yíyí bí ìgbì."
     },
     {
       "id": "sunset-hexagons-landscape",
       "title": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní ìbú)",
-      "effect": "Layout láti ByteWave · Ní ìbú",
+      "effect": "Ìṣètò láti ByteWave · Ní ìbú",
       "action": "Wo ìtọ́sọ́nà méjèèjì",
-      "alt": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní ìbú). Layout láti ByteWave · Ní ìbú"
+      "alt": "Ìwọ̀ oòrùn nínú apẹrẹ igun mẹ́fà (ní ìbú). Ìṣètò láti ByteWave · Ní ìbú"
     },
     {
       "id": "red-leaves",
