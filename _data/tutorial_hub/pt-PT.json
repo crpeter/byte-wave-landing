@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Verificar credenciais C2PA",
-      "description": "Abra um selo de proveniência e perceba as declarações de IA verificadas e as provas em falta.",
+      "description": "Abra um selo de proveniência e perceba o que significam as declarações verificadas de geração por IA, as avaliações de metadados e as provas em falta.",
       "format": "Fotografias e vídeos · Guia",
-      "alt": "Verificar credenciais C2PA. Abra um selo de proveniência e perceba as declarações de IA verificadas e as provas em falta."
+      "alt": "Verificar credenciais C2PA. Abra um selo de proveniência e perceba o que significam as declarações verificadas de geração por IA, as avaliações de metadados e as provas em falta."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Remover metadados de localização",
-      "description": "Inspecione uma cópia de trabalho, remova campos editáveis e confirme o que resta.",
+      "description": "Inspecione uma cópia de trabalho do vídeo, remova campos editáveis e confirme o que resta antes de partilhar.",
       "format": "Privacidade · Guia escrito",
-      "alt": "Remover metadados de localização. Inspecione uma cópia de trabalho, remova campos editáveis e confirme o que resta."
+      "alt": "Remover metadados de localização. Inspecione uma cópia de trabalho do vídeo, remova campos editáveis e confirme o que resta antes de partilhar."
     },
     {
       "href": "/tutorials/translate-video-captions/",

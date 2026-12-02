@@ -384,11 +384,11 @@
     },
     "/tutorials/check-c2pa-content-credentials/": {
       "title": "Verifică acreditările de conținut C2PA",
-      "summary": "Deschide insigna de proveniență și află ce înseamnă declarațiile AI verificate, estimările din metadate și lipsa dovezilor."
+      "summary": "Deschide insigna de proveniență și află ce înseamnă declarațiile verificate privind generarea cu AI, estimările din metadate și lipsa dovezilor."
     },
     "/tutorials/remove-location-metadata/": {
       "title": "Elimină metadatele de localizare",
-      "summary": "Inspectează copia de lucru, elimină câmpurile editabile și verifică ce rămâne înainte de distribuire."
+      "summary": "Inspectează copia video de lucru, elimină câmpurile editabile și verifică ce rămâne înainte de distribuire."
     }
   },
   "topics": "Subiectele blogului",

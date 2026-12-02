@@ -1,7 +1,7 @@
 {
   "c2pa": {
     "title": "Kaip patikrinti C2PA turinio kilmės duomenis ByteWave",
-    "description": "Importuokite nuotrauką ar vaizdo įrašą, atverkite kilmės ženklelį ir supraskite patvirtintus AI generavimo įrašus, vertinimus bei nepatvirtintus rezultatus.",
+    "description": "Importuokite nuotrauką ar vaizdo įrašą į ByteWave, atverkite kilmės ženklelį ir supraskite patvirtintus AI generavimo įrašus, vertinimus bei nepatvirtintus rezultatus.",
     "stepsHeading": "Patikrinkite nuotrauką ar vaizdo įrašą",
     "step1": "Importuokite originalų failą į ByteWave. Patikrinkite prieš redaguodami ar šalindami metaduomenis.",
     "step2": "Pasirinkite klipą. Jei ženkleliai paslėpti, palieskite šešiakampį Rodyti ženklelius.",

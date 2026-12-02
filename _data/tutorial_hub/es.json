@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Verificar credenciales C2PA",
-      "description": "Abre la insignia de procedencia y comprende qué significan las declaraciones verificadas y las pruebas ausentes.",
+      "description": "Abre la insignia de procedencia y comprende qué significan las declaraciones verificadas de generación por IA, las evaluaciones de metadatos y las pruebas ausentes.",
       "format": "Fotos y videos · Guía escrita",
-      "alt": "Verificar credenciales C2PA. Abre la insignia de procedencia y comprende qué significan las declaraciones verificadas y las pruebas ausentes."
+      "alt": "Verificar credenciales C2PA. Abre la insignia de procedencia y comprende qué significan las declaraciones verificadas de generación por IA, las evaluaciones de metadatos y las pruebas ausentes."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Eliminar metadatos de ubicación",
-      "description": "Revisa una copia de trabajo, elimina campos editables y comprueba qué queda antes de compartir.",
+      "description": "Revisa una copia de trabajo de vídeo, elimina campos editables y comprueba qué queda antes de compartir.",
       "format": "Privacidad · Guía escrita",
-      "alt": "Eliminar metadatos de ubicación. Revisa una copia de trabajo, elimina campos editables y comprueba qué queda antes de compartir."
+      "alt": "Eliminar metadatos de ubicación. Revisa una copia de trabajo de vídeo, elimina campos editables y comprueba qué queda antes de compartir."
     },
     {
       "href": "/tutorials/translate-video-captions/",

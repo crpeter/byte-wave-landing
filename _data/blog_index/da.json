@@ -384,7 +384,7 @@
     },
     "/tutorials/check-c2pa-content-credentials/": {
       "title": "Tjek C2PA Content Credentials",
-      "summary": "Åbn et oprindelsesmærke, og lær, hvad verificerede AI-erklæringer, metadatavurderinger og manglende dokumentation betyder."
+      "summary": "Åbn et oprindelsesmærke, og lær, hvad verificerede erklæringer om AI-generering, metadatavurderinger og manglende dokumentation betyder."
     },
     "/tutorials/remove-location-metadata/": {
       "title": "Fjern placeringsmetadata",

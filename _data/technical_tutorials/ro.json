@@ -1,7 +1,7 @@
 {
   "c2pa": {
     "title": "Cum verifici acreditările de conținut C2PA în ByteWave",
-    "description": "Importă o fotografie sau un videoclip, deschide insigna de proveniență și înțelege înregistrările AI verificate, estimările și rezultatele neverificate.",
+    "description": "Importă o fotografie sau un videoclip în ByteWave, deschide insigna de proveniență și înțelege înregistrările verificate privind generarea cu AI, estimările și rezultatele neverificate.",
     "stepsHeading": "Verifică o fotografie sau un videoclip",
     "step1": "Importă fișierul original în ByteWave. Verifică-l înainte de editare sau eliminarea metadatelor.",
     "step2": "Selectează clipul. Dacă insignele sunt ascunse, atinge hexagonul Afișează insignele.",
@@ -28,15 +28,15 @@
   },
   "metadata": {
     "title": "Cum elimini metadatele de localizare în ByteWave",
-    "description": "Inspectează și elimină metadatele de localizare editabile din copiile de lucru ByteWave. Înțelege ce rămâne și cum verifici exportul.",
+    "description": "Inspectează și elimină metadatele de localizare editabile din copiile video de lucru din ByteWave. Înțelege ce rămâne și cum verifici exportul.",
     "lead": "Un videoclip poate conține coordonate pe care nu voiai să le distribui. Verifică fișierul înainte să-l trimiți.",
     "regulatorText": "La 21 septembrie 2026, Comisia irlandeză pentru protecția datelor a anunțat o amendă Google de 403 milioane de euro pentru prelucrarea datelor de localizare. Cazul privește serviciile Google, nu metadatele fotografiilor. Amintește de ce contează confidențialitatea locației.",
     "regulatorLink": "Citește anunțul autorității",
     "stepsHeading": "Elimină câmpurile alese.",
     "formatText": "Aceste comenzi funcționează pe fișiere de lucru MOV, MP4 și M4V în ByteWave. Originalul rămâne neschimbat.",
-    "step1": "Selectează clipul din cronologie și deschide Mai multe informații.",
+    "step1": "Selectează clipul din cronologia editorului și deschide Mai multe informații.",
     "step2": "Verifică Locație înregistrată. Dacă există, deschide intrări precum Coordonate pentru valorile salvate. Revizuiește și celelalte secțiuni de metadate.",
-    "step3": "Alege Elimină acest câmp pentru o intrare editabilă. Pentru toate odată, folosește Elimină metadatele editabile pe ecranul principal de informații.",
+    "step3": "Alege Elimină acest câmp pentru o intrare editabilă. Pentru a elimina toate câmpurile editabile odată, folosește Elimină metadatele editabile pe ecranul principal de informații.",
     "step4": "Citește confirmarea și atinge Elimină. ByteWave creează o copie de lucru nouă și actualizează lista. Verifică dacă au dispărut câmpurile selectate.",
     "step5": "Exportă și inspectează videoclipul salvat. Importă exportul ca un clip nou și deschide iar Mai multe informații. Distribuie exportul verificat, nu originalul.",
     "workingHeading": "Copie de lucru și export",

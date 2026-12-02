@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "C2PA Content Credentials prüfen",
-      "description": "Öffne den Herkunftsstatus und verstehe verifizierte KI-Deklarationen und fehlende Nachweise.",
+      "description": "Öffne das Herkunftskennzeichen und verstehe verifizierte Angaben zur KI-Generierung, Metadatenbewertungen und fehlende Nachweise.",
       "format": "Fotos und Videos · Anleitung",
-      "alt": "C2PA Content Credentials prüfen. Öffne den Herkunftsstatus und verstehe verifizierte KI-Deklarationen und fehlende Nachweise."
+      "alt": "C2PA Content Credentials prüfen. Öffne das Herkunftskennzeichen und verstehe verifizierte Angaben zur KI-Generierung, Metadatenbewertungen und fehlende Nachweise."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Standort-Metadaten entfernen",
-      "description": "Prüfe eine Arbeitskopie, entferne bearbeitbare Felder und kontrolliere die verbleibenden Angaben.",
+      "description": "Prüfe eine Video-Arbeitskopie, entferne bearbeitbare Felder und kontrolliere vor dem Teilen die verbleibenden Angaben.",
       "format": "Datenschutz · Anleitung",
-      "alt": "Standort-Metadaten entfernen. Prüfe eine Arbeitskopie, entferne bearbeitbare Felder und kontrolliere die verbleibenden Angaben."
+      "alt": "Standort-Metadaten entfernen. Prüfe eine Video-Arbeitskopie, entferne bearbeitbare Felder und kontrolliere vor dem Teilen die verbleibenden Angaben."
     },
     {
       "href": "/tutorials/translate-video-captions/",

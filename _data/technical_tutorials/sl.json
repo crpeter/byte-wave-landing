@@ -18,13 +18,13 @@
     "unverified": "Nepreverjeno",
     "unverifiedMeaning": "Za določitev izvora datoteke ni dovolj preverjenih dokazov.",
     "bytewaveVerified": "Preverjeno z ByteWave",
-    "bytewaveVerifiedMeaning": "Prisotna je podpisana zgodovina ByteWave in ocene virov. To je ločeno od oznake ustvarjanja z UI.",
+    "bytewaveVerifiedMeaning": "Prisotne so podpisana zgodovina ByteWave in ocene virov. To je ločeno od oznake ustvarjanja z UI.",
     "limitsHeading": "Ni podatkov o izvoru?",
     "limitsP1": "To ne pomeni resnično ali lažno. Podatki lahko manjkajo, so odstranjeni ali nepodprti. Če imate izvirno datoteko, poskusite z njo.",
     "limitsP2": "Podpis ne more dokazati, da se je prizor zgodil, ocena pa ni odstotna verjetnost njegove resničnosti.",
     "specLink": "O C2PA",
     "localIntro": "Želite ohraniti datoteko lokalno? Preberite,",
-    "localLink": "kaj vam pove preverjanje videa UI brez nalaganja"
+    "localLink": "kaj vam lahko pove preverjanje videa UI brez nalaganja"
   },
   "metadata": {
     "title": "Kako odstraniti metapodatke lokacije v ByteWave",

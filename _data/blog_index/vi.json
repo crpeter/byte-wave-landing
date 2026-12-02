@@ -384,7 +384,7 @@
     },
     "/tutorials/check-c2pa-content-credentials/": {
       "title": "Kiểm tra Content Credentials C2PA",
-      "summary": "Mở huy hiệu nguồn gốc và tìm hiểu ý nghĩa của khai báo AI đã xác minh, đánh giá siêu dữ liệu và tình trạng thiếu bằng chứng."
+      "summary": "Mở huy hiệu nguồn gốc và tìm hiểu ý nghĩa của các khai báo đã xác minh về nội dung do AI tạo, đánh giá siêu dữ liệu và tình trạng thiếu bằng chứng."
     },
     "/tutorials/remove-location-metadata/": {
       "title": "Xóa siêu dữ liệu vị trí",

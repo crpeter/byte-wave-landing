@@ -18,7 +18,7 @@
     "unverified": "Neoverené",
     "unverifiedMeaning": "Na určenie pôvodu súboru nie je dosť overených dôkazov.",
     "bytewaveVerified": "Overené ByteWave",
-    "bytewaveVerifiedMeaning": "Je prítomná podpísaná história ByteWave a posúdenia zdrojov. To je odlišné od označenia generovania pomocou AI.",
+    "bytewaveVerifiedMeaning": "Sú prítomné podpísaná história ByteWave a posúdenia zdrojov. To je odlišné od označenia generovania pomocou AI.",
     "limitsHeading": "Chýbajú údaje o pôvode?",
     "limitsP1": "To neznamená pravé ani falošné. Údaje môžu chýbať, byť odstránené alebo nepodporované. Ak máte pôvodný súbor, skúste ho.",
     "limitsP2": "Podpis nedokáže preukázať, že sa scéna odohrala, a skóre nie je percentuálnou pravdepodobnosťou jej pravosti.",

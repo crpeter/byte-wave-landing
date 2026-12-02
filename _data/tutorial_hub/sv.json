@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Kontrollera C2PA Content Credentials",
-      "description": "Öppna en proveniensindikator och förstå verifierade AI-deklarationer och saknade bevis.",
+      "description": "Öppna en proveniensindikator och förstå vad verifierade uppgifter om AI-generering, metadatabedömningar och saknade bevis betyder.",
       "format": "Foton och videor · Guide",
-      "alt": "Kontrollera C2PA Content Credentials. Öppna en proveniensindikator och förstå verifierade AI-deklarationer och saknade bevis."
+      "alt": "Kontrollera C2PA Content Credentials. Öppna en proveniensindikator och förstå vad verifierade uppgifter om AI-generering, metadatabedömningar och saknade bevis betyder."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Ta bort platsmetadata",
-      "description": "Granska arbetskopian, ta bort redigerbara fält och kontrollera vad som återstår.",
+      "description": "Granska videons arbetskopia, ta bort redigerbara fält och kontrollera vad som återstår innan du delar den.",
       "format": "Integritet · Skriftlig guide",
-      "alt": "Ta bort platsmetadata. Granska arbetskopian, ta bort redigerbara fält och kontrollera vad som återstår."
+      "alt": "Ta bort platsmetadata. Granska videons arbetskopia, ta bort redigerbara fält och kontrollera vad som återstår innan du delar den."
     },
     {
       "href": "/tutorials/translate-video-captions/",
