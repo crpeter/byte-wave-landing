@@ -1,7 +1,7 @@
 {
   "title": "ByteWave-wan ruwasqa",
   "seo_title": "ByteWave-wan ruwasqa kuyuy siq'ikuna wasi",
-  "description": "ByteWave-wan ruwasqa kuyuy siq'ikunata, siq'ikunatapas qhaway: kinray kuyuy, Möbius, unu q'iwiykuna, inti haykuy patarakuna, allimanta kuyuy, hukkunapas.",
+  "description": "ByteWave-wan ruwasqa kuyuy siq'ikunata, siq'ikunatapas qhaway: kinray puriq siq'i churaykuna, Möbius k'uyuykuna, unu q'inqu hina k'uyuykuna, inti chinkaypa tawa k'uchu churayninkuna, allimanta kuyuy, hukkunapas.",
   "aria_label": "ByteWave-wan ruwasqa kuyuy siq'ikuna, siq'ikunapas",
   "open_video": "Kuyuy siq'ita kichay",
   "download": "ByteWave-ta mana qullqillapa uraykachiy",
@@ -10,44 +10,44 @@
     {
       "id": "ocean-carousel",
       "title": "Mama qucha muyuriq",
-      "effect": "Layout from ByteWave · Mama qucha muyuriq",
-      "action": "ByteWave Layout nisqata qhaway",
-      "alt": "ByteWavemanta chiqap hurquy: telefonopa marconkuna mama quchapa videon hawanpi muyunku. Llapan 55 segundoyuq videopiqa mana rikukuq ByteWave unuyuq unanchachu kan."
+      "effect": "ByteWavepa siq'i churaynin · Mama qucha muyuriq",
+      "action": "ByteWavepa siq'i churayninta qhaway",
+      "alt": "ByteWavemanta chiqap hurquy: telefonopa marconkuna mama quchapa videon hawanpi muyunku. Llapan 55 segundoyuq videopiqa ByteWavepa unanchanqa mana rikukunchu."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Inti chinkaykuna, mama qucha patakuna, sapa p'unchaw kausaypa siq'inkuna sayaq wachukunapi purinku.",
-      "action": "ByteWave Layout nisqata qhaway",
+      "action": "ByteWavepa siq'i churayninta qhaway",
       "alt": "The All Scroll. Inti chinkaykuna, mama qucha patakuna, sapa p'unchaw kausaypa siq'inkuna sayaq wachukunapi purinku."
     },
     {
       "id": "warped-sunset-4k",
       "title": "K'uyusqa inti chinkay",
-      "effect": "ByteWave Layout · K'uyusqa inti chinkay wachukuna.",
-      "action": "ByteWave Layout nisqata qhaway",
-      "alt": "K'uyusqa inti chinkay. ByteWave Layout · K'uyusqa inti chinkay wachukuna."
+      "effect": "ByteWavepa siq'i churaynin · K'uyusqa inti chinkay wachukuna.",
+      "action": "ByteWavepa siq'i churayninta qhaway",
+      "alt": "K'uyusqa inti chinkay. ByteWavepa siq'i churaynin · K'uyusqa inti chinkay wachukuna."
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Qucha patapa tawak'uchukunamanta rit'i aqu pataman",
-      "effect": "ByteWave Layout · Suqta t'aqamanta hunt'a siq'iman.",
-      "action": "ByteWave Layout nisqata qhaway",
-      "alt": "Qucha patapa tawak'uchukunamanta rit'i aqu pataman. ByteWave Layout · Suqta t'aqamanta hunt'a siq'iman."
+      "title": "Qucha patapa tawak'uchukunamanta aqu pataman",
+      "effect": "ByteWavepa siq'i churaynin · Suqta t'aqayuq tawa k'uchu churaymanta hunt'a siq'iman.",
+      "action": "ByteWavepa siq'i churayninta qhaway",
+      "alt": "Qucha patapa tawak'uchukunamanta aqu pataman. ByteWavepa siq'i churaynin · Suqta t'aqayuq tawa k'uchu churaymanta hunt'a siq'iman."
     },
     {
       "id": "sunset-hexagons",
       "title": "Inti chinkaypa suqta kuchuyuq siq'inkuna (sayaq)",
-      "effect": "ByteWave Layout · Sayaq.",
+      "effect": "ByteWavepa siq'i churaynin · Sayaq.",
       "action": "Iskaynin sayayninta qhaway",
-      "alt": "Inti chinkaypa suqta kuchuyuq siq'inkuna (sayaq). ByteWave Layout · Sayaq."
+      "alt": "Inti chinkaypa suqta kuchuyuq siq'inkuna (sayaq). ByteWavepa siq'i churaynin · Sayaq."
     },
     {
       "id": "air-show",
-      "title": "3D wayra pukllay",
+      "title": "3Dpi aviónkunata rikuchiy",
       "effect": "Kuyuq 3D qillqa.",
       "action": "Kayta malliy: rimasqa qillqapa kuyuy rurayninkuna",
-      "alt": "3D wayra pukllay. Kuyuq 3D qillqa."
+      "alt": "3Dpi aviónkunata rikuchiy. Kuyuq 3D qillqa."
     },
     {
       "id": "quadruple-dive",
@@ -81,22 +81,22 @@
       "id": "horizontal-scroll-mobius-warp",
       "title": "Kinray puriy · Möbius k'uyuy",
       "effect": "Ñawpaq kinray puriq wakichiyniyku, Möbius k'uyuywan.",
-      "action": "ByteWave Layout nisqata qhaway",
+      "action": "ByteWavepa siq'i churayninta qhaway",
       "alt": "Kinray puriy · Möbius k'uyuy. Ñawpaq kinray puriq wakichiyniyku, Möbius k'uyuywan."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Kinray puriy · Unu q'inqukuna",
       "effect": "Kinray puriy unu q'inqu hina k'uyuywan.",
-      "action": "ByteWave Layout nisqata qhaway",
+      "action": "ByteWavepa siq'i churayninta qhaway",
       "alt": "Kinray puriy · Unu q'inqukuna. Kinray puriy unu q'inqu hina k'uyuywan."
     },
     {
       "id": "sunset-hexagons-landscape",
       "title": "Inti chinkaypa suqta kuchuyuq siq'inkuna (kinray)",
-      "effect": "ByteWave Layout · Kinray.",
+      "effect": "ByteWavepa siq'i churaynin · Kinray.",
       "action": "Iskaynin sayayninta qhaway",
-      "alt": "Inti chinkaypa suqta kuchuyuq siq'inkuna (kinray). ByteWave Layout · Kinray."
+      "alt": "Inti chinkaypa suqta kuchuyuq siq'inkuna (kinray). ByteWavepa siq'i churaynin · Kinray."
     },
     {
       "id": "red-leaves",

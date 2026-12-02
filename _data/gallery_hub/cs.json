@@ -1,52 +1,52 @@
 {
   "title": "Vyrobeno s ByteWave",
-  "seo_title": "Vytvořeno pomocí ByteWave Galerie",
-  "description": "Prozkoumejte videa a obrázky vytvořené pomocí ByteWave: horizontální rolovací rozložení, Möbius a vlnové deformace, mřížky západu slunce, zpomalený pohyb a další.",
-  "aria_label": "Videa a obrázky pořízené pomocí ByteWave",
+  "seo_title": "Galerie „Vytvořeno pomocí ByteWave“",
+  "description": "Prozkoumejte videa a obrázky vytvořené pomocí ByteWave: horizontální rolovací rozložení, deformace Möbius a vlnové deformace, mřížky západu slunce, zpomalený pohyb a další.",
+  "aria_label": "Videa a obrázky vytvořené pomocí ByteWave",
   "open_video": "Otevřít video",
-  "download": "Stáhnout ByteWave Zdarma",
-  "credit": "Apple ukázkový záznam, upravený v ByteWave.",
+  "download": "Stáhnout ByteWave zdarma",
+  "credit": "Ukázkové záběry Apple, upravené v ByteWave.",
   "cards": [
     {
       "id": "ocean-carousel",
       "title": "Oceánský kolotoč",
-      "effect": "Layout from ByteWave · Oceánský kolotoč",
-      "action": "Prozkoumejte Layout z ByteWave",
+      "effect": "Rozložení od ByteWave · Oceánský kolotoč",
+      "action": "Prozkoumejte rozložení od ByteWave",
       "alt": "Skutečný export z ByteWave: rotující rámečky telefonů nad záběry oceánu. Celý 55sekundový sestřih nemá viditelný vodoznak ByteWave."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
-      "effect": "Rolování sloupce západy slunce, pobřeží a každodenní okamžiky.",
-      "action": "Prozkoumejte Layout z ByteWave",
-      "alt": "The All Scroll. Rolování sloupce západy slunce, pobřeží a každodenní okamžiky."
+      "effect": "Rolující sloupce západů slunce, pobřeží a každodenních okamžiků.",
+      "action": "Prozkoumejte rozložení od ByteWave",
+      "alt": "The All Scroll. Rolující sloupce západů slunce, pobřeží a každodenních okamžiků."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Zkroucený západ slunce",
-      "effect": "Layout od ByteWave · zakřivené pásy západu slunce",
-      "action": "Prozkoumejte Layout z ByteWave",
-      "alt": "Zkroucený západ slunce. Layout od ByteWave · zakřivené pásy západu slunce"
+      "effect": "Rozložení od ByteWave · zakřivené pásy západu slunce",
+      "action": "Prozkoumejte rozložení od ByteWave",
+      "alt": "Zkroucený západ slunce. Rozložení od ByteWave · zakřivené pásy západu slunce"
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Přímořská mřížka na pláž",
-      "effect": "Layout od ByteWave · šesti panelová mřížka na plný rámeček",
-      "action": "Prozkoumejte Layout z ByteWave",
-      "alt": "Přímořská mřížka na pláž. Layout od ByteWave · šesti panelová mřížka na plný rámeček"
+      "title": "Od přímořské mřížky k pláži",
+      "effect": "Rozložení od ByteWave · přechod z mřížky šesti panelů na celý snímek",
+      "action": "Prozkoumejte rozložení od ByteWave",
+      "alt": "Od přímořské mřížky k pláži. Rozložení od ByteWave · přechod z mřížky šesti panelů na celý snímek"
     },
     {
       "id": "sunset-hexagons",
-      "title": "Západ slunce šestiúhelníky (na výšku)",
-      "effect": "Layout od ByteWave · Portrét",
+      "title": "Šestiúhelníky se západem slunce (na výšku)",
+      "effect": "Rozložení od ByteWave · Na výšku",
       "action": "Prozkoumejte obě orientace",
-      "alt": "Západ slunce šestiúhelníky (na výšku). Layout od ByteWave · Portrét"
+      "alt": "Šestiúhelníky se západem slunce (na výšku). Rozložení od ByteWave · Na výšku"
     },
     {
       "id": "air-show",
       "title": "Letecká show ve 3D",
       "effect": "Animovaný 3D text",
-      "action": "Vyzkoušejte tento efekt: textový popisek",
+      "action": "Vyzkoušejte tento efekt: textové efekty titulků",
       "alt": "Letecká show ve 3D. Animovaný 3D text"
     },
     {
@@ -60,7 +60,7 @@
       "id": "free-as-in-geese",
       "title": "Free as in Geese",
       "effect": "Animovaný text",
-      "action": "Vyzkoušejte tento efekt: textový popisek",
+      "action": "Vyzkoušejte tento efekt: textové efekty titulků",
       "alt": "Free as in Geese. Animovaný text"
     },
     {
@@ -74,36 +74,36 @@
       "id": "harbor",
       "title": "V přístavu",
       "effect": "Rozmazání pohybu",
-      "action": "Vyzkoušejte tento efekt: motion blur",
+      "action": "Vyzkoušejte tento efekt: rozmazání pohybu",
       "alt": "V přístavu. Rozmazání pohybu"
     },
     {
       "id": "horizontal-scroll-mobius-warp",
-      "title": "Vodorovné posouvání · Möbius Zkroucení",
-      "effect": "Naše první horizontálně rolující rozvržení, zabalené do Möbius warp.",
-      "action": "Prozkoumejte Layout z ByteWave",
-      "alt": "Vodorovné posouvání · Möbius Zkroucení. Naše první horizontálně rolující rozvržení, zabalené do Möbius warp."
+      "title": "Vodorovné posouvání · Deformace Möbius",
+      "effect": "Naše první horizontálně rolující rozvržení, stočené pomocí deformace Möbius.",
+      "action": "Prozkoumejte rozložení od ByteWave",
+      "alt": "Vodorovné posouvání · Deformace Möbius. Naše první horizontálně rolující rozvržení, stočené pomocí deformace Möbius."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Horizontální rolování · Vlny",
-      "effect": "Horizontální rolování s vlnou warp.",
-      "action": "Prozkoumejte Layout z ByteWave",
-      "alt": "Horizontální rolování · Vlny. Horizontální rolování s vlnou warp."
+      "effect": "Horizontální rolování s vlnovou deformací.",
+      "action": "Prozkoumejte rozložení od ByteWave",
+      "alt": "Horizontální rolování · Vlny. Horizontální rolování s vlnovou deformací."
     },
     {
       "id": "sunset-hexagons-landscape",
-      "title": "Západ slunce šestiúhelníky (na šířku)",
-      "effect": "Layout od ByteWave · Krajina",
+      "title": "Šestiúhelníky se západem slunce (na šířku)",
+      "effect": "Rozložení od ByteWave · Na šířku",
       "action": "Prozkoumejte obě orientace",
-      "alt": "Západ slunce šestiúhelníky (na šířku). Layout od ByteWave · Krajina"
+      "alt": "Šestiúhelníky se západem slunce (na šířku). Rozložení od ByteWave · Na šířku"
     },
     {
       "id": "red-leaves",
       "title": "Červené listy",
-      "effect": "Dočasná redukce šumu",
-      "action": "Vyzkoušejte tento efekt: redukce šumu v čase",
-      "alt": "Červené listy. Dočasná redukce šumu"
+      "effect": "Časové potlačení šumu",
+      "action": "Vyzkoušejte tento efekt: časové potlačení šumu",
+      "alt": "Červené listy. Časové potlačení šumu"
     }
   ]
 }

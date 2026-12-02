@@ -1,52 +1,52 @@
 {
-  "title": "Valmistatud ByteWave",
-  "seo_title": "Valmistatud ByteWave Galerii",
-  "description": "Avastage ByteWave abil loodud videoid ja pilte: horisontaalsed kerimispaigutused, Möbius ja lainekujulised vääned, päikeseloojangu võrgud, aegluubis liikumine ja palju muud.",
-  "aria_label": "Videod ja pildid tehtud ByteWave",
+  "title": "Valmistatud ByteWave’i abil",
+  "seo_title": "ByteWave’i abil loodud tööde galerii",
+  "description": "Avastage ByteWave’i abil loodud videoid ja pilte: horisontaalsed kerimispaigutused, Möbiuse ja lainekujulised moonutused, päikeseloojangu ruudustikud, aegluubis liikumine ja palju muud.",
+  "aria_label": "ByteWave’i abil loodud videod ja pildid",
   "open_video": "Ava video",
-  "download": "Lae alla ByteWave Tasuta",
-  "credit": "Apple näidismaterjal, redigeeritud ByteWave.",
+  "download": "Laadi ByteWave tasuta alla",
+  "credit": "Apple’i näidismaterjal, redigeeritud ByteWave’is.",
   "cards": [
     {
       "id": "ocean-carousel",
       "title": "Ookeanikarussell",
-      "effect": "Layout from ByteWave · Ookeanikarussell",
-      "action": "Tutvu Layout alates ByteWave",
+      "effect": "ByteWave’i paigutus · Ookeanikarussell",
+      "action": "Tutvu ByteWave’i paigutustega",
       "alt": "Tegelik ByteWave’i eksport: pöörlevad telefoniraamid ookeanikaadrite kohal. Kogu 55-sekundilisel montaažil pole nähtavat ByteWave’i vesimärki."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
-      "effect": "Päikeseloojangutest, rannikujoontest ja igapäevahetkedest koosnevad veerud.",
-      "action": "Tutvu Layout alates ByteWave",
-      "alt": "The All Scroll. Päikeseloojangutest, rannikujoontest ja igapäevahetkedest koosnevad veerud."
+      "effect": "Kerivad veerud päikeseloojangute, rannikujoonte ja igapäevahetkedega.",
+      "action": "Tutvu ByteWave’i paigutustega",
+      "alt": "The All Scroll. Kerivad veerud päikeseloojangute, rannikujoonte ja igapäevahetkedega."
     },
     {
       "id": "warped-sunset-4k",
-      "title": "Warped päikeseloojang",
-      "effect": "Layout alates ByteWave · kõverdatud päikeseloojangu ribad",
-      "action": "Tutvu Layout alates ByteWave",
-      "alt": "Warped päikeseloojang. Layout alates ByteWave · kõverdatud päikeseloojangu ribad"
+      "title": "Moonutatud päikeseloojang",
+      "effect": "ByteWave’i paigutus · kumerad päikeseloojanguribad",
+      "action": "Tutvu ByteWave’i paigutustega",
+      "alt": "Moonutatud päikeseloojang. ByteWave’i paigutus · kumerad päikeseloojanguribad"
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Mereäärne võrk rannale",
-      "effect": "Layout alates ByteWave · kuue paneeli võrgustik täieliku kaadriga",
-      "action": "Tutvu Layout alates ByteWave",
-      "alt": "Mereäärne võrk rannale. Layout alates ByteWave · kuue paneeli võrgustik täieliku kaadriga"
+      "title": "Mereäärsest ruudustikust rannavaatesse",
+      "effect": "ByteWave’i paigutus · kuue paneeliga ruudustikust kogu kaadrit täitvaks vaateks",
+      "action": "Tutvu ByteWave’i paigutustega",
+      "alt": "Mereäärsest ruudustikust rannavaatesse. ByteWave’i paigutus · kuue paneeliga ruudustikust kogu kaadrit täitvaks vaateks"
     },
     {
       "id": "sunset-hexagons",
       "title": "Päikeseloojangu kuusnurgad (vertikaalne)",
-      "effect": "Layout alates ByteWave · Portree",
+      "effect": "ByteWave’i paigutus · Vertikaalne",
       "action": "Tutvuge mõlema orientatsiooniga",
-      "alt": "Päikeseloojangu kuusnurgad (vertikaalne). Layout alates ByteWave · Portree"
+      "alt": "Päikeseloojangu kuusnurgad (vertikaalne). ByteWave’i paigutus · Vertikaalne"
     },
     {
       "id": "air-show",
       "title": "Õhushow 3D-s",
       "effect": "Animeeritud 3D-tekst",
-      "action": "Proovige seda efekti: pealkirja tekstiefektid",
+      "action": "Proovige seda efekti: subtiitrite tekstiefektid",
       "alt": "Õhushow 3D-s. Animeeritud 3D-tekst"
     },
     {
@@ -60,49 +60,49 @@
       "id": "free-as-in-geese",
       "title": "Free as in Geese",
       "effect": "Animeeritud tekst",
-      "action": "Proovige seda efekti: pealkirja tekstiefektid",
+      "action": "Proovige seda efekti: subtiitrite tekstiefektid",
       "alt": "Free as in Geese. Animeeritud tekst"
     },
     {
       "id": "hummingbird",
-      "title": "Kolibri, aeglustatud",
-      "effect": "0, 1× kiirus · 8× FRC",
+      "title": "Koolibri, aeglustatud",
+      "effect": "0,1× kiirus · 8× FRC",
       "action": "Proovige seda efekti: kaadrisageduse teisendamine",
-      "alt": "Kolibri, aeglustatud. 0, 1× kiirus · 8× FRC"
+      "alt": "Koolibri, aeglustatud. 0,1× kiirus · 8× FRC"
     },
     {
       "id": "harbor",
       "title": "Sadama juures",
-      "effect": "Liikumise hägusus",
+      "effect": "Liikumishägu",
       "action": "Proovige seda efekti: liikumishägu",
-      "alt": "Sadama juures. Liikumise hägusus"
+      "alt": "Sadama juures. Liikumishägu"
     },
     {
       "id": "horizontal-scroll-mobius-warp",
-      "title": "Horisontaalne kerimine · Möbius Keeramine",
-      "effect": "Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku.",
-      "action": "Tutvu Layout alates ByteWave",
-      "alt": "Horisontaalne kerimine · Möbius Keeramine. Meie esimene horisontaalselt keritav paigutus, mis on pakitud Möbius keerdkäiku."
+      "title": "Horisontaalne kerimine · Möbiuse moonutus",
+      "effect": "Meie esimene horisontaalselt keriv paigutus, mis on mähitud Möbiuse moonutusse.",
+      "action": "Tutvu ByteWave’i paigutustega",
+      "alt": "Horisontaalne kerimine · Möbiuse moonutus. Meie esimene horisontaalselt keriv paigutus, mis on mähitud Möbiuse moonutusse."
     },
     {
       "id": "horizontal-scroll-waves",
-      "title": "Horisontaalne kerimine · Laine",
-      "effect": "Horisontaalne kerimine laine keerdumisega.",
-      "action": "Tutvu Layout alates ByteWave",
-      "alt": "Horisontaalne kerimine · Laine. Horisontaalne kerimine laine keerdumisega."
+      "title": "Horisontaalne kerimine · Lained",
+      "effect": "Horisontaalne kerimine lainemoonutusega.",
+      "action": "Tutvu ByteWave’i paigutustega",
+      "alt": "Horisontaalne kerimine · Lained. Horisontaalne kerimine lainemoonutusega."
     },
     {
       "id": "sunset-hexagons-landscape",
-      "title": "Päikeseloojangu kuusnurgad (maastik)",
-      "effect": "Layout alates ByteWave · Maastik",
+      "title": "Päikeseloojangu kuusnurgad (horisontaalne)",
+      "effect": "ByteWave’i paigutus · Horisontaalne",
       "action": "Tutvuge mõlema orientatsiooniga",
-      "alt": "Päikeseloojangu kuusnurgad (maastik). Layout alates ByteWave · Maastik"
+      "alt": "Päikeseloojangu kuusnurgad (horisontaalne). ByteWave’i paigutus · Horisontaalne"
     },
     {
       "id": "red-leaves",
       "title": "Punased lehed",
       "effect": "Ajaline müravähendus",
-      "action": "Proovige seda efekti: ajutine müravähendus",
+      "action": "Proovige seda efekti: ajaline müravähendus",
       "alt": "Punased lehed. Ajaline müravähendus"
     }
   ]

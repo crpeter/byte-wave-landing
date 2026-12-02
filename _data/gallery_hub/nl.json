@@ -1,8 +1,8 @@
 {
   "title": "Gemaakt met ByteWave",
   "seo_title": "Galerij met video's gemaakt in ByteWave",
-  "description": "Bekijk video's uit ByteWave: horizontale scrolllayouts, Möbius- en golfvervormingen, zonsondergangrasters, slowmotion en meer.",
-  "aria_label": "Gemaakt met ByteWave",
+  "description": "Bekijk video's en afbeeldingen uit ByteWave: horizontale scrolllayouts, Möbius- en golfvervormingen, zonsondergangrasters, slowmotion en meer.",
+  "aria_label": "Video's en afbeeldingen gemaakt met ByteWave",
   "open_video": "Video openen",
   "download": "ByteWave gratis downloaden",
   "credit": "Apple-voorbeeldbeelden, bewerkt met ByteWave.",
@@ -10,7 +10,7 @@
     {
       "id": "ocean-carousel",
       "title": "Oceaancarrousel",
-      "effect": "Layout from ByteWave · Oceaancarrousel",
+      "effect": "Layout van ByteWave · Oceaancarrousel",
       "action": "Ontdek Layout",
       "alt": "Een echte ByteWave-export: draaiende telefoonframes boven beelden van de oceaan. De volledige montage van 55 seconden heeft geen zichtbaar ByteWave-watermerk."
     },
@@ -101,9 +101,9 @@
     {
       "id": "red-leaves",
       "title": "Rode bladeren",
-      "effect": "Tijdelijke ruisonderdrukking.",
+      "effect": "Temporele ruisonderdrukking.",
       "action": "Probeer dit effect",
-      "alt": "Rode bladeren. Tijdelijke ruisonderdrukking."
+      "alt": "Rode bladeren. Temporele ruisonderdrukking."
     }
   ]
 }

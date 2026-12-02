@@ -1,16 +1,16 @@
 {
   "title": "Fremstillet med ByteWave",
-  "seo_title": "Lavet med ByteWave Galleri",
-  "description": "Udforsk videoer og billeder lavet med ByteWave: vandrette rulle layouts, Möbius og bølge warps, solnedgang gitre, slow motion og meget mere.",
+  "seo_title": "Galleri med værker lavet med ByteWave",
+  "description": "Udforsk videoer og billeder lavet med ByteWave: vandret rullende layouts, Möbius- og bølgeforvrængninger, solnedgangsgitre, slowmotion og meget mere.",
   "aria_label": "Videoer og billeder lavet med ByteWave",
   "open_video": "Åbn video",
-  "download": "Download ByteWave Gratis at downloade",
-  "credit": "Apple prøveoptagelser, redigeret i ByteWave.",
+  "download": "Download ByteWave gratis",
+  "credit": "Apples prøveoptagelser, redigeret i ByteWave.",
   "cards": [
     {
       "id": "ocean-carousel",
       "title": "Havkarrusel",
-      "effect": "Layout from ByteWave · Havkarrusel",
+      "effect": "Layout fra ByteWave · Havkarrusel",
       "action": "Udforsk Layout fra ByteWave",
       "alt": "En rigtig ByteWave-eksport: roterende telefonrammer over havoptagelser. Hele redigeringen på 55 sekunder har intet synligt ByteWave-vandmærke."
     },
@@ -30,45 +30,45 @@
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Fra kyst til strand",
-      "effect": "Layout fra ByteWave · seks-panel gitter til fuld ramme",
+      "title": "Fra kystgitter til strand",
+      "effect": "Layout fra ByteWave · fra et gitter med seks paneler til fuldt billede",
       "action": "Udforsk Layout fra ByteWave",
-      "alt": "Fra kyst til strand. Layout fra ByteWave · seks-panel gitter til fuld ramme"
+      "alt": "Fra kystgitter til strand. Layout fra ByteWave · fra et gitter med seks paneler til fuldt billede"
     },
     {
       "id": "sunset-hexagons",
-      "title": "Solnedgangsekskanter (stående)",
-      "effect": "Layout fra ByteWave · Portræt",
+      "title": "Solnedgang i sekskanter (stående)",
+      "effect": "Layout fra ByteWave · Stående",
       "action": "Udforsk begge retninger",
-      "alt": "Solnedgangsekskanter (stående). Layout fra ByteWave · Portræt"
+      "alt": "Solnedgang i sekskanter (stående). Layout fra ByteWave · Stående"
     },
     {
       "id": "air-show",
       "title": "Luftshow i 3D",
       "effect": "Animeret 3D-tekst",
-      "action": "Prøv denne effekt: billedteksteffekter",
+      "action": "Prøv denne effekt: teksteffekter til undertekster",
       "alt": "Luftshow i 3D. Animeret 3D-tekst"
     },
     {
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
       "effect": "Oprindelig hastighed → slowmotion",
-      "action": "Prøv denne effekt: konvertering af billedfrekvens",
+      "action": "Prøv denne effekt: konvertering af billedhastighed",
       "alt": "The Quadruple Dive. Oprindelig hastighed → slowmotion"
     },
     {
       "id": "free-as-in-geese",
       "title": "Free as in Geese",
       "effect": "Animeret tekst",
-      "action": "Prøv denne effekt: billedteksteffekter",
+      "action": "Prøv denne effekt: teksteffekter til undertekster",
       "alt": "Free as in Geese. Animeret tekst"
     },
     {
       "id": "hummingbird",
-      "title": "Kolibri, sænket",
-      "effect": "0, 1× hastighed · 8× FRC",
-      "action": "Prøv denne effekt: konvertering af billedfrekvens",
-      "alt": "Kolibri, sænket. 0, 1× hastighed · 8× FRC"
+      "title": "Kolibri i slowmotion",
+      "effect": "0,1× hastighed · 8× FRC",
+      "action": "Prøv denne effekt: konvertering af billedhastighed",
+      "alt": "Kolibri i slowmotion. 0,1× hastighed · 8× FRC"
     },
     {
       "id": "harbor",
@@ -79,31 +79,31 @@
     },
     {
       "id": "horizontal-scroll-mobius-warp",
-      "title": "Vandret rulning · Möbius Forvrængning",
-      "effect": "Vores første vandret-rullende layout, pakket ind i en Möbius warp.",
+      "title": "Vandret rulning · Möbius-forvrængning",
+      "effect": "Vores første vandret rullende layout, pakket ind i en Möbius-forvrængning.",
       "action": "Udforsk Layout fra ByteWave",
-      "alt": "Vandret rulning · Möbius Forvrængning. Vores første vandret-rullende layout, pakket ind i en Möbius warp."
+      "alt": "Vandret rulning · Möbius-forvrængning. Vores første vandret rullende layout, pakket ind i en Möbius-forvrængning."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Vandret rulning · Bølger",
-      "effect": "Vandret rulning med en bølge warp.",
+      "effect": "Vandret rulning med en bølgeforvrængning.",
       "action": "Udforsk Layout fra ByteWave",
-      "alt": "Vandret rulning · Bølger. Vandret rulning med en bølge warp."
+      "alt": "Vandret rulning · Bølger. Vandret rulning med en bølgeforvrængning."
     },
     {
       "id": "sunset-hexagons-landscape",
-      "title": "Solnedgangsekskanter (liggende)",
-      "effect": "Layout fra ByteWave · Landskab",
+      "title": "Solnedgang i sekskanter (liggende)",
+      "effect": "Layout fra ByteWave · Liggende",
       "action": "Udforsk begge retninger",
-      "alt": "Solnedgangsekskanter (liggende). Layout fra ByteWave · Landskab"
+      "alt": "Solnedgang i sekskanter (liggende). Layout fra ByteWave · Liggende"
     },
     {
       "id": "red-leaves",
       "title": "Røde blade",
-      "effect": "Tidsmæssig støjreduktion",
-      "action": "Prøv denne effekt: tidsmæssig støjreduktion",
-      "alt": "Røde blade. Tidsmæssig støjreduktion"
+      "effect": "Tidslig støjreduktion",
+      "action": "Prøv denne effekt: tidslig støjreduktion",
+      "alt": "Røde blade. Tidslig støjreduktion"
     }
   ]
 }

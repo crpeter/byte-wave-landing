@@ -1,8 +1,8 @@
 {
   "title": "Criado com o ByteWave",
   "seo_title": "Galeria de vídeos criados com o ByteWave",
-  "description": "Explore vídeos feitos no ByteWave: layouts de deslocação horizontal, distorções Möbius e ondas, grelhas ao pôr do sol, câmara lenta e muito mais.",
-  "aria_label": "Criado com o ByteWave",
+  "description": "Explore vídeos e imagens feitos no ByteWave: layouts de deslocação horizontal, distorções Möbius e ondas, grelhas ao pôr do sol, câmara lenta e muito mais.",
+  "aria_label": "Vídeos e imagens criados com o ByteWave",
   "open_video": "Abrir vídeo",
   "download": "Transferir ByteWave gratuitamente",
   "credit": "Imagens de exemplo da Apple, editadas no ByteWave.",
@@ -10,7 +10,7 @@
     {
       "id": "ocean-carousel",
       "title": "Carrossel do oceano",
-      "effect": "Layout from ByteWave · Carrossel do oceano",
+      "effect": "Layout do ByteWave · Carrossel do oceano",
       "action": "Explorar Layout",
       "alt": "Uma exportação real do ByteWave: molduras de telemóveis a rodar sobre imagens do oceano. A montagem completa de 55 segundos não tem qualquer marca de água visível do ByteWave."
     },

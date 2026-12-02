@@ -1,8 +1,8 @@
 {
   "title": "Créé avec ByteWave",
   "seo_title": "Galerie de vidéos créées avec ByteWave",
-  "description": "Découvrez les vidéos ByteWave : défilement horizontal, déformations Möbius, grilles de couchers de soleil, ralentis et bien plus.",
-  "aria_label": "Créé avec ByteWave",
+  "description": "Découvrez les vidéos et images ByteWave : défilement horizontal, déformations Möbius, grilles de couchers de soleil, ralentis et bien plus.",
+  "aria_label": "Vidéos et images créées avec ByteWave",
   "open_video": "Ouvrir la vidéo",
   "download": "Télécharger ByteWave gratuitement",
   "credit": "Images d’exemple Apple, montées avec ByteWave.",
@@ -10,7 +10,7 @@
     {
       "id": "ocean-carousel",
       "title": "Carrousel océan",
-      "effect": "Layout from ByteWave · Carrousel océan",
+      "effect": "Layout de ByteWave · Carrousel océan",
       "action": "Explorer Layout",
       "alt": "Un véritable export ByteWave : des cadres de téléphone tournent sur des images de l’océan. Le montage complet de 55 secondes ne comporte aucun filigrane ByteWave visible."
     },

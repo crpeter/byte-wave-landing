@@ -1,8 +1,8 @@
 {
   "title": "ByteWave ile yapıldı",
-  "seo_title": "ByteWave ile hazırlanmış video galerisi",
-  "description": "ByteWave ile yapılmış videoları keşfedin: yatay kaydırma, Möbius ve dalga efektleri, gün batımı ızgaraları, ağır çekim ve daha fazlası.",
-  "aria_label": "ByteWave ile yapıldı",
+  "seo_title": "ByteWave ile hazırlanmış video ve görsel galerisi",
+  "description": "ByteWave ile yapılmış videoları ve görselleri keşfedin: yatay kaydırmalı düzenler, Möbius ve dalga bükümleri, gün batımı ızgaraları, ağır çekim ve daha fazlası.",
+  "aria_label": "ByteWave ile yapılmış videolar ve görseller",
   "open_video": "Videoyu aç",
   "download": "ByteWave'i ücretsiz indir",
   "credit": "Apple örnek görüntüleri, ByteWave ile düzenlendi.",
@@ -10,37 +10,37 @@
     {
       "id": "ocean-carousel",
       "title": "Okyanus karuseli",
-      "effect": "Layout from ByteWave · Okyanus karuseli",
-      "action": "Layout'u keşfet",
+      "effect": "ByteWave düzeni · Okyanus karuseli",
+      "action": "ByteWave düzenlerini keşfet",
       "alt": "Gerçek bir ByteWave çıktısı: okyanus görüntüleri üzerinde dönen telefon çerçeveleri. 55 saniyelik düzenlemenin tamamında görünür ByteWave filigranı yoktur."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Gün batımları, kıyılar ve gündelik anlardan kaydırılan sütunlar.",
-      "action": "Layout'u keşfet",
+      "action": "ByteWave düzenlerini keşfet",
       "alt": "The All Scroll. Gün batımları, kıyılar ve gündelik anlardan kaydırılan sütunlar."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Bükülmüş gün batımı",
-      "effect": "ByteWave Layout · Kıvrımlı gün batımı bantları.",
-      "action": "Layout'u keşfet",
-      "alt": "Bükülmüş gün batımı. ByteWave Layout · Kıvrımlı gün batımı bantları."
+      "effect": "ByteWave düzeni · Kıvrımlı gün batımı bantları.",
+      "action": "ByteWave düzenlerini keşfet",
+      "alt": "Bükülmüş gün batımı. ByteWave düzeni · Kıvrımlı gün batımı bantları."
     },
     {
       "id": "seaside-grid-to-beach",
       "title": "Sahil ızgarasından plaja",
-      "effect": "ByteWave Layout · Altı panelden tam ekrana.",
-      "action": "Layout'u keşfet",
-      "alt": "Sahil ızgarasından plaja. ByteWave Layout · Altı panelden tam ekrana."
+      "effect": "ByteWave düzeni · Altı panelli ızgaradan tam kareye.",
+      "action": "ByteWave düzenlerini keşfet",
+      "alt": "Sahil ızgarasından plaja. ByteWave düzeni · Altı panelli ızgaradan tam kareye."
     },
     {
       "id": "sunset-hexagons",
       "title": "Gün batımı altıgenleri (dikey)",
-      "effect": "ByteWave Layout · Dikey.",
+      "effect": "ByteWave düzeni · Dikey.",
       "action": "İki yönü de incele",
-      "alt": "Gün batımı altıgenleri (dikey). ByteWave Layout · Dikey."
+      "alt": "Gün batımı altıgenleri (dikey). ByteWave düzeni · Dikey."
     },
     {
       "id": "air-show",
@@ -79,24 +79,24 @@
     },
     {
       "id": "horizontal-scroll-mobius-warp",
-      "title": "Yatay kaydırma · Möbius",
+      "title": "Yatay kaydırma · Möbius bükümü",
       "effect": "Möbius bükümüne sahip ilk yatay kaydırma düzenimiz.",
-      "action": "Layout'u keşfet",
-      "alt": "Yatay kaydırma · Möbius. Möbius bükümüne sahip ilk yatay kaydırma düzenimiz."
+      "action": "ByteWave düzenlerini keşfet",
+      "alt": "Yatay kaydırma · Möbius bükümü. Möbius bükümüne sahip ilk yatay kaydırma düzenimiz."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Yatay kaydırma · Dalgalar",
       "effect": "Dalga bükümüyle yatay kaydırma.",
-      "action": "Layout'u keşfet",
+      "action": "ByteWave düzenlerini keşfet",
       "alt": "Yatay kaydırma · Dalgalar. Dalga bükümüyle yatay kaydırma."
     },
     {
       "id": "sunset-hexagons-landscape",
       "title": "Gün batımı altıgenleri (yatay)",
-      "effect": "ByteWave Layout · Yatay.",
+      "effect": "ByteWave düzeni · Yatay.",
       "action": "İki yönü de incele",
-      "alt": "Gün batımı altıgenleri (yatay). ByteWave Layout · Yatay."
+      "alt": "Gün batımı altıgenleri (yatay). ByteWave düzeni · Yatay."
     },
     {
       "id": "red-leaves",

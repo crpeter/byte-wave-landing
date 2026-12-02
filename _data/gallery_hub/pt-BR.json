@@ -1,8 +1,8 @@
 {
   "title": "Feito com o ByteWave",
   "seo_title": "Galeria de criações do ByteWave no Brasil",
-  "description": "Explore vídeos feitos com o ByteWave: layouts com rolagem horizontal, efeitos Möbius e ondas, grades de pôr do sol, câmera lenta e mais.",
-  "aria_label": "Feito com o ByteWave",
+  "description": "Explore vídeos e imagens feitos com o ByteWave: layouts com rolagem horizontal, efeitos Möbius e ondas, grades de pôr do sol, câmera lenta e mais.",
+  "aria_label": "Vídeos e imagens feitos com o ByteWave",
   "open_video": "Abrir vídeo",
   "download": "Baixar ByteWave grátis",
   "credit": "Imagens de exemplo da Apple, editadas no ByteWave.",
@@ -10,7 +10,7 @@
     {
       "id": "ocean-carousel",
       "title": "Carrossel do oceano",
-      "effect": "Layout from ByteWave · Carrossel do oceano",
+      "effect": "Layout do ByteWave · Carrossel do oceano",
       "action": "Explorar Layout",
       "alt": "Uma exportação real do ByteWave: molduras de celulares girando sobre imagens do oceano. A edição completa de 55 segundos não tem nenhuma marca d’água visível do ByteWave."
     },

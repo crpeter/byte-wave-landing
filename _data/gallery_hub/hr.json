@@ -1,109 +1,109 @@
 {
-  "title": "Napravljeno s ByteWave",
-  "seo_title": "Napravljeno s ByteWave Galerija",
-  "description": "Istražite videozapise i slike napravljene pomoću ByteWave: rasporedi vodoravnog pomicanja, Möbius i valne krivulje, rešetke zalaska sunca, usporeni pokret i još mnogo toga.",
-  "aria_label": "Videozapisi i slike napravljeni s ByteWave",
+  "title": "Napravljeno u aplikaciji ByteWave",
+  "seo_title": "Galerija radova napravljenih u aplikaciji ByteWave",
+  "description": "Istražite videozapise i slike napravljene u aplikaciji ByteWave: rasporede s vodoravnim pomicanjem, Möbiusove i valne deformacije, mrežne rasporede sa zalascima sunca, usporene snimke i još mnogo toga.",
+  "aria_label": "Videozapisi i slike napravljeni u aplikaciji ByteWave",
   "open_video": "Otvori videozapis",
-  "download": "Preuzimanje ByteWave besplatno",
-  "credit": "Apple uzorak snimke, uređen u ByteWave.",
+  "download": "Preuzmite ByteWave besplatno",
+  "credit": "Appleova ogledna snimka, uređena u aplikaciji ByteWave.",
   "cards": [
     {
       "id": "ocean-carousel",
       "title": "Oceanski vrtuljak",
-      "effect": "Layout from ByteWave · Oceanski vrtuljak",
-      "action": "Istražite Layout od ByteWave",
+      "effect": "Raspored u aplikaciji ByteWave · Oceanski vrtuljak",
+      "action": "Istražite rasporede u aplikaciji ByteWave",
       "alt": "Stvarni izvoz iz ByteWavea: okviri telefona rotiraju preko snimki oceana. Cijela montaža od 55 sekundi nema vidljiv vodeni žig ByteWavea."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Pomicanje stupaca zalazaka sunca, obala i svakodnevnih trenutaka.",
-      "action": "Istražite Layout od ByteWave",
+      "action": "Istražite rasporede u aplikaciji ByteWave",
       "alt": "The All Scroll. Pomicanje stupaca zalazaka sunca, obala i svakodnevnih trenutaka."
     },
     {
       "id": "warped-sunset-4k",
-      "title": "Iskrivljeni zalazak sunca",
-      "effect": "Layout od ByteWave · zakrivljene trake zalaska sunca",
-      "action": "Istražite Layout od ByteWave",
-      "alt": "Iskrivljeni zalazak sunca. Layout od ByteWave · zakrivljene trake zalaska sunca"
+      "title": "Izobličeni zalazak sunca",
+      "effect": "Raspored u aplikaciji ByteWave · zakrivljene trake zalaska sunca",
+      "action": "Istražite rasporede u aplikaciji ByteWave",
+      "alt": "Izobličeni zalazak sunca. Raspored u aplikaciji ByteWave · zakrivljene trake zalaska sunca"
     },
     {
       "id": "seaside-grid-to-beach",
-      "title": "Odmor na plaži",
-      "effect": "Layout od ByteWave · šest panela rešetke do punog kadra",
-      "action": "Istražite Layout od ByteWave",
-      "alt": "Odmor na plaži. Layout od ByteWave · šest panela rešetke do punog kadra"
+      "title": "Od mrežnog prikaza obale do plaže",
+      "effect": "Raspored u aplikaciji ByteWave · od mreže sa šest polja do punog kadra",
+      "action": "Istražite rasporede u aplikaciji ByteWave",
+      "alt": "Od mrežnog prikaza obale do plaže. Raspored u aplikaciji ByteWave · od mreže sa šest polja do punog kadra"
     },
     {
       "id": "sunset-hexagons",
-      "title": "Šesnaesterci zalaska sunca (portret)",
-      "effect": "Layout od ByteWave · Portret",
+      "title": "Šesterokuti zalaska sunca (uspravno)",
+      "effect": "Raspored u aplikaciji ByteWave · uspravno",
       "action": "Istražite obje orijentacije",
-      "alt": "Šesnaesterci zalaska sunca (portret). Layout od ByteWave · Portret"
+      "alt": "Šesterokuti zalaska sunca (uspravno). Raspored u aplikaciji ByteWave · uspravno"
     },
     {
       "id": "air-show",
-      "title": "Zračni show u 3D",
+      "title": "Aeromiting u 3D",
       "effect": "Animirani 3D tekst",
-      "action": "Isprobajte ovaj efekt: efekt teksta za opis",
-      "alt": "Zračni show u 3D. Animirani 3D tekst"
+      "action": "Isprobajte ovaj efekt: tekstualni efekti za titlove",
+      "alt": "Aeromiting u 3D. Animirani 3D tekst"
     },
     {
       "id": "quadruple-dive",
       "title": "The Quadruple Dive",
       "effect": "Izvorna brzina → usporena snimka",
-      "action": "Isprobajte ovaj efekt: pretvorba brzine kadrova",
+      "action": "Isprobajte ovaj efekt: pretvaranje frekvencije kadrova",
       "alt": "The Quadruple Dive. Izvorna brzina → usporena snimka"
     },
     {
       "id": "free-as-in-geese",
       "title": "Free as in Geese",
       "effect": "Animirani tekst",
-      "action": "Isprobajte ovaj efekt: efekt teksta za opis",
+      "action": "Isprobajte ovaj efekt: tekstualni efekti za titlove",
       "alt": "Free as in Geese. Animirani tekst"
     },
     {
       "id": "hummingbird",
-      "title": "Kolibrić, usporeno",
+      "title": "Kolibri u usporenoj snimci",
       "effect": "0.1× brzina · 8× FRC",
-      "action": "Isprobajte ovaj efekt: pretvorba brzine kadrova",
-      "alt": "Kolibrić, usporeno. 0.1× brzina · 8× FRC"
+      "action": "Isprobajte ovaj efekt: pretvaranje frekvencije kadrova",
+      "alt": "Kolibri u usporenoj snimci. 0.1× brzina · 8× FRC"
     },
     {
       "id": "harbor",
       "title": "U luci",
-      "effect": "Mutnoća pokreta",
+      "effect": "Zamućenje pokreta",
       "action": "Isprobajte ovaj efekt: zamućenje pokreta",
-      "alt": "U luci. Mutnoća pokreta"
+      "alt": "U luci. Zamućenje pokreta"
     },
     {
       "id": "horizontal-scroll-mobius-warp",
-      "title": "Vodoravno pomicanje · Möbius Okretanje",
-      "effect": "Naš prvi horizontalni izgled, omotan u Möbius warp.",
-      "action": "Istražite Layout od ByteWave",
-      "alt": "Vodoravno pomicanje · Möbius Okretanje. Naš prvi horizontalni izgled, omotan u Möbius warp."
+      "title": "Vodoravno pomicanje · Möbiusova deformacija",
+      "effect": "Naš prvi raspored s vodoravnim pomicanjem, obavijen Möbiusovom deformacijom.",
+      "action": "Istražite rasporede u aplikaciji ByteWave",
+      "alt": "Vodoravno pomicanje · Möbiusova deformacija. Naš prvi raspored s vodoravnim pomicanjem, obavijen Möbiusovom deformacijom."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Vodoravno pomicanje · Valovi",
-      "effect": "Vodoravno pomicanje s valnim krivuljom.",
-      "action": "Istražite Layout od ByteWave",
-      "alt": "Vodoravno pomicanje · Valovi. Vodoravno pomicanje s valnim krivuljom."
+      "effect": "Vodoravno pomicanje s valnom deformacijom.",
+      "action": "Istražite rasporede u aplikaciji ByteWave",
+      "alt": "Vodoravno pomicanje · Valovi. Vodoravno pomicanje s valnom deformacijom."
     },
     {
       "id": "sunset-hexagons-landscape",
-      "title": "Zalazak sunca šesterokut (pejzaž)",
-      "effect": "Layout od ByteWave · Pejzaž",
+      "title": "Šesterokuti zalaska sunca (vodoravno)",
+      "effect": "Raspored u aplikaciji ByteWave · vodoravno",
       "action": "Istražite obje orijentacije",
-      "alt": "Zalazak sunca šesterokut (pejzaž). Layout od ByteWave · Pejzaž"
+      "alt": "Šesterokuti zalaska sunca (vodoravno). Raspored u aplikaciji ByteWave · vodoravno"
     },
     {
       "id": "red-leaves",
       "title": "Crveni listovi",
-      "effect": "Privremeno smanjenje buke",
-      "action": "Isprobajte ovaj efekt: vremensko smanjenje buke",
-      "alt": "Crveni listovi. Privremeno smanjenje buke"
+      "effect": "Vremensko smanjenje šuma",
+      "action": "Isprobajte ovaj efekt: vremensko smanjenje šuma",
+      "alt": "Crveni listovi. Vremensko smanjenje šuma"
     }
   ]
 }

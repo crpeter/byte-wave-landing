@@ -10,37 +10,37 @@
     {
       "id": "ocean-carousel",
       "title": "Karuseli ya bahari",
-      "effect": "Layout from ByteWave · Karuseli ya bahari",
-      "action": "Gundua Layout kutoka ByteWave",
+      "effect": "Mpangilio wa ByteWave · Karuseli ya bahari",
+      "action": "Gundua mpangilio wa ByteWave",
       "alt": "Video iliyohifadhiwa kutoka ByteWave: fremu za simu zinazozunguka juu ya picha za bahari. Uhariri wote wa sekunde 55 hauna alama inayoonekana ya ByteWave."
     },
     {
       "id": "all-scroll",
       "title": "The All Scroll",
       "effect": "Safu zinazosogea za machweo, ufukwe na matukio ya kila siku.",
-      "action": "Gundua Layout kutoka ByteWave",
+      "action": "Gundua mpangilio wa ByteWave",
       "alt": "The All Scroll. Safu zinazosogea za machweo, ufukwe na matukio ya kila siku."
     },
     {
       "id": "warped-sunset-4k",
       "title": "Machweo yaliyopinda",
-      "effect": "Layout kutoka ByteWave · Mikanda ya machweo iliyopinda",
-      "action": "Gundua Layout kutoka ByteWave",
-      "alt": "Machweo yaliyopinda. Layout kutoka ByteWave · Mikanda ya machweo iliyopinda"
+      "effect": "Mpangilio wa ByteWave · Mikanda ya machweo iliyopinda",
+      "action": "Gundua mpangilio wa ByteWave",
+      "alt": "Machweo yaliyopinda. Mpangilio wa ByteWave · Mikanda ya machweo iliyopinda"
     },
     {
       "id": "seaside-grid-to-beach",
       "title": "Kutoka gridi ya baharini hadi ufukweni",
-      "effect": "Layout kutoka ByteWave · Gridi ya sehemu sita hadi picha nzima",
-      "action": "Gundua Layout kutoka ByteWave",
-      "alt": "Kutoka gridi ya baharini hadi ufukweni. Layout kutoka ByteWave · Gridi ya sehemu sita hadi picha nzima"
+      "effect": "Mpangilio wa ByteWave · Gridi ya sehemu sita hadi picha nzima",
+      "action": "Gundua mpangilio wa ByteWave",
+      "alt": "Kutoka gridi ya baharini hadi ufukweni. Mpangilio wa ByteWave · Gridi ya sehemu sita hadi picha nzima"
     },
     {
       "id": "sunset-hexagons",
       "title": "Maumbo ya pembe sita ya machweo (wima)",
-      "effect": "Layout kutoka ByteWave · Wima",
+      "effect": "Mpangilio wa ByteWave · Wima",
       "action": "Gundua mielekeo yote miwili",
-      "alt": "Maumbo ya pembe sita ya machweo (wima). Layout kutoka ByteWave · Wima"
+      "alt": "Maumbo ya pembe sita ya machweo (wima). Mpangilio wa ByteWave · Wima"
     },
     {
       "id": "air-show",
@@ -81,22 +81,22 @@
       "id": "horizontal-scroll-mobius-warp",
       "title": "Mwendo wa mlalo · Mkunjo wa Möbius",
       "effect": "Mpangilio wetu wa kwanza unaosogea kwa mlalo, ukiwa katika mkunjo wa Möbius.",
-      "action": "Gundua Layout kutoka ByteWave",
+      "action": "Gundua mpangilio wa ByteWave",
       "alt": "Mwendo wa mlalo · Mkunjo wa Möbius. Mpangilio wetu wa kwanza unaosogea kwa mlalo, ukiwa katika mkunjo wa Möbius."
     },
     {
       "id": "horizontal-scroll-waves",
       "title": "Mwendo wa mlalo · Mawimbi",
       "effect": "Mwendo wa mlalo wenye mkunjo wa mawimbi.",
-      "action": "Gundua Layout kutoka ByteWave",
+      "action": "Gundua mpangilio wa ByteWave",
       "alt": "Mwendo wa mlalo · Mawimbi. Mwendo wa mlalo wenye mkunjo wa mawimbi."
     },
     {
       "id": "sunset-hexagons-landscape",
       "title": "Maumbo ya pembe sita ya machweo (mlalo)",
-      "effect": "Layout kutoka ByteWave · Mlalo",
+      "effect": "Mpangilio wa ByteWave · Mlalo",
       "action": "Gundua mielekeo yote miwili",
-      "alt": "Maumbo ya pembe sita ya machweo (mlalo). Layout kutoka ByteWave · Mlalo"
+      "alt": "Maumbo ya pembe sita ya machweo (mlalo). Mpangilio wa ByteWave · Mlalo"
     },
     {
       "id": "red-leaves",

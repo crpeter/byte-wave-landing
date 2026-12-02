@@ -1,8 +1,8 @@
 {
   "title": "Hecho con ByteWave",
   "seo_title": "Galería de videos hechos con ByteWave",
-  "description": "Descubre videos creados con ByteWave: desplazamiento horizontal, deformaciones, cuadrículas de atardeceres, cámara lenta y más.",
-  "aria_label": "Hecho con ByteWave",
+  "description": "Descubre videos e imágenes creados con ByteWave: desplazamiento horizontal, deformaciones, cuadrículas de atardeceres, cámara lenta y más.",
+  "aria_label": "Videos e imágenes creados con ByteWave",
   "open_video": "Abrir video",
   "download": "Descargar ByteWave gratis",
   "credit": "Imágenes de ejemplo de Apple, editadas con ByteWave.",
@@ -10,7 +10,7 @@
     {
       "id": "ocean-carousel",
       "title": "Carrusel oceánico",
-      "effect": "Layout from ByteWave · Carrusel oceánico",
+      "effect": "Layout de ByteWave · Carrusel oceánico",
       "action": "Explorar Layout",
       "alt": "Una exportación real de ByteWave: marcos de teléfono girando sobre imágenes del océano. El montaje completo de 55 segundos no tiene ninguna marca de agua visible de ByteWave."
     },
