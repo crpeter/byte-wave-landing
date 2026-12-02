@@ -56,22 +56,22 @@
     "cta": "Búðu til þína eigin hægmynd í ByteWave."
   },
   "temporalNoise": {
-    "title": "Tímabundin suðminnkun fyrir myndskeið á iPhone",
-    "description": "Berðu saman upprunalegar dæmisupptökur Apple við tímabundna suðminnkun í ByteWave, meðal annars korn og hreyfanlega kanta.",
-    "intro": "Tímabundin suðminnkun sameinar upplýsingar úr nálægum römmum til að minnka korn í myndskeiðum. Finndu Ítarlegt → Tímabundin suðminnkun í klippuverkfærum ByteWave.",
-    "comparisonTitle": "Tímabundin suðminnkun fyrir og eftir",
+    "title": "Minnkun myndsuðs milli ramma fyrir myndskeið á iPhone",
+    "description": "Berðu saman upprunalegar dæmisupptökur Apple við minnkun myndsuðs milli ramma í ByteWave, meðal annars korn og hreyfanlega kanta.",
+    "intro": "Minnkun myndsuðs milli ramma sameinar upplýsingar úr nálægum römmum til að minnka korn í myndskeiðum. Finndu Ítarlegt → Minnkun myndsuðs milli ramma í klippuverkfærum ByteWave.",
+    "comparisonTitle": "Minnkun myndsuðs milli ramma fyrir og eftir",
     "left": "Upprunalegt",
     "right": "Suðminnkun ByteWave",
     "aria": "Samanburður á laufupptöku Apple: upprunaleg vinstra megin, suðminnkun ByteWave hægra megin",
     "caption": "Dæmisupptaka Apple, upprunaleg vinstra megin og með suðminnkun ByteWave hægra megin, spiluð samtímis á venjulegum hraða án hljóðs.",
     "stepsTitle": "Hvernig á að minnka suð í myndskeiði",
     "step1": "Veldu klippuna og opnaðu myndvinnsluverkfærin.",
-    "step2": "Opnaðu Ítarlegt → Tímabundin suðminnkun og beittu brellunni.",
+    "step2": "Opnaðu Ítarlegt → Minnkun myndsuðs milli ramma og beittu brellunni.",
     "step3": "Forskoðaðu niðurstöðuna og flyttu út þegar þú ert sátt/ur.",
     "lookFor": "Berðu saman korn á dökkum svæðum; athugaðu að lauf og greinar haldi smáatriðum og hreyfanlegir kantar skilji ekki eftir slóða. Heilskjáspilun hjálpar að sjá lítinn mun.",
     "relatedIntro": "Prófaðu líka",
     "motionLink": "hreyfiþoku",
     "frcLink": "hægmynd með umbreytingu rammatíðni",
-    "cta": "Prófaðu tímabundna suðminnkun á eigin upptökum."
+    "cta": "Prófaðu minnkun myndsuðs milli ramma á eigin upptökum."
   }
 }

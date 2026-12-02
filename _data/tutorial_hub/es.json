@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Aplicar desenfoque de movimiento",
-      "description": "Compara resultados lado a lado y ajusta la intensidad del desenfoque.",
+      "description": "Compara resultados lado a lado, encuentra Motion Blur en el editor y ajusta la intensidad del desenfoque para tu clip.",
       "format": "iPhone · Comparación de 20 s",
-      "alt": "Aplicar desenfoque de movimiento. Compara resultados lado a lado y ajusta la intensidad del desenfoque.",
+      "alt": "Comparación de un vídeo del puerto: original a la izquierda, desenfoque de movimiento de ByteWave a la derecha.",
       "left": "Original",
       "right": "Desenfoque de movimiento"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Conversión de fotogramas para cámara lenta",
-      "description": "Compara un colibrí a 0,1× y observa cómo cambia el movimiento.",
+      "description": "Compara un clip de un colibrí a 0,1× y observa cómo la conversión de fotogramas cambia el movimiento ralentizado.",
       "format": "iPhone · Comparación de 30 s",
-      "alt": "Conversión de fotogramas para cámara lenta. Compara un colibrí a 0,1× y observa cómo cambia el movimiento.",
+      "alt": "Comparación de un colibrí: ralentización normal a 0,1× a la izquierda, conversión de fotogramas de ByteWave a la derecha.",
       "left": "Normal · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Reducción temporal de ruido",
-      "description": "Compara ruido y detalle fino en imágenes de ejemplo.",
+      "description": "Compara ruido y detalle fino en imágenes de ejemplo de Apple y aprende en qué fijarte en tus propios clips.",
       "format": "iPhone · Comparación de 8 s",
-      "alt": "Reducción temporal de ruido. Compara ruido y detalle fino en imágenes de ejemplo.",
+      "alt": "Ejemplo de Apple de follaje rojo: original a la izquierda, reducción temporal de ruido de ByteWave a la derecha.",
       "left": "Original",
       "right": "Reducción de ruido"
     },

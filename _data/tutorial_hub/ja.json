@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "動画にモーションブラーを加える",
-      "description": "左右で比較し、ブラーの強さを調整します。",
+      "description": "左右で比較し、編集ツールのMotion Blurでクリップのブラーの強さを調整します。",
       "format": "iPhone · 20秒の比較",
-      "alt": "動画にモーションブラーを加える。左右で比較し、ブラーの強さを調整します。",
+      "alt": "港の動画比較：左は元の映像、右はByteWaveのモーションブラー。",
       "left": "元の映像",
       "right": "モーションブラー"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "スローモーション用のフレームレート変換",
-      "description": "0.1倍速のハチドリ映像で動きを比べます。",
+      "description": "0.1倍速のハチドリ映像で、フレームレート変換によるスローモーションの動きの変化を比べます。",
       "format": "iPhone · 30秒の比較",
-      "alt": "スローモーション用のフレームレート変換。0.1倍速のハチドリ映像で動きを比べます。",
+      "alt": "ハチドリの比較：左は通常の0.1×スローモーション、右はByteWaveのフレームレート変換。",
       "left": "通常 · 0.1×",
       "right": "ByteWave FRC · 0.1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "時間方向ノイズ除去",
-      "description": "サンプル映像のノイズと細部を比較します。",
+      "description": "Appleのサンプル映像のノイズと細部を比較し、自分のクリップで確認するポイントを学びます。",
       "format": "iPhone · 8秒の比較",
-      "alt": "時間方向ノイズ除去。サンプル映像のノイズと細部を比較します。",
+      "alt": "Appleの赤い葉のサンプル映像：左は元の映像、右はByteWaveの時間方向ノイズ除去。",
       "left": "元の映像",
       "right": "ノイズ除去"
     },

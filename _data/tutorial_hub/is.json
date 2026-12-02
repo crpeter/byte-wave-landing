@@ -59,10 +59,10 @@
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
-      "title": "Tímabundin suðminnkun",
+      "title": "Minnkun myndsuðs milli ramma",
       "description": "Berðu saman suð og smáatriði í dæmisupptökum Apple og lærðu eftir hverju á að horfa í þínum klippum.",
       "format": "iPhone · 8 sekúndna samanburður",
-      "alt": "Apple-dæmi um rautt lauf: upprunalegt vinstra megin, tímabundin suðminnkun ByteWave hægra megin.",
+      "alt": "Apple-dæmi um rautt lauf: upprunalegt vinstra megin, minnkun myndsuðs milli ramma í ByteWave hægra megin.",
       "left": "Upprunalegt",
       "right": "Suðminnkun ByteWave"
     },

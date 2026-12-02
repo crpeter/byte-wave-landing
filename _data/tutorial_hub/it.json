@@ -41,28 +41,28 @@
     },
     {
       "href": "/tutorials/motion-blur/",
-      "title": "Aggiungere la sfocatura movimento",
-      "description": "Confronta le versioni e regola l’intensità della sfocatura.",
+      "title": "Aggiungere la sfocatura di movimento",
+      "description": "Confronta le versioni affiancate, trova Motion Blur nell’editor e regola l’intensità della sfocatura per il tuo clip.",
       "format": "iPhone · Confronto di 20 s",
-      "alt": "Aggiungere la sfocatura movimento. Confronta le versioni e regola l’intensità della sfocatura.",
+      "alt": "Confronto video del porto: originale a sinistra, sfocatura di movimento di ByteWave a destra.",
       "left": "Originale",
-      "right": "Sfocatura movimento"
+      "right": "Sfocatura di movimento"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Conversione del frame rate per il rallentatore",
-      "description": "Confronta un colibrì rallentato a 0,1×.",
+      "description": "Confronta un clip di un colibrì rallentato a 0,1× e osserva come la conversione del frame rate cambia il movimento rallentato.",
       "format": "iPhone · Confronto di 30 s",
-      "alt": "Conversione del frame rate per il rallentatore. Confronta un colibrì rallentato a 0,1×.",
+      "alt": "Confronto di un colibrì: rallentamento normale a 0,1× a sinistra, conversione del frame rate di ByteWave a destra.",
       "left": "Normale · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Riduzione temporale del rumore",
-      "description": "Osserva il rumore e i dettagli fini in un video di esempio.",
+      "description": "Osserva il rumore e i dettagli fini in un video di esempio Apple, poi scopri cosa controllare nei tuoi clip.",
       "format": "iPhone · Confronto di 8 s",
-      "alt": "Riduzione temporale del rumore. Osserva il rumore e i dettagli fini in un video di esempio.",
+      "alt": "Esempio Apple di fogliame rosso: originale a sinistra, riduzione temporale del rumore di ByteWave a destra.",
       "left": "Originale",
       "right": "Riduzione del rumore"
     },

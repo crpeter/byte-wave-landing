@@ -42,7 +42,7 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Dodaj zamućenje pokreta u video",
-      "description": "Usporedi rezultat jedan uz drugi, pronađi zamućenje pokreta u editoru i prilagodi intenzitet svom klipu.",
+      "description": "Usporedi original i obrađeni video jedan uz drugi, pronađi zamućenje pokreta u editoru i prilagodi intenzitet svom klipu.",
       "format": "iPhone · Usporedba od 20 sekundi",
       "alt": "Usporedba snimke luke: original lijevo, ByteWave zamućenje pokreta desno.",
       "left": "Original",
@@ -50,7 +50,7 @@
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
-      "title": "Pretvaranje frekvencije kadrova za usporena snimka",
+      "title": "Pretvaranje frekvencije kadrova za usporenu snimku",
       "description": "Usporedi snimku kolibrija pri brzini 0.1× i pogledaj kako pretvaranje frekvencije kadrova mijenja usporeno kretanje.",
       "format": "iPhone · Usporedba od 30 sekundi",
       "alt": "Usporedba kolibrija: obično usporavanje na 0.1× lijevo, ByteWave pretvaranje frekvencije kadrova desno.",
@@ -60,7 +60,7 @@
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Vremensko smanjenje šuma",
-      "description": "Usporedi šum i sitne detalje na Appleovim primjernim snimkama, a zatim nauči što tražiti u vlastitim klipovima.",
+      "description": "Usporedi šum i sitne detalje na Appleovim oglednim snimkama, a zatim nauči što tražiti u vlastitim klipovima.",
       "format": "iPhone · Usporedba od 8 sekundi",
       "alt": "Appleov primjer crvenog lišća: original lijevo, ByteWave vremensko smanjenje šuma desno.",
       "left": "Original",

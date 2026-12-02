@@ -53,18 +53,18 @@
       "title": "Ubadilishaji wa kasi ya fremu kwa mwendo wa polepole",
       "description": "Linganisha klipu ya ndege hummingbird kwa kasi ya 0.1× na uone jinsi ubadilishaji wa kasi ya fremu unavyobadilisha mwendo uliopunguzwa.",
       "format": "iPhone · Ulinganisho wa sekunde 30",
-      "alt": "Ulinganisho wa hummingbird: upunguzaji wa kawaida wa 0.1× kushoto, ubadilishaji wa kasi ya fremu wa ByteWave kulia.",
+      "alt": "Ulinganisho wa ndege hummingbird: upunguzaji wa kawaida wa 0.1× kushoto, ubadilishaji wa kasi ya fremu wa ByteWave kulia.",
       "left": "Upunguzaji wa kawaida · 0.1×",
       "right": "ByteWave FRC · 0.1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
-      "title": "Upunguzaji wa kelele kwa fremu mfululizo",
-      "description": "Linganisha kelele na maelezo madogo katika video ya mfano ya Apple, kisha jifunze cha kuangalia katika klipu zako.",
+      "title": "Upunguzaji wa kelele za picha kwa fremu mfululizo",
+      "description": "Linganisha kelele za picha na maelezo madogo katika video ya mfano ya Apple, kisha jifunze cha kuangalia katika klipu zako.",
       "format": "iPhone · Ulinganisho wa sekunde 8",
-      "alt": "Mfano wa Apple wa majani mekundu: asili kushoto, upunguzaji wa kelele kwa fremu mfululizo wa ByteWave kulia.",
+      "alt": "Mfano wa Apple wa majani mekundu: asili kushoto, upunguzaji wa kelele za picha kwa fremu mfululizo wa ByteWave kulia.",
       "left": "Asili",
-      "right": "Upunguzaji wa kelele wa ByteWave"
+      "right": "Upunguzaji wa kelele za picha wa ByteWave"
     },
     {
       "href": "/tutorials/check-c2pa-content-credentials/",

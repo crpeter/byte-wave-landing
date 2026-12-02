@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Legg til bevegelsesuskarphet",
-      "description": "Sammenlign resultatene og juster styrken på uskarpheten.",
+      "description": "Sammenlign resultatene side om side, finn Motion Blur i redigereren og juster styrken på uskarpheten for klippet.",
       "format": "iPhone · 20 sekunders sammenligning",
-      "alt": "Legg til bevegelsesuskarphet. Sammenlign resultatene og juster styrken på uskarpheten.",
+      "alt": "Sammenligning av havnevideo: original til venstre, ByteWave-bevegelsesuskarphet til høyre.",
       "left": "Original",
       "right": "Bevegelsesuskarphet"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Bildefrekvenskonvertering for sakte film",
-      "description": "Sammenlign en kolibri i sakte film med 0,1× hastighet.",
+      "description": "Sammenlign en kolibri i sakte film med 0,1× hastighet og se hvordan bildefrekvenskonvertering endrer bevegelsen.",
       "format": "iPhone · 30 sekunders sammenligning",
-      "alt": "Bildefrekvenskonvertering for sakte film. Sammenlign en kolibri i sakte film med 0,1× hastighet.",
+      "alt": "Kolibrisammenligning: vanlig 0,1× nedbremsing til venstre, ByteWaves bildefrekvenskonvertering til høyre.",
       "left": "Vanlig · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Tidsbasert støyreduksjon",
-      "description": "Sammenlign støy og detaljer i eksempelfilm.",
+      "description": "Sammenlign støy og fine detaljer i Apples eksempelfilm og lær hva du skal se etter i egne klipp.",
       "format": "iPhone · 8 sekunders sammenligning",
-      "alt": "Tidsbasert støyreduksjon. Sammenlign støy og detaljer i eksempelfilm.",
+      "alt": "Apples eksempel med rødt løvverk: original til venstre, ByteWaves tidsbaserte støyreduksjon til høyre.",
       "left": "Original",
       "right": "Støyreduksjon"
     },

@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Dodaj rozmycie ruchu do wideo",
-      "description": "Porównaj wynik i dostosuj natężenie rozmycia.",
+      "description": "Porównaj wyniki obok siebie, znajdź Motion Blur w edytorze i dostosuj natężenie rozmycia dla swojego klipu.",
       "format": "iPhone · Porównanie 20 s",
-      "alt": "Dodaj rozmycie ruchu do wideo. Porównaj wynik i dostosuj natężenie rozmycia.",
+      "alt": "Porównanie nagrania portu: oryginał po lewej, rozmycie ruchu ByteWave po prawej.",
       "left": "Oryginał",
       "right": "Rozmycie ruchu"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Konwersja liczby klatek dla zwolnionego tempa",
-      "description": "Porównaj nagranie kolibra spowolnione do 0,1×.",
+      "description": "Porównaj nagranie kolibra spowolnione do 0,1× i zobacz, jak konwersja liczby klatek zmienia zwolniony ruch.",
       "format": "iPhone · Porównanie 30 s",
-      "alt": "Konwersja liczby klatek dla zwolnionego tempa. Porównaj nagranie kolibra spowolnione do 0,1×.",
+      "alt": "Porównanie kolibra: zwykłe zwolnienie do 0,1× po lewej, konwersja liczby klatek ByteWave po prawej.",
       "left": "Zwykłe · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Czasowa redukcja szumów",
-      "description": "Porównaj szum i drobne szczegóły na przykładowym nagraniu.",
+      "description": "Porównaj szum i drobne szczegóły na przykładowym nagraniu Apple, a następnie dowiedz się, na co zwracać uwagę we własnych klipach.",
       "format": "iPhone · Porównanie 8 s",
-      "alt": "Czasowa redukcja szumów. Porównaj szum i drobne szczegóły na przykładowym nagraniu.",
+      "alt": "Przykładowe nagranie Apple z czerwonymi liśćmi: oryginał po lewej, czasowa redukcja szumów ByteWave po prawej.",
       "left": "Oryginał",
       "right": "Redukcja szumów"
     },
