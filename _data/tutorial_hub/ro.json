@@ -69,14 +69,14 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Verifică acreditările de conținut C2PA",
-      "description": "Deschide insigna de proveniență și află ce înseamnă declarațiile AI verificate, estimările din metadate și lipsa dovezilor.",
+      "description": "Deschide insigna de proveniență și află ce înseamnă declarațiile verificate privind generarea cu AI, estimările din metadate și lipsa dovezilor.",
       "format": "Fotografii și videoclipuri · Ghid scris",
       "alt": "Verifică acreditările de conținut în ByteWave: tutorial despre proveniența fotografiilor și videoclipurilor."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Elimină metadatele de localizare",
-      "description": "Inspectează copia de lucru, elimină câmpurile editabile și verifică ce rămâne înainte de distribuire.",
+      "description": "Inspectează copia video de lucru, elimină câmpurile editabile și verifică ce rămâne înainte de distribuire.",
       "format": "Confidențialitate · Ghid scris",
       "alt": "Află mai mult. Distribuie mai puțin. Verifică și elimină metadatele editabile înainte să distribui videoclipul."
     },

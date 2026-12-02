@@ -1,7 +1,7 @@
 {
   "c2pa": {
     "title": "Sådan tjekker du C2PA Content Credentials i ByteWave",
-    "description": "Importer et foto eller en video i ByteWave, åbn oprindelsesmærket, og forstå verificerede AI-optegnelser, vurderinger og ikke-verificerede resultater.",
+    "description": "Importer et foto eller en video i ByteWave, åbn oprindelsesmærket, og forstå verificerede optegnelser om AI-generering, vurderinger og ikke-verificerede resultater.",
     "stepsHeading": "Tjek et foto eller en video",
     "step1": "Importer originalfilen i ByteWave. Tjek den, inden du redigerer eller fjerner metadata.",
     "step2": "Vælg klippet. Hvis mærkerne er skjult, skal du trykke på sekskanten Vis mærker.",

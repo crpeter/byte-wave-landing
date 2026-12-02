@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "C2PA Content Credentials controleren",
-      "description": "Open het herkomstlabel en bekijk geverifieerde AI-verklaringen en ontbrekende bewijzen.",
+      "description": "Open het herkomstlabel en begrijp wat geverifieerde verklaringen over AI-generatie, metadatabeoordelingen en ontbrekend bewijs betekenen.",
       "format": "Foto’s en video’s · Handleiding",
-      "alt": "C2PA Content Credentials controleren. Open het herkomstlabel en bekijk geverifieerde AI-verklaringen en ontbrekende bewijzen."
+      "alt": "C2PA Content Credentials controleren. Open het herkomstlabel en begrijp wat geverifieerde verklaringen over AI-generatie, metadatabeoordelingen en ontbrekend bewijs betekenen."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Locatiemetadata verwijderen",
-      "description": "Controleer je werkkopie, verwijder bewerkbare velden en kijk wat overblijft.",
+      "description": "Controleer een werkkopie van je video, verwijder bewerkbare velden en kijk wat overblijft voordat je deelt.",
       "format": "Privacy · Handleiding",
-      "alt": "Locatiemetadata verwijderen. Controleer je werkkopie, verwijder bewerkbare velden en kijk wat overblijft."
+      "alt": "Locatiemetadata verwijderen. Controleer een werkkopie van je video, verwijder bewerkbare velden en kijk wat overblijft voordat je deelt."
     },
     {
       "href": "/tutorials/translate-video-captions/",

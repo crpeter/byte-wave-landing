@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "檢查 C2PA Content Credentials",
-      "description": "開啟來源標記，了解已驗證的 AI 聲明與證據不足的意義。",
+      "description": "開啟來源標記，了解已驗證的 AI 生成聲明、中繼資料評估與證據不足的意義。",
       "format": "照片與影片 · 教學",
-      "alt": "檢查 C2PA Content Credentials。開啟來源標記，了解已驗證的 AI 聲明與證據不足的意義。"
+      "alt": "檢查 C2PA Content Credentials。開啟來源標記，了解已驗證的 AI 生成聲明、中繼資料評估與證據不足的意義。"
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "移除位置中繼資料",
-      "description": "檢查工作副本、移除可編輯欄位，並查看分享前保留的內容。",
+      "description": "檢查影片的工作副本、移除可編輯欄位，並在分享前查看保留的內容。",
       "format": "隱私權 · 文字教學",
-      "alt": "移除位置中繼資料。檢查工作副本、移除可編輯欄位，並查看分享前保留的內容。"
+      "alt": "移除位置中繼資料。檢查影片的工作副本、移除可編輯欄位，並在分享前查看保留的內容。"
     },
     {
       "href": "/tutorials/translate-video-captions/",

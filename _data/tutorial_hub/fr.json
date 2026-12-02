@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Vérifier les Content Credentials C2PA",
-      "description": "Ouvrez un badge de provenance et comprenez les déclarations d’IA vérifiées et les preuves manquantes.",
+      "description": "Ouvrez un badge de provenance et comprenez les déclarations vérifiées de génération par IA, les évaluations des métadonnées et les preuves manquantes.",
       "format": "Photos et vidéos · Guide écrit",
-      "alt": "Vérifier les Content Credentials C2PA. Ouvrez un badge de provenance et comprenez les déclarations d’IA vérifiées et les preuves manquantes."
+      "alt": "Vérifier les Content Credentials C2PA. Ouvrez un badge de provenance et comprenez les déclarations vérifiées de génération par IA, les évaluations des métadonnées et les preuves manquantes."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Supprimer les métadonnées de localisation",
-      "description": "Inspectez une copie de travail, supprimez les champs modifiables et vérifiez ce qui reste.",
+      "description": "Inspectez une copie de travail vidéo, supprimez les champs modifiables et vérifiez ce qui reste avant de partager.",
       "format": "Confidentialité · Guide écrit",
-      "alt": "Supprimer les métadonnées de localisation. Inspectez une copie de travail, supprimez les champs modifiables et vérifiez ce qui reste."
+      "alt": "Supprimer les métadonnées de localisation. Inspectez une copie de travail vidéo, supprimez les champs modifiables et vérifiez ce qui reste avant de partager."
     },
     {
       "href": "/tutorials/translate-video-captions/",

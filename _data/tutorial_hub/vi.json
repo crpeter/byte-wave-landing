@@ -69,7 +69,7 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Kiểm tra Content Credentials C2PA",
-      "description": "Mở huy hiệu nguồn gốc và tìm hiểu ý nghĩa của khai báo AI đã xác minh, đánh giá siêu dữ liệu và tình trạng thiếu bằng chứng.",
+      "description": "Mở huy hiệu nguồn gốc và tìm hiểu ý nghĩa của các khai báo đã xác minh về nội dung do AI tạo, đánh giá siêu dữ liệu và tình trạng thiếu bằng chứng.",
       "format": "Ảnh và video · Hướng dẫn bằng văn bản",
       "alt": "Kiểm tra Content Credentials trong ByteWave: hướng dẫn nguồn gốc ảnh và video."
     },

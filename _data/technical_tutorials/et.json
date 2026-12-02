@@ -40,7 +40,7 @@
     "step4": "Loe kinnitust ja puuduta Eemalda. ByteWave loob uue töökoopia ja värskendab loendit. Kontrolli, et valitud väljad on kadunud.",
     "step5": "Ekspordi ja uuri seejärel salvestatud videot. Impordi eksporditud fail uue klipina ning ava uuesti Lisateave. Jaga kontrollitud eksporti, mitte originaali.",
     "workingHeading": "Töökoopia ja eksport",
-    "workingP1": "Eemaldamistööriist säilitab töökoopias lukustatud väljad, radade metaandmed ja ajastatud metaandmed. Ekspordil eemaldab ByteWave lähteandmete metaandmed, sealhulgas lukustatud kaameraväljad, ning lisab oma päritolutempli. Algne fail jääb muutmata.",
+    "workingP1": "Eemaldamistööriist säilitab töökoopias lukustatud väljad, radade metaandmed ja ajastatud metaandmed. Ekspordil eemaldab ByteWave lähtefaili metaandmed, sealhulgas lukustatud kaameraväljad, ning lisab oma päritolutempli. Algne fail jääb muutmata.",
     "lockedP": "„Lukustatud” tähendab, et seda välja ei saa töökoopiast eraldi eemaldada. Eksport eemaldab selle automaatselt.",
     "photosP": "Imporditud fotod võidakse videoks teisendada. Nende algsed fotometaandmed ei pruugi selles vaaturis nähtavad olla. See töövoog ei puhasta sinu kogus olevat originaalfotot.",
     "credentialsP": "Faili ümberkirjutamine võib eemaldada või kehtetuks muuta manustatud Content Credentialsi andmed. Hoia originaal alles, kui vajad selle päritoluandmeid. Hinnang Salvestatud importimisel kirjeldab originaali, mitte muudetud koopia värsket kontrolli.",

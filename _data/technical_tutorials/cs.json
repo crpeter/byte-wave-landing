@@ -44,7 +44,7 @@
     "lockedP": "„Zamčeno“ znamená, že dané pole nelze jednotlivě odstranit z pracovní kopie. Export ho odstraní automaticky.",
     "photosP": "Importované fotky mohou být převedeny na video. Jejich původní metadata se v tomto prohlížeči nemusí zobrazit. Tento postup nečistí původní fotku ve vaší knihovně.",
     "credentialsP": "Přepsání souboru může odstranit nebo zneplatnit vložené Content Credentials. Pokud potřebujete původ, ponechte si originál. Posouzení Zaznamenáno při importu popisuje tento originál, nejde o novou kontrolu upravené kopie.",
-    "visibleP": "Odstranění metadat neskryje názvy ulic, vyslovené adresy ani viditelná místa. O dalším omezení ochrany soukromí si přečtěte",
+    "visibleP": "Odstranění metadat neskryje uliční cedule, vyslovené adresy ani viditelná místa. O dalším omezení ochrany soukromí si přečtěte:",
     "emojiLink": "Opravdu emoji chrání obličej vašeho dítěte na Facebooku?",
     "beforeShare": "Před sdílením zkontrolujte",
     "locationLink": "viditelné a slyšitelné stopy polohy",

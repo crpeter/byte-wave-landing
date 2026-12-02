@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Sprawdź C2PA Content Credentials",
-      "description": "Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane deklaracje AI i brak dowodów.",
+      "description": "Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane informacje o wygenerowaniu przez AI, oceny na podstawie metadanych i brak dowodów.",
       "format": "Zdjęcia i filmy · Poradnik",
-      "alt": "Sprawdź C2PA Content Credentials. Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane deklaracje AI i brak dowodów."
+      "alt": "Sprawdź C2PA Content Credentials. Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane informacje o wygenerowaniu przez AI, oceny na podstawie metadanych i brak dowodów."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Usuń metadane lokalizacji",
-      "description": "Sprawdź kopię roboczą, usuń edytowalne pola i zobacz, co pozostaje.",
+      "description": "Sprawdź kopię roboczą filmu, usuń edytowalne pola i zobacz, co pozostaje przed udostępnieniem.",
       "format": "Prywatność · Poradnik",
-      "alt": "Usuń metadane lokalizacji. Sprawdź kopię roboczą, usuń edytowalne pola i zobacz, co pozostaje."
+      "alt": "Usuń metadane lokalizacji. Sprawdź kopię roboczą filmu, usuń edytowalne pola i zobacz, co pozostaje przed udostępnieniem."
     },
     {
       "href": "/tutorials/translate-video-captions/",

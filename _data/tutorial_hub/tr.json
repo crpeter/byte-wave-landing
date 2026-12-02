@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "C2PA Content Credentials bilgilerini kontrol edin",
-      "description": "Köken işaretini açın; doğrulanmış yapay zekâ beyanlarını ve eksik kanıtları anlayın.",
+      "description": "Köken işaretini açın; doğrulanmış yapay zekâ üretimi beyanlarının, metaveri değerlendirmelerinin ve eksik kanıtların ne anlama geldiğini öğrenin.",
       "format": "Fotoğraf ve video · Rehber",
-      "alt": "C2PA Content Credentials bilgilerini kontrol edin. Köken işaretini açın; doğrulanmış yapay zekâ beyanlarını ve eksik kanıtları anlayın."
+      "alt": "C2PA Content Credentials bilgilerini kontrol edin. Köken işaretini açın; doğrulanmış yapay zekâ üretimi beyanlarının, metaveri değerlendirmelerinin ve eksik kanıtların ne anlama geldiğini öğrenin."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Konum metaverilerini kaldırın",
-      "description": "Çalışma kopyasını inceleyin, düzenlenebilir alanları kaldırın ve kalanları kontrol edin.",
+      "description": "Videonun çalışma kopyasını inceleyin, düzenlenebilir alanları kaldırın ve paylaşmadan önce kalanları kontrol edin.",
       "format": "Gizlilik · Yazılı rehber",
-      "alt": "Konum metaverilerini kaldırın. Çalışma kopyasını inceleyin, düzenlenebilir alanları kaldırın ve kalanları kontrol edin."
+      "alt": "Konum metaverilerini kaldırın. Videonun çalışma kopyasını inceleyin, düzenlenebilir alanları kaldırın ve paylaşmadan önce kalanları kontrol edin."
     },
     {
       "href": "/tutorials/translate-video-captions/",

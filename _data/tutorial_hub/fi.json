@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Tarkista C2PA Content Credentials",
-      "description": "Avaa alkuperämerkintä ja opi tulkitsemaan vahvistetut tekoälyilmoitukset ja puuttuvat todisteet.",
+      "description": "Avaa alkuperämerkintä ja opi, mitä vahvistetut tiedot tekoälyllä luomisesta, metatietoihin perustuvat arviot ja puuttuvat todisteet tarkoittavat.",
       "format": "Kuvat ja videot · Opas",
-      "alt": "Tarkista C2PA Content Credentials. Avaa alkuperämerkintä ja opi tulkitsemaan vahvistetut tekoälyilmoitukset ja puuttuvat todisteet."
+      "alt": "Tarkista C2PA Content Credentials. Avaa alkuperämerkintä ja opi, mitä vahvistetut tiedot tekoälyllä luomisesta, metatietoihin perustuvat arviot ja puuttuvat todisteet tarkoittavat."
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "Poista sijaintimetatiedot",
-      "description": "Tarkista työkopio, poista muokattavat kentät ja katso, mitä jää ennen jakamista.",
+      "description": "Tarkista videon työkopio, poista muokattavat kentät ja katso, mitä jää ennen jakamista.",
       "format": "Tietosuoja · Kirjoitettu opas",
-      "alt": "Poista sijaintimetatiedot. Tarkista työkopio, poista muokattavat kentät ja katso, mitä jää ennen jakamista."
+      "alt": "Poista sijaintimetatiedot. Tarkista videon työkopio, poista muokattavat kentät ja katso, mitä jää ennen jakamista."
     },
     {
       "href": "/tutorials/translate-video-captions/",

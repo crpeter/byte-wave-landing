@@ -69,16 +69,16 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "C2PA Content Credentialsを確認",
-      "description": "来歴の表示から、署名付きAI申告や証拠不足の意味を学びます。",
+      "description": "来歴バッジを開き、検証済みのAI生成に関する申告、メタデータに基づく評価、証拠不足の意味を学びます。",
       "format": "写真と動画 · 文章ガイド",
-      "alt": "C2PA Content Credentialsを確認。来歴の表示から、署名付きAI申告や証拠不足の意味を学びます。"
+      "alt": "C2PA Content Credentialsを確認。来歴バッジを開き、検証済みのAI生成に関する申告、メタデータに基づく評価、証拠不足の意味を学びます。"
     },
     {
       "href": "/tutorials/remove-location-metadata/",
       "title": "位置情報メタデータを削除",
-      "description": "作業用コピーから編集可能な情報を削除し、残る情報を確認します。",
+      "description": "動画の作業用コピーを確認し、編集可能な項目を削除して、共有前に残る情報を確認します。",
       "format": "プライバシー · 文章ガイド",
-      "alt": "位置情報メタデータを削除。作業用コピーから編集可能な情報を削除し、残る情報を確認します。"
+      "alt": "位置情報メタデータを削除。動画の作業用コピーを確認し、編集可能な項目を削除して、共有前に残る情報を確認します。"
     },
     {
       "href": "/tutorials/translate-video-captions/",
