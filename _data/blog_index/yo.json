@@ -37,7 +37,9 @@
     "incident-tracker": "Ìtọpinpin ìṣẹ̀lẹ̀",
     "platform-ownership-opinion": "Ẹni tó ni pẹpẹ àti èrò",
     "platform-accountability-opinion": "Jíjíhìn àwọn pẹpẹ àti èrò",
-    "current-analysis": "Ìtúpalẹ̀ lọ́wọ́lọ́wọ́"
+    "current-analysis": "Ìtúpalẹ̀ lọ́wọ́lọ́wọ́",
+    "mission": "Iṣẹ́ àfojúsùn",
+    "strategy": "Ètò ìlọsíwájú"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online Ń Ṣe Ìwọ̀n Ìbínú Àwọn Olùṣeré. Kí Ni Àwọn Olùṣeré Fọwọ́ Sí?",
       "summary": "Àbójútó ohùn tún ń mú ìwádìí nípa ìbínú àti bí a ṣe ń pa àwọn olùṣeré mọ́ jáde. Ohun tí Rockstar àti Modulate sọ àti ohun tí ẹ̀rí kò fi ìdí rẹ̀ múlẹ̀."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Àdéhùn Meta ti $17.1 bílíọ̀nù lórí ààbò àwọn ọ̀dọ́: ohun tí ó yí padà àti ohun tí kò yí",
+      "summary": "Ètò ìsanwó àdéhùn tí a fọwọ́ sí, àwọn ìṣàkóso fún ọ̀dọ́, àwọn ààlà àti ipa wọn lórí bí a ṣe kọ́ ọjà àjọṣepọ̀, pẹ̀lú ìjápọ̀ sí àwọn orísun àkọ́kọ́."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Olùkọ́ AI náà ṣe àṣìṣe.",
+      "summary": "Nínú fídíò Husk tí ó gbajúmọ̀, olùkọ́ AI kọ ọ̀rọ̀ Gẹ̀ẹ́sì seventeen lọ́nà àìtọ́, lẹ́yìn náà ó tún ẹni tó kọ ọ́ tọ́ ṣe."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple kò lè gba ìpín nínú ìforúkọsílẹ̀ tí o kò nílò.",
+      "summary": "Àwọn àṣàyàn ọ̀fẹ́ lè rọ́pò ìforúkọsílẹ̀ àti ìpín Apple. Ohun tí àwọn iye náà sọ fún wa, àti ìdí tí ByteWave fi ń jẹ́ kí irinṣẹ́ jẹ́ ọ̀fẹ́."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Ìpolongo sọ́fitiwia òmìnira 2.0",
+      "summary": "Ìpolongo sọ́fitiwia òmìnira tún ohun tí sọ́fitiwia jẹ àwọn olùlò rẹ̀ ṣe ní ìtumọ̀. Ewu náà ti yí padà. Ìtumọ̀ òmìnira gbọ́dọ̀ yí padà pẹ̀lú rẹ̀."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Ṣé Gates kò tíì ṣe tó láti ṣàkóbá fún àwọn ọmọ?",
+      "summary": "Gates Foundation ń gbèrò láti ná nǹkan bí mílíọ̀nù $400 sí AI nínú ẹ̀kọ́. Kí ni àwọn olùkọ́ yóò yàn bí wọ́n bá ní ìnáwó tó tó bẹ́ẹ̀ náà?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "O ra ẹ̀rọ náà. Wọ́n ṣì lè mú àwọn ẹ̀yà kúrò.",
+      "summary": "Google dá àwọn ẹ̀yà asopọ̀ thermostat Nest àtijọ́ dúró ní 2025. Àwọn ìṣàkóso tó wà lórí ẹ̀rọ ṣì ń ṣiṣẹ́. Ẹ̀kọ́ náà: béèrè ohun tó ṣì ń ṣiṣẹ́ nígbà tí iṣẹ́ bá parí."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Jẹ́ kí AI jìnnà sí yàrá ìkẹ́kọ̀ọ́",
+      "summary": "Àwọn akẹ́kọ̀ọ́ gba àmì tó ga sí i pẹ̀lú chatbot AI, wọ́n sì gba tó kéré sí i nígbà tí a mú un kúrò. Ìdí tí Google fi yẹ kí ó pa àkótán AI mọ́ kúrò nínú ìṣàwárí ilé-ẹ̀kọ́."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "TikTok tó kàn lè bẹ̀rẹ̀ gẹ́gẹ́ bí olóòtú fídíò",
+      "summary": "Ó rọrùn láti da ìṣàn kọ. Kò rọrùn láti da àṣà ìṣẹ̀dá kọ. Ìdí tí nẹ́tíwọ́ọ̀kì fídíò tó kàn fi lè dàgbà láti inú olóòtú."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Ìfarahàn TikTok ní Congress tí a fagilé ń gbé ìbéèrè kalẹ̀ nípa ìjíhìn àwọn pẹpẹ",
+      "summary": "Ohun tí alága ìgbìmọ̀ sọ nípa yiyọ TikTok kúrò, àti ìdí tí àwọn pẹpẹ, pẹ̀lú ByteWave, fi jẹ àwọn olùlò ní gbèsè ìdáhùn tó ṣe kedere nípa ọjà wọn."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Àwọn òṣìṣẹ́ ààbò TikTok ké ìkìlọ̀. Kí ni àwọn olórí ṣe?",
+      "summary": "Ẹ̀rí àwọn òṣìṣẹ́ ń gbé ìbéèrè kalẹ̀ nípa ìkìlọ̀ inú ilé iṣẹ́, ìdáhùn àwọn olórí àti ohun tí a sọ fún àwọn ìdílé."
     }
   }
 }

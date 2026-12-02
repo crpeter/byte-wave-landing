@@ -37,7 +37,9 @@
     "incident-tracker": "ការតាមដានហេតុការណ៍",
     "platform-ownership-opinion": "ភាពជាម្ចាស់វេទិកា និងមតិ",
     "platform-accountability-opinion": "ការទទួលខុសត្រូវរបស់វេទិកា និងមតិ",
-    "current-analysis": "ការវិភាគបច្ចុប្បន្ន"
+    "current-analysis": "ការវិភាគបច្ចុប្បន្ន",
+    "mission": "បេសកកម្ម",
+    "strategy": "យុទ្ធសាស្ត្រ"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online កំពុងវាស់កំហឹងអ្នកលេង។ តើអ្នកលេងបានយល់ព្រមលើអ្វី?",
       "summary": "ការត្រួតពិនិត្យការជជែកជាសំឡេងក៏បង្កើតការស្រាវជ្រាវអំពីកំហឹង និងការរក្សាអ្នកលេងឱ្យបន្តលេងដែរ។ អ្វីដែល Rockstar និង Modulate បង្ហាញ និងអ្វីដែលភស្តុតាងមិនបានបញ្ជាក់។"
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple មិនអាចយកចំណែកពីការជាវដែលអ្នកមិនត្រូវការបានទេ។",
+      "summary": "ជម្រើសឥតគិតថ្លៃអាចជំនួសការជាវ និងចំណែករបស់ Apple។ អ្វីដែលតួលេខប្រាប់យើង និងហេតុអ្វី ByteWave ធ្វើឱ្យឧបករណ៍ឥតគិតថ្លៃ។"
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "ចលនាកម្មវិធីសេរី 2.0",
+      "summary": "ចលនាកម្មវិធីសេរីបានកំណត់ឡើងវិញថាកម្មវិធីមានកាតព្វកិច្ចអ្វីចំពោះអ្នកប្រើ។ ការគំរាមកំហែងបានផ្លាស់ប្ដូរ។ និយមន័យសេរីភាពត្រូវផ្លាស់ប្ដូរតាម។"
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "តើ Gates មិនបានធ្វើឱ្យកុមាររងគ្រោះគ្រប់គ្រាន់ហើយទេឬ?",
+      "summary": "មូលនិធិ Gates មានផែនការចំណាយប្រមាណ $400 លានលើ AI ក្នុងការអប់រំ។ តើគ្រូនឹងជ្រើសរើសអ្វី បើមានថវិកាដូចគ្នា?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "អ្នកបានទិញឧបករណ៍។ ពួកគេនៅតែអាចដកមុខងារចេញ។",
+      "summary": "Google បានបញ្ចប់មុខងារភ្ជាប់សម្រាប់ឧបករណ៍កំណត់សីតុណ្ហភាព Nest ជំនាន់ដំបូងៗក្នុងឆ្នាំ 2025។ ការគ្រប់គ្រងលើឧបករណ៍នៅតែដំណើរការ។ មេរៀន៖ សួរថាអ្វីនៅសល់ពេលសេវាបញ្ចប់។"
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "ទុក AI នៅក្រៅថ្នាក់រៀន",
+      "summary": "សិស្សទទួលពិន្ទុខ្ពស់ជាងពេលមានកម្មវិធីជជែក AI ហើយទាបជាងពេលដកវាចេញ។ ហេតុអ្វី Google គួរទុកសេចក្ដីសង្ខេប AI នៅក្រៅការស្វែងរកក្នុងសាលា។"
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "កិច្ចព្រមព្រៀងសុវត្ថិភាពយុវជន $17.1 ពាន់លានរបស់ Meta៖ អ្វីផ្លាស់ប្ដូរ និងអ្វីមិនផ្លាស់ប្ដូរ",
+      "summary": "រចនាសម្ព័ន្ធទូទាត់ វិធានការគ្រប់គ្រងសម្រាប់យុវជន ដែនកំណត់ និងផលប៉ះពាល់ចំពោះស្ថាបត្យកម្មផលិតផលសង្គមនៃកិច្ចព្រមព្រៀងដែលបានអនុម័ត ដោយភ្ជាប់ទៅប្រភពបឋម។"
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "គ្រូ AI បានខុស។",
+      "summary": "ក្នុងឈុតវីដេអូរបស់ Husk ដែលល្បីពេញអ៊ីនធឺណិត គ្រូ AI ប្រកបពាក្យអង់គ្លេស seventeen ខុស រួចកែអ្នកដែលប្រកបត្រូវ។"
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "TikTok បន្ទាប់អាចចាប់ផ្ដើមជាកម្មវិធីកាត់តវីដេអូ",
+      "summary": "ផ្ទាំងព័ត៌មានងាយចម្លង។ វប្បធម៌ច្នៃប្រឌិតមិនងាយទេ។ ហេតុអ្វីបណ្ដាញវីដេអូបន្ទាប់អាចរីកពីកម្មវិធីកាត់តចេញទៅខាងក្រៅ។"
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "ការលុបការបង្ហាញខ្លួនរបស់ TikTok នៅសភាអាមេរិកបង្កើតសំណួរអំពីការទទួលខុសត្រូវរបស់វេទិកា",
+      "summary": "អ្វីដែលប្រធានគណៈកម្មាធិការនិយាយអំពីការដកខ្លួនរបស់ TikTok និងហេតុអ្វីវេទិកា រួមទាំង ByteWave មានកាតព្វកិច្ចផ្ដល់ចម្លើយច្បាស់លាស់អំពីផលិតផលរបស់ខ្លួន។"
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "បុគ្គលិកសុវត្ថិភាព TikTok បានព្រមាន។ តើថ្នាក់ដឹកនាំបានធ្វើអ្វី?",
+      "summary": "សក្ខីកម្មបុគ្គលិកបង្កើតសំណួរអំពីការព្រមានផ្ទៃក្នុង ការឆ្លើយតបរបស់ថ្នាក់ដឹកនាំ និងអ្វីដែលគ្រួសារត្រូវបានប្រាប់។"
     }
   }
 }

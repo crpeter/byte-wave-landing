@@ -37,7 +37,9 @@
     "incident-tracker": "Ufuatiliaji wa matukio",
     "platform-ownership-opinion": "Umiliki wa majukwaa na maoni",
     "platform-accountability-opinion": "Uwajibikaji wa majukwaa na maoni",
-    "current-analysis": "Uchambuzi wa sasa"
+    "current-analysis": "Uchambuzi wa sasa",
+    "mission": "Dhamira",
+    "strategy": "Mkakati"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online inapima hasira ya wachezaji. Wachezaji walikubali nini?",
       "summary": "Usimamizi wa sauti pia huzalisha utafiti kuhusu hasira na kuendelea kucheza. Mambo Rockstar na Modulate zinafichua, na ambayo ushahidi hauthibitishi."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple haiwezi kuchukua sehemu ya usajili usiouhitaji.",
+      "summary": "Njia mbadala za bure zinaweza kuchukua nafasi ya usajili na sehemu ya Apple. Namba zinatuambia nini, na kwa nini ByteWave hutoa zana bure."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Harakati za programu huria 2.0",
+      "summary": "Harakati za programu huria zilifafanua upya wajibu wa programu kwa watumiaji wake. Tishio limebadilika. Maana ya uhuru inahitaji kubadilika pamoja nalo."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Je, Gates hajawadhuru watoto vya kutosha?",
+      "summary": "Gates Foundation inapanga kutumia takriban $400 milioni kwa AI katika elimu. Walimu wangechagua nini kama wangekuwa na bajeti hiyo hiyo?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Ulinunua kifaa. Bado wanaweza kuondoa vipengele.",
+      "summary": "Google ilikomesha vipengele vilivyounganishwa vya thermostati za awali za Nest mwaka 2025. Vidhibiti vya kifaa bado vinafanya kazi. Somo: uliza nini kinabaki huduma inapokoma."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Iweke AI nje ya darasa",
+      "summary": "Wanafunzi walipata alama za juu zaidi wakiwa na chatbot ya AI na za chini zaidi ilipoondolewa. Kwa nini Google inapaswa kuweka muhtasari wa AI nje ya utafutaji wa shule."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Makubaliano ya Meta ya $17.1 bilioni kuhusu usalama wa vijana: nini kinabadilika—na nini hakibadiliki",
+      "summary": "Muundo wa malipo wa makubaliano yaliyoidhinishwa, vidhibiti vya vijana, mipaka na maana yake kwa usanifu wa bidhaa za kijamii—pamoja na viungo vya vyanzo vya msingi."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Mwalimu wa AI alikosea.",
+      "summary": "Katika klipu ya Husk iliyosambaa, mwalimu wa AI anakosea tahajia ya seventeen, kisha anamrekebisha mtu anayeiandika kwa usahihi."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "TikTok inayofuata huenda ikaanza kama kihariri cha video",
+      "summary": "Ni rahisi kunakili mtiririko. Utamaduni wa uumbaji si rahisi. Kwa nini mtandao unaofuata wa video huenda ukakua kuanzia kwenye kihariri na kuelekea nje."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Kufutwa kwa kuonekana kwa TikTok mbele ya Congress kunazua maswali kuhusu uwajibikaji wa majukwaa",
+      "summary": "Mwenyekiti wa kamati anasema nini kuhusu kujiondoa kwa TikTok, na kwa nini majukwaa—ikiwemo ByteWave—yanawajibika kuwapa watumiaji majibu wazi kuhusu bidhaa zao."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Wafanyakazi wa usalama wa TikTok walitoa tahadhari. Uongozi ulifanya nini?",
+      "summary": "Ushahidi wa wafanyakazi unazua maswali kuhusu tahadhari za ndani, majibu ya uongozi, na kile familia ziliambiwa."
     }
   }
 }

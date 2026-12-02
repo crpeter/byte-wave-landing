@@ -37,7 +37,9 @@
     "incident-tracker": "Theo dõi sự cố",
     "platform-ownership-opinion": "Sở hữu nền tảng và quan điểm",
     "platform-accountability-opinion": "Trách nhiệm của nền tảng và quan điểm",
-    "current-analysis": "Phân tích thời sự"
+    "current-analysis": "Phân tích thời sự",
+    "mission": "Sứ mệnh",
+    "strategy": "Chiến lược"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online đang đo mức tức giận của người chơi. Họ đã đồng ý điều gì?",
       "summary": "Kiểm duyệt giọng nói còn tạo ra nghiên cứu về tức giận và giữ chân người chơi. Những gì Rockstar và Modulate công bố, cùng những điều bằng chứng không xác lập."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple không thể thu hoa hồng từ thuê bao bạn không cần.",
+      "summary": "Lựa chọn miễn phí có thể thay thế thuê bao và phần Apple thu. Những con số cho biết gì, và vì sao ByteWave cung cấp công cụ miễn phí."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Phong trào Phần mềm Tự do 2.0",
+      "summary": "Phong trào phần mềm tự do đã định nghĩa lại những gì phần mềm phải mang đến cho người dùng. Mối đe dọa đã đổi khác. Định nghĩa tự do cũng cần thay đổi theo."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Gates gây hại cho trẻ em chưa đủ sao?",
+      "summary": "Quỹ Gates dự định chi khoảng 400 triệu $ cho AI trong giáo dục. Giáo viên sẽ chọn gì nếu có cùng ngân sách?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Bạn mua thiết bị. Họ vẫn có thể bỏ tính năng.",
+      "summary": "Google đã ngừng tính năng kết nối cho bộ điều nhiệt Nest đời đầu năm 2025. Điều khiển vật lý vẫn hoạt động. Bài học: hỏi những gì còn lại khi dịch vụ kết thúc."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Để AI ngoài lớp học",
+      "summary": "Học sinh đạt điểm cao hơn khi có chatbot AI và thấp hơn khi nó bị lấy đi. Vì sao Google nên loại bản tóm tắt AI khỏi tìm kiếm ở trường học."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Thỏa thuận 17.1 tỷ $ của Meta về an toàn thanh thiếu niên: điều gì thay đổi, điều gì không",
+      "summary": "Cơ cấu thanh toán, biện pháp kiểm soát cho thanh thiếu niên, giới hạn và tác động với kiến trúc sản phẩm xã hội của thỏa thuận đã được phê duyệt, có liên kết nguồn sơ cấp."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Cô giáo AI đã sai.",
+      "summary": "Trong clip lan truyền của Husk, cô giáo AI đánh vần sai từ tiếng Anh seventeen, rồi sửa người đánh vần đúng."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "TikTok tiếp theo có thể bắt đầu từ trình chỉnh sửa video",
+      "summary": "Bảng tin dễ sao chép. Văn hóa sáng tạo thì không. Vì sao mạng video tiếp theo có thể phát triển từ trình chỉnh sửa ra bên ngoài."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Việc TikTok hủy xuất hiện trước Quốc hội đặt câu hỏi về trách nhiệm nền tảng",
+      "summary": "Chủ tịch ủy ban nói gì về việc TikTok rút lui, và vì sao nền tảng, kể cả ByteWave, có trách nhiệm đưa câu trả lời rõ ràng về sản phẩm."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Nhân viên an toàn TikTok đã cảnh báo. Lãnh đạo đã làm gì?",
+      "summary": "Lời khai nhân viên đặt câu hỏi về cảnh báo nội bộ, phản ứng của lãnh đạo và những gì gia đình được thông báo."
     }
   }
 }

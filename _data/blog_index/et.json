@@ -37,7 +37,9 @@
     "incident-tracker": "Juhtumite ülevaade",
     "platform-ownership-opinion": "Platvormide omand ja arvamus",
     "platform-accountability-opinion": "Platvormide vastutus ja arvamus",
-    "current-analysis": "Päevakajaline analüüs"
+    "current-analysis": "Päevakajaline analüüs",
+    "mission": "Missioon",
+    "strategy": "Strateegia"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online mõõdab mängijate viha. Millega mängijad nõustusid?",
       "summary": "Häälvestluse modereerimine annab ka uurimusi viha ja mängijate püsimise kohta. Mida Rockstar ja Modulate avaldavad ning mida tõendid ei kinnita."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple ei saa võtta osa tellimusest, mida sa ei vaja.",
+      "summary": "Tasuta alternatiivid võivad asendada tellimuse ja Apple’i osa. Mida arvud näitavad ja miks ByteWave teeb tööriistad tasuta kättesaadavaks."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Vaba tarkvara liikumine 2.0",
+      "summary": "Vaba tarkvara liikumine määratles ümber tarkvara kohustused kasutajate ees. Oht on muutunud. Vabaduse määratlus peab koos sellega muutuma."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Kas Gates pole laste kahjustamiseks juba piisavalt teinud?",
+      "summary": "Gatesi fond plaanib kulutada hariduse tehisarule umbes 400 miljonit dollarit. Mida valiksid õpetajad sama eelarvega?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Ostsid seadme. Nemad saavad ikka funktsioone eemaldada.",
+      "summary": "Google lõpetas varaste Nesti termostaatide võrgufunktsioonid 2025. aastal. Füüsilised juhtnupud töötavad endiselt. Õppetund: küsi, mis jääb alles teenuse lõppedes."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Hoidke tehisaru klassiruumist eemal",
+      "summary": "Õpilased said tehisaruvestlusrobotiga kõrgemaid tulemusi ja selle eemaldamisel madalamaid. Miks Google peaks tehisarukokkuvõtted kooliotsingutest eemal hoidma."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Meta 17,1 miljardi dollari noorte turvalisuse kokkulepe: mis muutub ja mis mitte",
+      "summary": "Heakskiidetud kokkuleppe maksete ülesehitus, noorte kaitsevalikud, piirid ja mõju sotsiaaltoodete arhitektuurile koos esmaste allikatega."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Tehisaruõpetaja eksis.",
+      "summary": "Huski levivas klipis kirjutab tehisaruõpetaja ingliskeelse sõna seventeen valesti ja parandab seejärel inimest, kes kirjutab õigesti."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Järgmine TikTok võib alata videoredaktorina",
+      "summary": "Voogu on lihtne kopeerida. Loomiskultuuri mitte. Miks järgmine videovõrgustik võib kasvada redaktorist väljapoole."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "TikToki ära jäänud esinemine Kongressis tõstatab platvormide vastutuse küsimusi",
+      "summary": "Mida komisjoni esimees ütleb TikToki loobumise kohta ja miks platvormid, sealhulgas ByteWave, võlgnevad kasutajatele oma toodete kohta selgeid vastuseid."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "TikToki turvatöötajad tõstsid häiret. Mida juhtkond tegi?",
+      "summary": "Töötajate tunnistused tekitavad küsimusi sisemiste hoiatuste, juhtkonna vastuse ja peredele öeldu kohta."
     }
   }
 }

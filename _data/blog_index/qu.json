@@ -37,7 +37,9 @@
     "incident-tracker": "Sasachakuy qatiq",
     "platform-ownership-opinion": "Plataforma dueño kay, yuyay ima",
     "platform-accountability-opinion": "Plataforma ruwasqanmanta kutichiy, yuyay ima",
-    "current-analysis": "Kunan t'aqwiriy"
+    "current-analysis": "Kunan t'aqwiriy",
+    "mission": "Misión",
+    "strategy": "Estrategia"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online pukllaqkunapa piñakuyninta tupuchkan. Imapaq pukllaqkuna ari nirqanku?",
       "summary": "Kunka rimanakuy qhawayqa piñakuymanta, pukllaq qhipachiymantapas t'aqwiriyta paqarichin. Rockstar, Modulatepas ima riqsichisqan, pruebakuna ima mana chiqaqchasqan ima."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Mana munasqayki suscripcionmantaqa Apple mana rakinta hurquyta atinchu.",
+      "summary": "Mana qullqillapaq alternativakuna suscripciontawan Apple-pa rakinnintawan rantinman. Imatataq yupaykuna willawanchik, imaraykutaq ByteWave herramientakunata mana qullqillapaq ruwan."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Software libre kuyuy 2.0",
+      "summary": "Software libre kuyuyqa software llamk'achiqninkunaman imata qunanta musuqmanta sut'incharqan. Amenaza tikrakurqan. Libertadpa definicionninpas paywan kuska tikrakunan tiyan."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "¿Manaraqchu Gates wawakunata nanachinapaq hunt'ata ruwarqan?",
+      "summary": "Gates Foundation yaqa $400 millón gastayta planifican educacionpi AI-paq. ¿Chay kikin presupuesto kaptinqa imatataq yachachiqkuna akllankuman?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Dispositivota rantirqanki. Funcionkunata hurquyta atinkuraq.",
+      "summary": "Google 2025 watapi ñawpa Nest termostatokunapa conectasqa funcionninkunata tukuchirqan. Físico controlkuna llamk'anku. Yachay: servicio tukukuptin ima qhipanta tapuy."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "AI-ta aula hawapi saqiy",
+      "summary": "Yachaqkuna AI chatbotwan aswan hatun puntajeta, hurqusqa kaptintaq aswan pisi puntajeta chaskirqanku. Imaraykutaq Google yachaywasi mask'aykunapi AI resumenkunata mana churananchu."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Meta-pa $17.1 waranqa millón jovenkunapa seguridad acuerdo: ima tikrakun, ima mana tikrakunchu",
+      "summary": "Aprobasqa acuerdopa pago estructuran, joven controlkuna, limitekuna hinaspa social producto arquitecturapaq implicacionkuna, ñawpaq pukyukunaman t'inkisqa."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "AI yachachiq pantarqan.",
+      "summary": "Husk-pa viral clipninpi AI yachachiq seventeen simita pantasqata qillqan, chaymanta allinta qillqaq runata corregin."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Qatiq TikTok huk video editor hina qallarinman",
+      "summary": "Feed copiyayqa facilmi. Ruray culturaqa manam. Imaraykutaq qatiq video llika editormanta hawaman wiñanman."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "TikTok-pa Congressman risqan cancelasqa kayqa plataforma responsabilidadmanta tapuykunata paqarichin",
+      "summary": "Comité presidente TikTok-pa karunchakuyninmanta ima nin, imaraykutaq plataformakuna, ByteWavepas, productonkunamanta sut'i kutichiykunata llamk'achiqninkunaman deben."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "TikTok seguridad llamk'aqkuna alarmata huqarirqanku. ¿Imatataq dirigenciakuna ruwarqanku?",
+      "summary": "Llamk'aqkunapa testimonion ukhupi willaykunamanta, dirigenciapa kutichiyninmanta hinaspa familiakunaman ima nisqanmanta tapuykunata paqarichin."
     }
   }
 }
