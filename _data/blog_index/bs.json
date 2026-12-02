@@ -380,7 +380,7 @@
     },
     "/tutorials/motion-blur/": {
       "title": "Dodaj zamućenje pokreta u video",
-      "summary": "Uporedi rezultat jedan uz drugi, pronađi zamućenje pokreta u editoru i prilagodi intenzitet svom klipu."
+      "summary": "Uporedi original i obrađeni video jedan uz drugi, pronađi zamućenje pokreta u editoru i prilagodi intenzitet svom klipu."
     },
     "/tutorials/check-c2pa-content-credentials/": {
       "title": "Provjeri C2PA vjerodajnice sadržaja",
