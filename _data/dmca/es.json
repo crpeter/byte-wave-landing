@@ -1,0 +1,34 @@
+{
+  "seo_title": "Derechos de autor y contacto DMCA",
+  "description": "Contacta con el agente designado de ByteWave para notificar infracciones de derechos de autor. Proveedor de servicios y agente registrados: Cody Peter, DMCA-1083412.",
+  "social_description": "Datos de contacto del agente designado e indicaciones para enviar una notificación de infracción de derechos de autor relacionada con ByteWave.",
+  "schema_description": "Datos de contacto del agente designado para notificaciones de infracción de derechos de autor relacionadas con ByteWave.",
+  "image_alt": "Vista previa para redes sociales con la marca ByteWave",
+  "heading": "Derechos de autor y contacto DMCA",
+  "updated_label": "Página actualizada",
+  "updated_display": "23 de noviembre de 2026",
+  "intro": "Envía las notificaciones escritas de presuntas infracciones de derechos de autor relacionadas con contenido de ByteWave al agente designado que figura a continuación.",
+  "agent_heading": "Proveedor de servicios registrado y agente designado",
+  "labels": {
+    "service_provider": "Proveedor de servicios:",
+    "designated_agent": "Agente designado:",
+    "agent_organization": "Organización del agente:",
+    "mailing_address": "Dirección postal del proveedor de servicios y del agente:",
+    "phone": "Teléfono:",
+    "email": "Correo electrónico:",
+    "registration_number": "Número de registro:"
+  },
+  "country": "Estados Unidos",
+  "registration_text": "El registro figura a nombre de Cody Peter. Puedes buscarlo en el <a href=\"https://www.copyright.gov/dmca-directory/\">directorio de agentes designados de la Oficina de Derechos de Autor de Estados Unidos</a>.",
+  "notice_heading": "Qué incluir en una notificación",
+  "notice_intro": "Las indicaciones de la Oficina de Derechos de Autor describen los elementos de una notificación escrita conforme a la DMCA:",
+  "notice_items": [
+    "Una firma física o electrónica del titular de los derechos de autor o de un representante autorizado.",
+    "La identificación de la obra protegida por derechos de autor, o una lista representativa cuando una sola notificación abarque varias obras en un mismo sitio web.",
+    "La identificación del material que deseas que se retire o cuyo acceso deseas que se inhabilite, con información suficiente para localizarlo. Incluye un enlace directo a la publicación de ByteWave u otros datos identificativos concretos.",
+    "Tus datos de contacto, incluidos una dirección, un número de teléfono y, si está disponible, una dirección de correo electrónico.",
+    "Una declaración de que crees de buena fe que el uso no está autorizado por el titular de los derechos de autor, su agente o la ley.",
+    "Una declaración de que la notificación es exacta y, bajo pena de perjurio, de que estás autorizado a actuar en nombre del titular del derecho exclusivo presuntamente infringido."
+  ],
+  "notice_sources": "Consulta las <a href=\"https://www.copyright.gov/dmca-directory/\">indicaciones de la Oficina de Derechos de Autor para las notificaciones</a> y <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> para conocer los requisitos legales."
+}

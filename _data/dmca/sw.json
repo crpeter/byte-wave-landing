@@ -1,0 +1,34 @@
+{
+  "seo_title": "Hakimiliki na mawasiliano ya DMCA",
+  "description": "Wasiliana na wakala aliyeteuliwa wa ByteWave kwa arifa za ukiukaji wa hakimiliki. Mtoa huduma na wakala aliyesajiliwa: Cody Peter, DMCA-1083412.",
+  "social_description": "Mawasiliano ya wakala aliyeteuliwa na mwongozo wa kutuma arifa ya ukiukaji wa hakimiliki unaohusu ByteWave.",
+  "schema_description": "Mawasiliano ya wakala aliyeteuliwa kwa arifa za ukiukaji wa hakimiliki unaohusu ByteWave.",
+  "image_alt": "Hakikisho la kushiriki kwenye mitandao ya kijamii lenye chapa ya ByteWave",
+  "heading": "Hakimiliki na mawasiliano ya DMCA",
+  "updated_label": "Ukurasa ulisasishwa",
+  "updated_display": "23 Novemba 2026",
+  "intro": "Tuma arifa zilizoandikwa za madai ya ukiukaji wa hakimiliki kuhusu maudhui kwenye ByteWave kwa wakala aliyeteuliwa aliye hapa chini.",
+  "agent_heading": "Mtoa huduma aliyesajiliwa na wakala aliyeteuliwa",
+  "labels": {
+    "service_provider": "Mtoa huduma:",
+    "designated_agent": "Wakala aliyeteuliwa:",
+    "agent_organization": "Shirika la wakala:",
+    "mailing_address": "Anwani ya posta ya mtoa huduma na wakala:",
+    "phone": "Simu:",
+    "email": "Barua pepe:",
+    "registration_number": "Nambari ya usajili:"
+  },
+  "country": "Marekani",
+  "registration_text": "Usajili umeorodheshwa chini ya jina la Cody Peter. Unaweza kutafuta usajili huo katika <a href=\"https://www.copyright.gov/dmca-directory/\">saraka ya mawakala walioteuliwa ya Ofisi ya Hakimiliki ya Marekani</a>.",
+  "notice_heading": "Mambo ya kujumuisha katika arifa",
+  "notice_intro": "Mwongozo wa Ofisi ya Hakimiliki unaeleza vipengele vya arifa ya DMCA iliyoandikwa:",
+  "notice_items": [
+    "Saini ya mkono au ya kielektroniki kutoka kwa mwenye hakimiliki au mwakilishi aliyeidhinishwa.",
+    "Utambulisho wa kazi yenye hakimiliki, au orodha wakilishi pale arifa moja inapohusu kazi nyingi kwenye tovuti moja.",
+    "Utambulisho wa nyenzo unazotaka ziondolewe au ufikiaji wake uzuiwe, pamoja na taarifa za kutosha kuzipata. Jumuisha kiungo cha moja kwa moja cha chapisho la ByteWave au maelezo mengine mahususi ya utambulisho.",
+    "Taarifa zako za mawasiliano, ikiwemo anwani, nambari ya simu na anwani ya barua pepe ikiwa inapatikana.",
+    "Tamko kwamba unaamini kwa nia njema kuwa matumizi hayo hayajaidhinishwa na mwenye hakimiliki, wakala wake au sheria.",
+    "Tamko kwamba arifa ni sahihi na, chini ya adhabu ya kutoa ushahidi wa uongo chini ya kiapo, kwamba umeidhinishwa kutenda kwa niaba ya mwenye haki ya kipekee inayodaiwa kukiukwa."
+  ],
+  "notice_sources": "Angalia <a href=\"https://www.copyright.gov/dmca-directory/\">mwongozo wa arifa wa Ofisi ya Hakimiliki</a> na <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> kwa masharti ya kisheria."
+}

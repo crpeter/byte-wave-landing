@@ -230,7 +230,7 @@ def main(config_path=SOURCE_ROOT / "_config.yml") -> int:
             if "#main" not in p.links or "main" not in p.ids: errors.append(f"{rel}: missing skip link or target")
             required_footer = {"/", "/gallery/", "/tutorials/", "/blog/", "/about.html", "/press.html", "/privacy.html", "/free-expression.html", "/dmca.html"}
             if is_localized:
-                for route in ("/", "/gallery/", "/tutorials/", "/blog/", "/about.html", "/press.html", "/privacy.html", "/free-expression.html"):
+                for route in ("/", "/gallery/", "/tutorials/", "/blog/", "/about.html", "/press.html", "/privacy.html", "/free-expression.html", "/dmca.html"):
                     required_footer.remove(route)
                     required_footer.add(f"/{locale_slug(p.lang)}{route}")
             if not required_footer.issubset(p.footer_links): errors.append(f"{rel}: missing shared footer links")

@@ -1,0 +1,34 @@
+{
+  "seo_title": "Telif hakkı ve DMCA iletişim bilgileri",
+  "description": "Telif hakkı ihlali bildirimleri için ByteWave'in atanmış temsilcisiyle iletişime geçin. Kayıtlı hizmet sağlayıcı ve temsilci: Cody Peter, DMCA-1083412.",
+  "social_description": "ByteWave ile ilgili telif hakkı ihlali bildirimi göndermek için atanmış temsilcinin iletişim bilgileri ve yönergeler.",
+  "schema_description": "ByteWave ile ilgili telif hakkı ihlali bildirimleri için atanmış temsilcinin iletişim bilgileri.",
+  "image_alt": "ByteWave markalı sosyal paylaşım önizlemesi",
+  "heading": "Telif hakkı ve DMCA iletişim bilgileri",
+  "updated_label": "Sayfanın güncellenme tarihi",
+  "updated_display": "23 Kasım 2026",
+  "intro": "ByteWave'deki içeriklerle ilgili telif hakkı ihlali iddialarına ilişkin yazılı bildirimleri aşağıdaki atanmış temsilciye gönderin.",
+  "agent_heading": "Kayıtlı hizmet sağlayıcı ve atanmış temsilci",
+  "labels": {
+    "service_provider": "Hizmet sağlayıcı:",
+    "designated_agent": "Atanmış temsilci:",
+    "agent_organization": "Temsilcinin kuruluşu:",
+    "mailing_address": "Hizmet sağlayıcının ve temsilcinin posta adresi:",
+    "phone": "Telefon:",
+    "email": "E-posta:",
+    "registration_number": "Kayıt numarası:"
+  },
+  "country": "Amerika Birleşik Devletleri",
+  "registration_text": "Kayıt, Cody Peter adı altında yer alır. Kaydı <a href=\"https://www.copyright.gov/dmca-directory/\">ABD Telif Hakkı Ofisinin atanmış temsilciler dizininde</a> arayabilirsiniz.",
+  "notice_heading": "Bildirimde bulunması gerekenler",
+  "notice_intro": "Telif Hakkı Ofisinin yönergeleri, yazılı bir DMCA bildiriminde bulunması gereken unsurları açıklar:",
+  "notice_items": [
+    "Telif hakkı sahibinin veya yetkili temsilcisinin ıslak ya da elektronik imzası.",
+    "Telif hakkıyla korunan eserin belirtilmesi veya tek bir bildirim aynı internet sitesindeki birden fazla eseri kapsıyorsa bu eserleri temsil eden bir liste.",
+    "Kaldırılmasını ya da erişiminin engellenmesini istediğiniz materyalin, yerinin bulunmasına yetecek bilgilerle birlikte belirtilmesi. ByteWave gönderisine doğrudan bir bağlantı veya başka belirli tanımlayıcı ayrıntılar ekleyin.",
+    "Adres, telefon numarası ve varsa e-posta adresi dahil iletişim bilgileriniz.",
+    "Kullanıma telif hakkı sahibi, temsilcisi veya yasa tarafından izin verilmediğine iyi niyetle inandığınızı belirten bir beyan.",
+    "Bildirimin doğru olduğunu ve ihlal edildiği iddia edilen münhasır hakkın sahibi adına hareket etmeye yetkili olduğunuzu, bu yetki beyanını yalan yere yemin etmenin cezai sorumluluğu altında verdiğinizi belirten bir beyan."
+  ],
+  "notice_sources": "Yasal gereklilikler için <a href=\"https://www.copyright.gov/dmca-directory/\">Telif Hakkı Ofisinin bildirim yönergelerine</a> ve <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> hükmüne bakın."
+}

@@ -1,0 +1,34 @@
+{
+  "seo_title": "Prawa autorskie i kontakt w sprawach DMCA",
+  "description": "Skontaktuj się z wyznaczonym przedstawicielem ByteWave do spraw zawiadomień o naruszeniu praw autorskich. Zarejestrowany usługodawca i przedstawiciel: Cody Peter, DMCA-1083412.",
+  "social_description": "Dane kontaktowe wyznaczonego przedstawiciela i wskazówki dotyczące przesyłania zawiadomień o naruszeniu praw autorskich w związku z ByteWave.",
+  "schema_description": "Dane kontaktowe wyznaczonego przedstawiciela do spraw zawiadomień o naruszeniu praw autorskich w związku z ByteWave.",
+  "image_alt": "Grafika ze znakiem ByteWave do podglądu w mediach społecznościowych",
+  "heading": "Prawa autorskie i kontakt w sprawach DMCA",
+  "updated_label": "Stronę zaktualizowano",
+  "updated_display": "23 listopada 2026 r.",
+  "intro": "Pisemne zawiadomienia o domniemanym naruszeniu praw autorskich dotyczące treści w ByteWave należy kierować do wskazanego poniżej wyznaczonego przedstawiciela.",
+  "agent_heading": "Zarejestrowany usługodawca i wyznaczony przedstawiciel",
+  "labels": {
+    "service_provider": "Usługodawca:",
+    "designated_agent": "Wyznaczony przedstawiciel:",
+    "agent_organization": "Organizacja przedstawiciela:",
+    "mailing_address": "Adres korespondencyjny usługodawcy i przedstawiciela:",
+    "phone": "Telefon:",
+    "email": "E-mail:",
+    "registration_number": "Numer rejestracyjny:"
+  },
+  "country": "Stany Zjednoczone",
+  "registration_text": "Rejestracja figuruje pod nazwiskiem Cody Peter. Można ją znaleźć w <a href=\"https://www.copyright.gov/dmca-directory/\">katalogu wyznaczonych przedstawicieli Urzędu ds. Praw Autorskich Stanów Zjednoczonych</a>.",
+  "notice_heading": "Co należy zawrzeć w zawiadomieniu",
+  "notice_intro": "Wytyczne Urzędu ds. Praw Autorskich opisują elementy pisemnego zawiadomienia na podstawie DMCA:",
+  "notice_items": [
+    "Własnoręczny lub elektroniczny podpis właściciela praw autorskich albo upoważnionego przedstawiciela.",
+    "Wskazanie utworu chronionego prawem autorskim lub reprezentatywnej listy, gdy jedno zawiadomienie obejmuje wiele utworów w jednej witrynie internetowej.",
+    "Wskazanie materiału, który ma zostać usunięty lub do którego dostęp ma zostać zablokowany, wraz z informacjami wystarczającymi do jego odnalezienia. Dołącz bezpośredni link do wpisu w ByteWave lub inne konkretne dane identyfikacyjne.",
+    "Swoje dane kontaktowe, w tym adres, numer telefonu i adres e-mail, jeśli jest dostępny.",
+    "Oświadczenie, że w dobrej wierze uznajesz, iż korzystanie z materiału nie jest dozwolone przez właściciela praw autorskich, jego przedstawiciela ani prawo.",
+    "Oświadczenie, że zawiadomienie jest zgodne z prawdą oraz, pod rygorem odpowiedzialności za krzywoprzysięstwo, że masz upoważnienie do działania w imieniu właściciela wyłącznego prawa, którego naruszenie jest zarzucane."
+  ],
+  "notice_sources": "Wymogi ustawowe opisano we <a href=\"https://www.copyright.gov/dmca-directory/\">wskazówkach Urzędu ds. Praw Autorskich dotyczących zawiadomień</a> oraz w <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

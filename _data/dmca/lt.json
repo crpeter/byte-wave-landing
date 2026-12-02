@@ -1,0 +1,34 @@
+{
+  "seo_title": "Autorių teisės ir DMCA kontaktai",
+  "description": "Dėl pranešimų apie autorių teisių pažeidimus kreipkitės į paskirtąjį ByteWave atstovą. Registruotas paslaugų teikėjas ir atstovas: Cody Peter, DMCA-1083412.",
+  "social_description": "Paskirtojo atstovo kontaktiniai duomenys ir gairės, kaip išsiųsti pranešimą apie autorių teisių pažeidimą, susijusį su ByteWave.",
+  "schema_description": "Paskirtojo atstovo kontaktiniai duomenys pranešimams apie autorių teisių pažeidimus, susijusius su ByteWave.",
+  "image_alt": "Socialinių tinklų peržiūros vaizdas su ByteWave prekės ženklu",
+  "heading": "Autorių teisės ir DMCA kontaktai",
+  "updated_label": "Puslapis atnaujintas",
+  "updated_display": "2026 m. lapkričio 23 d.",
+  "intro": "Rašytinius pranešimus apie tariamus autorių teisių pažeidimus, susijusius su ByteWave turiniu, siųskite toliau nurodytam paskirtajam atstovui.",
+  "agent_heading": "Registruotas paslaugų teikėjas ir paskirtasis atstovas",
+  "labels": {
+    "service_provider": "Paslaugų teikėjas:",
+    "designated_agent": "Paskirtasis atstovas:",
+    "agent_organization": "Atstovo organizacija:",
+    "mailing_address": "Paslaugų teikėjo ir atstovo pašto adresas:",
+    "phone": "Telefonas:",
+    "email": "El. paštas:",
+    "registration_number": "Registracijos numeris:"
+  },
+  "country": "Jungtinės Amerikos Valstijos",
+  "registration_text": "Registracija įrašyta vardu Cody Peter. Jos galite ieškoti <a href=\"https://www.copyright.gov/dmca-directory/\">JAV Autorių teisių biuro paskirtųjų atstovų kataloge</a>.",
+  "notice_heading": "Ką įtraukti į pranešimą",
+  "notice_intro": "Autorių teisių biuro gairėse aprašomas rašytinio DMCA pranešimo turinys:",
+  "notice_items": [
+    "Autorių teisių turėtojo arba įgalioto atstovo fizinis arba elektroninis parašas.",
+    "Autorių teisių saugomo kūrinio identifikavimas arba reprezentatyvus kūrinių sąrašas, kai vienas pranešimas apima kelis kūrinius vienoje interneto svetainėje.",
+    "Medžiagos, kurią norite pašalinti arba prie kurios norite užblokuoti prieigą, identifikavimas, pateikiant pakankamai informacijos jai surasti. Įtraukite tiesioginę nuorodą į ByteWave įrašą arba kitus konkrečius identifikavimo duomenis.",
+    "Jūsų kontaktiniai duomenys, įskaitant adresą, telefono numerį ir el. pašto adresą, jei toks yra.",
+    "Pareiškimas, kad sąžiningai manote, jog naudojimo neleido autorių teisių turėtojas, jo atstovas ar įstatymas.",
+    "Pareiškimas, kad pranešime pateikta informacija yra tiksli, ir, gresiant atsakomybei už melagingą priesaiką, kad esate įgaliotas veikti išimtinės teisės, kuri tariamai pažeista, turėtojo vardu."
+  ],
+  "notice_sources": "Įstatyme nustatytus reikalavimus žr. <a href=\"https://www.copyright.gov/dmca-directory/\">Autorių teisių biuro pranešimų gairėse</a> ir <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

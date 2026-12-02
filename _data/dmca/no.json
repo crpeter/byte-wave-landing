@@ -1,0 +1,34 @@
+{
+  "seo_title": "Opphavsrett og DMCA-kontakt",
+  "description": "Kontakt ByteWaves utpekte representant for varsler om opphavsrettskrenkelser. Registrert tjenesteleverandør og representant: Cody Peter, DMCA-1083412.",
+  "social_description": "Kontaktinformasjon til den utpekte representanten og veiledning for å sende et varsel om opphavsrettskrenkelse som gjelder ByteWave.",
+  "schema_description": "Kontaktinformasjon til den utpekte representanten for varsler om opphavsrettskrenkelser som gjelder ByteWave.",
+  "image_alt": "Forhåndsvisning for sosiale medier med ByteWaves profil",
+  "heading": "Opphavsrett og DMCA-kontakt",
+  "updated_label": "Siden oppdatert",
+  "updated_display": "23. november 2026",
+  "intro": "Send skriftlige varsler om påståtte opphavsrettskrenkelser knyttet til innhold på ByteWave til den utpekte representanten nedenfor.",
+  "agent_heading": "Registrert tjenesteleverandør og utpekt representant",
+  "labels": {
+    "service_provider": "Tjenesteleverandør:",
+    "designated_agent": "Utpekt representant:",
+    "agent_organization": "Representantens organisasjon:",
+    "mailing_address": "Tjenesteleverandørens og representantens postadresse:",
+    "phone": "Telefon:",
+    "email": "E-post:",
+    "registration_number": "Registreringsnummer:"
+  },
+  "country": "USA",
+  "registration_text": "Registreringen står i navnet Cody Peter. Du kan søke etter den i <a href=\"https://www.copyright.gov/dmca-directory/\">det amerikanske opphavsrettskontorets register over utpekte representanter</a>.",
+  "notice_heading": "Hva et varsel skal inneholde",
+  "notice_intro": "Opphavsrettskontorets veiledning beskriver innholdet i et skriftlig DMCA-varsel:",
+  "notice_items": [
+    "En fysisk eller elektronisk underskrift fra opphavsrettsinnehaveren eller en autorisert representant.",
+    "Identifikasjon av det opphavsrettsbeskyttede verket, eller en representativ liste når ett varsel omfatter flere verk på ett og samme nettsted.",
+    "Identifikasjon av materialet du vil ha fjernet eller tilgangen til sperret, med nok informasjon til å finne det. Ta med en direkte lenke til ByteWave-innlegget eller andre konkrete identifikasjonsopplysninger.",
+    "Kontaktinformasjonen din, inkludert adresse, telefonnummer og e-postadresse hvis en slik finnes.",
+    "En erklæring om at du i god tro mener at bruken ikke er godkjent av opphavsrettsinnehaveren, dennes representant eller loven.",
+    "En erklæring om at opplysningene i varselet er korrekte, og, under straffansvar for falsk forklaring under ed, at du er autorisert til å opptre på vegne av innehaveren av eneretten som angivelig er krenket."
+  ],
+  "notice_sources": "Se <a href=\"https://www.copyright.gov/dmca-directory/\">opphavsrettskontorets veiledning om varsler</a> og <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> for de lovbestemte kravene."
+}

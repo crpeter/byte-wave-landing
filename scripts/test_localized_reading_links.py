@@ -54,11 +54,11 @@ def check_detection():
     french = ReadingPage('''<html lang="fr">
       <nav><a href="/tutorials/example/" hreflang="en">English</a></nav>
       <article><a href="/fr/guide/">Local guide</a>
-      <a href="/dmca.html" hreflang="en">English-only policy</a>
+      <a href="/english-only.html" hreflang="en">English-only resource</a>
       <a href="https://example.org/tutorials/example/">Source</a>
       <a href="#section">Section</a></article>''')
     pages = {BASE + '/tutorials/example/': english, BASE + '/fr/article.html': french,
-             BASE + '/dmca.html': ReadingPage('<html lang="en">')}
+             BASE + '/english-only.html': ReadingPage('<html lang="en">')}
     assert not stale_links(pages), 'Keep language menus, citations and genuine fallbacks'
     french.reading_links.extend(['/tutorials/example/', BASE + '/tutorials/example/?from=article#step'])
     assert stale_links(pages) == [

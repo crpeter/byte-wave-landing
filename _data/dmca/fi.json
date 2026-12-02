@@ -1,0 +1,34 @@
+{
+  "seo_title": "Tekijänoikeus ja DMCA-yhteystiedot",
+  "description": "Ota tekijänoikeusloukkausilmoituksissa yhteyttä ByteWaven nimettyyn edustajaan. Rekisteröity palveluntarjoaja ja edustaja: Cody Peter, DMCA-1083412.",
+  "social_description": "Nimetyn edustajan yhteystiedot ja ohjeet ByteWavea koskevan tekijänoikeusloukkausilmoituksen lähettämiseen.",
+  "schema_description": "Nimetyn edustajan yhteystiedot ByteWavea koskevia tekijänoikeusloukkausilmoituksia varten.",
+  "image_alt": "ByteWaven brändin mukainen sosiaalisen median esikatselukuva",
+  "heading": "Tekijänoikeus ja DMCA-yhteystiedot",
+  "updated_label": "Sivu päivitetty",
+  "updated_display": "23. marraskuuta 2026",
+  "intro": "Lähetä ByteWavessa olevaan sisältöön liittyviä väitettyjä tekijänoikeusloukkauksia koskevat kirjalliset ilmoitukset alla nimetylle edustajalle.",
+  "agent_heading": "Rekisteröity palveluntarjoaja ja nimetty edustaja",
+  "labels": {
+    "service_provider": "Palveluntarjoaja:",
+    "designated_agent": "Nimetty edustaja:",
+    "agent_organization": "Edustajan organisaatio:",
+    "mailing_address": "Palveluntarjoajan ja edustajan postiosoite:",
+    "phone": "Puhelin:",
+    "email": "Sähköposti:",
+    "registration_number": "Rekisteröintinumero:"
+  },
+  "country": "Yhdysvallat",
+  "registration_text": "Rekisteröinti on nimellä Cody Peter. Voit etsiä rekisteröintiä <a href=\"https://www.copyright.gov/dmca-directory/\">Yhdysvaltain tekijänoikeusviraston nimettyjen edustajien hakemistosta</a>.",
+  "notice_heading": "Mitä ilmoitukseen tulee sisällyttää",
+  "notice_intro": "Tekijänoikeusviraston ohjeissa kuvataan kirjallisen DMCA-ilmoituksen sisältö:",
+  "notice_items": [
+    "Tekijänoikeuden haltijan tai valtuutetun edustajan käsin tehty tai sähköinen allekirjoitus.",
+    "Tekijänoikeudella suojatun teoksen yksilöinti tai edustava luettelo, jos yksi ilmoitus koskee useita samalla verkkosivustolla olevia teoksia.",
+    "Sen aineiston yksilöinti, jonka haluat poistettavan tai johon pääsyn haluat estettävän, sekä riittävät tiedot aineiston löytämiseksi. Liitä mukaan suora linkki ByteWave-julkaisuun tai muut tarkat yksilöintitiedot.",
+    "Yhteystietosi, mukaan lukien osoite, puhelinnumero ja sähköpostiosoite, jos sellainen on käytettävissä.",
+    "Vakuutus siitä, että uskot vilpittömässä mielessä, ettei tekijänoikeuden haltija, tämän edustaja tai laki ole sallinut käyttöä.",
+    "Vakuutus siitä, että ilmoituksen tiedot ovat paikkansapitäviä, ja väärästä valasta seuraavan rangaistuksen uhalla annettu vakuutus siitä, että sinulla on valtuudet toimia sen yksinoikeuden haltijan puolesta, jonka oikeutta väitetään loukatun."
+  ],
+  "notice_sources": "Katso lakisääteiset vaatimukset <a href=\"https://www.copyright.gov/dmca-directory/\">tekijänoikeusviraston ilmoitusohjeista</a> ja säännöksestä <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

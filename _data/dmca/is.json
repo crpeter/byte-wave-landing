@@ -1,0 +1,34 @@
+{
+  "seo_title": "Höfundaréttur og tengiliður vegna DMCA",
+  "description": "Hafðu samband við tilnefndan umboðsmann ByteWave vegna tilkynninga um höfundaréttarbrot. Skráður þjónustuveitandi og umboðsmaður: Cody Peter, DMCA-1083412.",
+  "social_description": "Samskiptaupplýsingar tilnefnds umboðsmanns og leiðbeiningar um hvernig senda má tilkynningu um höfundaréttarbrot sem varðar ByteWave.",
+  "schema_description": "Samskiptaupplýsingar tilnefnds umboðsmanns vegna tilkynninga um höfundaréttarbrot sem varða ByteWave.",
+  "image_alt": "Forskoðun fyrir samfélagsmiðla með auðkenni ByteWave",
+  "heading": "Höfundaréttur og tengiliður vegna DMCA",
+  "updated_label": "Síðan uppfærð",
+  "updated_display": "23. nóvember 2026",
+  "intro": "Sendu skriflegar tilkynningar um meint höfundaréttarbrot vegna efnis á ByteWave til tilnefnda umboðsmannsins hér að neðan.",
+  "agent_heading": "Skráður þjónustuveitandi og tilnefndur umboðsmaður",
+  "labels": {
+    "service_provider": "Þjónustuveitandi:",
+    "designated_agent": "Tilnefndur umboðsmaður:",
+    "agent_organization": "Fyrirtæki eða stofnun umboðsmanns:",
+    "mailing_address": "Póstfang þjónustuveitanda og umboðsmanns:",
+    "phone": "Sími:",
+    "email": "Netfang:",
+    "registration_number": "Skráningarnúmer:"
+  },
+  "country": "Bandaríkin",
+  "registration_text": "Skráningin er undir nafninu Cody Peter. Hægt er að leita að henni í <a href=\"https://www.copyright.gov/dmca-directory/\">skrá bandarísku höfundaréttarskrifstofunnar yfir tilnefnda umboðsmenn</a>.",
+  "notice_heading": "Hvað á að koma fram í tilkynningu",
+  "notice_intro": "Leiðbeiningar höfundaréttarskrifstofunnar lýsa því hvað skrifleg DMCA-tilkynning á að innihalda:",
+  "notice_items": [
+    "Handskrifuð eða rafræn undirskrift höfundaréttareiganda eða viðurkennds umboðsmanns hans.",
+    "Auðkenning höfundarvarða verksins eða dæmigerður listi yfir verkin þegar ein tilkynning nær til margra verka á sama vefsvæði.",
+    "Auðkenning þess efnis sem þú vilt að verði fjarlægt eða aðgangur að því lokaður, ásamt nægum upplýsingum til að finna það. Láttu fylgja beinan tengil á færsluna á ByteWave eða aðrar nákvæmar upplýsingar sem auðkenna efnið.",
+    "Samskiptaupplýsingar þínar, þar á meðal heimilisfang, símanúmer og netfang ef það er tiltækt.",
+    "Yfirlýsing um að þú teljir í góðri trú að notkunin sé ekki heimiluð af höfundaréttareiganda, umboðsmanni hans eða lögum.",
+    "Yfirlýsing um að upplýsingarnar í tilkynningunni séu réttar og, að viðlagðri refsingu fyrir meinsæri, að þú hafir heimild til að koma fram fyrir hönd handhafa þess einkaréttar sem meint brot beinist að."
+  ],
+  "notice_sources": "Sjá <a href=\"https://www.copyright.gov/dmca-directory/\">leiðbeiningar höfundaréttarskrifstofunnar um tilkynningar</a> og <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> um lagaskilyrðin."
+}

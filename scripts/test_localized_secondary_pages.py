@@ -580,3 +580,6 @@ check_expanded_blog_hubs()
 
 from test_localized_reading_links import main as check_localized_reading_links
 check_localized_reading_links()
+
+from test_localized_dmca import main as check_localized_dmca
+check_localized_dmca()

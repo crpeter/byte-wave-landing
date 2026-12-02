@@ -1,0 +1,34 @@
+{
+  "seo_title": "著作權與 DMCA 聯絡資訊",
+  "description": "如需提交著作權侵權通知，請聯絡 ByteWave 的指定代理人。已登記的服務提供者與代理人：Cody Peter，DMCA-1083412。",
+  "social_description": "ByteWave 指定代理人的聯絡資訊，以及提交與 ByteWave 有關的著作權侵權通知之指引。",
+  "schema_description": "接收與 ByteWave 有關的著作權侵權通知之指定代理人聯絡資訊。",
+  "image_alt": "ByteWave 品牌社群分享預覽圖",
+  "heading": "著作權與 DMCA 聯絡資訊",
+  "updated_label": "頁面更新日期",
+  "updated_display": "2026年11月23日",
+  "intro": "如主張 ByteWave 上的內容侵犯著作權，請將書面通知寄送給下列指定代理人。",
+  "agent_heading": "已登記的服務提供者與指定代理人",
+  "labels": {
+    "service_provider": "服務提供者：",
+    "designated_agent": "指定代理人：",
+    "agent_organization": "代理人所屬組織：",
+    "mailing_address": "服務提供者與代理人的郵寄地址：",
+    "phone": "電話：",
+    "email": "電子郵件：",
+    "registration_number": "登記編號："
+  },
+  "country": "美國",
+  "registration_text": "此登記列於 Cody Peter 名下。您可以在<a href=\"https://www.copyright.gov/dmca-directory/\">美國著作權局的指定代理人名錄</a>中搜尋此登記。",
+  "notice_heading": "通知應包含哪些內容",
+  "notice_intro": "美國著作權局的指引列出書面 DMCA 通知的組成要件：",
+  "notice_items": [
+    "著作權人或獲授權代表的親筆簽名或電子簽名。",
+    "可識別受著作權保護作品的資訊；如果一份通知涵蓋同一網站上的多件作品，則應提供具代表性的作品清單。",
+    "可識別您希望移除或停用存取之素材的資訊，以及足以找到該素材的資訊。請附上 ByteWave 貼文的直接連結或其他具體識別資料。",
+    "您的聯絡資訊，包括地址、電話號碼，以及電子郵件地址（如有）。",
+    "聲明您基於善意相信，該使用未獲著作權人、其代理人或法律授權。",
+    "聲明通知內容正確，並在偽證須受處罰的前提下聲明，您有權代表據稱受到侵害之專有權利的權利人行事。"
+  ],
+  "notice_sources": "法定要求請參閱<a href=\"https://www.copyright.gov/dmca-directory/\">美國著作權局的通知指引</a>及 <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>。"
+}

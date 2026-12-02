@@ -1,0 +1,34 @@
+{
+  "seo_title": "Avtorske pravice in kontakt za DMCA",
+  "description": "Za obvestila o kršitvah avtorskih pravic se obrnite na imenovanega zastopnika ByteWave. Registrirani ponudnik storitev in zastopnik: Cody Peter, DMCA-1083412.",
+  "social_description": "Kontaktni podatki imenovanega zastopnika in navodila za pošiljanje obvestila o kršitvi avtorskih pravic v zvezi z ByteWave.",
+  "schema_description": "Kontaktni podatki imenovanega zastopnika za obvestila o kršitvah avtorskih pravic v zvezi z ByteWave.",
+  "image_alt": "Predogled z znamko ByteWave za družbena omrežja",
+  "heading": "Avtorske pravice in kontakt za DMCA",
+  "updated_label": "Stran posodobljena",
+  "updated_display": "23. novembra 2026",
+  "intro": "Pisna obvestila o domnevni kršitvi avtorskih pravic v zvezi z vsebino na ByteWave pošljite spodaj navedenemu imenovanemu zastopniku.",
+  "agent_heading": "Registrirani ponudnik storitev in imenovani zastopnik",
+  "labels": {
+    "service_provider": "Ponudnik storitev:",
+    "designated_agent": "Imenovani zastopnik:",
+    "agent_organization": "Organizacija zastopnika:",
+    "mailing_address": "Poštni naslov ponudnika storitev in zastopnika:",
+    "phone": "Telefon:",
+    "email": "E-pošta:",
+    "registration_number": "Registrska številka:"
+  },
+  "country": "Združene države Amerike",
+  "registration_text": "Registracija je navedena pod imenom Cody Peter. Poiščete jo lahko v <a href=\"https://www.copyright.gov/dmca-directory/\">imeniku imenovanih zastopnikov Urada ZDA za avtorske pravice</a>.",
+  "notice_heading": "Kaj vključiti v obvestilo",
+  "notice_intro": "Smernice Urada za avtorske pravice opisujejo sestavine pisnega obvestila po zakonu DMCA:",
+  "notice_items": [
+    "Lastnoročni ali elektronski podpis imetnika avtorske pravice ali pooblaščenega zastopnika.",
+    "Opredelitev avtorsko varovanega dela ali reprezentativen seznam, kadar eno obvestilo zajema več del na istem spletnem mestu.",
+    "Opredelitev gradiva, ki ga želite odstraniti ali do katerega želite onemogočiti dostop, z dovolj podatki, da ga je mogoče najti. Vključite neposredno povezavo do objave na ByteWave ali druge konkretne podatke za prepoznavo.",
+    "Svoje kontaktne podatke, vključno z naslovom, telefonsko številko in e-poštnim naslovom, če je na voljo.",
+    "Izjavo, da v dobri veri menite, da uporabe ni dovolil imetnik avtorske pravice, njegov zastopnik ali zakon.",
+    "Izjavo, da je obvestilo točno in, pod zagroženo kaznijo za krivo prisego, da ste pooblaščeni za delovanje v imenu imetnika izključne pravice, ki je bila domnevno kršena."
+  ],
+  "notice_sources": "Zakonske zahteve najdete v <a href=\"https://www.copyright.gov/dmca-directory/\">navodilih Urada za avtorske pravice o obvestilih</a> in v <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

@@ -1,0 +1,92 @@
+{%- assign locale_pages = site.pages | where: 'lang', page.lang -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign d = site.data.dmca[page.lang] -%}
+{%- assign home = locale_pages | where: 'translation_key', 'home' | first -%}
+{%- assign variants = site.pages | where: 'translation_key', 'dmca' | sort: 'lang' -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}"{% if page.lang == 'ar' %} dir="rtl"{% endif %}>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ d.seo_title | escape }} - ByteWave</title>
+  <meta name="description" content="{{ d.description | escape }}">
+  {% include localized-alternates.html %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ByteWave">
+  <meta property="og:title" content="{{ d.seo_title | escape }} - ByteWave">
+  <meta property="og:description" content="{{ d.social_description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+  <meta property="og:image" content="https://bytewaveai.com/assets/og-image.jpg">
+  <meta property="og:image:alt" content="{{ d.image_alt | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ d.seo_title | escape }} - ByteWave">
+  <meta name="twitter:description" content="{{ d.social_description | escape }}">
+  <meta name="twitter:image" content="https://bytewaveai.com/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="{{ d.image_alt | escape }}">
+  <link rel="icon" href="/favicon-48x48.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css?v=ce82222fd12b">
+  <style>
+    main { max-width: 850px; margin: auto; padding: 3rem 1.5rem; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: .5rem 0 1rem; }
+    h2 { margin: 2.5rem 0 1rem; line-height: 1.3; }
+    p, li { line-height: 1.7; }
+    p { margin: 1rem 0; }
+    li + li { margin-top: .75rem; }
+    address { font-style: normal; overflow-wrap: anywhere; }
+    .agent-contact { padding: 1.5rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+    .meta { color: var(--text-muted); font-size: .9rem; }
+  </style>
+  {% include localized-nav-styles.html %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": {{ d.seo_title | append: ' - ByteWave' | jsonify }},
+    "description": {{ d.schema_description | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "inLanguage": {{ page.lang | jsonify }},
+    "dateModified": {{ page.last_modified_at | jsonify }},
+    "publisher": {"@type": "Organization", "name": "ByteWave", "url": "https://bytewaveai.com/"}
+  }
+  </script>
+</head>
+<body class="site-page site-editorial">
+{% include localized-nav.html pages=locale_pages %}
+<main id="main">
+  <article>
+    <h1>{{ d.heading | escape }}</h1>
+    <p class="meta">{{ d.updated_label | escape }} <time datetime="{{ page.last_modified_at }}">{{ d.updated_display | escape }}</time></p>
+    <p>{{ d.intro | escape }}</p>
+
+    <h2 id="designated-agent">{{ d.agent_heading | escape }}</h2>
+    <div class="agent-contact">
+      <p><strong>{{ d.labels.service_provider | escape }}</strong> <bdi dir="ltr">Cody Peter</bdi><br>
+      <strong>{{ d.labels.designated_agent | escape }}</strong> <bdi dir="ltr">Cody Peter</bdi><br>
+      <strong>{{ d.labels.agent_organization | escape }}</strong> <bdi dir="ltr">Cody Peter</bdi></p>
+      <address>
+        <strong>{{ d.labels.mailing_address | escape }}</strong><br>
+        <bdi dir="ltr">910 Tryon Hill Dr</bdi><br>
+        <bdi dir="ltr">Unit 300</bdi><br>
+        <bdi dir="ltr">Raleigh, NC 27603</bdi><br>
+        {{ d.country | escape }}
+      </address>
+      <p><strong>{{ d.labels.phone | escape }}</strong> <a href="tel:+16128025259"><bdi dir="ltr">(612) 802-5259</bdi></a><br>
+      <strong>{{ d.labels.email | escape }}</strong> <a href="mailto:peter.cody14@gmail.com"><bdi dir="ltr">peter.cody14@gmail.com</bdi></a></p>
+      <p><strong>{{ d.labels.registration_number | escape }}</strong> <bdi dir="ltr">DMCA-1083412</bdi></p>
+    </div>
+    <p>{{ d.registration_text }}</p>
+
+    <h2 id="notice">{{ d.notice_heading | escape }}</h2>
+    <p>{{ d.notice_intro | escape }}</p>
+    <ol>
+      {% for item in d.notice_items %}<li>{{ item | escape }}</li>
+      {% endfor %}
+    </ol>
+    <p>{{ d.notice_sources }}</p>
+  </article>
+</main>
+{% include localized-footer.html pages=locale_pages %}
+<script src="/assets/js/site-nav.js?v=20261115i18n" defer></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "seo_title": "著作権・DMCAに関する連絡先",
+  "description": "著作権侵害の通知は、ByteWaveの指定代理人にご連絡ください。登録済みサービス提供者および代理人：Cody Peter、DMCA-1083412。",
+  "social_description": "ByteWaveに関する著作権侵害通知の送付先となる指定代理人の連絡先と、通知の送り方のご案内。",
+  "schema_description": "ByteWaveに関する著作権侵害通知を受け付ける指定代理人の連絡先。",
+  "image_alt": "ByteWaveブランドのソーシャル共有用プレビュー",
+  "heading": "著作権・DMCAに関する連絡先",
+  "updated_label": "ページ更新日",
+  "updated_display": "2026年11月23日",
+  "intro": "ByteWave上のコンテンツに関する著作権侵害の申し立ては、以下の指定代理人宛てに書面で通知してください。",
+  "agent_heading": "登録済みサービス提供者および指定代理人",
+  "labels": {
+    "service_provider": "サービス提供者：",
+    "designated_agent": "指定代理人：",
+    "agent_organization": "代理人の所属組織：",
+    "mailing_address": "サービス提供者および代理人の郵送先住所：",
+    "phone": "電話：",
+    "email": "メール：",
+    "registration_number": "登録番号："
+  },
+  "country": "アメリカ合衆国",
+  "registration_text": "Cody Peterの名義で登録されています。<a href=\"https://www.copyright.gov/dmca-directory/\">米国著作権局の指定代理人ディレクトリ</a>で登録情報を検索できます。",
+  "notice_heading": "通知に含める内容",
+  "notice_intro": "米国著作権局の案内では、書面によるDMCA通知に含める事項として、次の内容が示されています。",
+  "notice_items": [
+    "著作権者または権限を付与された代理人による自筆署名または電子署名。",
+    "著作物を特定する情報。1件の通知で単一のオンラインサイト上の複数の著作物を対象とする場合は、それらの著作物の代表的な一覧。",
+    "削除またはアクセスの無効化を求める素材を特定する情報と、その所在を確認するのに十分な情報。ByteWaveの投稿への直接リンク、またはその他の具体的な識別情報を含めてください。",
+    "住所、電話番号、および利用可能な場合はメールアドレスを含む、ご自身の連絡先。",
+    "その使用が著作権者、その代理人、または法律によって許可されていないと誠実に信じている旨の声明。",
+    "通知の内容が正確である旨の声明、および偽証の場合は処罰されることを承知のうえで、侵害されたと申し立てる排他的権利の保有者を代理して行動する権限がある旨の声明。"
+  ],
+  "notice_sources": "法定要件については、<a href=\"https://www.copyright.gov/dmca-directory/\">米国著作権局の通知に関する案内</a>および<a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>をご参照ください。"
+}

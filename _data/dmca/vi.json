@@ -1,0 +1,34 @@
+{
+  "seo_title": "Liên hệ về bản quyền và DMCA",
+  "description": "Liên hệ với đại diện được chỉ định của ByteWave để gửi thông báo vi phạm bản quyền. Nhà cung cấp dịch vụ và đại diện đã đăng ký: Cody Peter, DMCA-1083412.",
+  "social_description": "Thông tin liên hệ của đại diện được chỉ định và hướng dẫn gửi thông báo vi phạm bản quyền liên quan đến ByteWave.",
+  "schema_description": "Thông tin liên hệ của đại diện được chỉ định để tiếp nhận thông báo vi phạm bản quyền liên quan đến ByteWave.",
+  "image_alt": "Hình xem trước khi chia sẻ trên mạng xã hội mang thương hiệu ByteWave",
+  "heading": "Liên hệ về bản quyền và DMCA",
+  "updated_label": "Trang được cập nhật",
+  "updated_display": "23 tháng 11 năm 2026",
+  "intro": "Gửi thông báo bằng văn bản về cáo buộc vi phạm bản quyền đối với nội dung trên ByteWave đến đại diện được chỉ định dưới đây.",
+  "agent_heading": "Nhà cung cấp dịch vụ đã đăng ký và đại diện được chỉ định",
+  "labels": {
+    "service_provider": "Nhà cung cấp dịch vụ:",
+    "designated_agent": "Đại diện được chỉ định:",
+    "agent_organization": "Tổ chức của đại diện:",
+    "mailing_address": "Địa chỉ nhận thư của nhà cung cấp dịch vụ và đại diện:",
+    "phone": "Điện thoại:",
+    "email": "Email:",
+    "registration_number": "Số đăng ký:"
+  },
+  "country": "Hoa Kỳ",
+  "registration_text": "Hồ sơ đăng ký đứng tên Cody Peter. Bạn có thể tìm hồ sơ trong <a href=\"https://www.copyright.gov/dmca-directory/\">danh bạ đại diện được chỉ định của Cơ quan Bản quyền Hoa Kỳ</a>.",
+  "notice_heading": "Nội dung cần có trong thông báo",
+  "notice_intro": "Hướng dẫn của Cơ quan Bản quyền Hoa Kỳ nêu các thành phần của một thông báo DMCA bằng văn bản:",
+  "notice_items": [
+    "Chữ ký viết tay hoặc chữ ký điện tử của chủ sở hữu bản quyền hoặc người đại diện được ủy quyền.",
+    "Thông tin xác định tác phẩm được bảo hộ bản quyền, hoặc danh sách đại diện các tác phẩm nếu một thông báo bao gồm nhiều tác phẩm trên cùng một trang web.",
+    "Thông tin xác định tài liệu mà bạn muốn gỡ bỏ hoặc vô hiệu hóa quyền truy cập, cùng với thông tin đủ để xác định vị trí của tài liệu đó. Hãy cung cấp đường liên kết trực tiếp đến bài đăng trên ByteWave hoặc các chi tiết nhận dạng cụ thể khác.",
+    "Thông tin liên hệ của bạn, bao gồm địa chỉ, số điện thoại và địa chỉ email nếu có.",
+    "Tuyên bố rằng bạn tin một cách thiện chí rằng việc sử dụng đó không được chủ sở hữu bản quyền, đại diện của họ hoặc pháp luật cho phép.",
+    "Tuyên bố rằng thông báo là chính xác và, dưới trách nhiệm chịu hình phạt về tội khai man, rằng bạn được ủy quyền hành động thay mặt chủ sở hữu quyền độc quyền bị cáo buộc là đã bị xâm phạm."
+  ],
+  "notice_sources": "Xem <a href=\"https://www.copyright.gov/dmca-directory/\">hướng dẫn về thông báo của Cơ quan Bản quyền Hoa Kỳ</a> và <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> để biết các yêu cầu theo luật định."
+}

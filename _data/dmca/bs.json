@@ -1,0 +1,34 @@
+{
+  "seo_title": "Autorska prava i kontakt za DMCA",
+  "description": "Obratite se imenovanom zastupniku aplikacije ByteWave za obavijesti o kršenju autorskih prava. Registrirani pružalac usluga i zastupnik: Cody Peter, DMCA-1083412.",
+  "social_description": "Kontakt podaci imenovanog zastupnika i upute za slanje obavijesti o kršenju autorskih prava u vezi s aplikacijom ByteWave.",
+  "schema_description": "Kontakt podaci imenovanog zastupnika za obavijesti o kršenju autorskih prava u vezi s aplikacijom ByteWave.",
+  "image_alt": "Slika s brendom ByteWave za pregled pri dijeljenju na društvenim mrežama",
+  "heading": "Autorska prava i kontakt za DMCA",
+  "updated_label": "Stranica ažurirana",
+  "updated_display": "23. novembra 2026.",
+  "intro": "Pisane obavijesti o navodnom kršenju autorskih prava u vezi sa sadržajem u aplikaciji ByteWave pošaljite imenovanom zastupniku navedenom u nastavku.",
+  "agent_heading": "Registrirani pružalac usluga i imenovani zastupnik",
+  "labels": {
+    "service_provider": "Pružalac usluga:",
+    "designated_agent": "Imenovani zastupnik:",
+    "agent_organization": "Organizacija zastupnika:",
+    "mailing_address": "Poštanska adresa pružaoca usluga i zastupnika:",
+    "phone": "Telefon:",
+    "email": "E-pošta:",
+    "registration_number": "Registracijski broj:"
+  },
+  "country": "Sjedinjene Američke Države",
+  "registration_text": "Registracija je navedena pod imenom Cody Peter. Možete je potražiti u <a href=\"https://www.copyright.gov/dmca-directory/\">imeniku imenovanih zastupnika Ureda za autorska prava SAD-a</a>.",
+  "notice_heading": "Šta uključiti u obavijest",
+  "notice_intro": "Smjernice Ureda za autorska prava opisuju elemente pisane obavijesti prema zakonu DMCA:",
+  "notice_items": [
+    "Vlastoručni ili elektronski potpis nosioca autorskog prava ili ovlaštenog zastupnika.",
+    "Identifikaciju djela zaštićenog autorskim pravom ili reprezentativan spisak ako jedna obavijest obuhvata više djela na jednoj internetskoj stranici.",
+    "Identifikaciju materijala koji želite ukloniti ili kojem želite onemogućiti pristup, uz dovoljno informacija da se materijal pronađe. Uključite direktan link na objavu u aplikaciji ByteWave ili druge konkretne podatke za identifikaciju.",
+    "Vaše kontakt podatke, uključujući adresu, broj telefona i adresu e-pošte ako je dostupna.",
+    "Izjavu da u dobroj vjeri smatrate da upotrebu nije odobrio nosilac autorskog prava, njegov zastupnik ili zakon.",
+    "Izjavu da je obavijest tačna i, pod prijetnjom kazne za krivokletstvo, da ste ovlašteni djelovati u ime nosioca isključivog prava za koje se tvrdi da je prekršeno."
+  ],
+  "notice_sources": "Zakonske zahtjeve pogledajte u <a href=\"https://www.copyright.gov/dmca-directory/\">uputama Ureda za autorska prava o obavijestima</a> i u <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}
