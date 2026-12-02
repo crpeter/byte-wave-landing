@@ -14,8 +14,8 @@ strings; existing locales retain their YAML files.
 Gallery, About, Press, Privacy Policy, and Free Expression / Appeals also cover
 all 40 locale variants. The 23 additional locales include the full source text,
 metadata, gallery descriptions, press copy controls, and policy/appeal details.
-Each additional language has a compact blog index with complete translations
-of all 81 English blog articles.
+Each additional language has a complete blog index with five translated topic
+sections, all 81 translated articles, and six localized tutorial cards.
 The original nine guides cover:
 editing without an account, the airplane-mode editing test, private editing without
 cloud uploads, free video editors without watermarks, free slow-motion editing
@@ -46,11 +46,10 @@ The final ten cover App Store commissions, the free-software manifesto, Gates-fu
 education, Nest support, classroom AI and spelling errors, Meta’s youth-safety
 settlement, the editor-first network strategy, and TikTok child-safety accountability.
 This completes the current English blog article catalogue in all 23 expanded languages.
-The indexes retain their compact layout and an explicit link to the full English archive;
-its topical sections and six tutorial cards are not duplicated in the compact indexes.
-Article and tutorial links stay in the selected language. Links to the full Meta topic
-section retain labelled English destinations because the compact indexes lack that
-section. Language menus and hreflang alternates list only real translations
+The indexes use the shared editorial catalogue and full layout, including the Meta
+topic section and its 20 articles. Article, tutorial, and Meta-section links stay
+in the selected language; the old partial-archive footer shortcut is removed.
+Language menus and hreflang alternates list only real translations
 of the current page. The sitemap discovers the new pages automatically.
 
 The new translations are machine-assisted. Quechua in particular needs
@@ -83,9 +82,9 @@ checks do not certify linguistic or legal equivalence. Source policy and press
 fact dates are retained; page modification dates record the translation update.
 
 Run `python3 scripts/test_expanded_blog_guides.py` after building to check the
-23 compact blog indexes and 1863 translated articles. It checks source-complete
+23 complete blog indexes and 1863 translated articles. It checks source-complete
 article structure, preserved source dates and product links, same-language
-navigation and related reading, labelled English fallbacks, reciprocal language
+navigation, related reading and topic destinations, reciprocal language
 alternates, and Arabic RTL. Slow-motion checks also retain all five steps, frame-rate
 examples, and links to the localized FRC tutorial and watermark-free guide.
 Privacy checks preserve source citations, localized metadata/C2PA tutorial links,
@@ -123,9 +122,8 @@ It also checks homepage and related-guide links to the new translations.
 Run `python3 scripts/test_expanded_muse_batch.py` after building for the
 230 Meta/Muse privacy translations. It checks complete source structure and
 citations, original dates, numerical facts, incident anchors and incoming links.
-Links to the full Meta topic section retain a labelled English destination because
-the compact indexes do not contain that section. These structural checks do
-not certify translation quality.
+Links to the Meta topic section now resolve within the same language. These
+structural checks do not certify translation quality.
 
 Run `python3 scripts/test_expanded_control_batch.py` after building for the
 230 platform-control translations. It checks complete source structure and citations,
@@ -146,3 +144,12 @@ English spelling examples. It verifies all 81 English blog articles are present
 in each expanded language and no article links still fall back to English.
 The 138 existing related-reading pages now link to the final translated articles.
 Native-speaker review remains pending, especially for Quechua.
+
+Run `python3 scripts/test_expanded_blog_hubs.py` after building to check the
+23 complete blog indexes: five topic sections and 87 ordered cards per language
+(81 articles and six tutorials). Tutorial titles and summaries reuse the existing
+localized tutorial-hub copy. The check covers all 92 incoming Meta-section links,
+localized topic labels, complete metadata, source card order, live fragment targets,
+and removal of the old English-archive footer shortcut. Blog index modification
+dates record this substantive expansion; article publication and update dates remain
+unchanged. Native-speaker review of the new hub copy remains pending.

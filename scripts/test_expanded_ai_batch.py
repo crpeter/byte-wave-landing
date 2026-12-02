@@ -74,10 +74,8 @@ def main():
                 if parts.fragment:
                     assert parts.fragment in Structure(target.read_text()).ids, (lang, slug, href, 'missing anchor')
             if '/blog/#meta-record' in source.links:
-                # Partial indexes do not yet have the full Meta topic section.
-                assert 'href="/blog/#meta-record" hreflang="en"' in raw, (lang, slug, 'English topic fallback')
-                assert f'href="/{lang}/blog/#meta-record"' not in raw, (lang, slug, 'nonexistent localized topic')
-                assert re.search(r'href="/blog/#meta-record"[^>]*>.*?</a>\s*<small lang="en">\(English\)</small>', raw, re.S), (lang, slug, 'unlabelled topic fallback')
+                assert f'href="/{lang}/blog/#meta-record"' in raw, (lang, slug, 'missing local topic link')
+                assert 'href="/blog/#meta-record"' not in raw, (lang, slug, 'stale English topic link')
     incoming = {
         'anthropic-tegmark-democratic-control': ('anthropic-claude-public-trust',),
         'tools-newsrooms-check-ai-generated-media': ('chatgpt-fake-artist-signatures',),
