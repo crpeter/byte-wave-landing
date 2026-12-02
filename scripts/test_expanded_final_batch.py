@@ -74,10 +74,8 @@ def main():
                 if parts.fragment:
                     assert parts.fragment in Structure(target.read_text()).ids, (lang, slug, href, 'missing anchor')
             if '/blog/#meta-record' in source.links:
-                # Partial indexes do not yet have the full Meta topic section.
-                assert 'href="/blog/#meta-record" hreflang="en"' in raw, (lang, slug, 'English topic fallback')
-                assert f'href="/{lang}/blog/#meta-record"' not in raw, (lang, slug, 'nonexistent localized topic')
-                assert re.search(r'href="/blog/#meta-record"[^>]*>.*?</a>\s*<small lang="en">\(English\)</small>', raw, re.S), (lang, slug, 'unlabelled topic fallback')
+                assert f'href="/{lang}/blog/#meta-record"' in raw, (lang, slug, 'missing local topic link')
+                assert 'href="/blog/#meta-record"' not in raw, (lang, slug, 'stale English topic link')
     incoming = {'how-bytewave-feed-works-without-server-watch-history': ('meta-settlement-youth-safety-social-media-design',), 'offline-video-editor-airplane-mode-test': ('google-nest-cloud-features-end-support',), 'ai-investment-oracle-fed-hedge-fund-risk': ('free-software-movement-2.0',), 'google-schools-ai-search-access': ('keep-ai-out-of-the-classroom',), 'anthropic-tegmark-democratic-control': ('free-software-movement-2.0',), 'meta-25-billion-privacy-judgment': ('meta-settlement-youth-safety-social-media-design',)}
     for lang in LANGUAGES:
         for source_slug, targets in incoming.items():
@@ -90,7 +88,7 @@ def main():
     expected = {url for url in english_cards if url.startswith('/blog/')}
     for lang in LANGUAGES:
         cards = json.loads((ROOT / '_data/blog_index' / f'{lang}.json').read_text())['cards']
-        assert set(cards) == expected, (lang, 'article catalogue gap')
+        assert {url for url in cards if url.startswith('/blog/')} == expected, (lang, 'article catalogue gap')
         for slug in SLUGS:
             raw = (ROOT / lang / 'blog' / f'{slug}.html').read_text()
             if slug == 'the-ai-teacher-was-wrong':

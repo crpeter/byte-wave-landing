@@ -61,7 +61,8 @@ for lang in sorted(EXPANDED_LOCALES):
         if lang == 'ar': assert 'dir="rtl"' in html.split('<head>')[0], route
         for local_route in ('gallery/', 'about.html', 'press.html', 'privacy.html', 'free-expression.html', 'tutorials/'):
             assert f'/{lang}/{local_route}' in page.footer_links, (lang, route, local_route)
-        assert '/blog/' in page.footer_links, (lang, route, 'blog fallback')
+        assert f'/{lang}/blog/' in page.footer_links, (lang, route, 'local blog link')
+        assert '/blog/' not in page.footer_links, (lang, route, 'obsolete English archive shortcut')
         main = re.search(r'<main\b[^>]*>(.*?)</main>', html, re.S).group(1)
         visible = VisibleText(); visible.feed(main)
         text = normalized(' '.join(visible.text))

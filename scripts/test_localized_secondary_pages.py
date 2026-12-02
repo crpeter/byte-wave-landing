@@ -574,3 +574,6 @@ check_expanded_ai_batch()
 
 from test_expanded_final_batch import main as check_expanded_final_batch
 check_expanded_final_batch()
+
+from test_expanded_blog_hubs import main as check_expanded_blog_hubs
+check_expanded_blog_hubs()

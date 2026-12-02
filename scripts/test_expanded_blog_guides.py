@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check complete blog article coverage in the compact expanded-language indexes."""
+"""Check article coverage and navigation in the expanded-language blog indexes."""
 import json
 import re
 from collections import Counter
@@ -123,23 +123,25 @@ def main():
     for lang in LANGUAGES:
         data = json.loads((SOURCE / '_data/blog_index' / f'{lang}.json').read_text())
         urls = {f'/{lang}/blog/{slug}.html' for slug in (*SLUGS, PRIVATE_SLUG)}
-        assert data['starter'] is True, lang
-        assert set(data['cards']) == {f'/blog/{slug}.html' for slug in (*SLUGS, PRIVATE_SLUG)}, lang
+        assert not data.get('starter'), lang
+        expected_cards = set(json.loads((SOURCE / '_data/blog_index/en.json').read_text())['cards'])
+        assert set(data['cards']) == expected_cards, lang
+        expected_urls = {f'/{lang}{url}' for url in expected_cards}
         index = (SITE / lang / 'blog/index.html').read_text()
         cards = re.findall(r'<a\b[^>]*class="post-card"[^>]*>.*?</a>', index, re.S)
-        assert len(cards) == len(SLUGS) + 1, (lang, 'blank or extra archive cards')
-        assert {Article(card).links[0]['href'] for card in cards} == urls, lang
+        assert len(cards) == len(expected_cards), (lang, 'blank or extra archive cards')
+        assert {Article(card).links[0]['href'] for card in cards} == expected_urls, lang
         assert all(f'hreflang="{lang}"' in card for card in cards), lang
         for card in cards:
             assert re.search(r'<h3>\S.*?</h3>', card, re.S), lang
             assert re.search(r'<p>\S.*?</p>', card, re.S), lang
-        assert data['all_articles_label'] in index and 'href="/blog/" hreflang="en"' in index, lang
+        assert 'href="/blog/" hreflang="en"' not in index, (lang, 'obsolete English archive shortcut')
         assert f'href="/{lang}/tutorials/"' in index, lang
         assert '{{' not in index and '{%' not in index, lang
         for relative in ['index.html', 'tutorials/check-c2pa-content-credentials/index.html']:
             raw = (SITE / lang / relative).read_text()
             assert f'href="/{lang}/blog/"' in raw, (lang, relative, 'local blog navigation')
-            assert data['all_articles_label'] in raw and 'href="/blog/" hreflang="en"' in raw, (lang, relative, 'English archive access')
+            assert 'href="/blog/" hreflang="en"' not in raw, (lang, relative, 'obsolete English archive shortcut')
             # The new index must not redirect links to untranslated articles.
             for link in Article(raw).links:
                 href = link.get('href', '')
@@ -267,7 +269,7 @@ def main():
         if lang == 'ar':
             assert 'dir="rtl"' in guide.split('<head>')[0], 'Arabic private guide'
             assert 'dir="rtl"' in index.split('<head>')[0], 'Arabic blog index'
-    print(f'Validated {len(LANGUAGES)} compact blog indexes and {len(LANGUAGES)*(len(SLUGS)+1)} complete articles, links, dates and RTL.')
+    print(f'Validated {len(LANGUAGES)} complete blog indexes and {len(LANGUAGES)*(len(SLUGS)+1)} complete articles, links, dates and RTL.')
 
 
 if __name__ == '__main__':

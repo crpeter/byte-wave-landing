@@ -1,10 +1,8 @@
 {
-  "starter": true,
-  "seo": "មគ្គុទ្ទេសក៍កាត់តវីដេអូដោយមិនបាច់មានគណនី",
-  "description": "កាត់តវីដេអូលើ iPhone ដោយមិនបាច់មានគណនី និងសាកល្បង ByteWave ដោយគ្មានអ៊ីនធឺណិត។",
-  "subtitle": "កាត់តនៅលើឧបករណ៍របស់អ្នក។ ពិនិត្យមើលអ្វីដែលដំណើរការដោយគ្មានអ៊ីនធឺណិត។",
-  "all_articles_label": "អត្ថបទទាំងអស់ជាភាសាអង់គ្លេស",
-  "disclosure": "អត្ថបទនេះមានអត្ថបទដែលបង្កើតដោយម៉ូដែលភាសា AI (LLM)។",
+  "seo": "មគ្គុទ្ទេសក៍កាត់តវីដេអូ មេឌៀ AI និងឯកជនភាព",
+  "description": "កាត់តវីដេអូ ពិនិត្យប្រភពដើម ការពារឯកជនភាព និងស្វែងយល់អំពីការគ្រប់គ្រងរបស់អ្នកបង្កើតលើស្នាដៃរបស់ខ្លួន។ មគ្គុទ្ទេសក៍ និងទស្សនៈរបស់ ByteWave សម្រាប់ iPhone, iPad និង Mac។",
+  "subtitle": "បង្កើតវីដេអូ។ ពិនិត្យប្រភពដើមរបស់វា។ រក្សារឿងឯកជនរបស់អ្នកឱ្យនៅជាឯកជន។",
+  "disclosure": "អត្ថបទប្លុកមានអត្ថបទដែលបង្កើតដោយម៉ូដែលភាសា AI (LLM)។ បោះពុម្ពផ្សាយដោយ ByteWave។",
   "tags": {
     "guide": "មគ្គុទ្ទេសក៍",
     "offline-editing-guide": "មគ្គុទ្ទេសក៍កាត់តដោយគ្មានអ៊ីនធឺណិត",
@@ -39,339 +37,10 @@
     "platform-accountability-opinion": "ការទទួលខុសត្រូវរបស់វេទិកា និងមតិ",
     "current-analysis": "ការវិភាគបច្ចុប្បន្ន",
     "mission": "បេសកកម្ម",
-    "strategy": "យុទ្ធសាស្ត្រ"
+    "strategy": "យុទ្ធសាស្ត្រ",
+    "bytewave-tutorial": "មេរៀន ByteWave",
+    "provenance-tutorial": "មេរៀនអំពីប្រភពដើម"
   },
-  "card_order": [
-    {
-      "href": "/blog/anthropic-tegmark-democratic-control.html",
-      "tag": "opinion",
-      "brand": "Anthropic",
-      "image": "/assets/brands/anthropic.svg"
-    },
-    {
-      "href": "/blog/google-schools-ai-search-access.html",
-      "tag": "platform-control-opinion",
-      "brand": "Google",
-      "image": "/assets/brands/google.svg"
-    },
-    {
-      "href": "/blog/edit-videos-no-account-iphone.html",
-      "tag": "guide"
-    },
-    {
-      "href": "/blog/offline-video-editor-airplane-mode-test.html",
-      "tag": "offline-editing-guide"
-    },
-    {
-      "href": "/blog/best-video-editor-privacy-no-upload.html",
-      "tag": "privacy",
-      "guide": true
-    },
-    {
-      "href": "/blog/best-free-video-editor-no-watermark.html",
-      "tag": "roundup"
-    },
-    {
-      "href": "/blog/slow-motion-video-iphone-free.html",
-      "tag": "tutorial"
-    },
-    {
-      "href": "/blog/can-photos-videos-reveal-your-address.html",
-      "tag": "privacy-guide"
-    },
-    {
-      "href": "/blog/content-credentials-privacy.html",
-      "tag": "privacy-guide"
-    },
-    {
-      "href": "/blog/does-removing-metadata-remove-ai-labels.html",
-      "tag": "provenance-guide"
-    },
-    {
-      "href": "/blog/no-ai-label-does-not-mean-real.html",
-      "tag": "ai-media"
-    },
-    {
-      "href": "/blog/check-ai-video-without-uploading.html",
-      "tag": "ai-media-guide"
-    },
-    {
-      "href": "/blog/how-to-check-ai-generated-photos-videos.html",
-      "tag": "perspective"
-    },
-    {
-      "href": "/blog/provenance.html",
-      "tag": "provenance"
-    },
-    {
-      "href": "/blog/tools-newsrooms-check-ai-generated-media.html",
-      "tag": "newsroom-guide"
-    },
-    {
-      "href": "/blog/facebook-ai-labels-filters-generated-images.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/when-ai-filters-change-what-happened.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/does-emoji-protect-child-face-facebook.html",
-      "tag": "privacy"
-    },
-    {
-      "href": "/blog/photo-access-ai-privacy-inferences.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/facebook-camera-roll-unposted-photos.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/ai-training-creator-consent.html",
-      "tag": "creator-opinion"
-    },
-    {
-      "href": "/blog/reduce-ai-videos-facebook-feed.html",
-      "tag": "facebook-guide"
-    },
-    {
-      "href": "/blog/reduce-ai-content-tiktok-feed.html",
-      "tag": "tiktok-guide"
-    },
-    {
-      "href": "/blog/tired-of-ai-videos-social-media.html",
-      "tag": "perspective"
-    },
-    {
-      "href": "/blog/youre-not-alone-wanting-less-ai.html",
-      "tag": "ai-choice"
-    },
-    {
-      "href": "/blog/your-feed.html",
-      "tag": "perspective"
-    },
-    {
-      "href": "/blog/how-bytewave-feed-works-without-server-watch-history.html",
-      "tag": "product-documentation"
-    },
-    {
-      "href": "/blog/disable-youtube-ai-remix.html",
-      "tag": "youtube-guide"
-    },
-    {
-      "href": "/blog/turn-off-youtube-automatic-dubbing.html",
-      "tag": "youtube-guide"
-    },
-    {
-      "href": "/blog/google-photos-ai-memories-dont-need-fixing.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/tiktok-ai-avatars-product-ads.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/free-capcut-alternative-2026.html",
-      "tag": "vs-capcut"
-    },
-    {
-      "href": "/blog/capcut-privacy-video-upload.html",
-      "tag": "privacy"
-    },
-    {
-      "href": "/blog/is-capcut-banned-2026.html",
-      "tag": "news"
-    },
-    {
-      "href": "/blog/bytewave-vs-vn-video-editor-2026.html",
-      "tag": "comparison"
-    },
-    {
-      "href": "/blog/video-editing-app-comparison-2026.html",
-      "tag": "comparison"
-    },
-    {
-      "href": "/blog/bytewave-vs-meta-creative-control.html",
-      "tag": "comparison-opinion"
-    },
-    {
-      "href": "/blog/bytewave-advanced-editing-keyframes-translation.html",
-      "tag": "feature-guide"
-    },
-    {
-      "href": "/blog/custom-video-filters-ai-tutorial.html",
-      "tag": "tutorial"
-    },
-    {
-      "href": "/blog/community-filters-bytewave.html",
-      "tag": "new-feature"
-    },
-    {
-      "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
-      "tag": "technical"
-    },
-    {
-      "href": "/blog/meta-muse-ai-privacy-concerns.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/meta-muse-privacy-security.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/meta-muse-privacy-security-incidents.html",
-      "tag": "incident-tracker"
-    },
-    {
-      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/meta-muse-shared-chats-exposed.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/disconnect-meta-muse.html",
-      "tag": "privacy-guide"
-    },
-    {
-      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/meta-25-billion-privacy-judgment.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/meta-no-kings-instagram-suspension.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/meta-technical-errors-political-accounts.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/x-free-speech-account-control.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
-      "tag": "platform-ownership-opinion"
-    },
-    {
-      "href": "/blog/russia-geoblocking-disinformation.html",
-      "tag": "platform-accountability-opinion"
-    },
-    {
-      "href": "/blog/starlink-ukraine-cell-service-trust.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/payment-processors-itch-io-content-control.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
-      "tag": "current-analysis"
-    },
-    {
-      "href": "/blog/anthropic-claude-public-trust.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/california-openai-agent-testing-lawsuit.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/chatgpt-fake-artist-signatures.html",
-      "tag": "creator-opinion"
-    },
-    {
-      "href": "/blog/chatgpt-image-generation-ads.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/openai-sora-deepfakes-public-trust.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/youtube-likeness-detection-privacy.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/gta-online-anger-scores-player-privacy.html",
-      "tag": "privacy-opinion"
-    },
-    {
-      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/free-software-movement-2.0.html",
-      "tag": "mission"
-    },
-    {
-      "href": "/blog/gates-foundation-ai-in-schools.html",
-      "tag": "ai-choice"
-    },
-    {
-      "href": "/blog/google-nest-cloud-features-end-support.html",
-      "tag": "platform-control-opinion"
-    },
-    {
-      "href": "/blog/keep-ai-out-of-the-classroom.html",
-      "tag": "ai-choice"
-    },
-    {
-      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
-      "tag": "current-analysis"
-    },
-    {
-      "href": "/blog/the-ai-teacher-was-wrong.html",
-      "tag": "ai-choice"
-    },
-    {
-      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
-      "tag": "strategy"
-    },
-    {
-      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
-      "tag": "opinion"
-    },
-    {
-      "href": "/blog/tiktok-internal-child-safety-warnings.html",
-      "tag": "platform-accountability-opinion"
-    }
-  ],
   "cards": {
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "របៀបកាត់តវីដេអូលើ iPhone ដោយមិនបង្កើតគណនី",
@@ -696,6 +365,54 @@
     "/blog/tiktok-internal-child-safety-warnings.html": {
       "title": "បុគ្គលិកសុវត្ថិភាព TikTok បានព្រមាន។ តើថ្នាក់ដឹកនាំបានធ្វើអ្វី?",
       "summary": "សក្ខីកម្មបុគ្គលិកបង្កើតសំណួរអំពីការព្រមានផ្ទៃក្នុង ការឆ្លើយតបរបស់ថ្នាក់ដឹកនាំ និងអ្វីដែលគ្រួសារត្រូវបានប្រាប់។"
+    },
+    "/tutorials/translate-video-captions/": {
+      "title": "បកប្រែចំណងជើងរងវីដេអូ",
+      "summary": "បម្លែងចំណងជើងរងស្វ័យប្រវត្តិទៅភាសាផ្សេងដែលគាំទ្រ ប្រៀបធៀបអត្ថបទដើម និងពិនិត្យមុននាំចេញ។"
+    },
+    "/tutorials/audio-reactive-video-effects/": {
+      "title": "ធ្វើបែបផែនឱ្យឆ្លើយតបតន្ត្រី",
+      "summary": "ជ្រើសតម្រងសំឡេង ប្រៀបធៀបគំរូរាងធរណីមាត្រមានចលនា ហើយពិនិត្យការឆ្លើយតបនៅពេលសំឡេងស្រាល និងខ្លាំង។"
+    },
+    "/tutorials/import-custom-fonts/": {
+      "title": "នាំចូលពុម្ពអក្សររបស់អ្នក",
+      "summary": "ប្រើពុម្ពអក្សរ TTF និង OTF ក្នុងចំណងជើងរងវីដេអូ។"
+    },
+    "/tutorials/motion-blur/": {
+      "title": "បន្ថែមភាពព្រិលចលនាទៅវីដេអូ",
+      "summary": "ប្រៀបធៀបលទ្ធផលទន្ទឹមគ្នា រកភាពព្រិលចលនាក្នុងកម្មវិធីកាត់ត ហើយកែអាំងតង់ស៊ីតេសម្រាប់ឃ្លីប។"
+    },
+    "/tutorials/check-c2pa-content-credentials/": {
+      "title": "ពិនិត្យ Content Credentials C2PA",
+      "summary": "បើកផ្លាកប្រភព និងស្វែងយល់ការប្រកាស AI ដែលផ្ទៀងផ្ទាត់ ការវាយតម្លៃមេតាទិន្នន័យ និងការខ្វះភស្តុតាង។"
+    },
+    "/tutorials/remove-location-metadata/": {
+      "title": "លុបមេតាទិន្នន័យទីតាំង",
+      "summary": "ពិនិត្យច្បាប់ចម្លងវីដេអូសម្រាប់ធ្វើការ លុបវាលដែលអាចកែ ហើយពិនិត្យអ្វីដែលនៅសល់មុនចែករំលែក។"
+    }
+  },
+  "topics": "ប្រធានបទប្លុក",
+  "english": "អត្ថបទជាភាសាអង់គ្លេស",
+  "sections": {
+    "meta-record": {
+      "title": "កំណត់ត្រារបស់ Meta",
+      "intro": "ការបិទគណនី។ កង្វល់អំពីឯកជនភាព។ AI ដែលអ្នកមិនបានស្នើសុំ។ ការរាយការណ៍របស់យើង រួមជាមួយប្រភព និងសំណួរដែលនៅសល់។"
+    },
+    "edit-videos": {
+      "title": "កាត់តវីដេអូ",
+      "intro": "បង្កើតអ្វីមួយពីវីដេអូផ្ទាល់ខ្លួនរបស់អ្នក។ ចាប់ផ្ដើមពីការរៀបបញ្ចូលវីដេអូជាប្លង់ ចំណងជើងរងមានចលនា ឬស្ទីគ័រមានចលនា។"
+    },
+    "check-ai-media": {
+      "title": "ពិនិត្យមេឌៀ AI",
+      "intro": "ស្វែងយល់ថាឯកសារអាចប្រាប់អ្នកអ្វីខ្លះ។ ចាប់ផ្ដើមដោយពិនិត្យ Content Credentials ក្នុង ByteWave។"
+    },
+    "protect-your-privacy": {
+      "title": "ការពារឯកជនភាពរបស់អ្នក",
+      "intro": "ដឹងថាអ្នកកំពុងចែករំលែកអ្វី។ ចាប់ផ្ដើមដោយលុបមេតាទិន្នន័យទីតាំង ឬកាត់តដោយមិនបង្ហោះទៅក្លោដ។"
+    },
+    "platforms-creators": {
+      "title": "វេទិកា និងអ្នកបង្កើត",
+      "intro": "ការផ្សាយ សេរីភាពបញ្ចេញមតិ និងអ្នកដែលគ្រប់គ្រងឧបករណ៍ដែលអ្នកប្រើ។"
     }
   }
 }
