@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Texteffekte für Untertitel in ByteWave",
-    "description": "Wähle einen Texteffekt für deine Untertitel in ByteWave, sieh dir die Animation an und probiere Orbital Letters, Supernova und Ember Ash.",
+    "description": "Wähle einen Texteffekt für deine Untertitel in ByteWave, sieh dir die Animation an und vergleiche Orbital Letters, Supernova und Ember Ash.",
     "lead": "Probiere einen Effekt mit deinen eigenen Worten aus. Sieh ihn dir vor dem Export über deinen Aufnahmen an.",
     "stepsHeading": "Einen Effekt auswählen",
     "step1": "Wähle einen Untertitel in deinem ByteWave-Projekt aus.",
@@ -32,11 +32,11 @@
     "step4": "Du findest sie unter My Fonts. Tippe darauf, um sie deinem Untertitel zuzuweisen.",
     "preview": "Spiele das Video zur Textkontrolle ab, passe Größe und Farbe an und exportiere.",
     "unsupportedHeading": "Datei nicht auswählbar?",
-    "unsupported": "Wähle die eigentliche .ttf- oder .otf-Datei. Webschriften wie .woff und .woff2 werden nicht unterstützt.",
+    "unsupported": "Wähle die eigentliche .ttf- oder .otf-Datei. Webschriften wie .woff und .woff2 werden von dieser Importfunktion nicht unterstützt.",
     "startPrompt": "Du startest mit einem leeren Projekt?",
     "firstCaption": "Füge deinen ersten Untertitel hinzu",
     "effectsPrompt": "Probiere anschließend",
     "effectsLink": "Texteffekte für Untertitel",
-    "license": "ByteWave berechnet keine Gebühr für den Schriftimport. Die Schrift selbst kann kostenpflichtig oder lizenziert sein; prüfe die Bedingungen des Urhebers."
+    "license": "ByteWave berechnet keine Gebühr für den Schriftimport. Die Schrift selbst kann einen eigenen Preis und eine eigene Lizenz haben; prüfe die Bedingungen des Urhebers für deine Nutzung."
   }
 }

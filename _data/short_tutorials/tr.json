@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "ByteWave'de altyazı metin efektleri",
-    "description": "ByteWave'de altyazınıza bir metin efekti seçin, animasyonu izleyin ve Orbital Letters, Supernova ve Ember Ash'i deneyin.",
+    "description": "ByteWave'de altyazınıza bir metin efekti seçin, animasyonu izleyin ve Orbital Letters, Supernova ve Ember Ash'i karşılaştırın.",
     "lead": "Kendi sözlerinizle bir efekti deneyin. Dışa aktarmadan önce görüntülerinizin üzerinde önizleyin.",
     "stepsHeading": "Bir efekt seçin",
     "step1": "ByteWave projenizde bir altyazı seçin.",
@@ -32,11 +32,11 @@
     "step4": "My Fonts altında bulun. Altyazıya uygulamak için yazı tipine dokunun.",
     "preview": "Metni kontrol etmek için videoyu oynatın, boyutunu ve rengini ayarlayıp dışa aktarın.",
     "unsupportedHeading": "Dosya seçilemiyor mu?",
-    "unsupported": "Gerçek .ttf veya .otf dosyasını seçin. .woff ve .woff2 web fontları desteklenmez.",
+    "unsupported": "Gerçek .ttf veya .otf dosyasını seçin. .woff ve .woff2 web fontları bu içe aktarma aracı tarafından desteklenmez.",
     "startPrompt": "Boş bir projeyle mi başlıyorsunuz?",
     "firstCaption": "İlk altyazınızı ekleyin",
     "effectsPrompt": "Ardından",
     "effectsLink": "altyazı metin efektlerini deneyin",
-    "license": "deneyin. ByteWave yazı tipi içe aktarmak için ücret almaz. Yazı tipi ücretli veya lisanslı olabilir; oluşturucunun kullanım koşullarını kontrol edin."
+    "license": "ByteWave yazı tipi içe aktarmak için ücret almaz. Yazı tipinin kendi fiyatı ve lisansı olabilir; kullanımınız için oluşturucunun koşullarını kontrol edin."
   }
 }

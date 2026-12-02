@@ -22,8 +22,8 @@
     "relatedSticker": "Animiraj naljepnicu"
   },
   "customFonts": {
-    "title": "Za tvoje fontove ne bi trebala pretplata.",
-    "description": "Uvezi vlastite TTF ili OTF fontove u ByteWave na iPhoneu. Odaberi datoteku i koristi Moji fontovi da besplatno oblikuješ titlove.",
+    "title": "Za tvoje fontove ne bi trebala biti potrebna pretplata.",
+    "description": "Uvezi vlastite TTF ili OTF fontove u ByteWave na iPhoneu. Odaberi datoteku i koristi odjeljak Moja pisma da besplatno oblikuješ titlove.",
     "lead": "Dodaj vlastiti font u video. Uvoz fontova u ByteWave je besplatan.",
     "stepsHeading": "Uvezi font na iPhoneu",
     "step1": "Spremi TrueType (.ttf) ili OpenType (.otf) font u aplikaciju Datoteke. Najprije raspakiraj ZIP arhivu, ako je ima.",

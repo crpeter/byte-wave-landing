@@ -19,14 +19,14 @@
     "firstCaption": "Ƙara rubutun maganarka na farko",
     "fontsPrompt": "Kana son wani salon haruffa?",
     "importFont": "Shigo da font naka",
-    "relatedSticker": "Sa lamba ta motsa"
+    "relatedSticker": "Sa sitika ya motsa"
   },
   "customFonts": {
     "title": "Bai Kamata Font Naka Ya Buƙaci Rajistar Kuɗi Ba.",
     "description": "Shigo da font naka na TTF ko OTF a ByteWave a iPhone. Zaɓi fayil ka yi amfani da My Fonts don tsara rubutun magana kyauta.",
     "lead": "Kawo font naka a bidiyonka. Shigo da font a ByteWave kyauta ne.",
     "stepsHeading": "Shigo da font a iPhone",
-    "step1": "Ajiye font na TrueType (.ttf) ko OpenType (.otf) a manhajar Files. Buɗe duk kunshin ZIP da farko.",
+    "step1": "Ajiye font na TrueType (.ttf) ko OpenType (.otf) a manhajar Files. Cire fayilolin daga duk kunshin ZIP da farko.",
     "step2": "Zaɓi rubutun magana a aikin ByteWave naka ka buɗe faifan Font.",
     "step3": "Taɓa Import font ka zaɓi fayil ɗin.",
     "step4": "Nemo shi a ƙarƙashin My Fonts. Taɓa font ɗin don amfani da shi a rubutun maganarka.",

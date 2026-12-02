@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "ByteWave의 자막 텍스트 효과",
-    "description": "ByteWave에서 자막 텍스트 효과를 선택하고 애니메이션을 미리 보세요. Orbital Letters, Supernova, Ember Ash를 사용해 보세요.",
+    "description": "ByteWave에서 자막 텍스트 효과를 선택하고 애니메이션을 미리 보세요. Orbital Letters, Supernova, Ember Ash를 비교해 보세요.",
     "lead": "직접 쓴 문구에 효과를 적용하고, 내보내기 전에 영상 위에서 확인하세요.",
     "stepsHeading": "효과 선택하기",
     "step1": "ByteWave 프로젝트에서 자막을 선택합니다.",
@@ -37,6 +37,6 @@
     "firstCaption": "첫 자막 추가하기",
     "effectsPrompt": "그다음",
     "effectsLink": "자막 텍스트 효과를 사용해 보세요",
-    "license": "사용해 보세요. ByteWave는 글꼴 가져오기에 요금을 부과하지 않습니다. 글꼴 자체는 유료이거나 별도 라이선스가 있을 수 있으니 제작자의 조건을 확인하세요."
+    "license": "ByteWave는 글꼴 가져오기에 요금을 부과하지 않습니다. 글꼴 자체는 유료이거나 별도 라이선스가 있을 수 있으니 제작자의 조건을 확인하세요."
   }
 }

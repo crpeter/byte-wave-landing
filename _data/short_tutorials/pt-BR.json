@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Efeitos de texto para legendas no ByteWave",
-    "description": "Escolha um efeito de texto para legendas no ByteWave, veja a animação e experimente Orbital Letters, Supernova e Ember Ash.",
+    "description": "Escolha um efeito de texto para legendas no ByteWave, veja a animação e compare Orbital Letters, Supernova e Ember Ash.",
     "lead": "Experimente um efeito com suas próprias palavras. Veja a prévia sobre seu vídeo antes de exportar.",
     "stepsHeading": "Escolha um efeito",
     "step1": "Selecione uma legenda no seu projeto ByteWave.",
@@ -37,6 +37,6 @@
     "firstCaption": "Adicione sua primeira legenda",
     "effectsPrompt": "Depois experimente",
     "effectsLink": "efeitos de texto para legendas",
-    "license": "O ByteWave não cobra pela importação de fontes. A própria fonte pode ter preço ou licença; confira os termos de uso do criador."
+    "license": "O ByteWave não cobra pela importação de fontes. A própria fonte pode ter seu próprio preço e licença; confira os termos do criador para o uso que pretende fazer."
   }
 }

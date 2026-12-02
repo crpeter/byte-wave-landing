@@ -24,7 +24,7 @@
   "animateStickers": {
     "title": "Kako animirati naljepnice u ByteWaveu",
     "description": "Pokreni naljepnicu preko svog videa u ByteWaveu. Koristi vrijeme prikaza i ključne kadrove za promjenu položaja, veličine i rotacije.",
-    "lead": "Pomoću ključnih kadrova pomiči naljepnicu, mijenjaj joj veličinu ili je rotiraj tokom vremena.",
+    "lead": "Pomoću ključnih kadrova pomiči naljepnicu, mijenjaj joj veličinu ili je rotiraj tijekom vremena.",
     "stepsHeading": "Postavi kretanje",
     "step1": "Dodaj naljepnicu u video i odaberi je.",
     "step2": "Pomoću kontrola vremena postavi kada se pojavljuje.",

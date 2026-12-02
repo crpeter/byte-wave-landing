@@ -17,7 +17,7 @@
     "readabilityHeading": "Manter a legibilidade",
     "readabilityText": "Use uma frase curta e uma cor que contraste com as imagens. Confirme que a animação permite tempo suficiente para ler.",
     "relatedIntro": "Procura um efeito específico? O",
-    "relatedAnchor": "guia de efeitos de texto (em inglês)",
+    "relatedAnchor": "guia de efeitos de texto",
     "relatedTail": "explica efeitos como Orbital Letters e Ember Ash.",
     "relatedSticker": "Animar um autocolante"
   },
@@ -32,7 +32,7 @@
     "step4": "Avance para um momento posterior e defina outro fotograma-chave com posição, tamanho ou rotação diferentes.",
     "step5": "Reproduza o vídeo para pré-visualizar o movimento entre os fotogramas-chave.",
     "readabilityHeading": "Começar com dois fotogramas-chave",
-    "readabilityText": "Experimente mover um autocolante de um lado da imagem para o outro. Depois acrescente uma mudança de tamanho ou rotação.",
+    "readabilityText": "Experimente mover um autocolante de um lado da imagem para o outro. Quando estiver satisfeito com o resultado, acrescente uma mudança de tamanho ou rotação.",
     "relatedCaption": "Adicionar legendas animadas",
     "relatedLayout": "Criar uma colagem de vídeos"
   }

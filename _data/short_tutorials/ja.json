@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "ByteWaveの字幕テキストエフェクト",
-    "description": "ByteWaveで字幕にテキストエフェクトを追加し、アニメーションを確認。Orbital Letters、Supernova、Ember Ashを試しましょう。",
+    "description": "ByteWaveで字幕にテキストエフェクトを追加し、アニメーションを確認。Orbital Letters、Supernova、Ember Ashを比べてみましょう。",
     "lead": "自分の言葉にエフェクトを適用し、書き出す前に動画上でプレビューします。",
     "stepsHeading": "エフェクトを選ぶ",
     "step1": "ByteWaveプロジェクトで字幕を選択します。",
@@ -29,7 +29,7 @@
     "step1": "TrueType（.ttf）またはOpenType（.otf）ファイルを「ファイル」アプリに保存します。ZIPの場合は先に展開します。",
     "step2": "ByteWaveのプロジェクトで字幕を選択し、Fontパネルを開きます。",
     "step3": "Import fontをタップしてフォントファイルを選びます。",
-    "step4": "My Fontsの一覧からフォントを選び、字幕に適用します。",
+    "step4": "My Fontsの一覧からフォントを見つけ、タップして字幕に適用します。",
     "preview": "動画を再生してテキストを確認し、サイズと色を調整して書き出します。",
     "unsupportedHeading": "ファイルを選択できない場合",
     "unsupported": ".ttfまたは.otfファイル自体を選びます。.woffや.woff2形式のWebフォントには対応していません。",

@@ -7,8 +7,8 @@
   },
   "captionEffects": {
     "title": "Teksteffecten voor ondertitels in ByteWave",
-    "description": "Kies een teksteffect voor ondertitels in ByteWave, bekijk de animatie en probeer Orbital Letters, Supernova en Ember Ash.",
-    "lead": "Probeer een effect met je eigen woorden. Bekijk het boven je beelden voordat je exporteert.",
+    "description": "Kies een teksteffect voor ondertitels in ByteWave, bekijk de animatie en vergelijk Orbital Letters, Supernova en Ember Ash.",
+    "lead": "Probeer een effect met je eigen woorden. Bekijk het over je beelden heen voordat je exporteert.",
     "stepsHeading": "Een effect kiezen",
     "step1": "Selecteer een ondertitel in je ByteWave-project.",
     "step2": "Open de teksteffecten en kies een voorinstelling.",
@@ -23,7 +23,7 @@
   },
   "customFonts": {
     "title": "Voor je eigen lettertypes hoort geen abonnement nodig te zijn.",
-    "description": "Importeer je eigen TTF- of OTF-lettertypes in ByteWave op iPhone. Kies een bestand en gebruik My Fonts voor gratis opgemaakte ondertitels.",
+    "description": "Importeer je eigen TTF- of OTF-lettertypes in ByteWave op iPhone. Kies een bestand en gebruik My Fonts om je ondertitels gratis vorm te geven.",
     "lead": "Gebruik je eigen lettertype in je video. Importeren in ByteWave is gratis.",
     "stepsHeading": "Een lettertype op iPhone importeren",
     "step1": "Bewaar een TrueType- (.ttf) of OpenType-bestand (.otf) in de Bestanden-app. Pak een ZIP-bestand eerst uit.",
@@ -32,11 +32,11 @@
     "step4": "Zoek het onder My Fonts en tik op het lettertype om het toe te passen.",
     "preview": "Speel de video af, controleer je tekst, pas grootte en kleur aan en exporteer.",
     "unsupportedHeading": "Kun je het bestand niet selecteren?",
-    "unsupported": "Kies het daadwerkelijke .ttf- of .otf-bestand. Weblettertypes .woff en .woff2 worden niet ondersteund.",
+    "unsupported": "Kies het daadwerkelijke .ttf- of .otf-bestand. Weblettertypes .woff en .woff2 worden niet ondersteund door deze importfunctie.",
     "startPrompt": "Begin je met een leeg project?",
     "firstCaption": "Voeg je eerste ondertitel toe",
     "effectsPrompt": "Probeer daarna",
     "effectsLink": "teksteffecten voor ondertitels",
-    "license": "ByteWave rekent niets voor het importeren van lettertypes. Het lettertype zelf kan geld kosten of onder een licentie vallen; controleer de voorwaarden van de maker."
+    "license": "ByteWave rekent niets voor het importeren van lettertypes. Het lettertype zelf kan een eigen prijs en licentie hebben; controleer de voorwaarden van de maker voor jouw gebruik."
   }
 }
