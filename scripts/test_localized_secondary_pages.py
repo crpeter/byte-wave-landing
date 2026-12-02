@@ -577,3 +577,6 @@ check_expanded_final_batch()
 
 from test_expanded_blog_hubs import main as check_expanded_blog_hubs
 check_expanded_blog_hubs()
+
+from test_localized_reading_links import main as check_localized_reading_links
+check_localized_reading_links()

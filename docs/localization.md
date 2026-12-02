@@ -67,14 +67,14 @@ python3 scripts/validate_site.py
 python3 scripts/test_expanded_languages.py
 ```
 
-The expansion check also runs through `test_site_validation.py`. It verifies the
-322 homepage/tutorial pages, metadata, tutorial destinations, disclosure presence, translation
-data structure, Arabic direction and links to untranslated blog sections.
+The expansion check also runs in the site-validation workflow. It verifies the
+322 homepage/tutorial pages, metadata, tutorial destinations, disclosure presence,
+translation data structure, Arabic direction and localized blog destinations.
 
 Run `python3 scripts/test_expanded_secondary_pages.py` after building to check
 the additional 115 company, policy, press, and gallery pages. It checks complete
 translation data and rendered text, reciprocal language alternates, same-language
-navigation, English blog fallbacks, Arabic RTL, and the original contact links.
+navigation, localized blog links, Arabic RTL, and the original contact links.
 
 The secondary-page translations are machine-assisted drafts. Native-speaker
 review, especially for Quechua and policy wording, remains necessary; structural
@@ -153,3 +153,13 @@ localized topic labels, complete metadata, source card order, live fragment targ
 and removal of the old English-archive footer shortcut. Blog index modification
 dates record this substantive expansion; article publication and update dates remain
 unchanged. Native-speaker review of the new hub copy remains pending.
+
+Run `python3 scripts/test_localized_reading_links.py` after building to check
+article and tutorial links against the rendered language alternates. It rejects
+English reading destinations when a translation exists, including destinations
+whose source is Markdown or whose translated slug differs from English. Explicit
+language-menu choices, external citations, and genuinely untranslated pages such
+as DMCA remain available. The secondary-page suite also runs this check.
+The cleanup localizes 1,035 tutorial/gallery/blog links in the 23 expanded languages
+and 39 publisher links in the private-editor guides, without changing article text
+or publication, modification, or source-check dates.
