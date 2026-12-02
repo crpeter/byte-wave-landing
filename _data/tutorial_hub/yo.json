@@ -53,18 +53,18 @@
       "title": "Ìyípadà iye férémù fún ìṣípò díẹ̀díẹ̀",
       "description": "Fi fídíò ẹyẹ hummingbird ní iyára 0.1× wé ara rẹ̀ kí o sì rí bí ìyípadà iye férémù ṣe ń yí ìṣípò tí a dín kù padà.",
       "format": "iPhone · Ìfiwéra ìṣẹ́jú-àáyá 30",
-      "alt": "Ìfiwéra hummingbird: ìdínkù iyára 0.1× déédéé ní òsì, ìyípadà iye férémù ByteWave ní ọ̀tún.",
+      "alt": "Ìfiwéra ẹyẹ hummingbird: ìdínkù iyára 0.1× déédéé ní òsì, ìyípadà iye férémù ByteWave ní ọ̀tún.",
       "left": "Ìdínkù iyára déédéé · 0.1×",
       "right": "ByteWave FRC · 0.1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
-      "title": "Ìdínkù ariwo àkókò",
-      "description": "Fi ariwo àti kókó kéékèèké wé ara wọn nínú àpẹẹrẹ àwòrán Apple, lẹ́yìn náà kọ́ ohun tí o máa wá nínú fídíò rẹ.",
+      "title": "Ìdínkù ariwo àwòrán pẹ̀lú àwọn férémù tó tẹ̀lé ara wọn",
+      "description": "Fi ariwo àwòrán àti kókó kéékèèké wé ara wọn nínú àpẹẹrẹ àwòrán Apple, lẹ́yìn náà kọ́ ohun tí o máa wá nínú fídíò rẹ.",
       "format": "iPhone · Ìfiwéra ìṣẹ́jú-àáyá 8",
-      "alt": "Àpẹẹrẹ Apple ti ewé pupa: àtilẹ̀dá ní òsì, ìdínkù ariwo àkókò ByteWave ní ọ̀tún.",
+      "alt": "Àpẹẹrẹ Apple ti ewé pupa: àtilẹ̀dá ní òsì, ìdínkù ariwo àwòrán ByteWave pẹ̀lú àwọn férémù tó tẹ̀lé ara wọn ní ọ̀tún.",
       "left": "Àtilẹ̀dá",
-      "right": "Ìdínkù ariwo ByteWave"
+      "right": "Ìdínkù ariwo àwòrán ByteWave"
     },
     {
       "href": "/tutorials/check-c2pa-content-credentials/",

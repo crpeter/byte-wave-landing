@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Aplicar desfoque de movimento",
-      "description": "Compare os resultados lado a lado e ajuste o efeito.",
+      "description": "Compare os resultados lado a lado, encontre Motion Blur no editor e ajuste a intensidade do efeito para o seu clip.",
       "format": "iPhone · Comparação de 20 s",
-      "alt": "Aplicar desfoque de movimento. Compare os resultados lado a lado e ajuste o efeito.",
+      "alt": "Comparação de vídeo do porto: original à esquerda, desfoque de movimento do ByteWave à direita.",
       "left": "Original",
       "right": "Desfoque de movimento"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Conversão da taxa de fotogramas para câmara lenta",
-      "description": "Compare um colibri à velocidade de 0,1×.",
+      "description": "Compare um clip de um colibri à velocidade de 0,1× e veja como a conversão da taxa de fotogramas altera o movimento em câmara lenta.",
       "format": "iPhone · Comparação de 30 s",
-      "alt": "Conversão da taxa de fotogramas para câmara lenta. Compare um colibri à velocidade de 0,1×.",
+      "alt": "Comparação de um colibri: desaceleração normal a 0,1× à esquerda, conversão da taxa de fotogramas do ByteWave à direita.",
       "left": "Normal · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Redução temporal do ruído",
-      "description": "Compare o ruído e o detalhe fino em imagens de exemplo.",
+      "description": "Compare o ruído e o detalhe fino em imagens de exemplo da Apple e saiba o que observar nos seus próprios clips.",
       "format": "iPhone · Comparação de 8 s",
-      "alt": "Redução temporal do ruído. Compare o ruído e o detalhe fino em imagens de exemplo.",
+      "alt": "Exemplo da Apple de folhagem vermelha: original à esquerda, redução temporal do ruído do ByteWave à direita.",
       "left": "Original",
       "right": "Redução de ruído"
     },

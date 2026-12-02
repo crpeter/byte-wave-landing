@@ -58,7 +58,7 @@
   "temporalNoise": {
     "title": "Časové potlačení šumu ve videu na iPhonu",
     "description": "Porovnejte původní ukázkové záběry Apple s časovým potlačením šumu ByteWave, včetně zrnění a pohybujících se okrajů.",
-    "intro": "Časová redukce šumu kombinuje informace ze sousedních snímků, aby snížilo zrnění videa. V nástrojích klipu ByteWave otevřete Pokročilé → Časová redukce šumu.",
+    "intro": "Časová redukce šumu kombinuje informace ze sousedních snímků, aby snížila zrnění videa. V nástrojích klipu ByteWave otevřete Pokročilé → Časová redukce šumu.",
     "comparisonTitle": "Časové potlačení šumu před a po",
     "left": "Originál",
     "right": "Potlačení šumu ByteWave",

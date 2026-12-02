@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "동영상에 모션 블러 추가하기",
-      "description": "두 영상을 나란히 비교하고 효과 강도를 조절하세요.",
+      "description": "두 영상을 나란히 비교하고 편집기의 Motion Blur에서 클립의 효과 강도를 조절하세요.",
       "format": "iPhone · 20초 비교",
-      "alt": "동영상에 모션 블러 추가하기。두 영상을 나란히 비교하고 효과 강도를 조절하세요.",
+      "alt": "항구 영상 비교: 왼쪽은 원본, 오른쪽은 ByteWave 모션 블러입니다.",
       "left": "원본",
       "right": "모션 블러"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "슬로 모션용 프레임 속도 변환",
-      "description": "0.1배속 벌새 영상의 움직임을 비교하세요.",
+      "description": "0.1배속 벌새 영상에서 프레임 속도 변환이 슬로 모션의 움직임을 어떻게 바꾸는지 비교하세요.",
       "format": "iPhone · 30초 비교",
-      "alt": "슬로 모션용 프레임 속도 변환。0.1배속 벌새 영상의 움직임을 비교하세요.",
+      "alt": "벌새 영상 비교: 왼쪽은 일반 0.1× 슬로 모션, 오른쪽은 ByteWave 프레임 속도 변환입니다.",
       "left": "일반 · 0.1×",
       "right": "ByteWave FRC · 0.1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "시간축 노이즈 감소",
-      "description": "예제 영상에서 노이즈와 세부 묘사를 비교하세요.",
+      "description": "Apple 예제 영상에서 노이즈와 세부 묘사를 비교하고 내 클립에서 확인할 사항을 알아보세요.",
       "format": "iPhone · 8초 비교",
-      "alt": "시간축 노이즈 감소。예제 영상에서 노이즈와 세부 묘사를 비교하세요.",
+      "alt": "Apple의 붉은 잎 예제 영상: 왼쪽은 원본, 오른쪽은 ByteWave 시간축 노이즈 감소입니다.",
       "left": "원본",
       "right": "노이즈 감소"
     },

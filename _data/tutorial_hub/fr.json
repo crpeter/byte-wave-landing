@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Appliquer un flou de mouvement",
-      "description": "Comparez les résultats et réglez l’intensité du flou sur votre vidéo.",
+      "description": "Comparez les résultats côte à côte, trouvez Motion Blur dans l’éditeur et réglez l’intensité du flou sur votre vidéo.",
       "format": "iPhone · Comparatif de 20 s",
-      "alt": "Appliquer un flou de mouvement. Comparez les résultats et réglez l’intensité du flou sur votre vidéo.",
+      "alt": "Comparaison vidéo du port : original à gauche, flou de mouvement ByteWave à droite.",
       "left": "Original",
       "right": "Flou de mouvement"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Conversion de fréquence d’images pour le ralenti",
-      "description": "Observez un colibri à 0,1× pour comparer les mouvements ralentis.",
+      "description": "Observez un clip de colibri à 0,1× et comparez l’effet de la conversion de fréquence d’images sur les mouvements ralentis.",
       "format": "iPhone · Comparatif de 30 s",
-      "alt": "Conversion de fréquence d’images pour le ralenti. Observez un colibri à 0,1× pour comparer les mouvements ralentis.",
+      "alt": "Comparaison d’un colibri : ralenti classique à 0,1× à gauche, conversion de fréquence d’images ByteWave à droite.",
       "left": "Normal · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Réduction temporelle du bruit",
-      "description": "Comparez le bruit et les détails fins sur des images d’exemple.",
+      "description": "Comparez le bruit et les détails fins sur des images d’exemple Apple, puis apprenez quoi observer dans vos propres clips.",
       "format": "iPhone · Comparatif de 8 s",
-      "alt": "Réduction temporelle du bruit. Comparez le bruit et les détails fins sur des images d’exemple.",
+      "alt": "Exemple Apple de feuillage rouge : original à gauche, réduction temporelle du bruit ByteWave à droite.",
       "left": "Original",
       "right": "Réduction du bruit"
     },

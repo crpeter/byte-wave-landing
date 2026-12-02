@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "為影片加入動態模糊",
-      "description": "左右比較效果並調整模糊程度。",
+      "description": "左右比較效果，在編輯器中找到 Motion Blur，並調整片段的模糊程度。",
       "format": "iPhone · 20 秒比較",
-      "alt": "為影片加入動態模糊。左右比較效果並調整模糊程度。",
+      "alt": "港口影片比較：左側是原始影片，右側是 ByteWave 動態模糊。",
       "left": "原始畫面",
       "right": "動態模糊"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "慢動作影格率轉換",
-      "description": "比較 0.1 倍速的蜂鳥影片。",
+      "description": "比較 0.1 倍速的蜂鳥影片，觀察影格率轉換如何改變慢放的動作。",
       "format": "iPhone · 30 秒比較",
-      "alt": "慢動作影格率轉換。比較 0.1 倍速的蜂鳥影片。",
+      "alt": "蜂鳥影片比較：左側是一般 0.1× 慢放，右側是 ByteWave 影格率轉換。",
       "left": "一般 · 0.1×",
       "right": "ByteWave FRC · 0.1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "時間性降噪",
-      "description": "比較範例影片中的雜訊與細節。",
+      "description": "比較 Apple 範例影片中的雜訊與細節，了解在自己的片段中應觀察哪些地方。",
       "format": "iPhone · 8 秒比較",
-      "alt": "時間性降噪。比較範例影片中的雜訊與細節。",
+      "alt": "Apple 的紅葉範例影片：左側是原始影片，右側是 ByteWave 時間性降噪。",
       "left": "原始畫面",
       "right": "降低雜訊"
     },

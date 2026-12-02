@@ -44,8 +44,8 @@
     "comparisonTitle": "Pande zote mbili kwa kasi ya 0.1×",
     "left": "Upunguzaji wa kawaida · 0.1×",
     "right": "ByteWave FRC · 0.1×",
-    "aria": "Hummingbird kwa 0.1×: upunguzaji wa kawaida kushoto, ubadilishaji wa kasi ya fremu wa ByteWave kulia",
-    "caption": "Rekodi ileile ya hummingbird ya sekunde tatu imepunguzwa hadi 0.1× pande zote mbili; upunguzaji wa kawaida kushoto, ByteWave FRC kulia. Hakuna sauti.",
+    "aria": "Ndege hummingbird kwa 0.1×: upunguzaji wa kawaida kushoto, ubadilishaji wa kasi ya fremu wa ByteWave kulia",
+    "caption": "Rekodi ileile ya ndege hummingbird ya sekunde tatu imepunguzwa hadi 0.1× pande zote mbili; upunguzaji wa kawaida kushoto, ByteWave FRC kulia. Hakuna sauti.",
     "stepsTitle": "Jinsi ya kutumia ubadilishaji wa kasi ya fremu",
     "step1": "Chagua klipu yako na uchague Speed katika menyu kuu ya kuhariri.",
     "step2": "Chagua kasi ya kucheza; washa FRC kwa mwendo wa polepole ulio laini zaidi na Reverse kwa kucheza kurudi nyuma. Mfano huu unatumia kasi ya 0.1× na FRC ya 8×.",
@@ -56,15 +56,15 @@
     "cta": "Tengeneza video yako ya polepole katika ByteWave."
   },
   "temporalNoise": {
-    "title": "Upunguzaji wa kelele kwa fremu mfululizo kwenye video kwa iPhone",
-    "description": "Linganisha video asili ya mfano ya Apple na upunguzaji wa kelele kwa fremu mfululizo wa ByteWave, pamoja na chembechembe na kingo zinazosogea.",
-    "intro": "Upunguzaji wa kelele kwa fremu mfululizo huunganisha taarifa kutoka fremu zilizo karibu kupunguza chembechembe kwenye video. Pata Advanced → Temporal Noise Reduction katika zana za klipu za ByteWave.",
-    "comparisonTitle": "Upunguzaji wa kelele kwa fremu mfululizo kabla na baada",
+    "title": "Upunguzaji wa kelele za picha kwa fremu mfululizo kwenye video kwa iPhone",
+    "description": "Linganisha video asili ya mfano ya Apple na upunguzaji wa kelele za picha kwa fremu mfululizo wa ByteWave, pamoja na chembechembe na kingo zinazosogea.",
+    "intro": "Upunguzaji wa kelele za picha kwa fremu mfululizo huunganisha taarifa kutoka fremu zilizo karibu kupunguza chembechembe kwenye video. Pata Advanced → Temporal Noise Reduction katika zana za klipu za ByteWave.",
+    "comparisonTitle": "Upunguzaji wa kelele za picha kwa fremu mfululizo kabla na baada",
     "left": "Asili",
-    "right": "Upunguzaji wa kelele wa ByteWave",
-    "aria": "Ulinganisho wa majani wa Apple: asili kushoto, upunguzaji wa kelele wa ByteWave kulia",
-    "caption": "Video ya mfano ya Apple, asili kushoto na upunguzaji wa kelele wa ByteWave kulia, zikicheza pamoja kwa kasi ya kawaida bila sauti.",
-    "stepsTitle": "Jinsi ya kupunguza kelele kwenye video",
+    "right": "Upunguzaji wa kelele za picha wa ByteWave",
+    "aria": "Ulinganisho wa majani wa Apple: asili kushoto, upunguzaji wa kelele za picha wa ByteWave kulia",
+    "caption": "Video ya mfano ya Apple, asili kushoto na upunguzaji wa kelele za picha wa ByteWave kulia, zikicheza pamoja kwa kasi ya kawaida bila sauti.",
+    "stepsTitle": "Jinsi ya kupunguza kelele za picha kwenye video",
     "step1": "Chagua klipu na ufungue zana zake za kuhariri.",
     "step2": "Fungua Advanced → Temporal Noise Reduction na utumie madoido.",
     "step3": "Hakiki matokeo, kisha uhifadhi ukiridhika.",
@@ -72,6 +72,6 @@
     "relatedIntro": "Jaribu pia",
     "motionLink": "ukungu wa mwendo",
     "frcLink": "mwendo wa polepole wenye ubadilishaji wa kasi ya fremu",
-    "cta": "Jaribu upunguzaji wa kelele kwa fremu mfululizo kwenye video zako."
+    "cta": "Jaribu upunguzaji wa kelele za picha kwa fremu mfululizo kwenye video zako."
   }
 }

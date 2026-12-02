@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Lisää videoon liike-epäterävyyttä",
-      "description": "Vertaa tulosta rinnakkain ja säädä epäterävyyden voimakkuutta.",
+      "description": "Vertaa tulosta rinnakkain, etsi editorista Motion Blur ja säädä epäterävyyden voimakkuutta leikkeellesi.",
       "format": "iPhone · 20 sekunnin vertailu",
-      "alt": "Lisää videoon liike-epäterävyyttä. Vertaa tulosta rinnakkain ja säädä epäterävyyden voimakkuutta.",
+      "alt": "Satamavideon vertailu: alkuperäinen vasemmalla, ByteWaven liike-epäterävyys oikealla.",
       "left": "Alkuperäinen",
       "right": "Liike-epäterävyys"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Ruutunopeuden muunnos hidastukseen",
-      "description": "Vertaa kolibrin liikettä hidastettuna 0,1-kertaiseksi.",
+      "description": "Vertaa kolibrin liikettä hidastettuna 0,1-kertaiseksi ja katso, miten ruutunopeuden muunnos muuttaa hidastettua liikettä.",
       "format": "iPhone · 30 sekunnin vertailu",
-      "alt": "Ruutunopeuden muunnos hidastukseen. Vertaa kolibrin liikettä hidastettuna 0,1-kertaiseksi.",
+      "alt": "Kolibrivertailu: tavallinen hidastus 0,1-kertaisella nopeudella vasemmalla, ByteWaven ruutunopeuden muunnos oikealla.",
       "left": "Tavallinen · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Ajallinen kohinanpoisto",
-      "description": "Vertaa kohinaa ja pieniä yksityiskohtia esimerkkikuvassa.",
+      "description": "Vertaa kohinaa ja pieniä yksityiskohtia Applen esimerkkivideossa ja opi, mitä omissa leikkeissäsi kannattaa tarkkailla.",
       "format": "iPhone · 8 sekunnin vertailu",
-      "alt": "Ajallinen kohinanpoisto. Vertaa kohinaa ja pieniä yksityiskohtia esimerkkikuvassa.",
+      "alt": "Applen esimerkki punaisesta lehvästöstä: alkuperäinen vasemmalla, ByteWaven ajallinen kohinanpoisto oikealla.",
       "left": "Alkuperäinen",
       "right": "Kohinanpoisto"
     },

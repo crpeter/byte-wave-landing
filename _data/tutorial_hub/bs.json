@@ -42,7 +42,7 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Dodaj zamućenje pokreta u video",
-      "description": "Uporedi rezultat jedan uz drugi, pronađi zamućenje pokreta u editoru i prilagodi intenzitet svom klipu.",
+      "description": "Uporedi original i obrađeni video jedan uz drugi, pronađi zamućenje pokreta u editoru i prilagodi intenzitet svom klipu.",
       "format": "iPhone · Poređenje od 20 sekundi",
       "alt": "Poređenje snimke luke: original lijevo, ByteWave zamućenje pokreta desno.",
       "left": "Original",
@@ -60,7 +60,7 @@
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Vremensko smanjenje šuma",
-      "description": "Uporedi šum i sitne detalje na Appleovim primjernim snimkama, a zatim nauči šta tražiti u vlastitim klipovima.",
+      "description": "Uporedi šum i sitne detalje na Appleovim oglednim snimkama, a zatim nauči šta tražiti u vlastitim klipovima.",
       "format": "iPhone · Poređenje od 8 sekundi",
       "alt": "Appleov primjer crvenog lišća: original lijevo, ByteWave vremensko smanjenje šuma desno.",
       "left": "Original",

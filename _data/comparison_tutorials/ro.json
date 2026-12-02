@@ -28,7 +28,7 @@
     "exportNote": "Pentru salvare, deschide meniul de instrumente și alege Exportă.",
     "strengthTitle": "Alegerea intensității estompării",
     "strength1": "Începe cu o valoare mică pentru a păstra detaliile. Mărește-o și verifică la viteza planificată pentru export.",
-    "strength2": "Mișcarea camerei poate estompa o mare parte a cadrului. Dacă imaginea pare prea întinsă, folosește o valoare mai mică pe o copie nouă a originalului.",
+    "strength2": "Mișcarea camerei poate estompa o mare parte a cadrului. Dacă imaginea pare prea estompată, folosește o valoare mai mică pe o copie nouă a originalului.",
     "differenceTitle": "Estomparea mișcării și mișcarea lentă au roluri diferite",
     "differenceText": "Estomparea înmoaie mișcarea din fiecare imagine; mișcarea lentă schimbă viteza redării. Pentru viteză, citește",
     "frcLink": "tutorialul conversiei ratei cadrelor",
@@ -50,7 +50,7 @@
     "step1": "Selectează clipul și alege Viteză din meniul principal de editare.",
     "step2": "Alege viteza; activează FRC pentru încetinire mai fluidă și Inversează pentru redare inversă. Exemplul folosește viteza 0,1× și FRC 8×.",
     "step3": "Procesează și previzualizează mișcarea înainte de export.",
-    "warp": "Dacă marginile rapide se deformează sau se întind, încearcă o încetinire mai puțin extremă.",
+    "warp": "Dacă marginile în mișcare rapidă se deformează sau se estompează, încearcă o încetinire mai puțin extremă.",
     "relatedIntro": "Pentru altă modalitate de a netezi mișcarea, vezi",
     "motionLink": "estomparea mișcării",
     "cta": "Creează propriul videoclip cu mișcare lentă în ByteWave."

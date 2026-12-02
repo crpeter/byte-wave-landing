@@ -42,27 +42,27 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Bewegingsonscherpte toevoegen",
-      "description": "Vergelijk de beelden en pas de sterkte van de onscherpte aan.",
+      "description": "Vergelijk de beelden naast elkaar, zoek Motion Blur in de editor en pas de sterkte van de onscherpte aan voor je clip.",
       "format": "iPhone · Vergelijking van 20 sec.",
-      "alt": "Bewegingsonscherpte toevoegen. Vergelijk de beelden en pas de sterkte van de onscherpte aan.",
+      "alt": "Videovergelijking van een haven: origineel links, ByteWave-bewegingsonscherpte rechts.",
       "left": "Origineel",
       "right": "Bewegingsonscherpte"
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
       "title": "Framerateconversie voor slowmotion",
-      "description": "Bekijk een kolibrie in 0,1× slowmotion.",
+      "description": "Bekijk een kolibrieclip op 0,1× snelheid en vergelijk hoe framerateconversie de vertraagde beweging verandert.",
       "format": "iPhone · Vergelijking van 30 sec.",
-      "alt": "Framerateconversie voor slowmotion. Bekijk een kolibrie in 0,1× slowmotion.",
+      "alt": "Kolibrievergelijking: gewone vertraging tot 0,1× links, ByteWave-framerateconversie rechts.",
       "left": "Normaal · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
     {
       "href": "/tutorials/temporal-noise-reduction/",
       "title": "Temporele ruisonderdrukking",
-      "description": "Vergelijk ruis en fijne details in voorbeeldvideo’s.",
+      "description": "Vergelijk ruis en fijne details in voorbeeldvideo’s van Apple en leer waar je in je eigen clips op moet letten.",
       "format": "iPhone · Vergelijking van 8 sec.",
-      "alt": "Temporele ruisonderdrukking. Vergelijk ruis en fijne details in voorbeeldvideo’s.",
+      "alt": "Apple-voorbeeld met rood gebladerte: origineel links, temporele ruisonderdrukking van ByteWave rechts.",
       "left": "Origineel",
       "right": "Ruisonderdrukking"
     },

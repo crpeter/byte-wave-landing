@@ -40,15 +40,15 @@
   "frameRate": {
     "title": "Ìyípadà iye férémù fún fídíò ìṣípò díẹ̀díẹ̀ lórí iPhone",
     "description": "Wo ìṣípò díẹ̀díẹ̀ 0.1× déédéé lẹ́gbẹ̀ẹ́ ìyípadà iye férémù ByteWave kí o sì kọ́ bí a ṣe ń lo FRC.",
-    "intro": "Ìyípadà iye férémù (FRC) ń fi férémù àárín kún un láti mú ìṣípò díẹ̀díẹ̀ rọrùn. Wá a lábẹ́ Speed nínú ByteWave.",
+    "intro": "Ìyípadà iye férémù (FRC) ń fi férémù àárín kún un láti mú ìṣípò díẹ̀díẹ̀ dán. Wá a lábẹ́ Speed nínú ByteWave.",
     "comparisonTitle": "Ẹ̀gbẹ́ méjèèjì ní iyára 0.1×",
     "left": "Ìdínkù iyára déédéé · 0.1×",
     "right": "ByteWave FRC · 0.1×",
-    "aria": "Hummingbird ní 0.1×: ìdínkù iyára déédéé ní òsì, ìyípadà iye férémù ByteWave ní ọ̀tún",
-    "caption": "Àwòrán hummingbird ìṣẹ́jú-àáyá mẹ́ta kan náà tí a dín sí 0.1× ní ìdajì méjèèjì; ìdínkù iyára déédéé ní òsì, ByteWave FRC ní ọ̀tún. Kò sí ohùn.",
+    "aria": "Ẹyẹ hummingbird ní 0.1×: ìdínkù iyára déédéé ní òsì, ìyípadà iye férémù ByteWave ní ọ̀tún",
+    "caption": "Fídíò ẹyẹ hummingbird ìṣẹ́jú-àáyá mẹ́ta kan náà tí a dín sí 0.1× ní ìdajì méjèèjì; ìdínkù iyára déédéé ní òsì, ByteWave FRC ní ọ̀tún. Kò sí ohùn.",
     "stepsTitle": "Bí a ṣe ń lo ìyípadà iye férémù",
     "step1": "Yan apá fídíò rẹ kí o sì yan Speed nínú àkójọ àtúnṣe àkọ́kọ́.",
-    "step2": "Yan iyára ṣíṣeré; tan FRC fún ìṣípò díẹ̀díẹ̀ tó rọrùn sí i àti Reverse fún ṣíṣeré sẹ́yìn. Àpẹẹrẹ yìí ń lo iyára 0.1× àti FRC 8×.",
+    "step2": "Yan iyára ṣíṣeré; tan FRC fún ìṣípò díẹ̀díẹ̀ tó dán sí i àti Reverse fún ṣíṣeré sẹ́yìn. Àpẹẹrẹ yìí ń lo iyára 0.1× àti FRC 8×.",
     "step3": "Ṣètò kí o sì wo ìṣípò náà kí o tó kó jáde.",
     "warp": "Tí etí ohun tó ń rìn kíákíá bá yí ìrísí padà tàbí pa rẹ́, gbìyànjú ìdínkù iyára tí kò pọ̀ tó bẹ́ẹ̀.",
     "relatedIntro": "Fún ọ̀nà míì láti mú ìṣípò rọ̀, wo",
@@ -56,15 +56,15 @@
     "cta": "Ṣẹ̀dá fídíò ìṣípò díẹ̀díẹ̀ tirẹ̀ nínú ByteWave."
   },
   "temporalNoise": {
-    "title": "Ìdínkù ariwo àkókò fún fídíò lórí iPhone",
-    "description": "Fi àpẹẹrẹ àwòrán Apple àtilẹ̀dá wé ìdínkù ariwo àkókò ByteWave, pẹ̀lú hóró àti etí ohun tó ń rìn.",
-    "intro": "Ìdínkù ariwo àkókò ń darapọ̀ ìsọfúnni láti férémù tó sún mọ́ ara wọn láti dín hóró fídíò kù. Wá Advanced → Ìdínkù Ariwo Àkókò nínú irinṣẹ́ apá fídíò ByteWave.",
-    "comparisonTitle": "Ìdínkù ariwo àkókò ṣáájú àti lẹ́yìn",
+    "title": "Ìdínkù ariwo àwòrán pẹ̀lú àwọn férémù tó tẹ̀lé ara wọn fún fídíò lórí iPhone",
+    "description": "Fi àpẹẹrẹ àwòrán Apple àtilẹ̀dá wé ìdínkù ariwo àwòrán ByteWave pẹ̀lú àwọn férémù tó tẹ̀lé ara wọn, pẹ̀lú hóró àti etí ohun tó ń rìn.",
+    "intro": "Ìdínkù ariwo àwòrán pẹ̀lú àwọn férémù tó tẹ̀lé ara wọn ń darapọ̀ ìsọfúnni láti férémù tó sún mọ́ ara wọn láti dín hóró fídíò kù. Wá Advanced → Ìdínkù Ariwo Àkókò nínú irinṣẹ́ apá fídíò ByteWave.",
+    "comparisonTitle": "Ìdínkù ariwo àwòrán pẹ̀lú àwọn férémù tó tẹ̀lé ara wọn ṣáájú àti lẹ́yìn",
     "left": "Àtilẹ̀dá",
-    "right": "Ìdínkù ariwo ByteWave",
-    "aria": "Ìfiwéra ewé Apple: àtilẹ̀dá ní òsì, ìdínkù ariwo ByteWave ní ọ̀tún",
-    "caption": "Àpẹẹrẹ àwòrán Apple, àtilẹ̀dá ní òsì àti ìdínkù ariwo ByteWave ní ọ̀tún, ń ṣeré papọ̀ ní iyára déédéé láìsí ohùn.",
-    "stepsTitle": "Bí a ṣe ń dín ariwo fídíò kù",
+    "right": "Ìdínkù ariwo àwòrán ByteWave",
+    "aria": "Ìfiwéra ewé Apple: àtilẹ̀dá ní òsì, ìdínkù ariwo àwòrán ByteWave ní ọ̀tún",
+    "caption": "Àpẹẹrẹ àwòrán Apple, àtilẹ̀dá ní òsì àti ìdínkù ariwo àwòrán ByteWave ní ọ̀tún, ń ṣeré papọ̀ ní iyára déédéé láìsí ohùn.",
+    "stepsTitle": "Bí a ṣe ń dín ariwo àwòrán fídíò kù",
     "step1": "Yan apá fídíò kí o sì ṣí irinṣẹ́ àtúnṣe rẹ̀.",
     "step2": "Ṣí Advanced → Ìdínkù Ariwo Àkókò kí o sì lo ipa náà.",
     "step3": "Wo èsì náà, lẹ́yìn náà kó jáde nígbà tí inú rẹ bá dùn sí i.",
@@ -72,6 +72,6 @@
     "relatedIntro": "Tún gbìyànjú",
     "motionLink": "ìríru ìṣípò",
     "frcLink": "ìṣípò díẹ̀díẹ̀ pẹ̀lú ìyípadà iye férémù",
-    "cta": "Gbìyànjú ìdínkù ariwo àkókò lórí àwòrán tí o ya."
+    "cta": "Gbìyànjú ìdínkù ariwo àwòrán pẹ̀lú àwọn férémù tó tẹ̀lé ara wọn lórí àwòrán tí o ya."
   }
 }
