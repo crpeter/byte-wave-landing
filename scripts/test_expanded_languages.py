@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the app-language homepage/tutorial rollout and remaining English blog fallbacks."""
+"""Check the app-language homepage/tutorial rollout and localized reading destinations."""
 import json
 import re
 from html import unescape
@@ -71,7 +71,7 @@ for lang in locales:
         if lang == 'ar': assert 'dir="rtl"' in raw.split('<head>')[0], rendered
         for href in page.links:
             local = urlparse(href).path
-            if local in {f'/{lang}/blog/', f'/{lang}/blog/best-video-editor-privacy-no-upload.html', f'/{lang}/blog/can-photos-videos-reveal-your-address.html', f'/{lang}/blog/does-removing-metadata-remove-ai-labels.html', f'/{lang}/blog/provenance.html', f'/{lang}/blog/check-ai-video-without-uploading.html', f'/{lang}/blog/does-emoji-protect-child-face-facebook.html', f'/{lang}/blog/how-bytewave-feed-works-without-server-watch-history.html', f'/{lang}/blog/reduce-ai-videos-facebook-feed.html', f'/{lang}/blog/reduce-ai-content-tiktok-feed.html', f'/{lang}/blog/tired-of-ai-videos-social-media.html', f'/{lang}/blog/tools-newsrooms-check-ai-generated-media.html', f'/{lang}/blog/free-capcut-alternative-2026.html'}:
+            if local.startswith(f'/{lang}/blog/'):
                 target = local.lstrip('/') + ('index.html' if local.endswith('/') else '')
                 assert (ROOT / target).is_file(), (rendered, href)
                 continue
@@ -98,4 +98,4 @@ for lang in locales:
                 for field in [f'step{i}' for i in range(1, step_count + 1)] + cautions:
                     assert copy[field] in plain, (rendered, f'missing instruction or caution: {field}')
 
-print(f'Validated {len(locales)} additional languages, {len(locales) * len(paths)} pages, tutorial links, RTL and fallback destinations.')
+print(f'Validated {len(locales)} additional languages, {len(locales) * len(paths)} pages, tutorial links, RTL and localized reading destinations.')
