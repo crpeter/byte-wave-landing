@@ -36,7 +36,8 @@
     "technical": "Fasaha",
     "incident-tracker": "Bibiyar abubuwan da suka faru",
     "platform-ownership-opinion": "Mallakar dandamali da ra’ayi",
-    "platform-accountability-opinion": "Alhakin dandamali da ra’ayi"
+    "platform-accountability-opinion": "Alhakin dandamali da ra’ayi",
+    "current-analysis": "Nazarin halin yanzu"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Dogaron Turai ga fasaha matsalar kowa ce.",
       "summary": "Ƙoƙarin Turai na samun ’yancin fasaha yana tayar da tambaya mai amfani ga kowane mai ƙirƙira: wa ke sarrafa damar samun kayan aikinka, kuma za ka iya barinsa tare da aikinka?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Ka nemi kayan gyara. Adobe ta kawo kasuwar AI.",
+      "summary": "Samfuran abokan hulɗar Adobe Firefly suna zuwa da alƙawura da kariya daban-daban. Dalilin da ya sa masu ƙirƙira suka cancanci zaɓi bayyananne game da AI a kayan gyaransu."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Wa zai biya idan bunƙasar AI ba ta kawo riba ba?",
+      "summary": "Tara kuɗin Oracle, damuwar Fed kan bashin AI da asarar asusun hedge suna nuna haɗarin kuɗi a bayan gina ababen more rayuwar AI. Abin da rahotannin suka tabbatar."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic tana buƙatar ta cancanci amincewarmu",
+      "summary": "Claude, tambayar rabbi, da dalilin da ya sa kare mutane daga yaudara yake buƙatar fiye da alƙawuran kamfani."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Jama’a ba su ba da kansu don gwaje-gwajen OpenAI ba.",
+      "summary": "Ƙarar California ta Nuwamba 2026 kan OpenAI tana zargin gwajin wakilan AI ba tare da isasshen tsaro ba. Zarge-zargen, amsar OpenAI, da dalilin buƙatar ba jama’a bayani."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Sunan mai zane na gaske a hoton da bai taɓa yi ba.",
+      "summary": "Hotunan barkwanci da ChatGPT ya ƙirƙira sun ɗauki sa hannun masu zane na gaske. Dalilin da ya sa sunan da ake gani ba hujjar wanda ya yi aikin ba ne, da abin da za a bincika kafin rabawa."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Lokacin ƙirƙirarka yana zama wurin talla.",
+      "summary": "OpenAI tana shirin gwada talla yayin ƙirƙirar hotuna a ChatGPT. Abin da sanarwar Oktoba 2026 ta ce, da dalilin da ya sa kayan ƙirƙira ke buƙatar sarari ba tare da tallan sayarwa ba."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI ta yi bidiyon ƙarya masu kama da gaske. Wa ke kare masu kallo?",
+      "summary": "Sora, amincewa, da dalilin da ya sa nauyin gano ƙirƙirarrun hotuna da bidiyo bai kamata ya faɗa ga mai kallo gaba ɗaya ba."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp ya umurci AI na taimakonsa kada ya ba da shawarar tuntuɓar hukumar kare sirri.",
+      "summary": "Ɓoyayyun umarni sun ƙuntata abin da chatbot ɗin taimakon WhatsApp ya kamata ya faɗa game da hukumomin kare sirri. Meta ta ce kuskure ne ya fallasa su."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Don kare fuskarka, sai ka fara loda fuskarka.",
+      "summary": "Kayan YouTube na gano kwaikwayon mutane yana neman ID da bidiyon selfie. Ga abin da yin rajista ya ƙunsa."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online yana auna fushin ’yan wasa. Me ’yan wasan suka amince da shi?",
+      "summary": "Kula da hirar murya yana kuma samar da bincike kan fushi da ci gaba da wasa. Abin da Rockstar da Modulate suka bayyana, da abin da hujjojin ba su tabbatar ba."
     }
   }
 }

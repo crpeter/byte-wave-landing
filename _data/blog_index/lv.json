@@ -36,7 +36,8 @@
     "technical": "Tehnoloģijas",
     "incident-tracker": "Incidentu pārskats",
     "platform-ownership-opinion": "Platformu īpašumtiesības un viedoklis",
-    "platform-accountability-opinion": "Platformu atbildība un viedoklis"
+    "platform-accountability-opinion": "Platformu atbildība un viedoklis",
+    "current-analysis": "Pašreizējā analīze"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Eiropas tehnoloģiskā atkarība ir visu problēma.",
       "summary": "Eiropas centieni pēc digitālās neatkarības katram veidotājam rada praktisku jautājumu: kas kontrolē piekļuvi jūsu rīkiem un vai varat aiziet ar savu darbu?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Jūs gribējāt montāžas rīkus. Adobe atnesa MI tirgu.",
+      "summary": "Adobe Firefly partneru modeļiem ir atšķirīgi apliecinājumi un aizsardzība. Kāpēc veidotāji pelnījuši skaidru izvēli par MI savos montāžas rīkos."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Kas maksās, ja MI uzplaukums neatmaksāsies?",
+      "summary": "Oracle līdzekļu piesaiste, FRS bažas par MI parādiem un fondu zaudējumi atklāj finanšu riskus aiz MI attīstības. Ko ziņojumi apstiprina."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic jāpelna mūsu uzticība",
+      "summary": "Claude, rabīna jautājums un tas, kāpēc cilvēku aizsardzībai pret maldināšanu vajag vairāk nekā uzņēmuma solījumus."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Sabiedrība nepieteicās OpenAI eksperimentiem.",
+      "summary": "Kalifornijas 2026. gada novembra prasībā pret OpenAI apgalvota nedroša MI aģentu testēšana. Apgalvojumi, OpenAI atbilde un publiskās atbildības pamatojums."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Īsta mākslinieka vārds uz attēla, ko viņš nekad nav radījis.",
+      "summary": "ChatGPT ģenerētās karikatūrās ir bijuši īstu mākslinieku paraksti. Kāpēc redzams vārds nepierāda autorību un ko pārbaudīt pirms kopīgošanas."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Jūsu radošais laiks kļūst par reklāmas vietu.",
+      "summary": "OpenAI plāno testēt reklāmas ChatGPT attēlu ģenerēšanas laikā. Ko saka 2026. gada oktobra paziņojums un kāpēc radošajiem rīkiem vajag telpu bez pārdošanas runas."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI radīja pārliecinošus viltotus video. Kas aizsargā skatītājus?",
+      "summary": "Sora, piekrišana un iemesli, kāpēc viltotu mediju atpazīšanas slogs nedrīkst krist tikai uz skatītāju."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp lika atbalsta MI neieteikt privātuma uzraugu.",
+      "summary": "Slēpti norādījumi ierobežoja to, ko WhatsApp atbalsta sarunbotam vajadzētu teikt par privātuma uzraugiem. Meta saka, ka tos atklāja kļūda."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Lai aizsargātu seju, vispirms augšupielādējiet seju.",
+      "summary": "YouTube uzdošanās noteikšanas rīks prasa ID un video pašbildi. Lūk, ko ietver pieteikšanās."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online mēra spēlētāju dusmas. Kam spēlētāji piekrita?",
+      "summary": "Balss moderēšana rada arī pētījumus par dusmām un spēlētāju noturēšanu. Ko atklāj Rockstar un Modulate un ko pierādījumi neapstiprina."
     }
   }
 }

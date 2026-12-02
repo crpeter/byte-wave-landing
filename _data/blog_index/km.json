@@ -36,7 +36,8 @@
     "technical": "បច្ចេកទេស",
     "incident-tracker": "ការតាមដានហេតុការណ៍",
     "platform-ownership-opinion": "ភាពជាម្ចាស់វេទិកា និងមតិ",
-    "platform-accountability-opinion": "ការទទួលខុសត្រូវរបស់វេទិកា និងមតិ"
+    "platform-accountability-opinion": "ការទទួលខុសត្រូវរបស់វេទិកា និងមតិ",
+    "current-analysis": "ការវិភាគបច្ចុប្បន្ន"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "ការពឹងផ្អែកបច្ចេកវិទ្យារបស់អឺរ៉ុបជាបញ្ហារបស់មនុស្សគ្រប់គ្នា។",
       "summary": "ការជំរុញឯករាជ្យឌីជីថលរបស់អឺរ៉ុបបង្កើតសំណួរជាក់ស្ដែងសម្រាប់អ្នកបង្កើតគ្រប់រូប៖ អ្នកណាគ្រប់គ្រងសិទ្ធិប្រើឧបករណ៍របស់អ្នក ហើយអ្នកអាចចាកចេញជាមួយស្នាដៃបានទេ?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "អ្នកចង់បានឧបករណ៍កាត់ត។ Adobe បាននាំទីផ្សារ AI មក។",
+      "summary": "ម៉ូដែលដៃគូរបស់ Adobe Firefly ផ្ដល់ការអះអាងធានា និងការការពារផ្លូវច្បាប់ខុសៗគ្នា។ ហេតុអ្វីអ្នកបង្កើតគួរទទួលបានជម្រើសច្បាស់លាស់អំពី AI ក្នុងឧបករណ៍កាត់តរបស់ពួកគេ។"
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "តើនរណាបង់ថ្លៃ បើការរីកស្ទុះ AI មិនផ្ដល់ផលចំណេញ?",
+      "summary": "ការកៀរគរមូលធនរបស់ Oracle កង្វល់របស់ធនាគារកណ្ដាលអាមេរិកអំពីបំណុល AI និងការខាតបង់របស់មូលនិធិហេដជ៍ បង្ហាញហានិភ័យហិរញ្ញវត្ថុនៅពីក្រោយការពង្រីក AI។ អ្វីដែលរបាយការណ៍ទាំងនេះបញ្ជាក់។"
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic ត្រូវធ្វើឱ្យយើងទុកចិត្ត",
+      "summary": "Claude សំណួររបស់គ្រូសាសនាយូដា និងហេតុអ្វីការការពារមនុស្សពីការបោកបញ្ឆោតត្រូវការច្រើនជាងការសន្យារបស់ក្រុមហ៊ុន។"
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "សាធារណជនមិនបានស្ម័គ្រចិត្តចូលរួមការពិសោធន៍របស់ OpenAI ទេ។",
+      "summary": "បណ្ដឹងខែវិច្ឆិកា 2026 របស់រដ្ឋកាលីហ្វ័រញ៉ាប្រឆាំង OpenAI ចោទថាការសាកល្បងភ្នាក់ងារ AI គ្មានសុវត្ថិភាព។ ការចោទប្រកាន់ ការឆ្លើយតបរបស់ OpenAI និងហេតុផលសម្រាប់ការទទួលខុសត្រូវចំពោះសាធារណជន។"
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "ឈ្មោះរបស់សិល្បករពិតប្រាកដលើរូបភាពដែលគាត់មិនធ្លាប់បង្កើត។",
+      "summary": "រូបត្លុកដែល ChatGPT បង្កើតបានមានហត្ថលេខារបស់សិល្បករពិតប្រាកដ។ ហេតុអ្វីឈ្មោះដែលមើលឃើញមិនមែនជាភស្តុតាងនៃអ្នកនិពន្ធ និងអ្វីដែលត្រូវពិនិត្យមុនចែករំលែក។"
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "ពេលវេលាច្នៃប្រឌិតរបស់អ្នកកំពុងក្លាយជាកន្លែងពាណិជ្ជកម្ម។",
+      "summary": "OpenAI មានផែនការសាកល្បងពាណិជ្ជកម្មក្នុងពេលបង្កើតរូបភាព ChatGPT។ អ្វីដែលសេចក្ដីប្រកាសខែតុលា 2026 និយាយ និងហេតុអ្វីឧបករណ៍ច្នៃប្រឌិតត្រូវការកន្លែងដែលគ្មានការជំរុញឱ្យទិញ។"
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI បានធ្វើឱ្យវីដេអូក្លែងក្លាយគួរឱ្យជឿ។ តើនរណាការពារមនុស្សដែលកំពុងទស្សនា?",
+      "summary": "Sora ការយល់ព្រម និងហេតុអ្វីបន្ទុករកមើលមេឌៀប្រឌិតមិនគួរធ្លាក់ទាំងស្រុងលើអ្នកទស្សនា។"
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp បានប្រាប់ AI ជំនួយរបស់ខ្លួនកុំឱ្យណែនាំអាជ្ញាធរគ្រប់គ្រងឯកជនភាព។",
+      "summary": "សេចក្ដីណែនាំលាក់បានកំណត់អ្វីដែលកម្មវិធីជជែកជំនួយរបស់ WhatsApp គួរនិយាយអំពីអាជ្ញាធរគ្រប់គ្រងឯកជនភាព។ Meta និយាយថាកំហុសកម្មវិធីបានធ្វើឱ្យវាលេចចេញ។"
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "ដើម្បីការពារមុខរបស់អ្នក សូមបង្ហោះមុខរបស់អ្នកជាមុនសិន។",
+      "summary": "ឧបករណ៍រកឃើញការក្លែងខ្លួនរបស់ YouTube ស្នើឯកសារអត្តសញ្ញាណ និងវីដេអូសែលហ្វី។ នេះជាអ្វីដែលការចុះឈ្មោះពាក់ព័ន្ធ។"
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online កំពុងវាស់កំហឹងអ្នកលេង។ តើអ្នកលេងបានយល់ព្រមលើអ្វី?",
+      "summary": "ការត្រួតពិនិត្យការជជែកជាសំឡេងក៏បង្កើតការស្រាវជ្រាវអំពីកំហឹង និងការរក្សាអ្នកលេងឱ្យបន្តលេងដែរ។ អ្វីដែល Rockstar និង Modulate បង្ហាញ និងអ្វីដែលភស្តុតាងមិនបានបញ្ជាក់។"
     }
   }
 }

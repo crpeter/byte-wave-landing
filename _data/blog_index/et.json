@@ -36,7 +36,8 @@
     "technical": "Tehniline",
     "incident-tracker": "Juhtumite ülevaade",
     "platform-ownership-opinion": "Platvormide omand ja arvamus",
-    "platform-accountability-opinion": "Platvormide vastutus ja arvamus"
+    "platform-accountability-opinion": "Platvormide vastutus ja arvamus",
+    "current-analysis": "Päevakajaline analüüs"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Euroopa tehnoloogiasõltuvus on kõigi probleem.",
       "summary": "Euroopa püüdlus digitaalse sõltumatuse poole tõstatab iga looja jaoks praktilise küsimuse: kes kontrollib ligipääsu sinu tööriistadele ja kas saad lahkuda koos oma tööga?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Tahtsid montaažitööriistu. Adobe tõi tehisarumudelite turuplatsi.",
+      "summary": "Adobe Firefly partnermudelite kinnitused ja kaitsetingimused erinevad. Miks väärivad loojad selgeid valikuid tehisaru kasutamisel oma montaažitööriistades?"
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Kes maksab, kui tehisarubuum end ära ei tasu?",
+      "summary": "Oracle’i kapitalikaasamine, Fedi mure tehisaruga seotud võla pärast ja riskifondide kahjumid näitavad tehisaru taristu ehitamise rahalisi riske. Mida teated kinnitavad?"
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic peab meie usalduse välja teenima",
+      "summary": "Claude, rabi küsimus ja miks inimeste kaitsmiseks petmise eest on vaja enamat kui ettevõtte lubadusi."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Avalikkus ei osalenud OpenAI katsetes vabatahtlikult.",
+      "summary": "California 2026. aasta novembri hagis OpenAI vastu väidetakse, et tehisaruagente testiti ohtlikult. Väited, OpenAI vastus ja avaliku vastutuse vajalikkus."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Päris kunstniku nimi pildil, mida ta pole kunagi loonud.",
+      "summary": "ChatGPT loodud karikatuurid on kandnud päris kunstnike allkirju. Miks nähtav nimi ei tõenda autorlust ja mida enne jagamist kontrollida."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Sinu loominguline aeg muutub reklaamipinnaks.",
+      "summary": "OpenAI plaanib katsetada reklaame ChatGPT pildiloome ajal. Mida ütleb 2026. aasta oktoobri teade ja miks vajavad loomingulised tööriistad ruumi ilma müügijututa."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI lõi veenvaid võltsvideoid. Kes kaitseb nende vaatajaid?",
+      "summary": "Sora, nõusolek ja miks väljamõeldud meedia tuvastamise koorem ei peaks jääma täielikult vaatajale."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp käskis oma tehisarutoel mitte soovitada andmekaitseasutust.",
+      "summary": "Varjatud juhised piirasid seda, mida WhatsAppi tugivestlusrobot peaks andmekaitseasutuste kohta ütlema. Meta sõnul avalikustas need viga."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Oma näo kaitsmiseks laadi kõigepealt oma nägu üles.",
+      "summary": "YouTube’i kellegi teisena esinemise tuvastamise tööriist küsib isikut tõendavat dokumenti ja videoselfit. Sellega liitumine tähendab järgmist."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online mõõdab mängijate viha. Millega mängijad nõustusid?",
+      "summary": "Häälvestluse modereerimine annab ka uurimusi viha ja mängijate püsimise kohta. Mida Rockstar ja Modulate avaldavad ning mida tõendid ei kinnita."
     }
   }
 }

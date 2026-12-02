@@ -36,7 +36,8 @@
     "technical": "Kiufundi",
     "incident-tracker": "Ufuatiliaji wa matukio",
     "platform-ownership-opinion": "Umiliki wa majukwaa na maoni",
-    "platform-accountability-opinion": "Uwajibikaji wa majukwaa na maoni"
+    "platform-accountability-opinion": "Uwajibikaji wa majukwaa na maoni",
+    "current-analysis": "Uchambuzi wa sasa"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Utegemezi wa teknolojia wa Ulaya ni tatizo la kila mtu.",
       "summary": "Juhudi za Ulaya za kujitegemea kidijitali zinaibua swali la vitendo kwa kila mbunifu: nani anadhibiti ufikiaji wa zana zako, na unaweza kuondoka na kazi yako?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Ulitaka zana za uhariri. Adobe ikaleta soko la AI.",
+      "summary": "Miundo ya washirika wa Adobe Firefly huleta hakikisho na kinga tofauti. Kwa nini wabunifu wanastahili chaguo wazi kuhusu AI katika zana zao za uhariri."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Nani atalipa ikiwa ukuaji wa AI hautalipa?",
+      "summary": "Ukusanyaji wa fedha wa Oracle, wasiwasi wa Fed kuhusu deni la AI na hasara za mifuko ya hedge vinaonyesha hatari za kifedha nyuma ya upanuzi wa AI. Mambo ambayo taarifa zinathibitisha."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic inahitaji kustahili kuaminiwa nasi",
+      "summary": "Claude, swali la rabi na kwa nini kulinda watu dhidi ya udanganyifu kunahitaji zaidi ya ahadi za kampuni."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Umma haukujitolea kwa majaribio ya OpenAI.",
+      "summary": "Kesi ya California dhidi ya OpenAI ya Novemba 2026 inadai majaribio yasiyo salama ya wakala wa AI. Madai, jibu la OpenAI na hoja ya uwajibikaji kwa umma."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Jina la msanii halisi kwenye picha ambayo hakuwahi kutengeneza.",
+      "summary": "Katuni zilizozalishwa na ChatGPT zimebeba saini za wasanii halisi. Kwa nini jina linaloonekana si uthibitisho wa mtunzi, na unachopaswa kukagua kabla ya kushiriki."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Muda wako wa ubunifu unageuka kuwa nafasi ya matangazo.",
+      "summary": "OpenAI inapanga kujaribu matangazo wakati wa uzalishaji wa picha wa ChatGPT. Tangazo la Oktoba 2026 linasema nini, na kwa nini zana za ubunifu zinahitaji nafasi bila ujumbe wa mauzo."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI ilitengeneza video bandia zinazoaminika. Nani anawalinda wanaotazama?",
+      "summary": "Sora, ridhaa na kwa nini mzigo wa kutambua media zilizobuniwa haupaswi kumwangukia mtazamaji peke yake."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp iliambia AI yake ya msaada isipendekeze mdhibiti wa faragha.",
+      "summary": "Maelekezo yaliyofichwa yalizuia kile chatbot ya msaada ya WhatsApp inapaswa kusema kuhusu wadhibiti wa faragha. Meta inasema hitilafu iliyafichua."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Ili kulinda uso wako, kwanza pakia uso wako.",
+      "summary": "Zana ya YouTube ya kutambua uigaji wa watu inaomba kitambulisho na video ya selfie. Haya ndiyo yanayohusika katika kujiandikisha."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online inapima hasira ya wachezaji. Wachezaji walikubali nini?",
+      "summary": "Usimamizi wa sauti pia huzalisha utafiti kuhusu hasira na kuendelea kucheza. Mambo Rockstar na Modulate zinafichua, na ambayo ushahidi hauthibitishi."
     }
   }
 }

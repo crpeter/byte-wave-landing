@@ -36,7 +36,8 @@
     "technical": "Τεχνικά",
     "incident-tracker": "Παρακολούθηση περιστατικών",
     "platform-ownership-opinion": "Ιδιοκτησία πλατφορμών και άποψη",
-    "platform-accountability-opinion": "Λογοδοσία πλατφορμών και άποψη"
+    "platform-accountability-opinion": "Λογοδοσία πλατφορμών και άποψη",
+    "current-analysis": "Επίκαιρη ανάλυση"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Η τεχνολογική εξάρτηση της Ευρώπης είναι πρόβλημα όλων.",
       "summary": "Η προσπάθεια της Ευρώπης για ψηφιακή ανεξαρτησία θέτει πρακτικό ερώτημα σε κάθε δημιουργό: ποιος ελέγχει την πρόσβαση στα εργαλεία σας και μπορείτε να φύγετε μαζί με το έργο σας;"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "Ζητούσατε εργαλεία επεξεργασίας. Η Adobe έφερε μια αγορά AI.",
+      "summary": "Τα μοντέλα συνεργατών του Adobe Firefly παρέχουν διαφορετικές διαβεβαιώσεις και κάλυψη. Γιατί οι δημιουργοί δικαιούνται σαφείς επιλογές για την AI στα εργαλεία επεξεργασίας τους."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Ποιος πληρώνει αν η άνθηση της AI δεν αποδώσει;",
+      "summary": "Η άντληση κεφαλαίων της Oracle, οι ανησυχίες της Fed για το χρέος της AI και οι ζημίες hedge funds αποκαλύπτουν τους χρηματοοικονομικούς κινδύνους της επέκτασης της AI. Τι τεκμηριώνουν οι αναφορές."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Η Anthropic πρέπει να κερδίσει την εμπιστοσύνη μας",
+      "summary": "Το Claude, το ερώτημα του ραβίνου και γιατί η προστασία των ανθρώπων από την εξαπάτηση χρειάζεται περισσότερα από εταιρικές υποσχέσεις."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Το κοινό δεν προσφέρθηκε εθελοντικά για τα πειράματα της OpenAI.",
+      "summary": "Η αγωγή της Καλιφόρνιας κατά της OpenAI τον Νοέμβριο 2026 καταγγέλλει μη ασφαλείς δοκιμές πρακτόρων AI. Οι ισχυρισμοί, η απάντηση της OpenAI και το αίτημα δημόσιας λογοδοσίας."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Το όνομα ενός πραγματικού καλλιτέχνη σε μια εικόνα που δεν έφτιαξε ποτέ.",
+      "summary": "Γελοιογραφίες που παρήγαγε το ChatGPT έφεραν υπογραφές πραγματικών καλλιτεχνών. Γιατί ένα ορατό όνομα δεν αποδεικνύει την πατρότητα και τι να ελέγξετε πριν κοινοποιήσετε."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Ο δημιουργικός σας χρόνος γίνεται διαφημιστικός χώρος.",
+      "summary": "Η OpenAI σχεδιάζει δοκιμή διαφημίσεων κατά τη δημιουργία εικόνων στο ChatGPT. Τι λέει η ανακοίνωση του Οκτωβρίου 2026 και γιατί τα δημιουργικά εργαλεία χρειάζονται χώρο χωρίς εμπορικές προτάσεις."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "Η OpenAI δημιούργησε πειστικά ψεύτικα βίντεο. Ποιος προστατεύει όσους τα βλέπουν;",
+      "summary": "Το Sora, η συναίνεση και γιατί το βάρος του εντοπισμού κατασκευασμένων μέσων δεν πρέπει να πέφτει εξ ολοκλήρου στον θεατή."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "Το WhatsApp είπε στην AI υποστήριξής του να μην προτείνει αρχή προστασίας δεδομένων.",
+      "summary": "Κρυφές οδηγίες περιόριζαν όσα θα έπρεπε να λέει το chatbot υποστήριξης του WhatsApp για τις αρχές απορρήτου. Η Meta λέει ότι τις αποκάλυψε ένα σφάλμα."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Για να προστατέψετε το πρόσωπό σας, πρώτα ανεβάστε το πρόσωπό σας.",
+      "summary": "Το εργαλείο εντοπισμού πλαστοπροσωπίας του YouTube ζητά έγγραφο ταυτοποίησης και βίντεο selfie. Να τι συνεπάγεται η εγγραφή."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "Το GTA Online μετρά τον θυμό των παικτών. Σε τι συμφώνησαν οι παίκτες;",
+      "summary": "Η εποπτεία φωνής παράγει επίσης έρευνα για τον θυμό και τη διατήρηση παικτών. Τι γνωστοποιούν η Rockstar και η Modulate και τι δεν τεκμηριώνουν τα στοιχεία."
     }
   }
 }

@@ -36,7 +36,8 @@
     "technical": "Ìmọ̀ ẹ̀rọ",
     "incident-tracker": "Ìtọpinpin ìṣẹ̀lẹ̀",
     "platform-ownership-opinion": "Ẹni tó ni pẹpẹ àti èrò",
-    "platform-accountability-opinion": "Jíjíhìn àwọn pẹpẹ àti èrò"
+    "platform-accountability-opinion": "Jíjíhìn àwọn pẹpẹ àti èrò",
+    "current-analysis": "Ìtúpalẹ̀ lọ́wọ́lọ́wọ́"
   },
   "card_order": [
     {
@@ -287,6 +288,46 @@
     {
       "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
       "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-firefly-partner-models-creative-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/ai-investment-oracle-fed-hedge-fund-risk.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/anthropic-claude-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/california-openai-agent-testing-lawsuit.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-fake-artist-signatures.html",
+      "tag": "creator-opinion"
+    },
+    {
+      "href": "/blog/chatgpt-image-generation-ads.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/openai-sora-deepfakes-public-trust.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/whatsapp-ai-support-hidden-instructions.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/youtube-likeness-detection-privacy.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/gta-online-anger-scores-player-privacy.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -533,6 +574,46 @@
     "/blog/europe-digital-sovereignty-cloud-dependence.html": {
       "title": "Ìgbẹ́kẹ̀lé Yúróòpù lórí ìmọ̀ ẹ̀rọ jẹ́ ìṣòro gbogbo ènìyàn.",
       "summary": "Ìsapá Yúróòpù fún òmìnira dígítà ń gbé ìbéèrè tó wúlò dìde fún gbogbo olùṣẹ̀dá: ta ló ń ṣàkóso àyè sí àwọn irinṣẹ́ rẹ, ṣé o sì lè fi wọn sílẹ̀ pẹ̀lú iṣẹ́ rẹ?"
+    },
+    "/blog/adobe-firefly-partner-models-creative-control.html": {
+      "title": "O Fẹ́ Irinṣẹ́ Àtúnṣe. Adobe Mú Ọjà AI Wá.",
+      "summary": "Àwọn àwòṣe alábàáṣiṣẹ́ Adobe Firefly ní ìdánilójú àti ààbò òfin tó yàtọ̀. Ìdí tí àwọn oníṣẹ́ àtinúdá fi yẹ láti ní àwọn àṣàyàn tó ṣe kedere nípa AI nínú irinṣẹ́ àtúnṣe wọn."
+    },
+    "/blog/ai-investment-oracle-fed-hedge-fund-risk.html": {
+      "title": "Ta Ni Yóò San Owó Bí Ìgbòkègbodò AI Kò Bá Mú Èrè Wá?",
+      "summary": "Gbigba owó Oracle, àníyàn Fed nípa gbèsè AI àti àdánù àwọn hedge fund ń fi ewu ìnáwó tó wà lẹ́yìn ìmúgbòòrò AI hàn. Ohun tí àwọn ìròyìn fìdí múlẹ̀."
+    },
+    "/blog/anthropic-claude-public-trust.html": {
+      "title": "Anthropic Gbọdọ̀ Ṣe Ohun Tó Máa Jẹ́ Ká Gbẹ́kẹ̀ Lé E",
+      "summary": "Claude, ìbéèrè rábì àti ìdí tí dídáàbò bo ènìyàn lọ́wọ́ ẹ̀tàn fi nílò ju ìlérí ilé-iṣẹ́ kan lọ."
+    },
+    "/blog/california-openai-agent-testing-lawsuit.html": {
+      "title": "Àwọn Aráàlú Kò Yọ̀ǹda Ara Wọn Fún Àwọn Ìdánwò OpenAI.",
+      "summary": "Ẹjọ́ California lòdì sí OpenAI ní Oṣù kọkànlá 2026 fi ẹ̀sùn ìdánwò aṣojú AI tí kò ní ààbò kàn án. Àwọn ẹ̀sùn, èsì OpenAI àti ìdí fún jíjẹ́ onídáhùn sí aráàlú."
+    },
+    "/blog/chatgpt-fake-artist-signatures.html": {
+      "title": "Orúkọ Ayàwòrán Gidi Lórí Àwòrán Tí Kò Ṣe Rí.",
+      "summary": "Àwọn àwòrán aláwàdà tí ChatGPT ṣe ti ní ìbuwọ́lu àwọn ayàwòrán gidi. Ìdí tí orúkọ tó hàn kì í fi ṣe ẹ̀rí ẹni tó ṣe iṣẹ́, àti ohun tí a yẹ kí a ṣàyẹ̀wò kí a tó pín in."
+    },
+    "/blog/chatgpt-image-generation-ads.html": {
+      "title": "Àkókò Ẹ̀dá Rẹ Ń Di Àyè Ìpolówó.",
+      "summary": "OpenAI ń gbèrò láti dán ìpolówó wò nígbà ìṣẹ̀dá àwòrán ChatGPT. Ohun tí ìkéde Oṣù Kẹwàá 2026 sọ, àti ìdí tí àwọn irinṣẹ́ ẹ̀dá fi nílò àyè láìsí ọ̀rọ̀ ìtajà."
+    },
+    "/blog/openai-sora-deepfakes-public-trust.html": {
+      "title": "OpenAI Ṣe Àwọn Fídíò Àyédèrú Tó Ṣeé Gbàgbọ́. Ta Ló Ń Dáàbò Bo Àwọn Tó Ń Wò Wọ́n?",
+      "summary": "Sora, ìfọwọ́sí, àti ìdí tí gbogbo ẹrù mímọ àkóónú àyédèrú kò fi yẹ kí ó wà lórí olùwò."
+    },
+    "/blog/whatsapp-ai-support-hidden-instructions.html": {
+      "title": "WhatsApp Sọ Fún AI Ìrànlọ́wọ́ Rẹ̀ Pé Kó Má Dábàá Aláṣẹ Ìpamọ́ Kan.",
+      "summary": "Àwọn ìtọ́ni tí a fi pamọ́ fi ààlà sí ohun tí chatbot ìrànlọ́wọ́ WhatsApp yẹ kí ó sọ nípa àwọn aláṣẹ ìpamọ́. Meta sọ pé àṣìṣe kan ló fi wọ́n hàn."
+    },
+    "/blog/youtube-likeness-detection-privacy.html": {
+      "title": "Láti Dáàbò Bo Ojú Rẹ, Kọ́kọ́ Gbé Ojú Rẹ Sókè.",
+      "summary": "Irinṣẹ́ YouTube tó ń ṣàwárí fífi ara ẹni ṣe ẹlòmíràn ń béèrè ìwé ìdánimọ̀ àti fídíò selfie. Èyí ni ohun tí ìforúkọsílẹ̀ ní nínú."
+    },
+    "/blog/gta-online-anger-scores-player-privacy.html": {
+      "title": "GTA Online Ń Ṣe Ìwọ̀n Ìbínú Àwọn Olùṣeré. Kí Ni Àwọn Olùṣeré Fọwọ́ Sí?",
+      "summary": "Àbójútó ohùn tún ń mú ìwádìí nípa ìbínú àti bí a ṣe ń pa àwọn olùṣeré mọ́ jáde. Ohun tí Rockstar àti Modulate sọ àti ohun tí ẹ̀rí kò fi ìdí rẹ̀ múlẹ̀."
     }
   }
 }
