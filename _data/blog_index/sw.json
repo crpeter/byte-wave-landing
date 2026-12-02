@@ -34,7 +34,9 @@
     "feature-guide": "Mwongozo wa vipengele",
     "new-feature": "Kipengele kipya",
     "technical": "Kiufundi",
-    "incident-tracker": "Ufuatiliaji wa matukio"
+    "incident-tracker": "Ufuatiliaji wa matukio",
+    "platform-ownership-opinion": "Umiliki wa majukwaa na maoni",
+    "platform-accountability-opinion": "Uwajibikaji wa majukwaa na maoni"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 bilioni hazikaribii kutosha.",
       "summary": "Maoni yetu kuhusu hukumu ya faragha ya Meta huko New Mexico, kesi tofauti za usalama wa watoto na kwa nini uwajibikaji lazima uende mbali kuliko kichwa cha habari."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Akaunti nyingine ya kampeni imepotea. Maelezo mengine yanadaiwa.",
+      "summary": "Akaunti ya Instagram ya Angie Nixon ya kuwafikia Walatino ilipotea wakati wa mkutano wa kampeni. Ilirudi. Hilo halimalizi maswali."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta ilisimamisha No Kings wakati waandaaji walipoihitaji zaidi.",
+      "summary": "Meta inasema kusimamishwa kwa Instagram ya No Kings kulikuwa kosa la mfumo otomatiki. Kupotea kwa ufikiaji bado ni muhimu. Njia mbadala ya ByteWave kwa kuchapisha video na kujieleza kwa uhuru."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta inaendelea kuliita kosa la kiufundi.",
+      "summary": "Lula, waandamanaji wa Albania, matangazo ya filamu ya Musk na No Kings. Vizuizi vinne, maelezo ya Meta na maswali yanayobaki."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Kauli ya X kuhusu uhuru wa kujieleza haikupi udhibiti wa akaunti yako.",
+      "summary": "X inaweza kupunguza ufikiaji wa hadhira, kutaka chapisho liondolewe na kusimamisha akaunti. Kanuni zake yenyewe zinasema nini, na ahadi ya ByteWave ya uhuru wa kujieleza."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Makubaliano ya TikTok ya Marekani hayakuiondoa ByteDance.",
+      "summary": "Hisa zilizobaki za ByteDance, shughuli za biashara na algoriti yenye leseni. Mambo ambayo makubaliano ya Marekani yalibadilisha hasa."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Mfululizo wako wa maudhui haupaswi kuwa operesheni ya ushawishi ya Urusi.",
+      "summary": "Kwa nini ByteWave inapunguza upatikanaji nchini Urusi, vizuizi vya kijiografia vinaweza na haviwezi kufanya nini, na kwa nini nembo ya habari si ushahidi kwamba video ni halisi."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Historia ya Starlink nchini Ukraine ni onyo kwa simu yako.",
+      "summary": "Starlink, Starshield na tatizo la uaminifu nyuma ya huduma ya simu kupitia satelaiti. Vizuizi vya Ukraine vinaonyesha nini kuhusu nani anadhibiti muunganisho wako."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Mchakataji wa malipo pia ni msimamizi wa maudhui.",
+      "summary": "Kuondolewa kwa maudhui ya watu wazima ya itch.io kwenye faharasa mwaka 2025 kunaonyesha jinsi vizuizi vya malipo vinavyoathiri ugunduzi. Kilichotokea, kilichorudi na kwa nini wabunifu wanahitaji nakala huru."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Kihariri chako cha video hakipaswi kuhitaji ruhusa ya Washington.",
+      "summary": "Vizuizi vya huduma vya Adobe nchini Venezuela vya 2019 vinaonyesha kwa nini zana za ubunifu zinahitaji njia mbadala bila mtandao. Kilichotokea, kilichorudishwa na mambo wabunifu wanayoweza kudhibiti."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Utegemezi wa teknolojia wa Ulaya ni tatizo la kila mtu.",
+      "summary": "Juhudi za Ulaya za kujitegemea kidijitali zinaibua swali la vitendo kwa kila mbunifu: nani anadhibiti ufikiaji wa zana zako, na unaweza kuondoka na kazi yako?"
     }
   }
 }

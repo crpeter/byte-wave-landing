@@ -34,7 +34,9 @@
     "feature-guide": "دليل الميزات",
     "new-feature": "ميزة جديدة",
     "technical": "تقني",
-    "incident-tracker": "متابعة الحوادث"
+    "incident-tracker": "متابعة الحوادث",
+    "platform-ownership-opinion": "ملكية المنصات ورأي",
+    "platform-accountability-opinion": "مساءلة المنصات ورأي"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 مليار بعيدة كل البعد عن أن تكون كافية.",
       "summary": "رأينا في حكم الخصوصية على Meta في نيو مكسيكو، وقضايا سلامة الأطفال المنفصلة، ولماذا يجب أن تتجاوز المساءلة عنواناً صحفياً."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "اختفى حساب حملة آخر. وما زال تفسير آخر مستحقاً.",
+      "summary": "اختفى حساب Instagram الخاص بتواصل Angie Nixon مع اللاتينيين أثناء تجمع انتخابي. ثم عاد. وهذا لا يحسم الأسئلة."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "علّقت Meta حساب No Kings حين احتاج إليه المنظمون أكثر من أي وقت.",
+      "summary": "تقول Meta إن تعليق No Kings على Instagram كان خطأ آلياً. يظل فقدان الوصول مهماً. بديل ByteWave لنشر الفيديو وحرية التعبير."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta تواصل وصفه بأنه خطأ تقني.",
+      "summary": "لولا، ومحتجون ألبان، وإعلانات وثائقي Musk، وNo Kings. أربعة قيود وتفسيرات Meta والأسئلة التي ما زالت قائمة."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "خطاب X عن حرية التعبير لا يمنحك التحكم في حسابك.",
+      "summary": "يمكن لـ X تقييد الوصول إلى الجمهور واشتراط حذف منشورات وتعليق حسابات. ما تقوله قواعدها نفسها والتزام ByteWave بحرية التعبير."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "صفقة TikTok الأمريكية لم تُقصِ ByteDance.",
+      "summary": "حصة ByteDance المحتفظ بها وعملياتها التجارية وخوارزميتها المرخّصة. ما الذي غيّرته الصفقة الأمريكية فعلاً."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "ينبغي ألا تكون خلاصتك عملية تأثير روسية.",
+      "summary": "لماذا يقيّد ByteWave إتاحته في روسيا، وما يستطيع الحجب الجغرافي فعله وما لا يستطيعه، ولماذا لا يثبت شعار إخباري أصالة فيديو."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "سجل Starlink في أوكرانيا تحذير لهاتفك.",
+      "summary": "Starlink وStarshield ومشكلة الثقة وراء الخدمة الخلوية عبر الأقمار الصناعية. ما تكشفه قيود أوكرانيا عن صاحب التحكم في اتصالك."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "معالج الدفع يشرف على المحتوى أيضاً.",
+      "summary": "توضح إزالة محتوى البالغين من فهرس itch.io في 2025 كيف تؤثر قيود الدفع في اكتشاف المحتوى. ما حدث وما عاد ولماذا يحتاج المبدعون إلى نسخ مستقلة."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "ينبغي ألا يحتاج محرر فيديوهاتك إلى إذن واشنطن.",
+      "summary": "توضح قيود خدمة Adobe في فنزويلا عام 2019 لماذا تحتاج الأدوات الإبداعية إلى بديل دون اتصال. ما حدث وما استُعيد وما يستطيع المبدعون التحكم فيه."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "اعتماد أوروبا التقني مشكلة الجميع.",
+      "summary": "يثير سعي أوروبا للاستقلال الرقمي سؤالاً عملياً لكل مبدع: مَن يتحكم في الوصول إلى أدواتك، وهل تستطيع المغادرة ومعك عملك؟"
     }
   }
 }

@@ -34,7 +34,9 @@
     "feature-guide": "Funktsioonide juhend",
     "new-feature": "Uus funktsioon",
     "technical": "Tehniline",
-    "incident-tracker": "Juhtumite ülevaade"
+    "incident-tracker": "Juhtumite ülevaade",
+    "platform-ownership-opinion": "Platvormide omand ja arvamus",
+    "platform-accountability-opinion": "Platvormide vastutus ja arvamus"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 miljardist ei piisa kaugeltki.",
       "summary": "Meie vaade Meta New Mexico privaatsusotsusele, eraldi laste turvalisuse kohtuasjadele ja sellele, miks vastutus peab ulatuma pealkirjast kaugemale."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Veel üks kampaaniakonto kadus. Veel üks selgitus on võlgu.",
+      "summary": "Angie Nixoni latiinovalijatele suunatud Instagrami konto kadus valimiskoosoleku ajal. See tuli tagasi. Küsimused sellega ei lõpe."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta peatas No Kingsi konto, kui korraldajad seda kõige rohkem vajasid.",
+      "summary": "Meta sõnul oli No Kingsi Instagrami konto peatamine automaatne viga. Kaotatud ligipääs on siiski oluline. ByteWave'i alternatiiv videote avaldamiseks ja vabaks väljenduseks."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta nimetab seda ikka tehniliseks veaks.",
+      "summary": "Lula, Albaania meeleavaldajad, Muski dokumentaalfilmi reklaamid ja No Kings. Neli piirangut, Meta selgitused ja allesjäänud küsimused."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "X-i sõnavabaduslubadus ei anna sulle kontrolli oma konto üle.",
+      "summary": "X võib piirata levikut, nõuda postituse eemaldamist ja kontosid peatada. Mida ütlevad tema enda reeglid ning ByteWave'i lubadus vaba väljenduse kohta."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "TikToki USA kokkulepe ei jätnud ByteDance'i välja.",
+      "summary": "ByteDance'i säilinud osalus, äritegevus ja litsentsitud algoritm. Mida USA kokkulepe tegelikult muutis."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Sinu voog ei tohiks olla Venemaa mõjutusoperatsioon.",
+      "summary": "Miks ByteWave piirab kättesaadavust Venemaal, mida geoblokeerimine saab ja ei saa teha ning miks uudislogo ei tõesta video ehtsust."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Starlinki Ukraina ajalugu on hoiatus sinu telefonile.",
+      "summary": "Starlink, Starshield ja satelliitmobiilside usaldusprobleem. Mida Ukraina piirangud paljastavad selle kohta, kes sinu ühendust kontrollib."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Maksetöötleja on ka moderaator.",
+      "summary": "itch.io täiskasvanusisu eemaldamine indeksist 2025. aastal näitab, kuidas maksepiirangud võivad leitavust kujundada. Mis juhtus, mis taastati ja miks loojad vajavad sõltumatuid koopiaid."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Sinu videoredaktor ei tohiks vajada Washingtoni luba.",
+      "summary": "Adobe 2019. aasta Venezuela teenusepiirangud näitavad, miks loometööriistad vajavad võrguühenduseta varuvõimalust. Mis juhtus, mis taastati ja mida loojad saavad kontrollida."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Euroopa tehnoloogiasõltuvus on kõigi probleem.",
+      "summary": "Euroopa püüdlus digitaalse sõltumatuse poole tõstatab iga looja jaoks praktilise küsimuse: kes kontrollib ligipääsu sinu tööriistadele ja kas saad lahkuda koos oma tööga?"
     }
   }
 }

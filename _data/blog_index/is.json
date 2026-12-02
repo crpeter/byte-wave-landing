@@ -34,7 +34,9 @@
     "feature-guide": "Leiðbeiningar um eiginleika",
     "new-feature": "Nýr eiginleiki",
     "technical": "Tæknimál",
-    "incident-tracker": "Atvikaskrá"
+    "incident-tracker": "Atvikaskrá",
+    "platform-ownership-opinion": "Eignarhald vettvanga og skoðun",
+    "platform-accountability-opinion": "Ábyrgð vettvanga og skoðun"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 milljarðar eru hvergi nærri nóg.",
       "summary": "Afstaða okkar til persónuverndardómsins gegn Meta í Nýju Mexíkó, aðskilinna mála um öryggi barna og hvers vegna ábyrgð verður að ná lengra en í fyrirsagnir."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Enn einn kosningareikningur horfinn. Enn ein skýring ógefin.",
+      "summary": "Instagram-reikningur Angie Nixon fyrir samskipti við latínókjósendur hvarf á framboðsfundi. Hann kom aftur. Það svarar ekki spurningunum."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta lokaði á No Kings þegar skipuleggjendur þurftu mest á því að halda.",
+      "summary": "Meta segir lokun Instagram-reiknings No Kings hafa verið sjálfvirk mistök. Aðgangsmissir skiptir samt máli. Valkostur ByteWave fyrir myndbirtingu og tjáningarfrelsi."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta heldur áfram að kalla þetta tæknimistök.",
+      "summary": "Lula, albanskir mótmælendur, auglýsingar heimildarmyndar um Musk og No Kings. Fjórar takmarkanir, skýringar Meta og spurningarnar sem standa eftir."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Loforð X um tjáningarfrelsi gefur þér ekki stjórn á reikningnum þínum.",
+      "summary": "X getur takmarkað dreifingu, krafist eyðingar færslna og lokað reikningum. Hvað eigin reglur þess segja og skuldbinding ByteWave um tjáningarfrelsi."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Bandaríski TikTok-samningurinn útilokaði ekki ByteDance.",
+      "summary": "Hlutdeild ByteDance, áframhaldandi viðskiptastarfsemi og reiknirit í leyfisnotkun. Hverju bandaríski samningurinn breytti í raun."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Straumurinn þinn ætti ekki að vera rússnesk áhrifaaðgerð.",
+      "summary": "Hvers vegna ByteWave takmarkar aðgengi í Rússlandi, hvað landfræðileg lokun getur og getur ekki gert og hvers vegna fréttamerki sannar ekki að myndskeið sé ósvikið."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Saga Starlink í Úkraínu er viðvörun fyrir símann þinn.",
+      "summary": "Starlink, Starshield og traustsvandinn á bak við gervihnattafarsímaþjónustu. Hvað takmarkanir Úkraínu sýna um hver stjórnar tengingunni þinni."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Greiðslumiðlarinn er líka efnisstjórnandi.",
+      "summary": "Brottnám fullorðinsefnis itch.io úr leit árið 2025 sýnir hvernig greiðslutakmarkanir geta mótað sýnileika. Hvað gerðist, hvað kom aftur og hvers vegna höfundar þurfa sjálfstæð afrit."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Klippiforritið þitt ætti ekki að þurfa leyfi frá Washington.",
+      "summary": "Þjónustutakmarkanir Adobe í Venesúela 2019 sýna hvers vegna sköpunarverkfæri þurfa varaleið án nettengingar. Hvað gerðist, hvað var endurheimt og hverju höfundar geta stjórnað."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Tæknilegt ósjálfstæði Evrópu er vandamál allra.",
+      "summary": "Viðleitni Evrópu til stafræns sjálfstæðis vekur hagnýta spurningu fyrir alla höfunda: hver stjórnar aðgangi að verkfærunum þínum og geturðu farið með verkin þín?"
     }
   }
 }

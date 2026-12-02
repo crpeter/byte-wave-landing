@@ -34,7 +34,9 @@
     "feature-guide": "Ìtọ́sọ́nà iṣẹ́",
     "new-feature": "Iṣẹ́ tuntun",
     "technical": "Ìmọ̀ ẹ̀rọ",
-    "incident-tracker": "Ìtọpinpin ìṣẹ̀lẹ̀"
+    "incident-tracker": "Ìtọpinpin ìṣẹ̀lẹ̀",
+    "platform-ownership-opinion": "Ẹni tó ni pẹpẹ àti èrò",
+    "platform-accountability-opinion": "Jíjíhìn àwọn pẹpẹ àti èrò"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 bílíọ̀nù kò tilẹ̀ sún mọ́ iye tó yẹ.",
       "summary": "Èrò wa nípa ìdájọ́ ìpamọ́ Meta ní New Mexico, àwọn ẹjọ́ ọ̀tọ̀ nípa ààbò àwọn ọmọdé àti ìdí tí jíjíhìn gbọ́dọ̀ ju àkọlé ìròyìn lọ."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Àkọọ́lẹ̀ ìpolongo mìíràn ti lọ. Wọ́n tún jẹ wá ní àlàyé.",
+      "summary": "Àkọọ́lẹ̀ Instagram Angie Nixon fún ìbánisọ̀rọ̀ pẹ̀lú àwọn Latino sọnù nígbà ìpéjọpọ̀ kan. Ó padà. Ìyẹn kò dá àwọn ìbéèrè náà lóhùn."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta dá No Kings dúró nígbà tí àwọn olùṣètò nílò rẹ̀ jù lọ.",
+      "summary": "Meta sọ pé àṣìṣe aládàáṣiṣẹ́ ló dá No Kings dúró lórí Instagram. Pípadánù ìwọlé ṣì ṣe pàtàkì. Àfidípò ByteWave fún títẹ fídíò jáde àti òmìnira ìfihàn èrò."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta ń bá a lọ láti pe e ní àṣìṣe ìmọ̀ ẹ̀rọ.",
+      "summary": "Lula, àwọn olùfẹ̀hónúhàn Albania, ìpolówó fíìmù àkọsílẹ̀ Musk àti No Kings. Ìdènà mẹ́rin, àlàyé Meta àti àwọn ìbéèrè tó ṣì wà."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Ìpolówó X nípa òmìnira ọ̀rọ̀ kò fún ọ ní ìṣàkóso àkọọ́lẹ̀ rẹ.",
+      "summary": "X lè dín bí ohun rẹ ṣe ń dé ọ̀dọ̀ ènìyàn kù, béèrè pé kí o yọ ohun tí o tẹ̀ jáde kúrò, kí ó sì dá àkọọ́lẹ̀ dúró. Ohun tí àwọn òfin rẹ̀ sọ àti ìlérí ByteWave sí òmìnira ìfihàn èrò."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Àdéhùn TikTok ní Amẹ́ríkà kò yọ ByteDance kúrò.",
+      "summary": "Ìpín tí ByteDance pa mọ́, àwọn iṣẹ́ ìṣòwò àti algorithm tí a fún ní ìwé àṣẹ. Ohun tí àdéhùn Amẹ́ríkà yí padà gangan."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Ìṣàn àkóónú rẹ kò yẹ kí ó jẹ́ ìpolongo Rọ́ṣíà láti ní ipa lórí àwọn ènìyàn.",
+      "summary": "Ìdí tí ByteWave fi ń fi ààlà sí wíwà rẹ̀ fún lílò ní Rọ́ṣíà, ohun tí dídènà gẹ́gẹ́ bí agbègbè lè ṣe àti ohun tí kò lè ṣe, àti ìdí tí àmì ilé ìròyìn kò fi jẹ́ ẹ̀rí pé fídíò jẹ́ ojúlówó."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Ìtàn Starlink ní Ukraine jẹ́ ìkìlọ̀ fún fóònù rẹ.",
+      "summary": "Starlink, Starshield àti ìṣòro ìgbẹ́kẹ̀lé lẹ́yìn iṣẹ́ fóònù alágbèéká nípasẹ̀ sátẹ́láìtì. Ohun tí àwọn ààlà ní Ukraine fi hàn nípa ẹni tó ń ṣàkóso ìsopọ̀ rẹ."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Olùṣètò ìsanwó tún jẹ́ alábòójútó àkóónú.",
+      "summary": "Yíyọ àkóónú fún àgbà kúrò nínú àtòjọ ìwárí itch.io ní 2025 fi hàn bí ààlà ìsanwó ṣe lè ní ipa lórí ohun tí a rí. Ohun tó ṣẹlẹ̀, ohun tó padà àti ìdí tí àwọn olùṣẹ̀dá fi nílò ẹ̀dà òmìnira."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Irinṣẹ́ àtúnṣe fídíò rẹ kò yẹ kí ó nílò àṣẹ Washington.",
+      "summary": "Àwọn ààlà iṣẹ́ Adobe ní Venezuela ní 2019 fi ìdí tí àwọn irinṣẹ́ ẹ̀dá fi nílò ọ̀nà àfikún tí kò nílò ayélujára hàn. Ohun tó ṣẹlẹ̀, ohun tí a dá padà àti ohun tí olùṣẹ̀dá lè ṣàkóso."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Ìgbẹ́kẹ̀lé Yúróòpù lórí ìmọ̀ ẹ̀rọ jẹ́ ìṣòro gbogbo ènìyàn.",
+      "summary": "Ìsapá Yúróòpù fún òmìnira dígítà ń gbé ìbéèrè tó wúlò dìde fún gbogbo olùṣẹ̀dá: ta ló ń ṣàkóso àyè sí àwọn irinṣẹ́ rẹ, ṣé o sì lè fi wọn sílẹ̀ pẹ̀lú iṣẹ́ rẹ?"
     }
   }
 }
