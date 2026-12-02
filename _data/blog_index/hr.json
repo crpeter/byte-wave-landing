@@ -372,7 +372,7 @@
     },
     "/tutorials/audio-reactive-video-effects/": {
       "title": "Neka efekti reagiraju na glazbu",
-      "summary": "Odaberi Zvuk filter, usporedi predloške animirane geometrije i provjeri reakciju tokom tihih i glasnijih dionica."
+      "summary": "Odaberi filter iz kategorije Zvuk, usporedi predloške animirane geometrije i provjeri reakciju tokom tihih i glasnijih dionica."
     },
     "/tutorials/import-custom-fonts/": {
       "title": "Uvezi vlastite fontove",

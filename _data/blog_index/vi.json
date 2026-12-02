@@ -372,7 +372,7 @@
     },
     "/tutorials/audio-reactive-video-effects/": {
       "title": "Cho hiệu ứng phản ứng với nhạc",
-      "summary": "Chọn bộ lọc Âm thanh, so sánh các mẫu hình học chuyển động và kiểm tra phản ứng ở đoạn nhỏ tiếng lẫn lớn tiếng."
+      "summary": "Chọn bộ lọc trong danh mục Âm thanh, so sánh các mẫu hình dạng hình học chuyển động và kiểm tra phản ứng ở đoạn nhỏ tiếng lẫn lớn tiếng."
     },
     "/tutorials/import-custom-fonts/": {
       "title": "Nhập phông chữ của riêng bạn",
