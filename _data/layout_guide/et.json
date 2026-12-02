@@ -19,7 +19,7 @@
   "date": "23. november 2026",
   "publisher": "Avaldanud ByteWave, kes loob siin käsitletavat rakendust.",
   "description": "Loo ByteWave’iga videokollaaže. Paiguta klippe üksteise kohale, sega fotosid ja videoid ning loo ruudustikke või kärgpaigutusi. Tasuta, ilma tellimuse või ekspordivesimärgita.",
-  "socialAlt": "Fotod ja videod. Üks paigutus. Paiguta klippe, loo ruudustikke ja proovi uusi kujundeid.",
+  "socialAlt": "Fotod ja videod. Üks paigutus. Paiguta klippe üksteise kohale, loo ruudustikke ja proovi uusi kujundeid.",
   "updated": "Uuendatud",
   "related": "Seotud õpetused",
   "open": "Ava video",
@@ -31,7 +31,7 @@
   "stickers": "Lisa liikuvad kleebised",
   "videoTitles": [
     "Kärg",
-    "Mereäärne ruudustik ja rand",
+    "Mereäärsest ruudustikust rannavaatesse",
     "Moonutatud päikeseloojang",
     "Päikeseloojangu kuusnurgad · Püstine",
     "Päikeseloojangu kuusnurgad · Rõhtne"
@@ -45,7 +45,7 @@
   ],
   "schemaNames": [
     "Kärgpaigutus ByteWave’is",
-    "Mereäärne ruudustik ja rand",
+    "Mereäärsest ruudustikust rannavaatesse",
     "Moonutatud päikeseloojang",
     "Päikeseloojangu kuusnurgad (püstine)",
     "Päikeseloojangu kuusnurgad (rõhtne)"

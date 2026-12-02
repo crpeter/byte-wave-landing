@@ -1,14 +1,14 @@
 {
   "title": "Nemokamas vaizdo koliažų kūrimas iPhone, iPad ir Mac",
-  "lead": "Sluoksniuokite vaizdus. Maišykite nuotraukas ir klipus. Kurkite tinklelius ar korio išdėstymus su ByteWave, nemokamai iPhone, iPad ir Mac su Apple Silicon.",
+  "lead": "Dėkite vaizdo įrašus vieną virš kito. Maišykite nuotraukas ir klipus. Kurkite tinklelius ar korio išdėstymus su ByteWave, nemokamai iPhone, iPad ir Mac su Apple Silicon.",
   "orientations": "Vienas išdėstymas, dvi orientacijos",
-  "honeyText": "Septynios šešiakampės ląstelės su mėnuliu, šunimi ir saulėtu lauku.",
+  "honeyText": "Septyni šešiakampiai langeliai su mėnuliu, šunimi ir saulėtu lauku.",
   "seasideText": "Šeši pajūrio klipai viename kadre, tada montažas pereina prie paplūdimyje žaidžiančio šuns.",
   "warpedText": "Vandenyno saulėlydžio vaizdas išlenktas į vingiuotas, veidrodines juostas.",
   "hexText": "Vandenyno saulėlydžiai ir bangos keturiose šešiakampėse plokštėse virš visą kadrą užimančio saulėlydžio fono ByteWave.",
   "features": "Daugiau nei nuotraukų koliažas",
   "feature1": "Sujunkite nuotraukas ir vaizdo įrašus tame pačiame išdėstyme.",
-  "feature2": "Dėkite klipus vertikaliai arba greta.",
+  "feature2": "Dėkite klipus vertikaliai vieną virš kito arba greta.",
   "feature3": "Kurkite tinklelius su iki 144 langelių.",
   "feature4": "Išbandykite simetriją ir daugiakampius su iki dvylikos kraštinių.",
   "make": "Sukurkite išdėstymą",
@@ -18,8 +18,8 @@
   "pricing": "Nemokamai iPhone, iPad ir Mac su Apple Silicon. Redaguojama vietoje jūsų įrenginyje. Be prenumeratos ar ByteWave vandens ženklo eksportuojant.",
   "date": "2026 m. lapkričio 23 d.",
   "publisher": "Paskelbė ByteWave, čia aptariamos programėlės kūrėjas.",
-  "description": "Kurkite vaizdo koliažus su ByteWave. Sluoksniuokite klipus, maišykite nuotraukas ir vaizdus, kurkite tinklelius ar korius. Nemokamai, be prenumeratos ir eksporto vandens ženklo.",
-  "socialAlt": "Nuotraukos ir vaizdo įrašai. Vienas išdėstymas. Sluoksniuokite klipus, kurkite tinklelius ir išbandykite naujas formas.",
+  "description": "Kurkite vaizdo koliažus su ByteWave. Dėkite klipus vieną virš kito, maišykite nuotraukas ir vaizdo įrašus, kurkite tinklelius ar korio išdėstymus. Nemokamai, be prenumeratos ir eksporto vandens ženklo.",
+  "socialAlt": "Nuotraukos ir vaizdo įrašai. Vienas išdėstymas. Dėkite klipus vieną virš kito, kurkite tinklelius ir išbandykite naujas formas.",
   "updated": "Atnaujinta",
   "related": "Susiję vadovai",
   "open": "Atverti vaizdo įrašą",
@@ -39,9 +39,9 @@
   "videoAlt": [
     "Korio išdėstymo vaizdo įrašas",
     "Šešių plokščių pajūrio išdėstymas, po jo – šuo paplūdimyje",
-    "Iškraipyto saulėlydžio išdėstymo vaizdas",
-    "Vertikalus saulėlydžio šešiakampių vaizdas",
-    "Horizontalus saulėlydžio šešiakampių vaizdas"
+    "Iškraipyto saulėlydžio išdėstymo vaizdo įrašas",
+    "Vertikalus vaizdo įrašas su saulėlydžio šešiakampiais",
+    "Horizontalus vaizdo įrašas su saulėlydžio šešiakampiais"
   ],
   "schemaNames": [
     "Korio išdėstymas ByteWave",
@@ -51,7 +51,7 @@
     "Saulėlydžio šešiakampiai (horizontaliai)"
   ],
   "videoDescriptions": [
-    "Septynios šešiakampės ląstelės su mėnuliu, šunimi ir saulėtu lauku.",
+    "Septyni šešiakampiai langeliai su mėnuliu, šunimi ir saulėtu lauku.",
     "Šešių plokščių pajūrio išdėstymas, po jo – visą kadrą užimantis paplūdimyje žaidžiančio šuns klipas.",
     "Vandenyno saulėlydžio vaizdas išlenktas į vingiuotas, veidrodines juostas su Layout iš ByteWave.",
     "Vandenyno saulėlydžiai ir bangos keturiose šešiakampėse plokštėse virš visą kadrą užimančio saulėlydžio fono ByteWave.",
