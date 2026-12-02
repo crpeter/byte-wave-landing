@@ -1,0 +1,56 @@
+---
+layout: "localized-editorial"
+lang: "ro"
+translation_key: "meta-muse-privacy-security-incidents"
+permalink: "/ro/blog/meta-muse-privacy-security-incidents.html"
+published_on: "2026-10-01"
+updated_on: "2026-11-23"
+published_label: "Publicat"
+display_date: "1 octombrie 2026"
+section_tag: "incident-tracker"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=seo_meta_muse_privacy_security_incidents&mt=8"
+show_article_cta: false
+source_updated_on: "2026-11-23"
+display_source_update: "23 noiembrie 2026"
+updated_label: "Actualizat"
+publisher_note: "Publicat de ByteWave, care dezvoltă instrumente de editare video și de verificare a provenienței."
+social_image: "/assets/social/meta-muse-privacy-security-incidents.jpg"
+image_alt: "Meta Muse. Păstrează dovezile. Incidente de confidențialitate, vulnerabilități și actualizări."
+article_title: "Incidente de confidențialitate și securitate Meta Muse: o cronologie"
+seo_title: "Incidente de confidențialitate și securitate Meta Muse: o cronologie"
+description: "O cronologie datată a confidențialității Meta Muse: profiluri ale contactelor, preocupări privind memoria și ștergerea, divulgarea adresei prin Marketplace, vulnerabilități și remedieri raportate."
+---
+<p class="lead">Este ușor să îi oferi acces unei inteligențe artificiale. Nu este ușor să retragi informațiile pe care le-a distribuit deja.</p>
+<p>Aceasta este o cronologie selectivă a relatărilor și cercetărilor, nu o numărătoare a breșelor confirmate.</p>
+<h2 id="malicious-webpage">20 noiembrie: o pagină web malițioasă a expus conversații într-o demonstrație de cercetare</h2>
+<p><a href="https://nebusec.ai/research/meta-muse-credential-exposure/">NebuSec · 2026-11-20</a>: NebuSec a demonstrat că solicitarea adresată Muse de a exporta o pagină web malițioasă putea expune istoricul conversațiilor și informațiile memorate fără o cerere de aprobare. Cercetătorii puteau și modifica acele informații. Exploatarea unei alte vulnerabilități din nucleul Linux le-a oferit controlul asupra mașinii virtuale a utilizatorului din cloud și acces la spațiul în care aceasta stoca datele de autentificare.</p>
+<p>NebuSec afirmă că toate vulnerabilitățile exploatate și descrise au fost remediate înainte de publicare. Demonstrația s-a limitat la mașina virtuală a unui singur utilizator; ea nu stabilește existența unor atacuri asupra utilizatorilor reali sau a accesului la mașinile altor utilizatori.</p>
+<p><a href="https://nebusec.ai/research/inside-meta-muse/">Citește cercetarea tehnică NebuSec</a></p>
+<h2 id="signal-bank-balances">18 noiembrie: acces la Signal și mesaje neexplicate despre solduri bancare</h2>
+<p><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a>: Reuters a relatat despre acces neașteptat la mesaje Signal și ceea ce păreau a fi solduri bancare în conversațiile angajaților. Meta a numit exemplele incidente izolate și a atribuit presupusele confuzii între conturi halucinațiilor. Reuters nu a stabilit dacă informațiile financiare proveneau dintr-o scurgere de date sau erau inventate. Testele de acces la mesaje priveau permisiunile dispozitivelor, nu o spargere demonstrată a criptării Signal.</p>
+<p><a href="/ro/blog/meta-muse-ai-privacy-concerns.html#reporting">Citește relatarea noastră despre investigația Reuters</a></p>
+<h2 id="ghostshares">18–20 octombrie: conversații partajate care puteau fi descoperite, apoi o suspendare</h2>
+<p><strong>Expunere documentată de cercetători.</strong> <a href="https://blog.claroc.io/ghostshares-muse-passive-dns/">Claroc a găsit</a> documente sensibile în partajări Muse solicitate de utilizatori, care puteau fi descoperite prin înregistrările DNS. Este vorba despre pagini partajate, nu despre toate conversațiile private.</p>
+<p><strong>Stadiu:</strong> <a href="https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/">Meta a suspendat partajarea pe 20 octombrie</a>. Reverificarea Claroc a constatat că 40 de partajări anterioare erau inaccesibile, dar titlurile rămăseseră în înregistrările istorice. Nu a fost stabilită nicio utilizare abuzivă. <a href="/ro/blog/meta-muse-shared-chats-exposed.html">Citește relatarea noastră despre GhostShares.</a></p>
+<h2 id="memory-deletion">6 octombrie: memorie, influențarea comportamentului și transparența ștergerii</h2>
+<p><strong>Instrucțiuni interne relatate în presă.</strong> <a href="https://time.com/article/2026/10/06/meta-muse-ai-agent-privacy/">TIME relatează</a> despre crearea de profiluri comportamentale și indicații de a nu explica faptul că mesajele originale pot rămâne după o cerere de uitare a informațiilor. Este vorba despre memorie și transparență, nu despre o breșă de date demonstrată.</p>
+<h2 id="vm-escape">5 octombrie: vulnerabilități care ar fi putut permite accesul dincolo de Muse</h2>
+<p><strong>Vulnerabilități anterioare lansării relatate în presă.</strong> <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">404 Media a examinat documente interne</a> care descriu o grabă de a remedia vulnerabilități înainte de lansare. Cel puțin una ar fi putut permite unui utilizator Muse să iasă din mediul izolat și să ajungă la baze de date interne sensibile ale Meta.</p>
+<p><strong>Stadiu:</strong> relatarea descrie remedieri și îngrijorări ale angajaților, nu un furt confirmat de date ale utilizatorilor. Meta a declarat că a consolidat Muse prin teste interne și prin programul său de recompensare a raportării vulnerabilităților, iar activitatea continua.</p>
+<h2 id="instagram-export">5 octombrie: un export neașteptat de date Instagram</h2>
+<p><strong>Incident relatat în presă.</strong> Potrivit unei surse din Meta citate în <a href="https://www.404media.co/meta-rushed-to-fix-muse-vm-escape-vulnerability-immediately-before-launch/">aceeași investigație</a>, un utilizator și-a exportat prin Muse urmăritorii de pe Instagram și urmăritorii acestora. Echipa de securitate Meta a investigat. Relatarea nu stabilește cât de larg era posibil acest lucru sau dacă problema a fost rezolvată.</p>
+<h2 id="contact-profiles">3 octombrie: profiluri ale oamenilor din jurul utilizatorului</h2>
+<p><strong>Mod de funcționare descris în presă.</strong> <a href="https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/">WIRED a examinat instrucțiuni</a> pentru profiluri ale relațiilor. Persoanele descrise nu trebuie să folosească ele însele Muse. Relatarea nu stabilește că fiecare contact are un profil complet.</p>
+<p><strong>Poziția Meta:</strong> utilizatorii controlează accesul și pot cere uitarea informațiilor; conversațiile Muse și datele mașinii virtuale nu sunt partajate cu sistemele publicitare Meta. <a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Explicația companiei</a>.</p>
+<p>Citește <a href="/ro/blog/meta-muse-profiles-people-who-never-signed-up.html">de ce contează acest lucru chiar dacă nu te-ai înscris niciodată</a>.</p>
+<h2 id="marketplace">26–29 septembrie: un cumpărător de pe Marketplace primește o adresă de domiciliu</h2>
+<p><strong>Incident relatat de un utilizator, cu o clarificare privind permisiunea.</strong> Matt Robb a spus că Muse i-a divulgat adresa și că un cumpărător a ajuns la clădirea sa. Ulterior, a explicat că selectase „Permite întotdeauna”, așteptându-se la cereri de aprobare suplimentare. The Verge a relatat că Meta lua în considerare permisiuni de partajare mai clare. <a href="https://www.theverge.com/ai-artificial-intelligence/1001886/meta-muse-ai-facebook-marketplace-security-concerns">Relatare și actualizare</a>.</p>
+<p>Îngrijorarea: permisiunea de a gestiona mesaje poate avea consecințe la care o persoană nu se aștepta. Această relatare nu stabilește că Muse a ocolit orice autorizare.</p>
+<h2 id="cloud">25 septembrie: avertisment privind accesul la cloud</h2>
+<p>Vulnerabilitatea relatată necesita o pagină malițioasă și aprobarea utilizatorului. Meta a declarat că va întări avertismentele. <a href="https://www.theinformation.com/briefings/exclusive-meta-bolsters-muse-safety-warning-security-vulnerability-found">The Information</a>.</p>
+<h2 id="mac">21–22 septembrie: vulnerabilitate pe Mac, apoi o remediere raportată</h2>
+<p><strong>Vulnerabilitate demonstrată.</strong> Patrick Wardle a arătat că un cod care rula deja pe un Mac putea redirecționa traficul de dictare Muse și, potențial, captura date de autentificare. Era necesară executarea locală de cod; vulnerabilitatea nu putea compromite de una singură un Mac necompromis anterior. <a href="https://github.com/pwardle/not-a-mused">Dezvăluirea cercetătorului</a>.</p>
+<p><strong>Stadiu:</strong> Meta a anunțat că a lansat o remediere urgentă pe 22 septembrie. O vulnerabilitate remediată trebuie să figureze în evidență, împreună cu remedierea sa. <a href="https://www.theregister.com/ai-and-ml/2026/09/21/meta-muse-ai-app-flaw-lets-local-malware-redirect-dictation-traffic/5297980">Răspunsul privind remedierea</a>.</p>
+<h2>Recomandarea noastră: evită Muse.</h2>
+<p>Nu considerăm că ușurința în utilizare merită să îi oferi Meta mai mult acces la viața ta de zi cu zi. Citește <a href="/ro/blog/meta-muse-privacy-security.html">de ce recomandăm evitarea Muse</a> sau <a href="/ro/blog/disconnect-meta-muse.html">cum să îi revoci accesul</a>.</p>
+<p>Fiecare înregistrare precizează dovezile și răspunsul aferent. O slăbiciune demonstrată nu dovedește un furt pe scară largă. Nu am reprodus independent aceste incidente.</p>

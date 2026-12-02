@@ -1,0 +1,63 @@
+---
+layout: "localized-editorial"
+lang: "ro"
+translation_key: "meta-muse-ai-privacy-concerns"
+permalink: "/ro/blog/meta-muse-ai-privacy-concerns.html"
+published_on: "2026-11-19"
+updated_on: "2026-11-23"
+published_label: "Publicat"
+display_date: "19 noiembrie 2026"
+section_tag: "privacy-opinion"
+store_url: "https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_muse_hallucinations&mt=8"
+show_article_cta: false
+publisher_note: "Publicat de ByteWave, care dezvoltă un flux video, instrumente de editare și instrumente pentru verificarea provenienței."
+social_image: "/assets/og-image.jpg"
+image_alt: "Previzualizare pentru rețele sociale cu marca ByteWave"
+article_title: "Îngrijorări privind confidențialitatea Meta Muse: mesajele tale nu sunt o invitație"
+seo_title: "Confidențialitatea Meta Muse: „Halucinația” trebuie dovedită"
+description: "Relatările despre Meta Muse ridică întrebări privind accesul la Signal și soldurile bancare neexplicate. De ce invocarea halucinațiilor cere dovezi, iar consimțământul, limite clare."
+article_logo: "/assets/brands/meta.svg"
+article_logo_alt: "Meta"
+article_logo_width: 128
+article_logo_height: 72
+source_updated_on: "2026-11-23"
+display_source_update: "23 noiembrie 2026"
+updated_label: "Actualizat"
+---
+<p class="lead">Mesajele tale private nu ar trebui să devină pe neașteptate o funcție de inteligență artificială. Iar când un asistent furnizează informații sensibile, explicația „a avut o halucinație” ar trebui să deschidă o investigație, nu să o încheie.</p>
+<h2 id="reporting">Ce stabilesc relatările</h2>
+<p>Reuters a relatat pe 18 noiembrie că angajați ai Meta au exprimat îngrijorări privind accesul neașteptat la mesaje Signal și răspunsuri nesolicitate care conțineau ceea ce păreau a fi solduri bancare. Meta a declarat că multe dintre presupusele confuzii între conturi erau halucinații și fuseseră remediate; compania a descris exemplele drept incidente izolate. Reuters nu a putut stabili dacă informațiile financiare proveneau dintr-o scurgere de date sau erau inventate.</p>
+<p>Testele efectuate împreună cu Signal și AI Now Institute au reprodus accesul la mesaje prin permisiunile pentru notificări din Android și prin instrumentele de accesibilitate și captură de ecran din macOS. Aceleași solicitări au fost blocate pe un iPhone. Relatarea actualizată precizează că modificările ulterioare aduse de Apple sistemului macOS au închis calea testată. Aceste constatări descriu accesul prin permisiunile dispozitivului, nu o spargere demonstrată a criptării Signal.</p>
+<p><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a></p>
+<h2 id="malicious-webpage">20 noiembrie: o pagină web malițioasă a expus conversații într-o demonstrație de cercetare</h2>
+<p><a href="https://nebusec.ai/research/meta-muse-credential-exposure/">NebuSec · 2026-11-20</a>: NebuSec a demonstrat că solicitarea adresată Muse de a exporta o pagină web malițioasă putea expune istoricul conversațiilor și informațiile memorate fără o cerere de aprobare. Cercetătorii puteau și modifica acele informații. Exploatarea unei alte vulnerabilități din nucleul Linux le-a oferit controlul asupra mașinii virtuale a utilizatorului din cloud și acces la spațiul în care aceasta stoca datele de autentificare.</p>
+<p>NebuSec afirmă că toate vulnerabilitățile exploatate și descrise au fost remediate înainte de publicare. Demonstrația s-a limitat la mașina virtuală a unui singur utilizator; ea nu stabilește existența unor atacuri asupra utilizatorilor reali sau a accesului la mașinile altor utilizatori.</p>
+<p><a href="https://nebusec.ai/research/inside-meta-muse/">Citește cercetarea tehnică NebuSec</a></p>
+<p><a href="/ro/blog/meta-muse-privacy-security-incidents.html#malicious-webpage">Vezi cronologia datată a incidentelor Muse</a></p>
+<h2 id="consent">Permisiunea trebuie să însemne ceva</h2>
+<p>O permisiune generală acordată la configurare nu poate înlocui o explicație clară a ceea ce va citi un agent. Cineva care cere ajutor pentru o sarcină nu ar trebui să fie nevoit să anticipeze toate celelalte utilizări pe care o companie le-ar putea găsi pentru acel acces. Un consimțământ real ar trebui să precizeze informațiile, scopul și limitele. Aceste limite ar trebui să rămână vizibile și ușor de revocat.</p>
+<h2 id="hallucination-defense">„A avut o halucinație” este o afirmație care cere dovezi</h2>
+<p>Nu ar trebui să acceptăm pe încredere apărarea bazată pe halucinații. Un sistem de inteligență artificială poate inventa informații, dar această posibilitate nu stabilește de unde a provenit un anumit răspuns. Compania care operează sistemul ar trebui să explice cum a investigat incidentul și cum a exclus accesul necorespunzător sau trecerea informațiilor între conturi. O simplă etichetă nu răspunde la niciuna dintre aceste întrebări.</p>
+<p class="callout">Să luăm o situație ipotetică: un asistent afișează un sold bancar care se dovedește că se potrivește cu cel din contul real al cuiva. „Doar s-a întâmplat să ghicească bine” ar cere o examinare atentă, nu indiferență. Un număr identic nu ar dovedi singur o scurgere de date, dar nici numirea lui drept halucinație nu ar dovedi absența unei scurgeri. Altfel, orice divulgare ar putea fi respinsă cu o explicație pe care utilizatorii nu au cum să o verifice.</p>
+<p>Această situație ipotetică nu este un fapt stabilit despre soldurile din relatări. Incertitudinea trebuie să rămână explicită. Ea este un motiv de a cere dovezi, nu o justificare pentru a declara fie o breșă confirmată, fie că totul este în regulă.</p>
+<h2 id="evidence">Ce ar trebui să includă o explicație credibilă</h2>
+<p>Un răspuns credibil ar trebui să le ofere utilizatorilor suficiente informații pentru a evalua concluzia, protejând în același timp persoanele implicate:</p>
+<ul>
+  <li>Ce informații și permisiuni avea la dispoziție agentul când a fost generat răspunsul?</li>
+  <li>Ce înregistrări au fost examinate pentru a deosebi conținutul inventat de datele preluate sau de o confuzie între conturi?</li>
+  <li>Ce s-a remediat, ce rămâne incert și cum a fost verificată remedierea?</li>
+</ul>
+<p>Cerem o explicație pentru care compania să își asume răspunderea, nu publicarea înregistrărilor private ale altcuiva. Chiar și o invenție demonstrată lasă în urmă o problemă de fiabilitate: utilizatorii nu ar trebui să investigheze actualizări financiare inventate de un instrument vândut ca să le simplifice viața.</p>
+<h2 id="recommendation">Recomandarea noastră: nu folosi Muse</h2>
+<p>Recomandarea noastră editorială este să eviți Muse. Nu considerăm că ușurința în utilizare justifică această incertitudine privind accesul și comportamentul. Dacă îl folosești deja, verifică și revocă permisiunile și conexiunile sale la conturi. Ghidul nostru existent explică modul de deconectare a Muse; dezinstalarea unei aplicații și ștergerea datelor deja deținute de un serviciu sunt pași separați.</p>
+<p><a href="/ro/blog/disconnect-meta-muse.html">Deconectează Muse și revocă accesul</a></p>
+<h2 id="creative-tools">Instrumentele creative ar trebui să ceară mai puțin</h2>
+<p>Același principiu contează pentru filmări nepublicate, înregistrări audio private și videoclipuri de familie: alege instrumente care au nevoie de mai puțin acces pentru a-și face treaba. ByteWave oferă editare video pe dispozitiv pentru iPhone, iPad și modelele Mac compatibile. Aceasta este o funcție de editare specifică, nu promisiunea că fiecare funcție online opțională funcționează offline. Păstrează decizia de a distribui separată de decizia de a crea.</p>
+<p><a href="/ro/blog/best-video-editor-privacy-no-upload.html">Editează videoclipuri pe dispozitivul tău</a></p>
+<p><a href="/ro/blog/meta-muse-shared-chats-exposed.html">Relatarea anterioară despre conversațiile partajate Muse care au fost expuse</a></p>
+<h2 id="sources">Relatări și surse</h2>
+<ul class="source-list">
+  <li><a href="https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/">Reuters · 2026-11-18</a></li>
+  <li><a href="https://9to5mac.com/2026/11/19/major-privacy-breaches-reported-in-muse-ai-including-bank-balances/">9to5Mac · 2026-11-19</a></li>
+</ul>
+<p>Acesta este comentariul ByteWave asupra relatărilor publicate. Nu am reprodus independent incidentele.</p>

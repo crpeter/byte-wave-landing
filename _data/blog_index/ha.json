@@ -33,7 +33,8 @@
     "comparison-opinion": "Kwatance da ra'ayi",
     "feature-guide": "Jagorar fasali",
     "new-feature": "Sabon fasali",
-    "technical": "Fasaha"
+    "technical": "Fasaha",
+    "incident-tracker": "Bibiyar abubuwan da suka faru"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Mene ne Metal shader? Yadda ByteWave yake amfani da GPU na iPhone ɗinka",
       "summary": "Duba tsarin rubuta shirye-shiryen GPU da ke bayan tsarin matatun ByteWave da za a iya sauya lambar su."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Damuwa kan sirrin Meta Muse: saƙonninka ba gayyata ba ne",
+      "summary": "Rahotannin Meta Muse sun tayar da tambayoyi kan shiga Signal da ragowar kuɗin asusu marar bayani. Dalilin da ikirarin ƙirƙirar bayanan ƙarya ke buƙatar shaida, kuma yarda ke buƙatar iyaka bayyananniya."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Sirrin Meta Muse: me ya sa muke ba da shawarar kada a yi amfani da shi",
+      "summary": "Shawararmu: kada ka yi amfani da Meta Muse ko haɗa asusunka. Koyi dalilin da damar bayanai da manufofin horarwarsa da aka rubuta ba su cika ƙa'idarmu ta sirri ba."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Abubuwan sirri da tsaro da suka faru da Meta Muse: jerin lokaci",
+      "summary": "Jerin sirrin Meta Muse tare da kwanan wata: fallasassun hanyoyin rabawa, bayanan abokai, damuwa kan gogewa, fallasar adireshin Marketplace da gyaran da aka ruwaito."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Ba ka yi rajista ba. Abokinka ne ya yi.",
+      "summary": "Izinin wani na iya fallasa rayuwarka ta sirri. Dalilin da ƙwaƙwalwar dangantaka ta Muse ke tayar da tambayoyi ga mutanen da ba su taɓa yin rajista ba."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Ka raba tattaunawar Muse. Baƙi za su iya gano ta.",
+      "summary": "GhostShares, amsar Meta, da dalilin da muke ba da shawarar a nisanta bayanan sirri daga Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Yadda za ka katse Meta Muse kuma ka soke damar shigarsa",
+      "summary": "Kana barin Meta Muse? Katse ayyuka, soke izinin asusu, kuma ka duba bayanan da aka adana dabam. Goge manhajar kawai ba cikakkiyar fita ba ce."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Ka tambayi chatbot. Me ya sa jerin abubuwan da kake gani ya sauya?",
+      "summary": "Tattaunawa da chatbot na iya zama alama ga posts, reels da tallace-tallace. Meta kanta ta faɗi haka."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Hotunan wayarka ba sa cikin yarjejeniyar.",
+      "summary": "Italiya ta ci Meta tarar yuro miliyan 805 kan damar Facebook ga hotunan Android. Abin da hukumar ta gano, dalilin ɗaukaka ƙarar Meta, da ma'anar da ya kamata yarda ta kasance."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Babu wanda ya ce ‘Hey Meta.’ Duk da haka an naɗi tattaunawar.",
+      "summary": "Masu Ray-Ban Meta sun ruwaito naɗe-naɗe ba zato ba tsammani. Meta ta ce ta gyara matsalar. Wane zaɓi mutanen da ke kusa suka samu?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "Dala biliyan 25 ba su ma kusa da isa ba.",
+      "summary": "Ra'ayinmu kan hukuncin sirri na Meta a New Mexico, shari'o'in tsaron yara daban, da dalilin da ɗaukar alhaki dole ya wuce kanun labari."
     }
   }
 }

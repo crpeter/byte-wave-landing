@@ -33,7 +33,8 @@
     "comparison-opinion": "Salīdzinājums un viedoklis",
     "feature-guide": "Funkciju ceļvedis",
     "new-feature": "Jauna funkcija",
-    "technical": "Tehnoloģijas"
+    "technical": "Tehnoloģijas",
+    "incident-tracker": "Incidentu pārskats"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Kas ir Metal ēnotāji? Kā ByteWave izmanto tava iPhone GPU",
       "summary": "Ieskats GPU programmēšanas sistēmā, uz kuras balstās ByteWave pārveidojamie filtri."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Bažas par Meta Muse privātumu: jūsu ziņas nav uzaicinājums",
+      "summary": "Ziņojumi par Meta Muse rada jautājumus par piekļuvi Signal un neizskaidrotiem bankas kontu atlikumiem. Kāpēc aizbildinājumam ar halucinācijām vajag pierādījumus un piekrišanai – skaidras robežas."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Meta Muse privātums: kāpēc iesakām to neizmantot",
+      "summary": "Mūsu ieteikums: nelietojiet Meta Muse un nepievienojiet savus kontus. Uzziniet, kāpēc tā dokumentētā datu piekļuves un apmācības politika neatbilst mūsu privātuma standartam."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Meta Muse privātuma un drošības incidenti: hronoloģija",
+      "summary": "Meta Muse privātuma hronoloģija ar datumiem: atklātas kopīgošanas saites, kontaktu profili, bažas par dzēšanu, adreses izpaušana Marketplace un ziņotie labojumi."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Jūs nereģistrējāties. Jūsu draugs gan.",
+      "summary": "Cita cilvēka atļauja var atklāt jūsu privāto dzīvi. Kāpēc Muse attiecību atmiņa rada jautājumus cilvēkiem, kuri nekad nereģistrējās."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Jūs kopīgojāt Muse sarunu. Svešinieki varēja to atrast.",
+      "summary": "GhostShares, Meta atbilde un iemesli, kāpēc iesakām turēt privāto informāciju prom no Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Kā atvienot Meta Muse un atsaukt tā piekļuvi",
+      "summary": "Atsakāties no Meta Muse? Atvienojiet pakalpojumus, atsauciet kontu atļaujas un atsevišķi pārskatiet saglabātos datus. Lietotnes dzēšana vien nav pilnīga aiziešana."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Jūs jautājāt sarunbotam. Kāpēc mainījās jūsu plūsma?",
+      "summary": "Saruna ar sarunbotu var kļūt par signālu ierakstiem, Reels un reklāmām. Meta pats to ir teicis."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Jūsu fotoattēlu galerija nebija daļa no vienošanās.",
+      "summary": "Itālija piemēroja Meta €805 miljonu sodu par Facebook piekļuvi Android fotoattēliem. Ko konstatēja uzraugs, kāpēc Meta pārsūdz un ko vajadzētu nozīmēt piekrišanai."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Neviens neteica „Hey Meta”. Saruna tik un tā tika ierakstīta.",
+      "summary": "Ray-Ban Meta īpašnieki ziņoja par negaidītiem ierakstiem. Meta saka, ka problēma ir novērsta. Kāda izvēle bija tuvumā esošajiem cilvēkiem?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 miljardi nav ne tuvu pietiekami.",
+      "summary": "Mūsu skatījums uz Meta privātuma spriedumu Ņūmeksikā, atsevišķajām bērnu drošības lietām un to, kāpēc atbildībai jāsniedzas tālāk par virsrakstu."
     }
   }
 }

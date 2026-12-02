@@ -33,7 +33,8 @@
     "comparison-opinion": "Primerjava in mnenje",
     "feature-guide": "Vodnik po funkcijah",
     "new-feature": "Nova funkcija",
-    "technical": "Tehnično"
+    "technical": "Tehnično",
+    "incident-tracker": "Pregled incidentov"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Kaj so senčila Metal? Kako ByteWave uporablja GPU vašega iPhona",
       "summary": "Pogled na ogrodje za programiranje GPU, na katerem temelji sistem prilagodljivih filtrov ByteWave."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Pomisleki o zasebnosti v Meta Muse: tvoja sporočila niso povabilo",
+      "summary": "Poročila o Meta Muse odpirajo vprašanja o dostopu do Signala in nepojasnjenih bančnih stanjih. Zakaj zagovor s halucinacijami potrebuje dokaze, privolitev pa jasne meje."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Zasebnost v Meta Muse: zakaj priporočamo, da ga ne uporabljaš",
+      "summary": "Naše priporočilo: ne uporabljaj Meta Muse in ne povezuj svojih računov. Preberi, zakaj njegove dokumentirane politike dostopa do podatkov in učenja ne izpolnjujejo našega standarda zasebnosti."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Incidenti zasebnosti in varnosti Meta Muse: časovnica",
+      "summary": "Časovnica zasebnosti Meta Muse z datumi: razkrite povezave za deljenje, profili stikov, pomisleki o brisanju, razkritje naslova na Marketplace in poročani popravki."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Ti se nisi prijavil. Tvoj prijatelj se je.",
+      "summary": "Dovoljenje nekoga drugega lahko razkrije tvoje zasebno življenje. Zakaj spomin odnosov v Muse odpira vprašanja za ljudi, ki se nikoli niso prijavili."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Delil si pogovor Muse. Neznanci so ga lahko našli.",
+      "summary": "GhostShares, Metin odziv in zakaj priporočamo, da zasebnih informacij ne predajaš Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Kako odklopiti Meta Muse in preklicati njegov dostop",
+      "summary": "Zapuščaš Meta Muse? Odklopi storitve, prekliči dovoljenja računov in posebej preglej shranjene podatke. Sam izbris aplikacije ni popoln odhod."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Vprašal si klepetalnega robota. Zakaj se je tvoj tok objav spremenil?",
+      "summary": "Pogovor s klepetalnim robotom lahko postane signal za objave, reelse in oglaševanje. To je povedala Meta sama."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Tvoja galerija fotografij ni bila del dogovora.",
+      "summary": "Italija je Meti naložila 805 milijonov € globe zaradi Facebookovega dostopa do fotografij v Androidu. Kaj je ugotovil regulator, zakaj se Meta pritožuje in kaj bi morala pomeniti privolitev."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Nihče ni rekel »Hey Meta«. Pogovor je bil vseeno posnet.",
+      "summary": "Lastniki Ray-Ban Meta so poročali o nepričakovanih posnetkih. Meta pravi, da je težavo odpravila. Kakšno izbiro so imeli ljudje v bližini?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "25 milijard $ še zdaleč ni dovolj.",
+      "summary": "Naš pogled na sodbo zoper Meto v Novi Mehiki, ločene primere glede varnosti otrok in zakaj mora odgovornost pomeniti več kot naslov članka."
     }
   }
 }

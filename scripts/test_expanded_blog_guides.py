@@ -11,6 +11,16 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'meta-muse-ai-privacy-concerns',
+    'meta-muse-privacy-security',
+    'meta-muse-privacy-security-incidents',
+    'meta-muse-profiles-people-who-never-signed-up',
+    'meta-muse-shared-chats-exposed',
+    'disconnect-meta-muse',
+    'meta-ai-chats-feed-ads-personalization',
+    'meta-italy-facebook-camera-roll-fine',
+    'meta-ray-ban-glasses-unwanted-recordings',
+    'meta-25-billion-privacy-judgment',
     'free-capcut-alternative-2026',
     'capcut-privacy-video-upload',
     'is-capcut-banned-2026',

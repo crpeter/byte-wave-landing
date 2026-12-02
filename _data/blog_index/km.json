@@ -33,7 +33,8 @@
     "comparison-opinion": "ការប្រៀបធៀបនិងមតិ",
     "feature-guide": "មគ្គុទ្ទេសក៍មុខងារ",
     "new-feature": "មុខងារថ្មី",
-    "technical": "បច្ចេកទេស"
+    "technical": "បច្ចេកទេស",
+    "incident-tracker": "ការតាមដានហេតុការណ៍"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "តើ shader Metal ជាអ្វី? របៀប ByteWave ប្រើ GPU របស់ iPhone អ្នក",
       "summary": "ស្វែងយល់ក្របខណ្ឌសរសេរកម្មវិធី GPU នៅពីក្រោយប្រព័ន្ធតម្រងដែលអាចកែកូដបានរបស់ ByteWave។"
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "ក្តីបារម្ភអំពីឯកជនភាពរបស់ Meta Muse៖ សាររបស់អ្នកមិនមែនជាការអញ្ជើញទេ",
+      "summary": "របាយការណ៍អំពី Meta Muse បង្កើតសំណួរអំពីការចូលប្រើ Signal និងសមតុល្យធនាគារដែលគ្មានការពន្យល់។ ហេតុអ្វីបានជាការយកការប្រឌិតព័ត៌មានរបស់ AI មកដោះសាត្រូវការភស្តុតាង ហើយការយល់ព្រមត្រូវការព្រំដែនច្បាស់លាស់។"
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "ឯកជនភាពរបស់ Meta Muse៖ ហេតុអ្វីយើងណែនាំមិនឱ្យប្រើ",
+      "summary": "អនុសាសន៍របស់យើង៖ កុំប្រើ Meta Muse ឬភ្ជាប់គណនីរបស់អ្នក។ ស្វែងយល់ថាហេតុអ្វីគោលនយោបាយចូលប្រើទិន្នន័យ និងបណ្តុះបណ្តាលម៉ូដែលដែលបានចងក្រងជាឯកសារ មិនបំពេញស្តង់ដារឯកជនភាពរបស់យើង។"
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "ហេតុការណ៍ឯកជនភាព និងសុវត្ថិភាពរបស់ Meta Muse៖ លំដាប់ពេលវេលា",
+      "summary": "លំដាប់ពេលវេលាឯកជនភាពរបស់ Meta Muse ដែលមានកាលបរិច្ឆេទ៖ តំណចែករំលែកដែលត្រូវបានបង្ហាញ ប្រវត្តិរូបអ្នកទំនាក់ទំនង ក្តីបារម្ភអំពីការលុប ការបង្ហាញអាសយដ្ឋានតាម Marketplace និងការកែតម្រូវដែលបានរាយការណ៍។"
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "អ្នកមិនបានចុះឈ្មោះទេ។ មិត្តរបស់អ្នកបានចុះ។",
+      "summary": "ការអនុញ្ញាតរបស់អ្នកដទៃអាចបង្ហាញជីវិតឯកជនរបស់អ្នក។ ហេតុអ្វីព័ត៌មានចងចាំអំពីទំនាក់ទំនងរបស់ Muse បង្កើតសំណួរសម្រាប់មនុស្សដែលមិនដែលចុះឈ្មោះ។"
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "អ្នកបានចែករំលែកការជជែក Muse។ មនុស្សចម្លែកអាចរកវាឃើញ។",
+      "summary": "GhostShares ការឆ្លើយតបរបស់ Meta និងហេតុអ្វីយើងណែនាំឱ្យរក្សាព័ត៌មានឯកជនឱ្យឆ្ងាយពី Muse។"
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "របៀបផ្ដាច់ Meta Muse និងដកហូតសិទ្ធិចូលប្រើរបស់វា",
+      "summary": "ចង់ចាកចេញពី Meta Muse ឬ? ផ្ដាច់សេវា ដកហូតសិទ្ធិគណនី និងពិនិត្យទិន្នន័យដែលបានរក្សាទុកដោយឡែក។ ការលុបកម្មវិធីតែមួយមុខមិនមែនជាការចាកចេញពេញលេញទេ។"
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "អ្នកបានសួរ chatbot។ ហេតុអ្វីផ្ទាំងព័ត៌មានរបស់អ្នកផ្លាស់ប្តូរ?",
+      "summary": "ការសន្ទនាជាមួយ chatbot អាចក្លាយជាសញ្ញាសម្រាប់ប្រកាស reels និងពាណិជ្ជកម្ម។ Meta ផ្ទាល់ក៏បាននិយាយដូច្នោះ។"
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "បណ្ណាល័យរូបថតរបស់អ្នកមិនស្ថិតក្នុងកិច្ចព្រមព្រៀងទេ។",
+      "summary": "អ៊ីតាលីពិន័យ Meta €805 លាន ពាក់ព័ន្ធនឹងការចូលប្រើរូបថតរបស់ Facebook លើ Android។ អ្វីដែលនិយ័តករបានរកឃើញ ហេតុអ្វី Meta ប្ដឹងឧទ្ធរណ៍ និងអ្វីដែលការយល់ព្រមគួរមានន័យ។"
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "គ្មានអ្នកណានិយាយ ‘Hey Meta’ ទេ។ តែការសន្ទនានៅតែត្រូវបានថត។",
+      "summary": "ម្ចាស់ Ray-Ban Meta បានរាយការណ៍អំពីការថតដែលមិនបានរំពឹងទុក។ Meta និយាយថាខ្លួនបានកែបញ្ហាហើយ។ តើមនុស្សនៅក្បែរមានជម្រើសអ្វី?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 ពាន់លាន នៅឆ្ងាយពីភាពគ្រប់គ្រាន់។",
+      "summary": "ទស្សនៈរបស់យើងចំពោះសាលក្រមលើ Meta នៅ New Mexico ករណីសុវត្ថិភាពកុមារដាច់ដោយឡែក និងហេតុអ្វីការទទួលខុសត្រូវត្រូវលើសពីចំណងជើងព័ត៌មាន។"
     }
   }
 }

@@ -33,7 +33,8 @@
     "comparison-opinion": "Samanburður og skoðun",
     "feature-guide": "Leiðbeiningar um eiginleika",
     "new-feature": "Nýr eiginleiki",
-    "technical": "Tæknimál"
+    "technical": "Tæknimál",
+    "incident-tracker": "Atvikaskrá"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Hvað eru Metal-skyggingarforrit? Hvernig ByteWave notar GPU iPhone",
       "summary": "Skoðaðu GPU-forritunarumgjörðina á bak við breytanlegt síukerfi ByteWave."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Áhyggjur af persónuvernd í Meta Muse: Skilaboðin þín eru ekki boð",
+      "summary": "Fréttir um Meta Muse vekja spurningar um aðgang að Signal og óútskýrðar bankainnstæður. Hvers vegna vörn um ofskynjanir krefst sannana og samþykki skýrra marka."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Persónuvernd í Meta Muse: Hvers vegna við mælum með að nota það ekki",
+      "summary": "Ráðlegging okkar: ekki nota Meta Muse eða tengja reikningana þína. Sjáðu hvers vegna skráðar reglur þess um gagnaaðgang og þjálfun uppfylla ekki persónuverndarkröfur okkar."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Persónuverndar- og öryggisatvik Meta Muse: Tímalína",
+      "summary": "Dagsett tímalína persónuverndar í Meta Muse: afhjúpaðir deilitenglar, tengiliðasnið, áhyggjur af eyðingu, birting heimilisfangs á Marketplace og tilkynntar lagfæringar."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Þú skráðir þig ekki. Vinur þinn gerði það.",
+      "summary": "Heimild einhvers annars getur afhjúpað einkalíf þitt. Hvers vegna tengslaminni Muse vekur spurningar hjá fólki sem skráði sig aldrei."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Þú deildir Muse-samtali. Ókunnugir gátu fundið það.",
+      "summary": "GhostShares, viðbrögð Meta og hvers vegna við mælum með að halda einkaupplýsingum frá Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Hvernig á að aftengja Meta Muse og afturkalla aðgang þess",
+      "summary": "Ertu að hætta með Meta Muse? Aftengdu þjónustur, afturkallaðu reikningsheimildir og skoðaðu vistuð gögn sérstaklega. Að eyða forritinu einu og sér dugar ekki til að hætta alveg."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Þú spurðir spjallmenni. Hvers vegna breyttist straumurinn þinn?",
+      "summary": "Samtal við spjallmenni getur orðið að merki fyrir færslur, Reels-myndskeið og auglýsingar. Meta hefur sjálft sagt það."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Myndasafnið þitt var ekki hluti af samningnum.",
+      "summary": "Ítalía sektaði Meta um €805 milljónir vegna myndaaðgangs Facebook á Android. Niðurstaða eftirlitsaðilans, hvers vegna Meta áfrýjar og hvað samþykki ætti að þýða."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Enginn sagði „Hey Meta.“ Samtalið var samt tekið upp.",
+      "summary": "Eigendur Ray-Ban Meta greindu frá óvæntum upptökum. Meta segir að það hafi lagað vandann. Hvaða val fékk fólk í nágrenninu?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 milljarðar eru hvergi nærri nóg.",
+      "summary": "Afstaða okkar til persónuverndardómsins gegn Meta í Nýju Mexíkó, aðskilinna mála um öryggi barna og hvers vegna ábyrgð verður að ná lengra en í fyrirsagnir."
     }
   }
 }

@@ -33,7 +33,8 @@
     "comparison-opinion": "Sammenligning og holdning",
     "feature-guide": "Funktionsvejledning",
     "new-feature": "Ny funktion",
-    "technical": "Teknik"
+    "technical": "Teknik",
+    "incident-tracker": "Hændelsesoversigt"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Hvad er Metal-shaders? Sådan bruger ByteWave din iPhones GPU",
       "summary": "Et indblik i GPU-programmeringsframeworket bag ByteWaves redigerbare filtersystem."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Bekymringer om privatliv i Meta Muse: Dine beskeder er ikke en invitation",
+      "summary": "Rapporter om Meta Muse rejser spørgsmål om adgang til Signal og uforklarede bankindeståender. Hvorfor hallucinationsforklaringen kræver dokumentation, og samtykke kræver klare grænser."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Privatliv i Meta Muse: Derfor anbefaler vi ikke at bruge det",
+      "summary": "Vores anbefaling: Brug ikke Meta Muse, og tilknyt ikke dine konti. Læs, hvorfor den dokumenterede dataadgang og træningspolitik ikke opfylder vores krav til privatliv."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Privatlivs- og sikkerhedshændelser i Meta Muse: En tidslinje",
+      "summary": "En dateret tidslinje om privatliv i Meta Muse: blotlagte delingslinks, kontaktprofiler, bekymringer om sletning, adresseudleveringen på Marketplace og rapporterede rettelser."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Du tilmeldte dig ikke. Det gjorde din ven.",
+      "summary": "En andens tilladelse kan blotlægge dit privatliv. Derfor rejser Muses hukommelse om relationer spørgsmål for mennesker, der aldrig har tilmeldt sig."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Du delte en Muse-samtale. Fremmede kunne finde den.",
+      "summary": "GhostShares, Metas svar, og hvorfor vi anbefaler at holde private oplysninger væk fra Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Sådan afbryder du forbindelsen til Meta Muse og tilbagekalder adgangen",
+      "summary": "Vil du forlade Meta Muse? Afbryd forbindelsen til tjenester, tilbagekald kontotilladelser, og gennemgå gemte data separat. At slette appen er ikke nok."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Du spurgte en chatbot. Hvorfor ændrede dit feed sig?",
+      "summary": "En chatbotsamtale kan blive et signal til opslag, reels og annoncer. Det har Meta selv sagt."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Din kamerarulle var ikke en del af aftalen.",
+      "summary": "Italien gav Meta en bøde på €805 millioner for Facebooks billedadgang på Android. Hvad tilsynet fandt, hvorfor Meta anker, og hvad samtykke bør betyde."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Ingen sagde »Hey Meta«. Samtalen blev optaget alligevel.",
+      "summary": "Ejere af Ray-Ban Meta rapporterede om uventede optagelser. Meta siger, at problemet er rettet. Hvilket valg fik mennesker i nærheden?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 milliarder er langtfra nok.",
+      "summary": "Vores syn på privatlivsdommen mod Meta i New Mexico, de særskilte sager om børns sikkerhed, og hvorfor ansvar skal række ud over en overskrift."
     }
   }
 }

@@ -33,7 +33,8 @@
     "comparison-opinion": "Tupanachiy hinaspa yuyay",
     "feature-guide": "Ruwanakunapa pusaynin",
     "new-feature": "Musuq ruwana",
-    "technical": "Tecnologíamanta"
+    "technical": "Tecnologíamanta",
+    "incident-tracker": "Sasachakuy qatiq"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "¿Imataq Metal shaderkuna? Imayna ByteWave iPhoneykipa GPU nisqanta llamk'achin",
       "summary": "ByteWavepa allichanapaq filtro sistemanpa qhipanpi kaq GPU programación marcoman huk qhaway."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Meta Muse-pa sapanchasqa kayninmanta llakiykuna: Willakuyniykikunaqa mana mink'akuychu",
+      "summary": "Meta Muse-manta willakuykunaqa Signal-man yaykuymanta, mana sut'inchasqa banco saldokunamantapas tapukuykunata paqarichin. Imarayku AI-pa alucinacionnin nisqa amachakuy pruebata munan, ari niypas sut'i saywakunata munan."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Meta Muse-pa sapanchasqa kaynin: Imarayku mana llamk'achinaykita yuyaychayku",
+      "summary": "Yuyaychayniyku: ama Meta Museta llamk'achiychu, ama cuentaykikunata t'inkiychu. Datoman yaykuy, yachachiy kamachiyninkuna qillqasqa kaspa imarayku sapanchasqa kay tupuy niykuman mana aypasqanta yachay."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Meta Muse-pa sapanchasqa kay, amachay sasachakuyninkuna: Pacha sinri",
+      "summary": "P'unchawniyuq Meta Muse sapanchasqa kay sinri: rikuchisqa rakiy linkkuna, riqsisqa runakunapa perfilninkuna, pichaymanta llakiykuna, Marketplace-pi tiyay adresata rikuchiy, willasqa allichaykuna ima."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Qam mana qillqakurkankichu. Amigoykim qillqakurqan.",
+      "summary": "Huk runapa saqiynin pakasqa kawsayniykita rikuchiyta atin. Imarayku Muse-pa t'inkinakuy yuyaynin mana hayk'aq qillqakuqkunapaq tapukuykunata paqarichin."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Muse rimanakuyta rakirqanki. Mana riqsisqa runakuna tariyta atirqanku.",
+      "summary": "GhostShares, Meta-pa kutichiynin, imarayku Muse-manta pakasqa willakuyta karunchanaykipaq yuyaychasqayku ima."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Imayna Meta Museta t'inkinay, yaykuyninta kutichipuy ima",
+      "summary": "Meta Muse-manta lluqsichkankichu? Serviciokunata t'inkinay, cuenta saqiykunata kutichipuy, waqaychasqa datotapas sapaqta qhaway. App-ta pichayllaqa hunt'asqa lluqsiy mana kanchu."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Chatbot-ta tapurqanki. Imarayku sinriykita tikrarqan?",
+      "summary": "Chatbot-wan rimanakuyqa postkunapaq, reelskunapaq, publicidadpaqpas señalman tukuyta atin. Meta kikinmi chayta nisqa."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Fotoykikunapa huñuyninqa rimanakusqaykipi mana karqanchu.",
+      "summary": "Italia Meta-man €805 millón multa churapurqan Facebookpa Android fotokunaman yaykusqanmanta. Kamachiqpa ima tarisqan, imarayku Meta apelachkan, ari niy ima niyta munanan ima."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Pipas «Hey Meta» nisqata mana nirqanchu. Rimanakuyqa grabasqallataq karqan.",
+      "summary": "Ray-Ban Meta dueñokuna mana suyasqa grabaykunata willarqanku. Meta sasachakuyta allichasqanta nin. Muyuriqpi runakunata ima akllayta qurqanku?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 waranqa millónqa aypanapaq karuraqmi.",
+      "summary": "Meta-pa New Mexico-pi sapanchasqa kay sentencianmanta, sapaq wawa amachay casokunamanta, imarayku ruwasqanmanta kutichiy huk titularmanta aswan karuman rinanmanta yuyayniyku."
     }
   }
 }

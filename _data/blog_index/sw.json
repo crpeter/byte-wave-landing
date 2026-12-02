@@ -33,7 +33,8 @@
     "comparison-opinion": "Ulinganisho na maoni",
     "feature-guide": "Mwongozo wa vipengele",
     "new-feature": "Kipengele kipya",
-    "technical": "Kiufundi"
+    "technical": "Kiufundi",
+    "incident-tracker": "Ufuatiliaji wa matukio"
   },
   "card_order": [
     {
@@ -204,6 +205,46 @@
     {
       "href": "/blog/what-are-metal-shaders-iphone-gpu.html",
       "tag": "technical"
+    },
+    {
+      "href": "/blog/meta-muse-ai-privacy-concerns.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-privacy-security-incidents.html",
+      "tag": "incident-tracker"
+    },
+    {
+      "href": "/blog/meta-muse-profiles-people-who-never-signed-up.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-muse-shared-chats-exposed.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/disconnect-meta-muse.html",
+      "tag": "privacy-guide"
+    },
+    {
+      "href": "/blog/meta-ai-chats-feed-ads-personalization.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/meta-italy-facebook-camera-roll-fine.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-ray-ban-glasses-unwanted-recordings.html",
+      "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-25-billion-privacy-judgment.html",
+      "tag": "privacy-opinion"
     }
   ],
   "cards": {
@@ -370,6 +411,46 @@
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
       "title": "Metal shader ni nini? Jinsi ByteWave inavyotumia GPU ya iPhone yako",
       "summary": "Mtazamo wa mfumo wa kuandika programu za GPU unaoendesha vichujio vya ByteWave vinavyoweza kubadilishwa kwa msimbo."
+    },
+    "/blog/meta-muse-ai-privacy-concerns.html": {
+      "title": "Wasiwasi kuhusu faragha ya Meta Muse: Ujumbe wako si mwaliko",
+      "summary": "Taarifa kuhusu Meta Muse zinazua maswali juu ya ufikiaji wa Signal na salio la benki lisiloelezwa. Kwa nini utetezi wa kubuni taarifa unahitaji ushahidi na ridhaa inahitaji mipaka wazi."
+    },
+    "/blog/meta-muse-privacy-security.html": {
+      "title": "Faragha ya Meta Muse: Kwa nini tunapendekeza kutoitumia",
+      "summary": "Pendekezo letu: usitumie Meta Muse wala kuunganisha akaunti zako. Jifunze kwa nini sera zake zilizoandikwa za ufikiaji wa data na mafunzo hazifikii kiwango chetu cha faragha."
+    },
+    "/blog/meta-muse-privacy-security-incidents.html": {
+      "title": "Matukio ya faragha na usalama ya Meta Muse: Mfuatano wa tarehe",
+      "summary": "Mfuatano wenye tarehe wa faragha ya Meta Muse: viungo vya kushiriki vilivyofichuka, wasifu wa watu unaowasiliana nao, maswali ya ufutaji, kufichuliwa kwa anwani katika Marketplace na marekebisho yaliyoripotiwa."
+    },
+    "/blog/meta-muse-profiles-people-who-never-signed-up.html": {
+      "title": "Hukujisajili. Rafiki yako alijisajili.",
+      "summary": "Ruhusa ya mtu mwingine inaweza kufichua maisha yako ya faragha. Kwa nini kumbukumbu ya uhusiano ya Muse inazua maswali kwa watu ambao hawakuwahi kujisajili."
+    },
+    "/blog/meta-muse-shared-chats-exposed.html": {
+      "title": "Ulishiriki mazungumzo ya Muse. Wageni wangeweza kuyapata.",
+      "summary": "GhostShares, jibu la Meta na kwa nini tunapendekeza kuweka taarifa za faragha mbali na Muse."
+    },
+    "/blog/disconnect-meta-muse.html": {
+      "title": "Jinsi ya kutenganisha Meta Muse na kubatilisha ufikiaji wake",
+      "summary": "Unaondoka Meta Muse? Tenganisha huduma, batilisha ruhusa za akaunti na ukague data zilizohifadhiwa kando. Kufuta programu pekee si kuondoka kikamilifu."
+    },
+    "/blog/meta-ai-chats-feed-ads-personalization.html": {
+      "title": "Uliuliza chatbot. Kwa nini mfululizo wako wa maudhui ulibadilika?",
+      "summary": "Mazungumzo na chatbot yanaweza kuwa ishara kwa machapisho, reels na matangazo. Meta yenyewe imesema hivyo."
+    },
+    "/blog/meta-italy-facebook-camera-roll-fine.html": {
+      "title": "Mkusanyiko wako wa picha haukuwa sehemu ya makubaliano.",
+      "summary": "Italia iliipiga Meta faini ya €805 milioni kuhusu ufikiaji wa picha wa Facebook kwenye Android. Mambo ambayo mdhibiti alibaini, kwa nini Meta inakata rufaa na ridhaa inapaswa kumaanisha nini."
+    },
+    "/blog/meta-ray-ban-glasses-unwanted-recordings.html": {
+      "title": "Hakuna aliyesema «Hey Meta.» Mazungumzo yalirekodiwa hata hivyo.",
+      "summary": "Wamiliki wa Ray-Ban Meta waliripoti rekodi zisizotarajiwa. Meta inasema imerekebisha tatizo. Watu waliokuwa karibu walipata chaguo gani?"
+    },
+    "/blog/meta-25-billion-privacy-judgment.html": {
+      "title": "$25 bilioni hazikaribii kutosha.",
+      "summary": "Maoni yetu kuhusu hukumu ya faragha ya Meta huko New Mexico, kesi tofauti za usalama wa watoto na kwa nini uwajibikaji lazima uende mbali kuliko kichwa cha habari."
     }
   }
 }
