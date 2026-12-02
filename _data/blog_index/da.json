@@ -37,7 +37,9 @@
     "incident-tracker": "Hændelsesoversigt",
     "platform-ownership-opinion": "Platformsejerskab og holdning",
     "platform-accountability-opinion": "Platformansvar og holdning",
-    "current-analysis": "Aktuel analyse"
+    "current-analysis": "Aktuel analyse",
+    "mission": "Mission",
+    "strategy": "Strategi"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online måler spillernes vrede. Hvad sagde spillerne ja til?",
       "summary": "Stemmemoderation giver også forskning i vrede og spillerfastholdelse. Hvad Rockstar og Modulate oplyser, og hvad dokumentationen ikke beviser."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple kan ikke tage en andel af et abonnement, du ikke behøver.",
+      "summary": "Gratis alternativer kan erstatte et abonnement og Apples andel. Hvad tallene fortæller os, og hvorfor ByteWave gør værktøjerne gratis."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Bevægelsen for fri software 2.0",
+      "summary": "Bevægelsen for fri software omdefinerede, hvad software skylder sine brugere. Truslen har ændret sig. Definitionen af frihed skal ændre sig med den."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Har Gates ikke gjort nok for at skade børn?",
+      "summary": "Gates Foundation planlægger at bruge omkring 400 millioner dollars på AI i undervisningen. Hvad ville lærerne vælge, hvis de havde samme budget?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Du købte enheden. De kan stadig fjerne funktioner.",
+      "summary": "Google stoppede netforbundne funktioner for tidlige Nest-termostater i 2025. De fysiske betjeningselementer virker stadig. Læringen: spørg, hvad der består, når en tjeneste slutter."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Hold AI ude af klasseværelset",
+      "summary": "Elever fik højere resultater med en AI-chatbot og lavere, da den blev fjernet. Hvorfor Google bør holde AI-resuméer ude af skolesøgninger."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Metas forlig om unges sikkerhed på 17,1 milliarder dollars: hvad ændres, og hvad ændres ikke",
+      "summary": "Den godkendte aftales betalingsstruktur, ungdomskontroller, begrænsninger og betydning for sociale produkters arkitektur – med links til primærkilder."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "AI-læreren tog fejl.",
+      "summary": "I Husks virale klip staver en AI-lærer det engelske ord seventeen forkert og retter derefter den person, der staver det rigtigt."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Det næste TikTok begynder måske som en videoeditor",
+      "summary": "Et feed er let at kopiere. En skaberkultur er det ikke. Hvorfor det næste videonetværk måske vokser ud fra editoren."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "TikToks aflyste optræden i Kongressen rejser spørgsmål om platformansvar",
+      "summary": "Hvad udvalgsformanden siger om TikToks tilbagetrækning, og hvorfor platforme, inklusive ByteWave, skylder brugerne klare svar om deres produkter."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "TikToks sikkerhedsmedarbejdere slog alarm. Hvad gjorde ledelsen?",
+      "summary": "Medarbejderforklaringer rejser spørgsmål om interne advarsler, ledelsens reaktion og det, familier fik at vide."
     }
   }
 }

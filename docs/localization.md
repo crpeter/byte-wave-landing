@@ -14,7 +14,8 @@ strings; existing locales retain their YAML files.
 Gallery, About, Press, Privacy Policy, and Free Expression / Appeals also cover
 all 40 locale variants. The 23 additional locales include the full source text,
 metadata, gallery descriptions, press copy controls, and policy/appeal details.
-Each additional language has a partial blog index with 71 complete articles.
+Each additional language has a compact blog index with complete translations
+of all 81 English blog articles.
 The original nine guides cover:
 editing without an account, the airplane-mode editing test, private editing without
 cloud uploads, free video editors without watermarks, free slow-motion editing
@@ -41,9 +42,15 @@ Adobe’s Venezuela restriction, and European technology dependence.
 Ten more cover Adobe Firefly partner models, AI investment risk, Anthropic,
 California’s OpenAI lawsuit, generated artist signatures and image-generation ads,
 Sora, WhatsApp support instructions, YouTube likeness detection, and GTA Online analytics.
-The indexes retain an explicit link to the full English archive.
-Links to available translations stay in the selected language; links to untranslated articles use labelled English
-destinations. Language menus and hreflang alternates list only real translations
+The final ten cover App Store commissions, the free-software manifesto, Gates-funded
+education, Nest support, classroom AI and spelling errors, Meta’s youth-safety
+settlement, the editor-first network strategy, and TikTok child-safety accountability.
+This completes the current English blog article catalogue in all 23 expanded languages.
+The indexes retain their compact layout and an explicit link to the full English archive;
+its topical sections and six tutorial cards are not duplicated in the compact indexes.
+Article and tutorial links stay in the selected language. Links to the full Meta topic
+section retain labelled English destinations because the compact indexes lack that
+section. Language menus and hreflang alternates list only real translations
 of the current page. The sitemap discovers the new pages automatically.
 
 The new translations are machine-assisted. Quechua in particular needs
@@ -76,7 +83,7 @@ checks do not certify linguistic or legal equivalence. Source policy and press
 fact dates are retained; page modification dates record the translation update.
 
 Run `python3 scripts/test_expanded_blog_guides.py` after building to check the
-23 partial blog indexes and 1633 translated articles. It checks source-complete
+23 compact blog indexes and 1863 translated articles. It checks source-complete
 article structure, preserved source dates and product links, same-language
 navigation and related reading, labelled English fallbacks, reciprocal language
 alternates, and Arabic RTL. Slow-motion checks also retain all five steps, frame-rate
@@ -105,7 +112,7 @@ Run `python3 scripts/test_expanded_feed_batch.py` after building for the next
 230 feed and creator-control translations. It checks complete source structure,
 localized accessibility text, original publication/update/source-check dates,
 company-list coverage, poll figures, internal anchors and incoming homepage/About
-links. All 71 articles per expanded language remain covered by the blog suite.
+links. All 81 articles per expanded language remain covered by the blog suite.
 
 Run `python3 scripts/test_expanded_editor_batch.py` after building for the
 230 editor comparison and feature-guide translations. It preserves complete
@@ -117,7 +124,7 @@ Run `python3 scripts/test_expanded_muse_batch.py` after building for the
 230 Meta/Muse privacy translations. It checks complete source structure and
 citations, original dates, numerical facts, incident anchors and incoming links.
 Links to the full Meta topic section retain a labelled English destination because
-the partial indexes do not yet contain that section. These structural checks do
+the compact indexes do not contain that section. These structural checks do
 not certify translation quality.
 
 Run `python3 scripts/test_expanded_control_batch.py` after building for the
@@ -131,3 +138,11 @@ Run `python3 scripts/test_expanded_ai_batch.py` after building for the
 original dates, numerical facts, brand-logo metadata, local tutorial links and incoming
 reading links. Company responses, allegations, historical examples and limits of the
 evidence remain part of each full translation. Native-speaker review remains pending.
+
+Run `python3 scripts/test_expanded_final_batch.py` after building for the final
+230 article translations. It checks complete structure, dates, numerical facts,
+localized accessibility labels, all four editor-first stages, and the intentional
+English spelling examples. It verifies all 81 English blog articles are present
+in each expanded language and no article links still fall back to English.
+The 138 existing related-reading pages now link to the final translated articles.
+Native-speaker review remains pending, especially for Quechua.

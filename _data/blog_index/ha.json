@@ -37,7 +37,9 @@
     "incident-tracker": "Bibiyar abubuwan da suka faru",
     "platform-ownership-opinion": "Mallakar dandamali da ra’ayi",
     "platform-accountability-opinion": "Alhakin dandamali da ra’ayi",
-    "current-analysis": "Nazarin halin yanzu"
+    "current-analysis": "Nazarin halin yanzu",
+    "mission": "Manufa",
+    "strategy": "Dabara"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online yana auna fushin ’yan wasa. Me ’yan wasan suka amince da shi?",
       "summary": "Kula da hirar murya yana kuma samar da bincike kan fushi da ci gaba da wasa. Abin da Rockstar da Modulate suka bayyana, da abin da hujjojin ba su tabbatar ba."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple Ba Za Ta Karɓi Kaso Daga Rajistar da Ba Ka Buƙata Ba.",
+      "summary": "Madadin kyauta na iya maye gurbin rajista da kason Apple. Abin da alkaluma ke nuna mana, da dalilin da ByteWave ke ba da kayan aikin kyauta."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Yunkurin Software Mai ’Yanci 2.0",
+      "summary": "Yunkurin software mai ’yanci ya sake bayyana abin da software ke bin masu amfani da ita. Barazanar ta canza. Ma’anar ’yanci tana buƙatar canzawa tare da ita."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Shin Gates bai riga ya cutar da yara da yawa ba?",
+      "summary": "Gidauniyar Gates tana shirin kashe kusan dala miliyan 400 kan AI a ilimi. Me malamai za su zaɓa idan suna da kasafin kuɗi iri ɗaya?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Ka Sayi Na’urar. Har Yanzu Suna Iya Cire Fasaloli.",
+      "summary": "Google ta kawo ƙarshen fasalolin haɗin intanet na tsofaffin na’urorin Nest a 2025. Maɓallan na’urar har yanzu suna aiki. Darasin: tambayi abin da zai rage idan sabis ya ƙare."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "A bar AI a wajen aji",
+      "summary": "Ɗalibai sun sami maki mafi yawa da chatbot na AI, kuma ƙasa da haka bayan an ɗauke shi. Dalilin da ya sa Google ya kamata ta cire taƙaitawar AI daga binciken makarantu."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Yarjejeniyar Meta ta dala biliyan 17.1 kan tsaron matasa: abin da zai canza—da abin da ba zai canza ba",
+      "summary": "Tsarin biyan kuɗi, kariyar matasa, iyakoki, da tasirin yarjejeniyar da aka amince da ita ga tsarin dandalin sada zumunta—tare da hanyoyin haɗi zuwa tushen asali."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Malamar AI ta yi kuskure.",
+      "summary": "A bidiyon Husk da ya yaɗu, malamar AI ta rubuta seventeen ba daidai ba, sannan ta gyara wanda ya rubuta shi daidai."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "TikTok na gaba na iya farawa da manhajar gyaran bidiyo",
+      "summary": "Kwafin jerin bidiyo abu ne mai sauƙi. Kwafin al’adar ƙirƙira ba haka ba ne. Dalilin da hanyar sadarwar bidiyo ta gaba za ta iya bunƙasa daga manhajar gyara zuwa waje."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Bayyanar TikTok a Majalisa da aka soke tana tayar da tambayoyin riƙon amana na dandali",
+      "summary": "Abin da shugaban kwamitin ya ce kan janyewar TikTok, da dalilin da dandali—ciki har da ByteWave—ke bin masu amfani da su amsoshi bayyanannu game da samfuransu."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Ma’aikatan Tsaro na TikTok Sun Yi Gargaɗi. Me Shugabanci Ya Yi?",
+      "summary": "Shaidar ma’aikata tana tayar da tambayoyi kan gargaɗin cikin gida, martanin shugabanci, da abin da aka gaya wa iyalai."
     }
   }
 }

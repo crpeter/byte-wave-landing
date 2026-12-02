@@ -37,7 +37,9 @@
     "incident-tracker": "Atvikaskrá",
     "platform-ownership-opinion": "Eignarhald vettvanga og skoðun",
     "platform-accountability-opinion": "Ábyrgð vettvanga og skoðun",
-    "current-analysis": "Greining á stöðunni"
+    "current-analysis": "Greining á stöðunni",
+    "mission": "Markmið",
+    "strategy": "Stefna"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online mælir reiði leikmanna. Hverju samþykktu þeir?",
       "summary": "Raddstjórnun skilar líka rannsóknum á reiði og því hvað heldur leikmönnum. Hvað Rockstar og Modulate upplýsa og hvað gögnin staðfesta ekki."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple getur ekki tekið hlut af áskrift sem þú þarft ekki.",
+      "summary": "Ókeypis valkostir geta komið í stað áskriftar og hlutar Apple. Hvað tölurnar segja okkur og hvers vegna ByteWave hefur verkfærin ókeypis."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Frjáls hugbúnaðarhreyfing 2.0",
+      "summary": "Frjálsa hugbúnaðarhreyfingin endurskilgreindi hvað hugbúnaður skuldar notendum sínum. Ógnin hefur breyst. Skilgreining frelsis þarf að breytast með henni."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Hefur Gates ekki þegar skaðað börn nóg?",
+      "summary": "Gates Foundation ætlar að verja um $400 milljónum í gervigreind í menntun. Hvað myndu kennarar velja ef þeir hefðu sama fjármagn?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Þú keyptir tækið. Þau geta samt fjarlægt eiginleika.",
+      "summary": "Google hætti tengdum eiginleikum eldri Nest-hitastilla árið 2025. Stýring á tækinu virkar enn. Lærdómurinn: spurðu hvað lifir af þegar þjónustu lýkur."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Höldum gervigreind utan skólastofunnar",
+      "summary": "Nemendur fengu hærri einkunnir með gervigreindarspjallmenni en lægri þegar það var tekið burt. Hvers vegna Google ætti að halda gervigreindarsamantektum utan skólaleitar."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Sátt Meta um öryggi ungmenna upp á $17.1 milljarð: hvað breytist — og hvað ekki",
+      "summary": "Greiðslufyrirkomulag samþykkta samkomulagsins, ungmennastýringar, takmarkanir og áhrif á uppbyggingu samfélagsþjónustu — með tenglum í frumheimildir."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Gervigreindarkennarinn hafði rangt fyrir sér.",
+      "summary": "Í vinsælu myndskeiði Husk stafar gervigreindarkennari enska orðið seventeen rangt og leiðréttir svo þann sem stafar það rétt."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Næsta TikTok gæti byrjað sem myndskeiðaritill",
+      "summary": "Auðvelt er að afrita streymi. Sköpunarmenningu ekki. Hvers vegna næsta myndskeiðanet gæti vaxið út frá ritlinum."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Aflýst mæting TikTok fyrir þingnefnd vekur spurningar um ábyrgð kerfa",
+      "summary": "Hvað nefndarformaðurinn segir um brotthvarf TikTok og hvers vegna kerfi — þar á meðal ByteWave — skulda notendum skýr svör um vörur sínar."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Öryggisstarfsfólk TikTok varaði við. Hvað gerðu stjórnendur?",
+      "summary": "Vitnisburður starfsfólks vekur spurningar um innri viðvaranir, viðbrögð stjórnenda og hvað fjölskyldum var sagt."
     }
   }
 }

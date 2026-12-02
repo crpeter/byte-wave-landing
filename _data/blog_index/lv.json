@@ -37,7 +37,9 @@
     "incident-tracker": "Incidentu pārskats",
     "platform-ownership-opinion": "Platformu īpašumtiesības un viedoklis",
     "platform-accountability-opinion": "Platformu atbildība un viedoklis",
-    "current-analysis": "Pašreizējā analīze"
+    "current-analysis": "Pašreizējā analīze",
+    "mission": "Misija",
+    "strategy": "Stratēģija"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online mēra spēlētāju dusmas. Kam spēlētāji piekrita?",
       "summary": "Balss moderēšana rada arī pētījumus par dusmām un spēlētāju noturēšanu. Ko atklāj Rockstar un Modulate un ko pierādījumi neapstiprina."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple nevar paņemt daļu no abonementa, kas jums nav vajadzīgs.",
+      "summary": "Bezmaksas alternatīvas var aizstāt abonementu un Apple daļu. Ko stāsta skaitļi un kāpēc ByteWave rīkus piedāvā bez maksas."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Brīvās programmatūras kustība 2.0",
+      "summary": "Brīvās programmatūras kustība no jauna definēja, ko programmatūra ir parādā lietotājiem. Apdraudējums ir mainījies. Līdz ar to jāmainās arī brīvības definīcijai."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Vai Gates jau nav pietiekami kaitējis bērniem?",
+      "summary": "Gates Foundation plāno tērēt aptuveni $400 miljonus MI izglītībā. Ko izvēlētos skolotāji, ja viņiem būtu tāds pats budžets?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Jūs nopirkāt ierīci. Viņi joprojām var noņemt funkcijas.",
+      "summary": "Google 2025. gadā izbeidza agrīno Nest termostatu tiešsaistes funkcijas. Vadība uz pašas ierīces darbojas. Mācība: jautājiet, kas saglabājas pēc pakalpojuma beigām."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Neielaidīsim MI klasē",
+      "summary": "Ar MI tērzēšanas robotu skolēni ieguva vairāk punktu, bet bez tā – mazāk. Kāpēc Google būtu jātur MI kopsavilkumi ārpus meklēšanas skolā."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Meta $17.1 miljardu izlīgums par jauniešu drošību: kas mainās un kas ne",
+      "summary": "Apstiprinātās vienošanās maksājumu struktūra, jauniešu kontroles iespējas, robežas un ietekme uz sociālo produktu arhitektūru – ar saitēm uz pirmavotiem."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "MI skolotāja kļūdījās.",
+      "summary": "Husk populārajā klipā MI skolotāja nepareizi uzraksta angļu vārdu seventeen, pēc tam labo cilvēku, kurš to uzraksta pareizi."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Nākamais TikTok var sākties kā video redaktors",
+      "summary": "Plūsmu nokopēt ir viegli. Radīšanas kultūru – ne. Kāpēc nākamais video tīkls var izaugt no redaktora."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "TikTok atceltā dalība Kongresā rada jautājumus par platformu atbildību",
+      "summary": "Ko komitejas priekšsēdētājs saka par TikTok atteikšanos un kāpēc platformas, tostarp ByteWave, ir parādā lietotājiem skaidras atbildes par saviem produktiem."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "TikTok drošības darbinieki cēla trauksmi. Ko darīja vadība?",
+      "summary": "Darbinieku liecības rada jautājumus par iekšējiem brīdinājumiem, vadības reakciju un to, kas tika teikts ģimenēm."
     }
   }
 }

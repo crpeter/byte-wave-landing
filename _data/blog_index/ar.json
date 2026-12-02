@@ -37,7 +37,9 @@
     "incident-tracker": "متابعة الحوادث",
     "platform-ownership-opinion": "ملكية المنصات ورأي",
     "platform-accountability-opinion": "مساءلة المنصات ورأي",
-    "current-analysis": "تحليل راهن"
+    "current-analysis": "تحليل راهن",
+    "mission": "الرسالة",
+    "strategy": "استراتيجية"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online تقيس غضب اللاعبين. على ماذا وافق اللاعبون؟",
       "summary": "ينتج الإشراف على الصوت أيضاً بحثاً في الغضب والاحتفاظ باللاعبين. ما تفصح عنه Rockstar وModulate، وما الذي لا تثبته الأدلة."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "لا تستطيع Apple اقتطاع حصة من اشتراك لا تحتاج إليه.",
+      "summary": "يمكن للبدائل المجانية أن تحل محل الاشتراك وحصة Apple. ما تقوله الأرقام، ولماذا تجعل ByteWave الأدوات مجانية."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "حركة البرمجيات الحرة 2.0",
+      "summary": "أعادت حركة البرمجيات الحرة تعريف ما تدين به البرمجيات لمستخدميها. لقد تغيّر التهديد. ويجب أن يتغيّر معه تعريف الحرية."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "ألم يفعل Gates ما يكفي لإيذاء الأطفال؟",
+      "summary": "تخطط مؤسسة Gates لإنفاق نحو 400 مليون دولار على الذكاء الاصطناعي في التعليم. ماذا سيختار المعلمون لو كانت لديهم الميزانية نفسها؟"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "اشتريت الجهاز. ولا يزال بإمكانهم إزالة ميزاته.",
+      "summary": "أنهت Google الميزات المتصلة لطرازات Nest المبكرة في 2025. ولا تزال أدوات التحكم على الجهاز تعمل. الدرس: اسأل عما يبقى عند انتهاء الخدمة."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "أبقوا الذكاء الاصطناعي خارج الفصل الدراسي",
+      "summary": "حقق الطلاب درجات أعلى مع روبوت محادثة بالذكاء الاصطناعي وأقل عند إزالته. لماذا ينبغي لـ Google إبعاد ملخصات الذكاء الاصطناعي عن عمليات البحث المدرسية."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "تسوية Meta لسلامة الشباب بقيمة 17.1 مليار دولار: ما الذي يتغير وما الذي لا يتغير",
+      "summary": "هيكل دفعات الاتفاق المعتمد وضوابط الشباب وحدوده وتداعياته على بنية المنتجات الاجتماعية، مع روابط للمصادر الأولية."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "كانت معلّمة الذكاء الاصطناعي مخطئة.",
+      "summary": "في مقطع Husk واسع الانتشار، تهجئ معلّمة ذكاء اصطناعي كلمة seventeen خطأ، ثم تصحح لمن يتهجاها بصورة صحيحة."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "قد يبدأ TikTok القادم كمحرر فيديو",
+      "summary": "يسهل نسخ الخلاصة. أما ثقافة الإبداع فلا. لماذا قد تنمو شبكة الفيديو التالية انطلاقاً من المحرر."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "إلغاء ظهور TikTok أمام الكونغرس يثير أسئلة عن مساءلة المنصات",
+      "summary": "ما يقوله رئيس اللجنة عن انسحاب TikTok، ولماذا تدين المنصات، بما فيها ByteWave، بإجابات واضحة للمستخدمين عن منتجاتها."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "أطلق موظفو السلامة في TikTok الإنذار. ماذا فعلت القيادة؟",
+      "summary": "تثير شهادات الموظفين أسئلة عن التحذيرات الداخلية واستجابة القيادة وما أُبلغت به الأسر."
     }
   }
 }

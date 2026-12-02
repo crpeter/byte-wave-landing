@@ -37,7 +37,9 @@
     "incident-tracker": "Monitorizarea incidentelor",
     "platform-ownership-opinion": "Proprietatea platformelor și opinie",
     "platform-accountability-opinion": "Răspunderea platformelor și opinie",
-    "current-analysis": "Analiză de actualitate"
+    "current-analysis": "Analiză de actualitate",
+    "mission": "Misiune",
+    "strategy": "Strategie"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online măsoară furia jucătorilor. Cu ce au fost de acord jucătorii?",
       "summary": "Moderarea vocală produce și cercetări despre furie și păstrarea jucătorilor. Ce dezvăluie Rockstar și Modulate și ce nu stabilesc dovezile."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple nu poate lua un comision dintr-un abonament de care nu ai nevoie.",
+      "summary": "Alternativele gratuite pot înlocui un abonament și partea Apple. Ce ne spun cifrele și de ce ByteWave oferă instrumentele gratuit."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Mișcarea pentru software liber 2.0",
+      "summary": "Mișcarea pentru software liber a redefinit ce le datorează software-ul utilizatorilor. Amenințarea s-a schimbat. Definiția libertății trebuie să se schimbe odată cu ea."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "N-a făcut Gates destul rău copiilor?",
+      "summary": "Fundația Gates intenționează să cheltuiască aproximativ 400 de milioane $ pentru IA în educație. Ce ar alege profesorii dacă ar avea același buget?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Ai cumpărat dispozitivul. Ei îi pot elimina în continuare funcțiile.",
+      "summary": "Google a oprit funcțiile conectate pentru primele termostate Nest în 2025. Comenzile fizice funcționează în continuare. Lecția: întreabă ce rămâne când se închide un serviciu."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Țineți IA în afara sălii de clasă",
+      "summary": "Elevii au obținut scoruri mai mari cu un chatbot IA și mai mici când acesta a fost retras. De ce Google ar trebui să excludă rezumatele IA din căutările școlare."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Acordul Meta de 17,1 miliarde $ pentru siguranța tinerilor: ce se schimbă și ce nu",
+      "summary": "Structura plăților, controalele pentru tineri, limitele și implicațiile acordului aprobat pentru arhitectura produselor sociale, cu linkuri către surse primare."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Profesoara IA s-a înșelat.",
+      "summary": "În clipul viral al lui Husk, o profesoară IA scrie greșit cuvântul englezesc seventeen, apoi îl corectează pe cel care îl scrie bine."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Următorul TikTok ar putea începe ca editor video",
+      "summary": "Un flux este ușor de copiat. O cultură a creației, nu. De ce următoarea rețea video ar putea crește pornind de la editor."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Apariția anulată a TikTok în Congres ridică întrebări despre răspunderea platformelor",
+      "summary": "Ce spune președintele comisiei despre retragerea TikTok și de ce platformele, inclusiv ByteWave, le datorează utilizatorilor răspunsuri clare despre produsele lor."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Personalul de siguranță TikTok a dat alarma. Ce a făcut conducerea?",
+      "summary": "Mărturiile angajaților ridică întrebări despre avertismentele interne, răspunsul conducerii și ce li s-a spus familiilor."
     }
   }
 }

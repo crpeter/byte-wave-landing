@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the partial blog rollout without implying the entire archive is translated."""
+"""Check complete blog article coverage in the compact expanded-language indexes."""
 import json
 import re
 from collections import Counter
@@ -11,6 +11,16 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'apple-app-store-commissions-free-alternatives',
+    'free-software-movement-2.0',
+    'gates-foundation-ai-in-schools',
+    'google-nest-cloud-features-end-support',
+    'keep-ai-out-of-the-classroom',
+    'meta-settlement-youth-safety-social-media-design',
+    'the-ai-teacher-was-wrong',
+    'the-next-tiktok-may-start-as-a-video-editor',
+    'tiktok-congress-child-safety-platform-accountability',
+    'tiktok-internal-child-safety-warnings',
     'adobe-firefly-partner-models-creative-control',
     'ai-investment-oracle-fed-hedge-fund-risk',
     'anthropic-claude-public-trust',
@@ -171,7 +181,7 @@ def main():
                 assert {a['href'] for a in translated.links if a['href'].startswith('https://')} == {
                     a['href'] for a in english[slug].links if a['href'].startswith('https://')
                 }, (lang, slug, 'changed source citation')
-                assert '/blog/keep-ai-out-of-the-classroom.html' in {a['href'] for a in translated.links}, (lang, 'missing related reading')
+                assert f'/{lang}/blog/keep-ai-out-of-the-classroom.html' in {a['href'] for a in translated.links}, (lang, 'missing related reading')
             if slug in ('can-photos-videos-reveal-your-address', 'content-credentials-privacy'):
                 assert {a['href'] for a in translated.links if a['href'].startswith('https://')} == {
                     a['href'] for a in english[slug].links if a['href'].startswith('https://')
@@ -257,7 +267,7 @@ def main():
         if lang == 'ar':
             assert 'dir="rtl"' in guide.split('<head>')[0], 'Arabic private guide'
             assert 'dir="rtl"' in index.split('<head>')[0], 'Arabic blog index'
-    print(f'Validated {len(LANGUAGES)} partial blog indexes and {len(LANGUAGES)*(len(SLUGS)+1)} complete articles, links, dates and RTL.')
+    print(f'Validated {len(LANGUAGES)} compact blog indexes and {len(LANGUAGES)*(len(SLUGS)+1)} complete articles, links, dates and RTL.')
 
 
 if __name__ == '__main__':

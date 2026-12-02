@@ -37,7 +37,9 @@
     "incident-tracker": "Παρακολούθηση περιστατικών",
     "platform-ownership-opinion": "Ιδιοκτησία πλατφορμών και άποψη",
     "platform-accountability-opinion": "Λογοδοσία πλατφορμών και άποψη",
-    "current-analysis": "Επίκαιρη ανάλυση"
+    "current-analysis": "Επίκαιρη ανάλυση",
+    "mission": "Αποστολή",
+    "strategy": "Στρατηγική"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "Το GTA Online μετρά τον θυμό των παικτών. Σε τι συμφώνησαν οι παίκτες;",
       "summary": "Η εποπτεία φωνής παράγει επίσης έρευνα για τον θυμό και τη διατήρηση παικτών. Τι γνωστοποιούν η Rockstar και η Modulate και τι δεν τεκμηριώνουν τα στοιχεία."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Η Apple δεν μπορεί να πάρει μερίδιο από μια συνδρομή που δεν χρειάζεστε.",
+      "summary": "Οι δωρεάν εναλλακτικές μπορούν να αντικαταστήσουν μια συνδρομή και το μερίδιο της Apple. Τι μας λένε οι αριθμοί και γιατί το ByteWave προσφέρει δωρεάν εργαλεία."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Κίνημα Ελεύθερου Λογισμικού 2.0",
+      "summary": "Το κίνημα ελεύθερου λογισμικού επαναπροσδιόρισε τι οφείλει το λογισμικό στους χρήστες του. Η απειλή άλλαξε. Ο ορισμός της ελευθερίας πρέπει να αλλάξει μαζί της."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Δεν έχει κάνει ήδη αρκετά ο Gates για να βλάψει τα παιδιά;",
+      "summary": "Το Ίδρυμα Gates σχεδιάζει να δαπανήσει περίπου 400 εκατομμύρια δολάρια για AI στην εκπαίδευση. Τι θα επέλεγαν οι εκπαιδευτικοί με τον ίδιο προϋπολογισμό;"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Αγοράσατε τη συσκευή. Μπορούν ακόμη να αφαιρέσουν λειτουργίες.",
+      "summary": "Η Google τερμάτισε συνδεδεμένες λειτουργίες πρώιμων θερμοστατών Nest το 2025. Τα φυσικά χειριστήρια λειτουργούν ακόμη. Το δίδαγμα: ρωτήστε τι παραμένει όταν τελειώνει μια υπηρεσία."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Κρατήστε την AI έξω από την τάξη",
+      "summary": "Οι μαθητές πέτυχαν υψηλότερες βαθμολογίες με chatbot AI και χαμηλότερες όταν αφαιρέθηκε. Γιατί η Google πρέπει να κρατά τις περιλήψεις AI έξω από τις σχολικές αναζητήσεις."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Ο συμβιβασμός της Meta 17,1 δισ. δολαρίων για την ασφάλεια των νέων: τι αλλάζει και τι όχι",
+      "summary": "Η δομή πληρωμών της εγκεκριμένης συμφωνίας, οι έλεγχοι για νέους, τα όρια και οι συνέπειες για την αρχιτεκτονική κοινωνικών προϊόντων, με πρωτογενείς πηγές."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Η δασκάλα AI έκανε λάθος.",
+      "summary": "Στο viral κλιπ του Husk, μια δασκάλα AI γράφει λάθος την αγγλική λέξη seventeen και μετά διορθώνει εκείνον που τη γράφει σωστά."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Το επόμενο TikTok μπορεί να ξεκινήσει ως επεξεργαστής βίντεο",
+      "summary": "Μια ροή αντιγράφεται εύκολα. Μια κουλτούρα δημιουργίας όχι. Γιατί το επόμενο δίκτυο βίντεο μπορεί να αναπτυχθεί ξεκινώντας από τον επεξεργαστή."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Η ακυρωμένη εμφάνιση του TikTok στο Κογκρέσο θέτει ερωτήματα λογοδοσίας πλατφορμών",
+      "summary": "Τι λέει ο πρόεδρος της επιτροπής για την αποχώρηση του TikTok και γιατί οι πλατφόρμες, μαζί με το ByteWave, οφείλουν σαφείς απαντήσεις για τα προϊόντα τους."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Το προσωπικό ασφάλειας του TikTok σήμανε συναγερμό. Τι έκανε η ηγεσία;",
+      "summary": "Καταθέσεις εργαζομένων θέτουν ερωτήματα για εσωτερικές προειδοποιήσεις, την αντίδραση της ηγεσίας και όσα ειπώθηκαν στις οικογένειες."
     }
   }
 }

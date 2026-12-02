@@ -37,7 +37,9 @@
     "incident-tracker": "Следење инциденти",
     "platform-ownership-opinion": "Сопственост на платформите и мислење",
     "platform-accountability-opinion": "Одговорност на платформите и мислење",
-    "current-analysis": "Актуелна анализа"
+    "current-analysis": "Актуелна анализа",
+    "mission": "Мисија",
+    "strategy": "Стратегија"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online го мери гневот на играчите. На што се согласија играчите?",
       "summary": "Гласовното модерирање создава и истражување за гневот и задржувањето играчи. Што откриваат Rockstar и Modulate и што доказите не утврдуваат."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple не може да земе дел од претплата што не ви треба.",
+      "summary": "Бесплатните алтернативи можат да заменат претплата и делот на Apple. Што ни кажуваат бројките и зошто ByteWave ги прави алатките бесплатни."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Движење за слободен софтвер 2.0",
+      "summary": "Движењето за слободен софтвер одново го дефинираше она што софтверот им го должи на корисниците. Заканата се промени. Со неа мора да се промени и дефиницијата за слобода."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Зарем Gates не им наштети доволно на децата?",
+      "summary": "Gates Foundation планира да потроши околу $400 милиони за ВИ во образованието. Што би избрале наставниците со истиот буџет?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Го купивте уредот. Тие сепак можат да отстранат функции.",
+      "summary": "Google ги укина поврзаните функции за раните термостати Nest во 2025 година. Физичките контроли работат. Поуката: прашајте што останува кога услугата завршува."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Да ја задржиме ВИ надвор од училницата",
+      "summary": "Учениците постигнаа повисоки резултати со четбот со ВИ, а пониски кога им беше одземен. Зошто Google треба да ги задржи резимеата со ВИ надвор од училишните пребарувања."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Спогодбата на Meta за безбедност на младите од $17.1 милијарди: што се менува, а што не",
+      "summary": "Структурата на исплатата во одобрениот договор, контролите за млади, границите и последиците за архитектурата на социјалните производи – со врски до примарните извори."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "Наставничката со ВИ погреши.",
+      "summary": "Во виралниот клип на Husk, наставничка со ВИ погрешно го пишува англискиот збор seventeen, а потоа го поправа човекот што го пишува правилно."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Следниот TikTok можеби ќе почне како видеоуредувач",
+      "summary": "Текот лесно се копира. Културата на создавање не. Зошто следната видеомрежа можеби ќе израсне од уредувачот."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Откажаното појавување на TikTok во Конгресот отвора прашања за одговорноста на платформите",
+      "summary": "Што вели претседавачот на комитетот за повлекувањето на TikTok и зошто платформите, вклучително и ByteWave, им должат јасни одговори на корисниците за своите производи."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Вработените за безбедност на TikTok го кренаа алармот. Што направи раководството?",
+      "summary": "Сведочењата на вработените отвораат прашања за внатрешните предупредувања, одговорот на раководството и што им било кажано на семејствата."
     }
   }
 }

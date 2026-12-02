@@ -37,7 +37,9 @@
     "incident-tracker": "Praćenje incidenata",
     "platform-ownership-opinion": "Vlasništvo platformi i mišljenje",
     "platform-accountability-opinion": "Odgovornost platformi i mišljenje",
-    "current-analysis": "Aktuelna analiza"
+    "current-analysis": "Aktuelna analiza",
+    "mission": "Misija",
+    "strategy": "Strategija"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online mjeri ljutnju igrača. Na šta su igrači pristali?",
       "summary": "Glasovno moderiranje proizvodi i istraživanje ljutnje i zadržavanja igrača. Šta Rockstar i Modulate otkrivaju i šta dokazi ne utvrđuju."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple ne može uzeti dio pretplate koja vam ne treba.",
+      "summary": "Besplatne alternative mogu zamijeniti pretplatu i Appleov udio. Šta nam brojevi govore i zašto ByteWave alate čini besplatnim."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Pokret slobodnog softvera 2.0",
+      "summary": "Pokret slobodnog softvera redefinisao je šta softver duguje korisnicima. Prijetnja se promijenila. Definicija slobode mora se promijeniti s njom."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Zar Gates nije dovoljno naškodio djeci?",
+      "summary": "Fondacija Gates planira potrošiti oko 400 miliona dolara na AI u obrazovanju. Šta bi nastavnici izabrali da imaju isti budžet?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Kupili ste uređaj. Oni i dalje mogu ukloniti funkcije.",
+      "summary": "Google je 2025. ukinuo povezane funkcije ranih Nest termostata. Fizičke kontrole i dalje rade. Pouka: pitajte šta opstaje kada usluga prestane."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Držite AI izvan učionice",
+      "summary": "Učenici su ostvarili više rezultate uz AI chatbot, a niže kada im je oduzet. Zašto Google treba ukloniti AI sažetke iz školskih pretraga."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Metina nagodba o sigurnosti mladih od 17,1 milijardu dolara: šta se mijenja, a šta ne",
+      "summary": "Struktura isplate, kontrole za mlade, ograničenja i posljedice za arhitekturu društvenih proizvoda iz odobrenog sporazuma, s poveznicama na primarne izvore."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "AI nastavnica nije bila u pravu.",
+      "summary": "U Huskovom viralnom snimku AI nastavnica pogrešno piše seventeen, a zatim ispravlja osobu koja to piše tačno."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Sljedeći TikTok možda počne kao videoeditor",
+      "summary": "Tok sadržaja lako je kopirati. Kulturu stvaranja nije. Zašto bi sljedeća videomreža mogla rasti iz editora prema vani."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Otkazano TikTokovo pojavljivanje pred Kongresom otvara pitanja odgovornosti platformi",
+      "summary": "Šta predsjednik odbora kaže o TikTokovom povlačenju i zašto platforme, uključujući ByteWave, korisnicima duguju jasne odgovore o proizvodima."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "TikTokovo osoblje za sigurnost oglasilo je uzbunu. Šta je vodstvo uradilo?",
+      "summary": "Iskazi zaposlenih otvaraju pitanja o internim upozorenjima, odgovoru vodstva i onome što je rečeno porodicama."
     }
   }
 }

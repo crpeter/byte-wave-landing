@@ -37,7 +37,9 @@
     "incident-tracker": "Přehled incidentů",
     "platform-ownership-opinion": "Vlastnictví platforem a názor",
     "platform-accountability-opinion": "Odpovědnost platforem a názor",
-    "current-analysis": "Aktuální analýza"
+    "current-analysis": "Aktuální analýza",
+    "mission": "Poslání",
+    "strategy": "Strategie"
   },
   "card_order": [
     {
@@ -328,6 +330,46 @@
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/apple-app-store-commissions-free-alternatives.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/free-software-movement-2.0.html",
+      "tag": "mission"
+    },
+    {
+      "href": "/blog/gates-foundation-ai-in-schools.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/google-nest-cloud-features-end-support.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/keep-ai-out-of-the-classroom.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/meta-settlement-youth-safety-social-media-design.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/the-ai-teacher-was-wrong.html",
+      "tag": "ai-choice"
+    },
+    {
+      "href": "/blog/the-next-tiktok-may-start-as-a-video-editor.html",
+      "tag": "strategy"
+    },
+    {
+      "href": "/blog/tiktok-congress-child-safety-platform-accountability.html",
+      "tag": "opinion"
+    },
+    {
+      "href": "/blog/tiktok-internal-child-safety-warnings.html",
+      "tag": "platform-accountability-opinion"
     }
   ],
   "cards": {
@@ -614,6 +656,46 @@
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online měří hněv hráčů. S čím hráči souhlasili?",
       "summary": "Moderování hlasového chatu vytváří i výzkum hněvu a udržení hráčů. Co Rockstar a Modulate zveřejňují a co důkazy nedokládají."
+    },
+    "/blog/apple-app-store-commissions-free-alternatives.html": {
+      "title": "Apple si nemůže vzít podíl z předplatného, které nepotřebujete.",
+      "summary": "Bezplatné alternativy mohou nahradit předplatné i podíl Applu. Co nám říkají čísla a proč ByteWave nabízí nástroje zdarma."
+    },
+    "/blog/free-software-movement-2.0.html": {
+      "title": "Hnutí za svobodný software 2.0",
+      "summary": "Hnutí za svobodný software nově definovalo, co software dluží svým uživatelům. Hrozba se změnila. Definice svobody se musí změnit s ní."
+    },
+    "/blog/gates-foundation-ai-in-schools.html": {
+      "title": "Neublížil už Gates dětem dost?",
+      "summary": "Gatesova nadace plánuje vydat přibližně 400 milionů dolarů na AI ve vzdělávání. Co by si vybrali učitelé, kdyby měli stejný rozpočet?"
+    },
+    "/blog/google-nest-cloud-features-end-support.html": {
+      "title": "Koupili jste zařízení. Funkce vám přesto mohou odebrat.",
+      "summary": "Google v roce 2025 ukončil připojené funkce raných termostatů Nest. Fyzické ovládání dál funguje. Poučení: ptejte se, co zůstane po ukončení služby."
+    },
+    "/blog/keep-ai-out-of-the-classroom.html": {
+      "title": "Nechte AI mimo třídu",
+      "summary": "Žáci měli s AI chatbotem vyšší výsledky a po jeho odebrání nižší. Proč by Google měl nechat AI souhrny mimo školní vyhledávání."
+    },
+    "/blog/meta-settlement-youth-safety-social-media-design.html": {
+      "title": "Vyrovnání Mety o bezpečnosti mladých za 17,1 miliardy dolarů: co se mění a co ne",
+      "summary": "Struktura plateb, ochrany pro mladé, omezení a dopady schválené dohody na architekturu sociálních produktů s odkazy na primární zdroje."
+    },
+    "/blog/the-ai-teacher-was-wrong.html": {
+      "title": "AI učitelka se mýlila.",
+      "summary": "Ve virálním klipu Huska AI učitelka chybně napíše seventeen a pak opravuje člověka, který to píše správně."
+    },
+    "/blog/the-next-tiktok-may-start-as-a-video-editor.html": {
+      "title": "Příští TikTok může začít jako videoeditor",
+      "summary": "Kanál obsahu se kopíruje snadno. Kultura tvorby ne. Proč může příští videosíť vyrůst směrem ven z editoru."
+    },
+    "/blog/tiktok-congress-child-safety-platform-accountability.html": {
+      "title": "Zrušené vystoupení TikToku v Kongresu vyvolává otázky odpovědnosti platforem",
+      "summary": "Co předseda výboru říká o odstoupení TikToku a proč platformy včetně ByteWave dluží uživatelům jasné odpovědi o svých produktech."
+    },
+    "/blog/tiktok-internal-child-safety-warnings.html": {
+      "title": "Bezpečnostní tým TikToku bil na poplach. Co udělalo vedení?",
+      "summary": "Výpovědi zaměstnanců vyvolávají otázky o interních varováních, reakci vedení a o tom, co se rodinám sdělilo."
     }
   }
 }
