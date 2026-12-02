@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "ByteWave 字幕文字特效",
-    "description": "在 ByteWave 選擇字幕文字特效、預覽動畫，試試 Orbital Letters、Supernova 和 Ember Ash。",
+    "description": "在 ByteWave 選擇字幕文字特效、預覽動畫，並比較 Orbital Letters、Supernova 和 Ember Ash。",
     "lead": "在自己的文字上套用特效，匯出前先在影片上預覽。",
     "stepsHeading": "選擇特效",
     "step1": "在 ByteWave 專案中選取字幕。",
@@ -15,7 +15,7 @@
     "step3": "播放影片，查看特效的動態呈現。",
     "presetsHeading": "三種值得嘗試的特效",
     "tip": "每個特效都使用同一句簡短文字，並依照影片調整字型、大小和顏色。",
-    "fromScratch": "剛開始使用嗎？",
+    "fromScratch": "從頭開始嗎？",
     "firstCaption": "加入第一段字幕",
     "fontsPrompt": "想用其他字型？",
     "importFont": "匯入自己的字型",

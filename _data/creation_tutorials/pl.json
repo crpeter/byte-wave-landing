@@ -17,22 +17,22 @@
     "readabilityHeading": "Zadbaj o czytelność",
     "readabilityText": "Użyj krótkiego zdania i koloru kontrastującego z nagraniem. Sprawdź, czy animacja daje czas na przeczytanie napisu.",
     "relatedIntro": "Szukasz konkretnego stylu? ",
-    "relatedAnchor": "Poradnik efektów tekstowych (po angielsku)",
+    "relatedAnchor": "Poradnik efektów tekstowych",
     "relatedTail": "opisuje efekty takie jak Orbital Letters i Ember Ash.",
     "relatedSticker": "Animuj naklejkę"
   },
   "animateStickers": {
     "title": "Animowanie naklejek w ByteWave",
-    "description": "Przesuwaj naklejkę po filmie. Używaj osi czasu i klatek kluczowych, aby zmieniać pozycję, rozmiar i obrót w ByteWave.",
+    "description": "Przesuwaj naklejkę po filmie. Używaj ustawień czasu i klatek kluczowych, aby zmieniać pozycję, rozmiar i obrót w ByteWave.",
     "lead": "Klatki kluczowe pozwalają przesuwać, skalować i obracać naklejkę w czasie.",
     "stepsHeading": "Ustaw ruch",
     "step1": "Dodaj naklejkę do filmu i zaznacz ją.",
     "step2": "Ustaw moment jej pojawienia się za pomocą sterowania czasem.",
-    "step3": "Zapisz początkową pozycję, rozmiar i obrót w klatce kluczowej.",
+    "step3": "Za pomocą elementów sterowania klatkami kluczowymi zapisz początkową pozycję, rozmiar i obrót naklejki.",
     "step4": "Przejdź do późniejszego momentu i dodaj kolejną klatkę kluczową z inną pozycją, rozmiarem lub obrotem.",
-    "step5": "Odtwórz film, aby zobaczyć ruch pomiędzy klatkami.",
+    "step5": "Odtwórz film, aby zobaczyć ruch pomiędzy klatkami kluczowymi.",
     "readabilityHeading": "Zacznij od dwóch klatek kluczowych",
-    "readabilityText": "Spróbuj przesunąć naklejkę z jednej strony kadru na drugą. Następnie dodaj zmianę rozmiaru lub obrót.",
+    "readabilityText": "Spróbuj przesunąć naklejkę z jednej strony kadru na drugą. Gdy ruch wygląda prawidłowo, dodaj zmianę rozmiaru lub obrót.",
     "relatedCaption": "Dodaj animowane napisy",
     "relatedLayout": "Utwórz kolaż wideo"
   }

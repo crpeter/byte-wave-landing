@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Efekty tekstowe napisów w ByteWave",
-    "description": "Wybierz efekt tekstowy napisów w ByteWave, obejrzyj animację i wypróbuj Orbital Letters, Supernova i Ember Ash.",
+    "description": "Wybierz efekt tekstowy napisów w ByteWave, obejrzyj animację i porównaj Orbital Letters, Supernova i Ember Ash.",
     "lead": "Wypróbuj efekt na własnym tekście. Zobacz jego podgląd na nagraniu przed eksportem.",
     "stepsHeading": "Wybierz efekt",
     "step1": "Zaznacz napis w projekcie ByteWave.",
@@ -37,6 +37,6 @@
     "firstCaption": "Dodaj pierwszy napis",
     "effectsPrompt": "Następnie wypróbuj",
     "effectsLink": "efekty tekstowe napisów",
-    "license": "ByteWave nie pobiera opłat za import czcionek. Sama czcionka może być płatna lub objęta licencją. Sprawdź warunki jej autora."
+    "license": "ByteWave nie pobiera opłat za import czcionek. Sama czcionka może mieć własną cenę i licencję; sprawdź warunki jej autora dotyczące planowanego użycia."
   }
 }

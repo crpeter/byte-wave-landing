@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Efeitos de texto para legendas no ByteWave",
-    "description": "Escolha um efeito de texto para legendas no ByteWave, pré-visualize a animação e experimente Orbital Letters, Supernova e Ember Ash.",
+    "description": "Escolha um efeito de texto para legendas no ByteWave, pré-visualize a animação e compare Orbital Letters, Supernova e Ember Ash.",
     "lead": "Experimente um efeito nas suas palavras. Pré-visualize-o sobre as gravações antes de exportar.",
     "stepsHeading": "Escolher um efeito",
     "step1": "Selecione uma legenda no seu projeto ByteWave.",
@@ -32,11 +32,11 @@
     "step4": "Encontre-o em My Fonts e toque no tipo de letra para o aplicar à legenda.",
     "preview": "Reproduza o vídeo, verifique o texto, ajuste tamanho e cor e exporte.",
     "unsupportedHeading": "Não consegue selecionar o ficheiro?",
-    "unsupported": "Escolha o próprio ficheiro .ttf ou .otf. Os tipos de letra para a Web .woff e .woff2 não são suportados.",
+    "unsupported": "Escolha o próprio ficheiro .ttf ou .otf. Os tipos de letra para a Web .woff e .woff2 não são suportados por este importador.",
     "startPrompt": "Está a começar com um projeto vazio?",
     "firstCaption": "Adicione a primeira legenda",
     "effectsPrompt": "Depois, experimente",
     "effectsLink": "efeitos de texto para legendas",
-    "license": "O ByteWave não cobra pela importação de tipos de letra. O tipo de letra pode ter um preço ou uma licença própria; consulte os termos do criador."
+    "license": "O ByteWave não cobra pela importação de tipos de letra. O tipo de letra pode ter o seu próprio preço e a sua própria licença; consulte os termos do criador para a utilização que pretende fazer."
   }
 }

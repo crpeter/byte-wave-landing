@@ -17,7 +17,7 @@
     "readabilityHeading": "Mantieni il testo leggibile",
     "readabilityText": "Usa una frase breve e un colore che risalti sulle immagini. Assicurati che l’animazione lasci il tempo di leggere.",
     "relatedIntro": "Cerchi un effetto particolare? La",
-    "relatedAnchor": "guida agli effetti di testo (in inglese)",
+    "relatedAnchor": "guida agli effetti di testo",
     "relatedTail": "presenta preset come Orbital Letters ed Ember Ash.",
     "relatedSticker": "Anima uno sticker"
   },
@@ -32,7 +32,7 @@
     "step4": "Vai a un momento successivo e imposta un altro fotogramma chiave con posizione, dimensione o rotazione diverse.",
     "step5": "Riproduci il video per controllare il movimento tra i fotogrammi chiave.",
     "readabilityHeading": "Inizia con due fotogrammi chiave",
-    "readabilityText": "Prova a spostare uno sticker da un lato all’altro dell’immagine. Poi aggiungi un cambio di dimensione o una rotazione.",
+    "readabilityText": "Prova a spostare uno sticker da un lato all’altro dell’immagine. Quando il risultato ti soddisfa, aggiungi un cambio di dimensione o una rotazione.",
     "relatedCaption": "Aggiungi sottotitoli animati",
     "relatedLayout": "Crea un collage video"
   }

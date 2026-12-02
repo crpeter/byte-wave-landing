@@ -16,28 +16,28 @@
       "title": "애니메이션 자막 추가하기",
       "description": "내 문구를 내 영상에 추가하세요.",
       "format": "글로 된 가이드",
-      "alt": "애니메이션 자막 추가하기。내 문구를 내 영상에 추가하세요."
+      "alt": "애니메이션 자막 추가하기. 내 문구를 내 영상에 추가하세요."
     },
     {
       "href": "/tutorials/caption-text-effects/",
       "title": "자막 텍스트 효과 고르기",
       "description": "Orbital Letters, Supernova, Ember Ash 등.",
       "format": "글로 된 가이드",
-      "alt": "자막 텍스트 효과 고르기。Orbital Letters, Supernova, Ember Ash 등."
+      "alt": "자막 텍스트 효과 고르기. Orbital Letters, Supernova, Ember Ash 등."
     },
     {
       "href": "/tutorials/import-custom-fonts/",
       "title": "내 글꼴 가져오기",
       "description": "TTF와 OTF 글꼴을 자막에 활용하세요.",
       "format": "글로 된 가이드",
-      "alt": "내 글꼴 가져오기。TTF와 OTF 글꼴을 자막에 활용하세요."
+      "alt": "내 글꼴 가져오기. TTF와 OTF 글꼴을 자막에 활용하세요."
     },
     {
       "href": "/tutorials/animate-stickers/",
       "title": "키프레임으로 스티커 움직이기",
       "description": "위치, 크기, 회전과 키프레임을 설정하세요.",
       "format": "글로 된 가이드",
-      "alt": "키프레임으로 스티커 움직이기。위치, 크기, 회전과 키프레임을 설정하세요."
+      "alt": "키프레임으로 스티커 움직이기. 위치, 크기, 회전과 키프레임을 설정하세요."
     },
     {
       "href": "/tutorials/motion-blur/",

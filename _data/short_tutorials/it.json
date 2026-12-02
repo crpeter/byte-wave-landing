@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Effetti di testo per sottotitoli in ByteWave",
-    "description": "Scegli un effetto di testo per i sottotitoli in ByteWave, guarda l’animazione e prova Orbital Letters, Supernova ed Ember Ash.",
+    "description": "Scegli un effetto di testo per i sottotitoli in ByteWave, guarda l’animazione e confronta Orbital Letters, Supernova ed Ember Ash.",
     "lead": "Prova un effetto con le tue parole. Guardalo sui tuoi filmati prima di esportare.",
     "stepsHeading": "Scegli un effetto",
     "step1": "Seleziona un sottotitolo nel progetto ByteWave.",
@@ -32,11 +32,11 @@
     "step4": "Trova il carattere in My Fonts. Toccalo per applicarlo al sottotitolo.",
     "preview": "Riproduci il video, controlla il testo, regola dimensioni e colore, poi esporta.",
     "unsupportedHeading": "Non riesci a selezionare il file?",
-    "unsupported": "Seleziona un file .ttf o .otf. I font web .woff e .woff2 non sono supportati.",
+    "unsupported": "Seleziona il file .ttf o .otf vero e proprio. I font web .woff e .woff2 non sono supportati da questo strumento di importazione.",
     "startPrompt": "Inizi con un progetto vuoto?",
     "firstCaption": "Aggiungi il tuo primo sottotitolo",
     "effectsPrompt": "Poi prova",
     "effectsLink": "gli effetti di testo per sottotitoli",
-    "license": "ByteWave non fa pagare l’importazione dei font. Il font stesso può avere un prezzo o una licenza: controlla le condizioni dell’autore."
+    "license": "ByteWave non fa pagare l’importazione dei font. Il font stesso può avere un proprio prezzo e una propria licenza: controlla le condizioni dell’autore per l’uso che intendi farne."
   }
 }

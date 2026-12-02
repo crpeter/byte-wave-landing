@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Effets de texte pour les sous-titres dans ByteWave",
-    "description": "Choisissez un effet de texte dans ByteWave, prévisualisez son animation et essayez Orbital Letters, Supernova et Ember Ash.",
+    "description": "Choisissez un effet de texte pour les sous-titres dans ByteWave, prévisualisez son animation et comparez Orbital Letters, Supernova et Ember Ash.",
     "lead": "Essayez un effet avec vos propres mots. Prévisualisez-le sur vos images avant l’exportation.",
     "stepsHeading": "Choisir un effet",
     "step1": "Sélectionnez un sous-titre dans votre projet ByteWave.",
@@ -32,11 +32,11 @@
     "step4": "Retrouvez-le dans My Fonts et touchez la police pour l’appliquer au sous-titre.",
     "preview": "Lisez la vidéo pour vérifier le texte, ajustez sa taille et sa couleur, puis exportez.",
     "unsupportedHeading": "Fichier impossible à sélectionner ?",
-    "unsupported": "Choisissez le fichier .ttf ou .otf lui-même. Les polices web .woff et .woff2 ne sont pas prises en charge.",
+    "unsupported": "Choisissez le fichier .ttf ou .otf lui-même. Les polices web .woff et .woff2 ne sont pas prises en charge par cet outil d’importation.",
     "startPrompt": "Vous commencez un projet vide ?",
     "firstCaption": "Ajoutez votre premier sous-titre",
     "effectsPrompt": "Essayez ensuite",
     "effectsLink": "les effets de texte des sous-titres",
-    "license": "L’importation de polices dans ByteWave est gratuite. La police peut être payante ou soumise à une licence ; vérifiez les conditions de son créateur."
+    "license": "L’importation de polices dans ByteWave est gratuite. La police elle-même peut avoir son propre prix et sa propre licence ; vérifiez les conditions de son créateur pour l’usage que vous souhaitez en faire."
   }
 }

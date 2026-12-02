@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Tekstitysten tekstitehosteet ByteWavessa",
-    "description": "Valitse tekstitykselle tekstitehoste ByteWavessa, esikatsele animaatio ja kokeile Orbital Letters-, Supernova- ja Ember Ash -tehosteita.",
+    "description": "Valitse tekstitykselle tekstitehoste ByteWavessa, esikatsele animaatio ja vertaile Orbital Letters-, Supernova- ja Ember Ash -tehosteita.",
     "lead": "Kokeile tehostetta omilla sanoillasi. Katso esikatselu videosi päällä ennen vientiä.",
     "stepsHeading": "Valitse tehoste",
     "step1": "Valitse tekstitys ByteWave-projektistasi.",
@@ -29,14 +29,14 @@
     "step1": "Tallenna TrueType- (.ttf) tai OpenType-fonttitiedosto (.otf) Tiedostot-appiin. Pura ZIP-paketti ensin.",
     "step2": "Valitse ByteWave-projektisi tekstitys ja avaa Font-paneeli.",
     "step3": "Napauta Import font ja valitse fonttitiedosto.",
-    "step4": "Etsi se My Fonts -kohdasta. Ota fontti käyttöön napauttamalla sitä.",
+    "step4": "Etsi se My Fonts -kohdasta. Ota fontti käyttöön tekstityksessä napauttamalla sitä.",
     "preview": "Toista video tarkistaaksesi tekstin, säädä kokoa ja väriä ja vie video.",
     "unsupportedHeading": "Etkö voi valita tiedostoa?",
-    "unsupported": "Valitse varsinainen .ttf- tai .otf-tiedosto. .woff- ja .woff2-verkkofontteja ei tueta.",
+    "unsupported": "Valitse varsinainen .ttf- tai .otf-tiedosto. .woff- ja .woff2-verkkofontteja ei tueta tässä tuontitoiminnossa.",
     "startPrompt": "Aloitatko tyhjästä projektista?",
     "firstCaption": "Lisää ensimmäinen tekstitys",
     "effectsPrompt": "Kokeile sitten",
     "effectsLink": "tekstitysten tekstitehosteita",
-    "license": "ByteWave ei veloita fonttien tuonnista. Fontti voi kuitenkin olla maksullinen tai lisensoitu; tarkista tekijän käyttöehdot."
+    "license": "ByteWave ei veloita fonttien tuonnista. Fontilla voi olla oma hintansa ja lisenssinsä; tarkista tekijän käyttöehdot."
   }
 }

@@ -17,7 +17,7 @@
     "readabilityHeading": "Pidä teksti luettavana",
     "readabilityText": "Käytä lyhyttä lausetta ja videosta erottuvaa väriä. Varmista, että tekstiä ehtii lukea animaation aikana.",
     "relatedIntro": "Etsitkö tiettyä tyyliä? ",
-    "relatedAnchor": "Tekstitehosteiden opas (englanniksi)",
+    "relatedAnchor": "Tekstitehosteiden opas",
     "relatedTail": "esittelee muun muassa Orbital Letters- ja Ember Ash -tehosteet.",
     "relatedSticker": "Animoi tarra"
   },
@@ -32,7 +32,7 @@
     "step4": "Siirry myöhempään kohtaan ja lisää toinen avainruutu, jossa sijainti, koko tai kierto on erilainen.",
     "step5": "Toista video nähdäksesi liikkeen avainruutujen välillä.",
     "readabilityHeading": "Aloita kahdesta avainruudusta",
-    "readabilityText": "Kokeile siirtää tarra kuvan laidasta toiseen. Lisää sitten koon muutos tai kierto.",
+    "readabilityText": "Kokeile siirtää tarra kuvan laidasta toiseen. Kun liike näyttää hyvältä, lisää koon muutos tai kierto.",
     "relatedCaption": "Lisää animoituja tekstityksiä",
     "relatedLayout": "Tee videokollaasi"
   }

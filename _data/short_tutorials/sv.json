@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Texteffekter för undertexter i ByteWave",
-    "description": "Välj en texteffekt för dina undertexter i ByteWave, förhandsgranska animationen och prova Orbital Letters, Supernova och Ember Ash.",
+    "description": "Välj en texteffekt för dina undertexter i ByteWave, förhandsgranska animationen och jämför Orbital Letters, Supernova och Ember Ash.",
     "lead": "Prova en effekt på dina egna ord. Förhandsgranska den ovanpå videon innan du exporterar.",
     "stepsHeading": "Välj en effekt",
     "step1": "Markera en undertext i ditt ByteWave-projekt.",
@@ -29,14 +29,14 @@
     "step1": "Spara en TrueType-fil (.ttf) eller OpenType-fil (.otf) i appen Filer. Packa först upp eventuella ZIP-arkiv.",
     "step2": "Markera en undertext i ByteWave och öppna panelen Font.",
     "step3": "Tryck på Import font och välj typsnittsfilen.",
-    "step4": "Hitta den under My Fonts och tryck på typsnittet för att använda det.",
+    "step4": "Hitta typsnittet under My Fonts. Tryck på det för att använda det i din undertext.",
     "preview": "Spela upp videon för att kontrollera texten, ändra storlek och färg och exportera.",
     "unsupportedHeading": "Kan du inte välja filen?",
-    "unsupported": "Välj själva .ttf- eller .otf-filen. Webbtypsnitt som .woff och .woff2 stöds inte.",
+    "unsupported": "Välj själva .ttf- eller .otf-filen. Webbtypsnitt som .woff och .woff2 stöds inte av den här importfunktionen.",
     "startPrompt": "Börjar du med ett tomt projekt?",
     "firstCaption": "Lägg till din första undertext",
     "effectsPrompt": "Prova sedan",
     "effectsLink": "texteffekter för undertexter",
-    "license": "ByteWave tar inte betalt för att importera typsnitt. Typsnittet kan ha eget pris eller licens; kontrollera upphovspersonens villkor."
+    "license": "ByteWave tar inte betalt för att importera typsnitt. Typsnittet kan ha ett eget pris och en egen licens; kontrollera upphovspersonens villkor för din användning."
   }
 }

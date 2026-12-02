@@ -7,7 +7,7 @@
   },
   "captionEffects": {
     "title": "Efectos de texto para subtítulos en ByteWave",
-    "description": "Elige efectos de texto para los subtítulos de ByteWave, visualiza su animación y prueba Orbital Letters, Supernova y Ember Ash.",
+    "description": "Elige efectos de texto para los subtítulos de ByteWave, visualiza su animación y compara Orbital Letters, Supernova y Ember Ash.",
     "lead": "Prueba un efecto con tus propias palabras. Previsualízalo sobre tus imágenes antes de exportar.",
     "stepsHeading": "Elegir un efecto",
     "step1": "Selecciona un subtítulo en tu proyecto de ByteWave.",
@@ -37,6 +37,6 @@
     "firstCaption": "Añade tu primer subtítulo",
     "effectsPrompt": "Después prueba",
     "effectsLink": "los efectos de texto de los subtítulos",
-    "license": "ByteWave no cobra por importar fuentes. La fuente en sí puede tener un precio o una licencia; consulta las condiciones de su creador antes de usarla."
+    "license": "ByteWave no cobra por importar fuentes. La fuente en sí puede tener su propio precio y licencia; consulta las condiciones de su creador para el uso que quieras darle."
   }
 }
