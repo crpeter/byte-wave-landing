@@ -1,0 +1,34 @@
+{
+  "seo_title": "Diritto d’autore e contatto DMCA",
+  "description": "Contatta l’agente designato di ByteWave per le notifiche di violazione del diritto d’autore. Fornitore di servizi e agente registrati: Cody Peter, DMCA-1083412.",
+  "social_description": "Recapiti dell’agente designato e indicazioni per inviare una notifica di violazione del diritto d’autore relativa a ByteWave.",
+  "schema_description": "Recapiti dell’agente designato per le notifiche di violazione del diritto d’autore relative a ByteWave.",
+  "image_alt": "Anteprima per i social con il marchio ByteWave",
+  "heading": "Diritto d’autore e contatto DMCA",
+  "updated_label": "Pagina aggiornata il",
+  "updated_display": "23 novembre 2026",
+  "intro": "Invia le notifiche scritte di presunta violazione del diritto d’autore relative ai contenuti su ByteWave all’agente designato indicato di seguito.",
+  "agent_heading": "Fornitore di servizi registrato e agente designato",
+  "labels": {
+    "service_provider": "Fornitore di servizi:",
+    "designated_agent": "Agente designato:",
+    "agent_organization": "Organizzazione dell’agente:",
+    "mailing_address": "Indirizzo postale del fornitore di servizi e dell’agente:",
+    "phone": "Telefono:",
+    "email": "Email:",
+    "registration_number": "Numero di registrazione:"
+  },
+  "country": "Stati Uniti",
+  "registration_text": "La registrazione è a nome di Cody Peter. Puoi cercarla nell’<a href=\"https://www.copyright.gov/dmca-directory/\">elenco degli agenti designati dell’Ufficio del diritto d’autore degli Stati Uniti</a>.",
+  "notice_heading": "Cosa includere in una notifica",
+  "notice_intro": "Le indicazioni dell’Ufficio del diritto d’autore descrivono gli elementi di una notifica scritta ai sensi del DMCA:",
+  "notice_items": [
+    "Una firma autografa o elettronica del titolare del diritto d’autore o di un rappresentante autorizzato.",
+    "L’identificazione dell’opera protetta dal diritto d’autore, oppure un elenco rappresentativo quando una sola notifica riguarda più opere su un unico sito online.",
+    "L’identificazione del materiale di cui chiedi la rimozione o il blocco dell’accesso, con informazioni sufficienti a individuarlo. Includi un link diretto al post su ByteWave o altri dettagli identificativi specifici.",
+    "I tuoi recapiti, inclusi un indirizzo, un numero di telefono e, se disponibile, un indirizzo email.",
+    "Una dichiarazione che ritieni in buona fede che l’uso non sia autorizzato dal titolare del diritto d’autore, dal suo agente o dalla legge.",
+    "Una dichiarazione che la notifica è accurata e, sotto pena di spergiuro, che sei autorizzato ad agire per conto del titolare del diritto esclusivo che si presume sia stato violato."
+  ],
+  "notice_sources": "Consulta le <a href=\"https://www.copyright.gov/dmca-directory/\">indicazioni dell’Ufficio del diritto d’autore sulle notifiche</a> e <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> per i requisiti di legge."
+}

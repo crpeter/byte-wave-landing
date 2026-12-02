@@ -1,0 +1,34 @@
+{
+  "seo_title": "Copyright and DMCA Contact",
+  "description": "Contact ByteWave's designated agent for copyright infringement notices. Registered service provider and agent: Cody Peter, DMCA-1083412.",
+  "social_description": "Designated-agent contact information and guidance for sending a copyright infringement notice concerning ByteWave.",
+  "schema_description": "Designated-agent contact information for copyright infringement notices concerning ByteWave.",
+  "image_alt": "ByteWave branded social preview",
+  "heading": "Copyright and DMCA contact",
+  "updated_label": "Page updated",
+  "updated_display": "November 23, 2026",
+  "intro": "Send written notices of claimed copyright infringement concerning content on ByteWave to the designated agent below.",
+  "agent_heading": "Registered service provider and designated agent",
+  "labels": {
+    "service_provider": "Service provider:",
+    "designated_agent": "Designated agent:",
+    "agent_organization": "Agent organization:",
+    "mailing_address": "Service provider and agent mailing address:",
+    "phone": "Phone:",
+    "email": "Email:",
+    "registration_number": "Registration number:"
+  },
+  "country": "United States",
+  "registration_text": "The registration is listed under Cody Peter. You can search the <a href=\"https://www.copyright.gov/dmca-directory/\">U.S. Copyright Office’s designated-agent directory</a> for the registration.",
+  "notice_heading": "What to include in a notice",
+  "notice_intro": "The Copyright Office’s guidance describes the elements of a written DMCA notice:",
+  "notice_items": [
+    "A physical or electronic signature from the copyright owner or an authorized representative.",
+    "Identification of the copyrighted work, or a representative list when one notice covers multiple works at a single online site.",
+    "Identification of the material you want removed or disabled, with enough information to locate it. Include a direct link to the ByteWave post or other specific identifying details.",
+    "Your contact information, including an address, telephone number and email address if available.",
+    "A statement that you believe in good faith that the use is not authorized by the copyright owner, its agent or the law.",
+    "A statement that the notice is accurate and, under penalty of perjury, that you are authorized to act for the owner of the exclusive right allegedly infringed."
+  ],
+  "notice_sources": "See the <a href=\"https://www.copyright.gov/dmca-directory/\">Copyright Office’s notice guidance</a> and <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> for the statutory requirements."
+}

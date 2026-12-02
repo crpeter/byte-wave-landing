@@ -1,0 +1,34 @@
+{
+  "seo_title": "Drepturi de autor și contact DMCA",
+  "description": "Contactați agentul desemnat al ByteWave pentru notificări privind încălcarea drepturilor de autor. Furnizorul de servicii și agentul înregistrat: Cody Peter, DMCA-1083412.",
+  "social_description": "Datele de contact ale agentului desemnat și îndrumări pentru trimiterea unei notificări privind încălcarea drepturilor de autor în legătură cu ByteWave.",
+  "schema_description": "Datele de contact ale agentului desemnat pentru notificări privind încălcarea drepturilor de autor în legătură cu ByteWave.",
+  "image_alt": "Imagine de previzualizare pentru distribuire pe rețele sociale, cu marca ByteWave",
+  "heading": "Drepturi de autor și contact DMCA",
+  "updated_label": "Pagina a fost actualizată la",
+  "updated_display": "23 noiembrie 2026",
+  "intro": "Trimiteți notificările scrise privind presupuse încălcări ale drepturilor de autor referitoare la conținutul de pe ByteWave agentului desemnat de mai jos.",
+  "agent_heading": "Furnizorul de servicii înregistrat și agentul desemnat",
+  "labels": {
+    "service_provider": "Furnizor de servicii:",
+    "designated_agent": "Agent desemnat:",
+    "agent_organization": "Organizația agentului:",
+    "mailing_address": "Adresa poștală a furnizorului de servicii și a agentului:",
+    "phone": "Telefon:",
+    "email": "E-mail:",
+    "registration_number": "Număr de înregistrare:"
+  },
+  "country": "Statele Unite",
+  "registration_text": "Înregistrarea figurează pe numele Cody Peter. O puteți căuta în <a href=\"https://www.copyright.gov/dmca-directory/\">registrul agenților desemnați al Oficiului pentru Drepturi de Autor din SUA</a>.",
+  "notice_heading": "Ce trebuie să conțină o notificare",
+  "notice_intro": "Îndrumările Oficiului pentru Drepturi de Autor descriu elementele unei notificări scrise DMCA:",
+  "notice_items": [
+    "Semnătura olografă sau electronică a titularului drepturilor de autor ori a unui reprezentant autorizat.",
+    "Identificarea operei protejate prin drepturi de autor sau o listă reprezentativă atunci când o singură notificare vizează mai multe opere de pe același site web.",
+    "Identificarea materialului pe care doriți să îl eliminați sau la care doriți să fie blocat accesul, cu suficiente informații pentru a-l localiza. Includeți un link direct către postarea de pe ByteWave sau alte detalii specifice de identificare.",
+    "Datele dumneavoastră de contact, inclusiv adresa, numărul de telefon și adresa de e-mail, dacă este disponibilă.",
+    "O declarație că aveți convingerea de bună-credință că utilizarea nu este autorizată de titularul drepturilor de autor, de agentul său sau de lege.",
+    "O declarație că notificarea este exactă și, sub sancțiunea pentru mărturie mincinoasă, că sunteți autorizat să acționați în numele titularului dreptului exclusiv despre care se pretinde că a fost încălcat."
+  ],
+  "notice_sources": "Pentru cerințele legale, consultați <a href=\"https://www.copyright.gov/dmca-directory/\">îndrumările Oficiului pentru Drepturi de Autor privind notificările</a> și <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

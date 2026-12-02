@@ -1,0 +1,34 @@
+{
+  "seo_title": "Upphovsrätt och DMCA-kontakt",
+  "description": "Kontakta ByteWaves utsedda ombud för anmälningar om upphovsrättsintrång. Registrerad tjänsteleverantör och ombud: Cody Peter, DMCA-1083412.",
+  "social_description": "Kontaktuppgifter till det utsedda ombudet och vägledning för att skicka en anmälan om upphovsrättsintrång som rör ByteWave.",
+  "schema_description": "Kontaktuppgifter till det utsedda ombudet för anmälningar om upphovsrättsintrång som rör ByteWave.",
+  "image_alt": "Förhandsvisning för sociala medier med ByteWaves varumärke",
+  "heading": "Upphovsrätt och DMCA-kontakt",
+  "updated_label": "Sidan uppdaterad",
+  "updated_display": "23 november 2026",
+  "intro": "Skicka skriftliga anmälningar om påstått upphovsrättsintrång som rör innehåll på ByteWave till det utsedda ombudet nedan.",
+  "agent_heading": "Registrerad tjänsteleverantör och utsett ombud",
+  "labels": {
+    "service_provider": "Tjänsteleverantör:",
+    "designated_agent": "Utsett ombud:",
+    "agent_organization": "Ombudets organisation:",
+    "mailing_address": "Tjänsteleverantörens och ombudets postadress:",
+    "phone": "Telefon:",
+    "email": "E-post:",
+    "registration_number": "Registreringsnummer:"
+  },
+  "country": "USA",
+  "registration_text": "Registreringen står i namnet Cody Peter. Du kan söka efter den i <a href=\"https://www.copyright.gov/dmca-directory/\">det amerikanska upphovsrättskontorets register över utsedda ombud</a>.",
+  "notice_heading": "Vad en anmälan ska innehålla",
+  "notice_intro": "Upphovsrättskontorets vägledning beskriver vad en skriftlig DMCA-anmälan ska innehålla:",
+  "notice_items": [
+    "En fysisk eller elektronisk underskrift från upphovsrättsinnehavaren eller ett behörigt ombud.",
+    "Identifiering av det upphovsrättsskyddade verket, eller en representativ förteckning när en anmälan omfattar flera verk på en och samma webbplats.",
+    "Identifiering av det material som du vill ska tas bort eller göras oåtkomligt, med tillräckliga uppgifter för att hitta det. Ange en direktlänk till ByteWave-inlägget eller andra specifika identifierande uppgifter.",
+    "Dina kontaktuppgifter, inklusive adress, telefonnummer och e-postadress om sådan finns.",
+    "En förklaring om att du i god tro anser att användningen inte är godkänd av upphovsrättsinnehavaren, dennes ombud eller lagen.",
+    "En förklaring om att uppgifterna i anmälan är korrekta och, under straffansvar för mened, att du är behörig att agera för innehavaren av den ensamrätt som påstås ha kränkts."
+  ],
+  "notice_sources": "Se <a href=\"https://www.copyright.gov/dmca-directory/\">upphovsrättskontorets vägledning om anmälningar</a> och <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> för de lagstadgade kraven."
+}

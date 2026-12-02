@@ -1,0 +1,34 @@
+{
+  "seo_title": "Urheberrecht und DMCA-Kontakt",
+  "description": "Wenden Sie sich bei Meldungen von Urheberrechtsverletzungen an den benannten Vertreter von ByteWave. Registrierter Diensteanbieter und Vertreter: Cody Peter, DMCA-1083412.",
+  "social_description": "Kontaktdaten des benannten Vertreters und Hinweise zum Einreichen einer Meldung über eine Urheberrechtsverletzung im Zusammenhang mit ByteWave.",
+  "schema_description": "Kontaktdaten des benannten Vertreters für Meldungen über Urheberrechtsverletzungen im Zusammenhang mit ByteWave.",
+  "image_alt": "Social-Media-Vorschaubild mit ByteWave-Markenzeichen",
+  "heading": "Urheberrecht und DMCA-Kontakt",
+  "updated_label": "Seite aktualisiert am",
+  "updated_display": "23. November 2026",
+  "intro": "Senden Sie schriftliche Meldungen über mutmaßliche Urheberrechtsverletzungen durch Inhalte auf ByteWave an den nachstehend benannten Vertreter.",
+  "agent_heading": "Registrierter Diensteanbieter und benannter Vertreter",
+  "labels": {
+    "service_provider": "Diensteanbieter:",
+    "designated_agent": "Benannter Vertreter:",
+    "agent_organization": "Organisation des Vertreters:",
+    "mailing_address": "Postanschrift des Diensteanbieters und des Vertreters:",
+    "phone": "Telefon:",
+    "email": "E-Mail:",
+    "registration_number": "Registrierungsnummer:"
+  },
+  "country": "Vereinigte Staaten",
+  "registration_text": "Die Registrierung ist unter Cody Peter eingetragen. Sie können im <a href=\"https://www.copyright.gov/dmca-directory/\">Verzeichnis benannter Vertreter des U.S. Copyright Office</a> nach ihr suchen.",
+  "notice_heading": "Was eine Meldung enthalten sollte",
+  "notice_intro": "Die Hinweise des U.S. Copyright Office beschreiben die Bestandteile einer schriftlichen DMCA-Meldung:",
+  "notice_items": [
+    "Eine handschriftliche oder elektronische Unterschrift des Urheberrechtsinhabers oder eines bevollmächtigten Vertreters.",
+    "Die Bezeichnung des urheberrechtlich geschützten Werks oder eine repräsentative Liste, wenn eine Meldung mehrere Werke auf einer einzigen Website betrifft.",
+    "Die Bezeichnung des Materials, dessen Entfernung oder Zugangssperrung Sie verlangen, mit ausreichenden Angaben, um es auffinden zu können. Fügen Sie einen direkten Link zum ByteWave-Beitrag oder andere konkrete Angaben zur Identifizierung bei.",
+    "Ihre Kontaktdaten, einschließlich einer Anschrift, einer Telefonnummer und, falls vorhanden, einer E-Mail-Adresse.",
+    "Eine Erklärung, dass Sie in gutem Glauben davon ausgehen, dass die Nutzung weder vom Urheberrechtsinhaber noch von dessen Vertreter oder durch das Gesetz gestattet ist.",
+    "Eine Erklärung, dass die Angaben in der Meldung zutreffend sind und dass Sie, unter Strafandrohung wegen Meineids, befugt sind, im Namen des Inhabers des mutmaßlich verletzten ausschließlichen Rechts zu handeln."
+  ],
+  "notice_sources": "Die gesetzlichen Anforderungen finden Sie in den <a href=\"https://www.copyright.gov/dmca-directory/\">Hinweisen des U.S. Copyright Office zu Meldungen</a> und in <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

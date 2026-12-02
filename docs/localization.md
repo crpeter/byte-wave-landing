@@ -158,8 +158,25 @@ Run `python3 scripts/test_localized_reading_links.py` after building to check
 article and tutorial links against the rendered language alternates. It rejects
 English reading destinations when a translation exists, including destinations
 whose source is Markdown or whose translated slug differs from English. Explicit
-language-menu choices, external citations, and genuinely untranslated pages such
-as DMCA remain available. The secondary-page suite also runs this check.
+language-menu choices, external citations, and genuinely untranslated destinations
+remain available. The secondary-page suite also runs this check.
 The cleanup localizes 1,035 tutorial/gallery/blog links in the 23 expanded languages
 and 39 publisher links in the private-editor guides, without changing article text
 or publication, modification, or source-check dates.
+
+The DMCA contact page now covers all 40 website locale variants. Shared contact
+markup preserves the registered service provider and designated agent, mailing
+address, telephone, email, and registration number exactly. Each translation keeps
+the same six US notice elements and Copyright Office source links; it does not adapt
+the requirements to local law. The original November 23, 2026 content date is retained.
+Localized footers link to the corresponding DMCA page, and language menus, canonical
+URLs, reciprocal hreflang alternates and sitemap discovery cover every variant.
+
+Run `python3 scripts/test_localized_dmca.py` after building. It checks complete copy,
+all six notice elements, exact contacts and source URLs, metadata and source dates,
+RTL isolation, all language destinations and the DMCA footer link on every page.
+Mutation cases reject a changed registration/email and a missing notice element.
+The secondary-page suite also runs it, and its browser checks include DMCA pages.
+Translations are machine-assisted; native-speaker review of legal terminology,
+especially Quechua and Khmer, remains pending. Structural checks do not establish
+linguistic accuracy or legal equivalence.

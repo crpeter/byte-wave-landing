@@ -77,7 +77,7 @@ for lang in locales:
                 continue
             if local.startswith(f'/{lang}/'):
                 suffix = local.removeprefix(f'/{lang}/')
-                assert not suffix or suffix.startswith(('tutorials/', 'layout/', 'gallery/')) or suffix in {'about.html', 'press.html', 'privacy.html', 'free-expression.html'}, (rendered, href)
+                assert not suffix or suffix.startswith(('tutorials/', 'layout/', 'gallery/')) or suffix in {'about.html', 'press.html', 'privacy.html', 'free-expression.html', 'dmca.html'}, (rendered, href)
         if path == 'tutorials/index.html':
             for slug in slugs:
                 assert f'/{lang}/tutorials/{slug}/' in page.links, (rendered, slug)

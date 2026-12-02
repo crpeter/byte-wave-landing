@@ -1,0 +1,34 @@
+{
+  "seo_title": "Autorské práva a kontakt pre DMCA",
+  "description": "Kontaktujte určeného zástupcu ByteWave pre oznámenia o porušení autorských práv. Registrovaný poskytovateľ služieb a zástupca: Cody Peter, DMCA-1083412.",
+  "social_description": "Kontaktné údaje určeného zástupcu a pokyny na zaslanie oznámenia o porušení autorských práv v súvislosti s ByteWave.",
+  "schema_description": "Kontaktné údaje určeného zástupcu pre oznámenia o porušení autorských práv v súvislosti s ByteWave.",
+  "image_alt": "Náhľad pre sociálne siete so značkou ByteWave",
+  "heading": "Autorské práva a kontakt pre DMCA",
+  "updated_label": "Stránka aktualizovaná",
+  "updated_display": "23. novembra 2026",
+  "intro": "Písomné oznámenia o údajnom porušení autorských práv týkajúcom sa obsahu na ByteWave posielajte nižšie uvedenému určenému zástupcovi.",
+  "agent_heading": "Registrovaný poskytovateľ služieb a určený zástupca",
+  "labels": {
+    "service_provider": "Poskytovateľ služieb:",
+    "designated_agent": "Určený zástupca:",
+    "agent_organization": "Organizácia zástupcu:",
+    "mailing_address": "Poštová adresa poskytovateľa služieb a zástupcu:",
+    "phone": "Telefón:",
+    "email": "E-mail:",
+    "registration_number": "Registračné číslo:"
+  },
+  "country": "Spojené štáty americké",
+  "registration_text": "Registrácia je vedená pod menom Cody Peter. Môžete ju vyhľadať v <a href=\"https://www.copyright.gov/dmca-directory/\">adresári určených zástupcov Úradu pre autorské práva USA</a>.",
+  "notice_heading": "Čo uviesť v oznámení",
+  "notice_intro": "Pokyny Úradu pre autorské práva opisujú náležitosti písomného oznámenia podľa DMCA:",
+  "notice_items": [
+    "Vlastnoručný alebo elektronický podpis nositeľa autorského práva alebo oprávneného zástupcu.",
+    "Identifikáciu diela chráneného autorským právom alebo reprezentatívny zoznam, ak sa jedno oznámenie týka viacerých diel na jednej internetovej stránke.",
+    "Identifikáciu materiálu, ktorý chcete odstrániť alebo ku ktorému chcete zablokovať prístup, s dostatočnými informáciami na jeho nájdenie. Priložte priamy odkaz na príspevok na ByteWave alebo iné konkrétne identifikačné údaje.",
+    "Svoje kontaktné údaje vrátane adresy, telefónneho čísla a e-mailovej adresy, ak je k dispozícii.",
+    "Vyhlásenie, že sa v dobrej viere domnievate, že použitie nie je povolené nositeľom autorského práva, jeho zástupcom ani zákonom.",
+    "Vyhlásenie, že oznámenie je presné a, pod hrozbou trestu za krivú prísahu, že ste oprávnení konať v mene nositeľa výlučného práva, ktoré bolo údajne porušené."
+  ],
+  "notice_sources": "Zákonné požiadavky nájdete v <a href=\"https://www.copyright.gov/dmca-directory/\">pokynoch Úradu pre autorské práva k oznámeniam</a> a v <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

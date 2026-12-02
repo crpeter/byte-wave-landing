@@ -42,6 +42,7 @@ with tempfile.TemporaryDirectory() as folder:
         ('gallery/index.html', 'data-stream="/assets/videos/layout/warped-sunset-4k/original.m3u8"', 'data-stream="/assets/videos/layout/warped-sunset-4k/missing.m3u8"', 'broken link /assets/videos/layout/warped-sunset-4k/missing.m3u8'),
         ('ar/about.html', 'href="/ar/privacy.html"', 'href="/privacy.html"', 'missing shared footer links'),
         ('ar/index.html', 'href="/ar/blog/"', 'href="/blog/"', 'missing shared footer links'),
+        ('ar/index.html', 'href="/ar/dmca.html"', 'href="/dmca.html"', 'missing shared footer links'),
         ('ar/tutorials/animated-captions/index.html', '(LLM)', '(edited)', 'disclosure must explicitly identify'),
     ]
     def title_tag(name):

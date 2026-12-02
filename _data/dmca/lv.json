@@ -1,0 +1,34 @@
+{
+  "seo_title": "Autortiesības un DMCA kontaktinformācija",
+  "description": "Lai iesniegtu paziņojumu par autortiesību pārkāpumu, sazinieties ar ByteWave izraudzīto pārstāvi. Reģistrētais pakalpojumu sniedzējs un pārstāvis: Cody Peter, DMCA-1083412.",
+  "social_description": "Izraudzītā pārstāvja kontaktinformācija un norādījumi par paziņojuma nosūtīšanu saistībā ar autortiesību pārkāpumu ByteWave.",
+  "schema_description": "Izraudzītā pārstāvja kontaktinformācija paziņojumiem par autortiesību pārkāpumiem saistībā ar ByteWave.",
+  "image_alt": "Sociālo tīklu priekšskatījums ar ByteWave zīmolu",
+  "heading": "Autortiesības un DMCA kontaktinformācija",
+  "updated_label": "Lapa atjaunināta",
+  "updated_display": "2026. gada 23. novembrī",
+  "intro": "Rakstiskus paziņojumus par iespējamiem autortiesību pārkāpumiem saistībā ar ByteWave saturu sūtiet tālāk norādītajam izraudzītajam pārstāvim.",
+  "agent_heading": "Reģistrētais pakalpojumu sniedzējs un izraudzītais pārstāvis",
+  "labels": {
+    "service_provider": "Pakalpojumu sniedzējs:",
+    "designated_agent": "Izraudzītais pārstāvis:",
+    "agent_organization": "Pārstāvja organizācija:",
+    "mailing_address": "Pakalpojumu sniedzēja un pārstāvja pasta adrese:",
+    "phone": "Tālrunis:",
+    "email": "E-pasts:",
+    "registration_number": "Reģistrācijas numurs:"
+  },
+  "country": "Amerikas Savienotās Valstis",
+  "registration_text": "Reģistrācija ir veikta ar vārdu Cody Peter. To var meklēt <a href=\"https://www.copyright.gov/dmca-directory/\">ASV Autortiesību biroja izraudzīto pārstāvju reģistrā</a>.",
+  "notice_heading": "Kas jāiekļauj paziņojumā",
+  "notice_intro": "Autortiesību biroja norādījumos ir aprakstīts rakstiska DMCA paziņojuma saturs:",
+  "notice_items": [
+    "Autortiesību īpašnieka vai pilnvarota pārstāvja pašrocīgs vai elektronisks paraksts.",
+    "Ar autortiesībām aizsargātā darba identificēšana vai reprezentatīvs darbu saraksts, ja viens paziņojums attiecas uz vairākiem darbiem vienā tīmekļvietnē.",
+    "Materiāla, kuru vēlaties izņemt vai kuram vēlaties liegt piekļuvi, identificēšana, sniedzot pietiekamu informāciju tā atrašanai. Iekļaujiet tiešu saiti uz ByteWave ierakstu vai citus konkrētus identifikācijas datus.",
+    "Jūsu kontaktinformācija, tostarp adrese, tālruņa numurs un e-pasta adrese, ja tāda ir pieejama.",
+    "Apliecinājums, ka jūs labā ticībā uzskatāt, ka izmantošanu nav atļāvis autortiesību īpašnieks, tā pārstāvis vai likums.",
+    "Apliecinājums, ka paziņojumā sniegtā informācija ir pareiza, un, apzinoties atbildību par nepatiesas liecības sniegšanu zem zvēresta, ka esat pilnvarots rīkoties tās ekskluzīvās tiesības īpašnieka vārdā, kura, iespējams, ir pārkāpta."
+  ],
+  "notice_sources": "Likumā noteiktās prasības skatiet <a href=\"https://www.copyright.gov/dmca-directory/\">Autortiesību biroja norādījumos par paziņojumiem</a> un <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

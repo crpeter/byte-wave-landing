@@ -1,0 +1,34 @@
+{
+  "seo_title": "E drejta e autorit dhe kontakti për DMCA",
+  "description": "Kontaktoni agjentin e caktuar të ByteWave për njoftime për shkelje të së drejtës së autorit. Ofruesi i shërbimit dhe agjenti i regjistruar: Cody Peter, DMCA-1083412.",
+  "social_description": "Të dhënat e kontaktit të agjentit të caktuar dhe udhëzime për dërgimin e një njoftimi për shkelje të së drejtës së autorit lidhur me ByteWave.",
+  "schema_description": "Të dhënat e kontaktit të agjentit të caktuar për njoftime për shkelje të së drejtës së autorit lidhur me ByteWave.",
+  "image_alt": "Pamje paraprake për rrjetet sociale me markën ByteWave",
+  "heading": "E drejta e autorit dhe kontakti për DMCA",
+  "updated_label": "Faqja u përditësua më",
+  "updated_display": "23 nëntor 2026",
+  "intro": "Dërgojini agjentit të caktuar më poshtë njoftimet me shkrim për shkelje të pretenduara të së drejtës së autorit lidhur me përmbajtjen në ByteWave.",
+  "agent_heading": "Ofruesi i regjistruar i shërbimit dhe agjenti i caktuar",
+  "labels": {
+    "service_provider": "Ofruesi i shërbimit:",
+    "designated_agent": "Agjenti i caktuar:",
+    "agent_organization": "Organizata e agjentit:",
+    "mailing_address": "Adresa postare e ofruesit të shërbimit dhe e agjentit:",
+    "phone": "Telefoni:",
+    "email": "Emaili:",
+    "registration_number": "Numri i regjistrimit:"
+  },
+  "country": "Shtetet e Bashkuara",
+  "registration_text": "Regjistrimi figuron në emër të Cody Peter. Mund ta kërkoni në <a href=\"https://www.copyright.gov/dmca-directory/\">regjistrin e agjentëve të caktuar të Zyrës së të Drejtave të Autorit të SHBA-së</a>.",
+  "notice_heading": "Çfarë duhet të përfshijë një njoftim",
+  "notice_intro": "Udhëzimet e Zyrës së të Drejtave të Autorit përshkruajnë elementet e një njoftimi me shkrim sipas DMCA:",
+  "notice_items": [
+    "Një nënshkrim fizik ose elektronik nga titullari i së drejtës së autorit ose një përfaqësues i autorizuar.",
+    "Identifikimin e veprës së mbrojtur nga e drejta e autorit, ose një listë përfaqësuese kur një njoftim i vetëm mbulon disa vepra në të njëjtin sajt interneti.",
+    "Identifikimin e materialit që dëshironi të hiqet ose të cilit t'i bllokohet qasja, me informacion të mjaftueshëm për ta gjetur. Përfshini një lidhje të drejtpërdrejtë me postimin në ByteWave ose të dhëna të tjera specifike identifikuese.",
+    "Të dhënat tuaja të kontaktit, përfshirë adresën, numrin e telefonit dhe adresën e emailit, nëse është e disponueshme.",
+    "Një deklaratë se besoni në mirëbesim që përdorimi nuk është autorizuar nga titullari i së drejtës së autorit, agjenti i tij ose ligji.",
+    "Një deklaratë se njoftimi është i saktë dhe, nën përgjegjësinë penale për betim të rremë, se jeni të autorizuar të veproni në emër të titullarit të së drejtës ekskluzive që pretendohet se është shkelur."
+  ],
+  "notice_sources": "Për kërkesat ligjore, shihni <a href=\"https://www.copyright.gov/dmca-directory/\">udhëzimet e Zyrës së të Drejtave të Autorit për njoftimet</a> dhe <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

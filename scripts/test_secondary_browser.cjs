@@ -15,6 +15,7 @@ const locales = [
 const routes = [
  ['about','about.html'], ['press','press.html'], ['blog','blog/'], ['free-expression','free-expression.html'],
  ['privacy','privacy.html'], ['tutorials','tutorials/'], ['gallery','gallery/'], ['layout','layout/'],
+ ['dmca','dmca.html'],
  ['filters','blog/when-ai-filters-change-what-happened.html'],
  ['labels','blog/facebook-ai-labels-filters-generated-images.html'],
  ['missing-label','blog/no-ai-label-does-not-mean-real.html'],
@@ -228,6 +229,9 @@ function test(ok, label, result) {
      }
      if(kind==='tutorials'){
       test(data.tutorialCards===expectedTutorialCards&&data.brokenCardBounds.length===0,key+' all catalog tutorial cards are readable',{count:data.tutorialCards,expected:expectedTutorialCards,overflow:data.brokenCardBounds});
+     }
+     if(kind==='dmca'){
+      test(data.instructionSteps===6,key+' all six notice requirements remain visible');
      }
      if(kind==='gallery'){
       test(data.galleryVideos===14&&data.mediaLabels===14&&data.missingPoster===0&&data.firstAlt,key+' fourteen intact localized video players',

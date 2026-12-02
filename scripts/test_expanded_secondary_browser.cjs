@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
 const root = path.resolve(__dirname, '..');
 const languages = JSON.parse(fs.readFileSync(path.join(root, '_data/expanded_languages.json'), 'utf8'));
 const base = process.env.SITE_URL || 'http://127.0.0.1:8765';
-const footerRoutes = ['about.html', 'privacy.html', 'free-expression.html', 'press.html', 'gallery/'];
+const footerRoutes = ['about.html', 'privacy.html', 'free-expression.html', 'press.html', 'gallery/', 'dmca.html'];
 const routes = [...footerRoutes, 'blog/google-schools-ai-search-access.html'];
 const mobileSamples = new Set(['ar', 'cs', 'km', 'th', 'vi']);
 const output = path.join(root, 'qa-secondary/expanded');
@@ -53,7 +53,10 @@ fs.mkdirSync(output, { recursive: true });
             assert.equal(await page.locator('main video[data-bw-labels]').count(), 14, url);
             assert.equal(await page.locator('main figcaption').count(), 14, url);
           }
-          if (width === 390 && ['press.html', 'gallery/', 'blog/google-schools-ai-search-access.html'].includes(route)) {
+          if (route === 'dmca.html') {
+            assert.equal(await page.locator('main article ol > li').count(), 6, url);
+          }
+          if (width === 390 && ['press.html', 'gallery/', 'dmca.html', 'blog/google-schools-ai-search-access.html'].includes(route)) {
             await page.screenshot({ path: path.join(output, `${lang}-${route.replace(/[^a-z]/g, '-')}.png`), fullPage: true });
           }
           checked++;

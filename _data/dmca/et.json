@@ -1,0 +1,34 @@
+{
+  "seo_title": "Autoriõigus ja DMCA kontakt",
+  "description": "Autoriõiguse rikkumise teadete saatmiseks võtke ühendust ByteWave’i määratud esindajaga. Registreeritud teenuseosutaja ja esindaja: Cody Peter, DMCA-1083412.",
+  "social_description": "Määratud esindaja kontaktandmed ja juhised ByteWave’i puudutava autoriõiguse rikkumise teate saatmiseks.",
+  "schema_description": "Määratud esindaja kontaktandmed ByteWave’i puudutavate autoriõiguse rikkumise teadete jaoks.",
+  "image_alt": "ByteWave’i kaubamärgiga eelvaade sotsiaalmeedia jaoks",
+  "heading": "Autoriõigus ja DMCA kontakt",
+  "updated_label": "Lehte uuendati",
+  "updated_display": "23. novembril 2026",
+  "intro": "Saatke ByteWave’is oleva sisuga seotud väidetava autoriõiguse rikkumise kirjalikud teated allpool nimetatud esindajale.",
+  "agent_heading": "Registreeritud teenuseosutaja ja määratud esindaja",
+  "labels": {
+    "service_provider": "Teenuseosutaja:",
+    "designated_agent": "Määratud esindaja:",
+    "agent_organization": "Esindaja organisatsioon:",
+    "mailing_address": "Teenuseosutaja ja esindaja postiaadress:",
+    "phone": "Telefon:",
+    "email": "E-post:",
+    "registration_number": "Registreerimisnumber:"
+  },
+  "country": "Ameerika Ühendriigid",
+  "registration_text": "Registreering on nime Cody Peter all. Seda saate otsida <a href=\"https://www.copyright.gov/dmca-directory/\">USA autoriõiguse ameti määratud esindajate registrist</a>.",
+  "notice_heading": "Mida teade peab sisaldama",
+  "notice_intro": "Autoriõiguse ameti juhendis kirjeldatakse kirjaliku DMCA-teate elemente:",
+  "notice_items": [
+    "Autoriõiguse omaja või volitatud esindaja omakäeline või elektrooniline allkiri.",
+    "Autoriõigusega kaitstud teose identifitseerimine või esinduslik loetelu, kui üks teade hõlmab mitut teost ühel ja samal veebisaidil.",
+    "Selle materjali identifitseerimine, mille eemaldamist või millele juurdepääsu tõkestamist soovite, ning piisav teave selle leidmiseks. Lisage otselink ByteWave’i postitusele või muud täpsed identifitseerimisandmed.",
+    "Teie kontaktandmed, sealhulgas aadress, telefoninumber ja olemasolu korral e-posti aadress.",
+    "Kinnitus, et usute heas usus, et autoriõiguse omaja, tema esindaja ega seadus ei ole sellist kasutamist lubanud.",
+    "Kinnitus, et teates sisalduv teave on õige, ning valevande eest ette nähtud karistuse ähvardusel antud kinnitus, et teil on õigus tegutseda selle ainuõiguse omaja nimel, kelle õigust väidetavalt rikutakse."
+  ],
+  "notice_sources": "Seadusest tulenevad nõuded leiate <a href=\"https://www.copyright.gov/dmca-directory/\">autoriõiguse ameti teadete esitamise juhendist</a> ja sättest <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a>."
+}

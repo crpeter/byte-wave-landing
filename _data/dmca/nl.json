@@ -1,0 +1,34 @@
+{
+  "seo_title": "Auteursrecht en DMCA-contact",
+  "description": "Neem voor meldingen van auteursrechtinbreuk contact op met de aangewezen vertegenwoordiger van ByteWave. Geregistreerde dienstverlener en vertegenwoordiger: Cody Peter, DMCA-1083412.",
+  "social_description": "Contactgegevens van de aangewezen vertegenwoordiger en uitleg voor het indienen van een melding van auteursrechtinbreuk met betrekking tot ByteWave.",
+  "schema_description": "Contactgegevens van de aangewezen vertegenwoordiger voor meldingen van auteursrechtinbreuk met betrekking tot ByteWave.",
+  "image_alt": "Voorbeeld voor sociale media met de merknaam ByteWave",
+  "heading": "Auteursrecht en DMCA-contact",
+  "updated_label": "Pagina bijgewerkt op",
+  "updated_display": "23 november 2026",
+  "intro": "Stuur schriftelijke meldingen van vermeende auteursrechtinbreuk met betrekking tot inhoud op ByteWave naar de hieronder vermelde aangewezen vertegenwoordiger.",
+  "agent_heading": "Geregistreerde dienstverlener en aangewezen vertegenwoordiger",
+  "labels": {
+    "service_provider": "Dienstverlener:",
+    "designated_agent": "Aangewezen vertegenwoordiger:",
+    "agent_organization": "Organisatie van de vertegenwoordiger:",
+    "mailing_address": "Postadres van de dienstverlener en de vertegenwoordiger:",
+    "phone": "Telefoon:",
+    "email": "E-mail:",
+    "registration_number": "Registratienummer:"
+  },
+  "country": "Verenigde Staten",
+  "registration_text": "De registratie staat op naam van Cody Peter. Je kunt deze opzoeken in het <a href=\"https://www.copyright.gov/dmca-directory/\">register van aangewezen vertegenwoordigers van het U.S. Copyright Office</a>.",
+  "notice_heading": "Wat je in een melding moet opnemen",
+  "notice_intro": "De richtlijnen van het U.S. Copyright Office beschrijven de onderdelen van een schriftelijke DMCA-melding:",
+  "notice_items": [
+    "Een handgeschreven of elektronische handtekening van de auteursrechthebbende of een bevoegde vertegenwoordiger.",
+    "Een aanduiding van het auteursrechtelijk beschermde werk, of een representatieve lijst wanneer één melding meerdere werken op één website betreft.",
+    "Een aanduiding van het materiaal dat je wilt laten verwijderen of waarvan je de toegang wilt laten blokkeren, met voldoende informatie om het te vinden. Voeg een directe link naar het ByteWave-bericht of andere specifieke identificerende gegevens toe.",
+    "Je contactgegevens, waaronder een adres, telefoonnummer en, indien beschikbaar, een e-mailadres.",
+    "Een verklaring dat je te goeder trouw meent dat het gebruik niet is toegestaan door de auteursrechthebbende, diens vertegenwoordiger of de wet.",
+    "Een verklaring dat de melding juist is en, op straffe van meineed, dat je bevoegd bent om op te treden namens de houder van het exclusieve recht waarop de vermeende inbreuk betrekking heeft."
+  ],
+  "notice_sources": "Zie de <a href=\"https://www.copyright.gov/dmca-directory/\">richtlijnen van het U.S. Copyright Office voor meldingen</a> en <a href=\"https://www.copyright.gov/title17/92chap5.html#512\">17 U.S.C. § 512</a> voor de wettelijke vereisten."
+}
