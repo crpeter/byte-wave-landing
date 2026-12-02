@@ -11,6 +11,16 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'meta-angie-nixon-instagram-suspension',
+    'meta-no-kings-instagram-suspension',
+    'meta-technical-errors-political-accounts',
+    'x-free-speech-account-control',
+    'tiktok-us-deal-bytedance-china-ties',
+    'russia-geoblocking-disinformation',
+    'starlink-ukraine-cell-service-trust',
+    'payment-processors-itch-io-content-control',
+    'adobe-venezuela-creative-cloud-access',
+    'europe-digital-sovereignty-cloud-dependence',
     'meta-muse-ai-privacy-concerns',
     'meta-muse-privacy-security',
     'meta-muse-privacy-security-incidents',

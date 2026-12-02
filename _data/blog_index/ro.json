@@ -34,7 +34,9 @@
     "feature-guide": "Ghid de funcții",
     "new-feature": "Funcție nouă",
     "technical": "Tehnic",
-    "incident-tracker": "Monitorizarea incidentelor"
+    "incident-tracker": "Monitorizarea incidentelor",
+    "platform-ownership-opinion": "Proprietatea platformelor și opinie",
+    "platform-accountability-opinion": "Răspunderea platformelor și opinie"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "25 de miliarde $ sunt departe de a fi suficiente.",
       "summary": "Opinia noastră despre hotărârea împotriva Meta din New Mexico, cazurile separate privind siguranța copiilor și motivul pentru care răspunderea trebuie să însemne mai mult decât un titlu."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Încă un cont de campanie dispărut. Încă o explicație datorată.",
+      "summary": "Contul Instagram al lui Angie Nixon destinat alegătorilor latino a dispărut în timpul unui miting. A revenit. Asta nu închide întrebările."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta a suspendat No Kings când organizatorii aveau cea mai mare nevoie de cont.",
+      "summary": "Meta spune că suspendarea contului Instagram No Kings a fost o greșeală automată. Pierderea accesului contează în continuare. Alternativa ByteWave pentru publicarea de videoclipuri și libera exprimare."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta continuă să numească totul o eroare tehnică.",
+      "summary": "Lula, protestatarii albanezi, reclamele documentarului despre Musk și No Kings. Patru restricții, explicațiile Meta și întrebările rămase."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Promisiunea X privind libera exprimare nu îți dă controlul asupra contului.",
+      "summary": "X poate limita vizibilitatea, poate impune eliminarea postărilor și poate suspenda conturi. Ce spun propriile reguli și angajamentul ByteWave pentru libera exprimare."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Acordul TikTok din SUA nu a eliminat ByteDance.",
+      "summary": "Participația păstrată de ByteDance, operațiunile comerciale și algoritmul licențiat. Ce a schimbat efectiv acordul din SUA."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Fluxul tău nu ar trebui să fie o operațiune de influență rusească.",
+      "summary": "De ce ByteWave restricționează disponibilitatea în Rusia, ce poate și ce nu poate face geoblocarea și de ce sigla unei publicații nu dovedește autenticitatea unui videoclip."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Istoricul Starlink în Ucraina este un avertisment pentru telefonul tău.",
+      "summary": "Starlink, Starshield și problema încrederii în serviciile celulare prin satelit. Ce arată restricțiile din Ucraina despre cine îți controlează conexiunea."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Procesatorul de plăți este și moderator.",
+      "summary": "Eliminarea din index a conținutului pentru adulți de pe itch.io în 2025 arată cum restricțiile de plată pot influența descoperirea. Ce s-a întâmplat, ce a revenit și de ce creatorii au nevoie de copii independente."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Editorul tău video nu ar trebui să aibă nevoie de permisiunea Washingtonului.",
+      "summary": "Restricțiile Adobe asupra serviciilor din Venezuela în 2019 arată de ce instrumentele creative au nevoie de o alternativă offline. Ce s-a întâmplat, ce a fost restabilit și ce pot controla creatorii."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Dependența tehnologică a Europei este problema tuturor.",
+      "summary": "Efortul Europei pentru independență digitală ridică o întrebare practică pentru fiecare creator: cine controlează accesul la instrumentele tale și poți pleca împreună cu munca ta?"
     }
   }
 }

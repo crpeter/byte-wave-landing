@@ -34,7 +34,9 @@
     "feature-guide": "Jagorar fasali",
     "new-feature": "Sabon fasali",
     "technical": "Fasaha",
-    "incident-tracker": "Bibiyar abubuwan da suka faru"
+    "incident-tracker": "Bibiyar abubuwan da suka faru",
+    "platform-ownership-opinion": "Mallakar dandamali da ra’ayi",
+    "platform-accountability-opinion": "Alhakin dandamali da ra’ayi"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "Dala biliyan 25 ba su ma kusa da isa ba.",
       "summary": "Ra'ayinmu kan hukuncin sirri na Meta a New Mexico, shari'o'in tsaron yara daban, da dalilin da ɗaukar alhaki dole ya wuce kanun labari."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Wani asusun yakin neman zaɓe ya sake ɓacewa. Ana sake bin wani bayani.",
+      "summary": "Asusun Instagram na Angie Nixon don tuntuɓar masu jefa ƙuri’a na Latino ya ɓace a lokacin taro. Ya dawo. Wannan bai warware tambayoyin ba."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta ta dakatar da No Kings a lokacin da masu shirya taron suka fi buƙatarta.",
+      "summary": "Meta ta ce dakatar da No Kings a Instagram kuskure ne na tsarin sarrafa kansa. Rasa damar shiga har yanzu yana da muhimmanci. ByteWave a matsayin wata hanyar wallafa bidiyo da bayyana ra’ayi cikin ’yanci."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta tana ci gaba da kiransa kuskuren fasaha.",
+      "summary": "Lula, masu zanga-zangar Albania, tallan fim ɗin gaskiya na Musk, da No Kings. Ƙuntatawa huɗu, bayanan Meta, da tambayoyin da suka rage."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Tallan X na ’yancin faɗar albarkacin baki ba ya ba ka iko da asusunka.",
+      "summary": "X na iya rage yawan mutanen da saƙonka zai isa, tilasta cire saƙo, da dakatar da asusu. Abin da ƙa’idojinsa suka ce, da alƙawarin ByteWave na ’yancin bayyana ra’ayi."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Yarjejeniyar TikTok ta Amurka ba ta cire ByteDance ba.",
+      "summary": "Kason da ByteDance ta riƙe, harkokin kasuwancinta, da tsarin shawarwarin bidiyo da ta ba da lasisi. Abin da yarjejeniyar Amurka ta sauya a zahiri."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Bai kamata jerin bidiyonka ya zama aikin tasirin Rasha ba.",
+      "summary": "Dalilin da ya sa ByteWave ke ƙuntata samuwa a Rasha, abin da toshewa bisa wuri zai iya yi da abin da ba zai iya yi ba, da dalilin da ya sa tambarin labarai ba hujjar sahihancin bidiyo ba ne."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Tarihin Starlink a Ukraine gargaɗi ne ga wayarka.",
+      "summary": "Starlink, Starshield, da matsalar amana a bayan sabis ɗin salula ta tauraron ɗan adam. Abin da ƙuntatawar Ukraine ke nunawa game da wanda ke sarrafa haɗinka."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Mai sarrafa biyan kuɗi shi ma mai kula da abin da ake wallafawa ne.",
+      "summary": "Cire abun cikin manya na itch.io daga jerin ganowa a 2025 ya nuna yadda ƙuntatawar biyan kuɗi ke shafar ganowa. Abin da ya faru, abin da ya dawo, da dalilin da ya sa masu ƙirƙira ke buƙatar kwafi masu zaman kansu."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Bai kamata editan bidiyonka ya buƙaci izinin Washington ba.",
+      "summary": "Ƙuntatawar sabis ɗin Adobe a Venezuela a 2019 ta nuna dalilin da ya sa kayan ƙirƙira ke buƙatar madadin da ba ya buƙatar intanet. Abin da ya faru, abin da aka maido, da abin da masu ƙirƙira za su iya sarrafawa."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Dogaron Turai ga fasaha matsalar kowa ce.",
+      "summary": "Ƙoƙarin Turai na samun ’yancin fasaha yana tayar da tambaya mai amfani ga kowane mai ƙirƙira: wa ke sarrafa damar samun kayan aikinka, kuma za ka iya barinsa tare da aikinka?"
     }
   }
 }

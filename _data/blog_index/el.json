@@ -34,7 +34,9 @@
     "feature-guide": "Οδηγός δυνατοτήτων",
     "new-feature": "Νέα δυνατότητα",
     "technical": "Τεχνικά",
-    "incident-tracker": "Παρακολούθηση περιστατικών"
+    "incident-tracker": "Παρακολούθηση περιστατικών",
+    "platform-ownership-opinion": "Ιδιοκτησία πλατφορμών και άποψη",
+    "platform-accountability-opinion": "Λογοδοσία πλατφορμών και άποψη"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "Τα $25 δισεκατομμύρια δεν είναι ούτε κατά διάνοια αρκετά.",
       "summary": "Η άποψή μας για την απόφαση κατά της Meta στο Νέο Μεξικό σχετικά με την ιδιωτικότητα, τις χωριστές υποθέσεις ασφάλειας παιδιών και γιατί η λογοδοσία πρέπει να ξεπερνά έναν τίτλο."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Άλλος ένας προεκλογικός λογαριασμός χάθηκε. Άλλη μία εξήγηση εκκρεμεί.",
+      "summary": "Ο λογαριασμός Instagram της Angie Nixon για Λατίνους ψηφοφόρους εξαφανίστηκε στη διάρκεια συγκέντρωσης. Επέστρεψε. Αυτό δεν κλείνει τα ερωτήματα."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Η Meta ανέστειλε το No Kings όταν οι διοργανωτές το χρειάζονταν περισσότερο.",
+      "summary": "Η Meta λέει ότι η αναστολή του No Kings στο Instagram ήταν αυτοματοποιημένο λάθος. Η χαμένη πρόσβαση εξακολουθεί να μετρά. Η εναλλακτική του ByteWave για δημοσίευση βίντεο και ελεύθερη έκφραση."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Η Meta συνεχίζει να το αποκαλεί τεχνικό λάθος.",
+      "summary": "Λούλα, Αλβανοί διαδηλωτές, διαφημίσεις του ντοκιμαντέρ Musk και No Kings. Τέσσερις περιορισμοί, οι εξηγήσεις της Meta και τα ερωτήματα που παραμένουν."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Το μήνυμα του X για την ελευθερία λόγου δεν σας δίνει έλεγχο του λογαριασμού σας.",
+      "summary": "Το X μπορεί να περιορίζει την απήχηση, να απαιτεί αφαίρεση αναρτήσεων και να αναστέλλει λογαριασμούς. Τι λένε οι κανόνες του και η δέσμευση του ByteWave για ελεύθερη έκφραση."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Η συμφωνία του TikTok στις ΗΠΑ δεν απέκλεισε την ByteDance.",
+      "summary": "Το μερίδιο που διατήρησε η ByteDance, οι εμπορικές δραστηριότητες και ο αδειοδοτημένος αλγόριθμος. Τι άλλαξε πραγματικά η αμερικανική συμφωνία."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Η ροή σας δεν πρέπει να είναι ρωσική επιχείρηση επιρροής.",
+      "summary": "Γιατί το ByteWave περιορίζει τη διαθεσιμότητα στη Ρωσία, τι μπορεί και τι δεν μπορεί να κάνει ο γεωγραφικός αποκλεισμός και γιατί ένα λογότυπο ειδήσεων δεν αποδεικνύει τη γνησιότητα βίντεο."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Το ιστορικό του Starlink στην Ουκρανία είναι προειδοποίηση για το τηλέφωνό σας.",
+      "summary": "Starlink, Starshield και το πρόβλημα εμπιστοσύνης πίσω από την κινητή μέσω δορυφόρου. Τι αποκαλύπτουν οι περιορισμοί στην Ουκρανία για τον έλεγχο της σύνδεσής σας."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Ο πάροχος επεξεργασίας πληρωμών είναι και επόπτης περιεχομένου.",
+      "summary": "Η αφαίρεση περιεχομένου ενηλίκων του itch.io από τα ευρετήρια το 2025 δείχνει πώς οι περιορισμοί πληρωμών επηρεάζουν την ανακάλυψη. Τι συνέβη, τι επέστρεψε και γιατί οι δημιουργοί χρειάζονται ανεξάρτητα αντίγραφα."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Το πρόγραμμα επεξεργασίας βίντεό σας δεν πρέπει να χρειάζεται άδεια της Ουάσιγκτον.",
+      "summary": "Οι περιορισμοί υπηρεσιών της Adobe στη Βενεζουέλα το 2019 δείχνουν γιατί τα δημιουργικά εργαλεία χρειάζονται εφεδρεία εκτός σύνδεσης. Τι συνέβη, τι επανήλθε και τι μπορούν να ελέγχουν οι δημιουργοί."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Η τεχνολογική εξάρτηση της Ευρώπης είναι πρόβλημα όλων.",
+      "summary": "Η προσπάθεια της Ευρώπης για ψηφιακή ανεξαρτησία θέτει πρακτικό ερώτημα σε κάθε δημιουργό: ποιος ελέγχει την πρόσβαση στα εργαλεία σας και μπορείτε να φύγετε μαζί με το έργο σας;"
     }
   }
 }

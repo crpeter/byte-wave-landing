@@ -34,7 +34,9 @@
     "feature-guide": "Ruwanakunapa pusaynin",
     "new-feature": "Musuq ruwana",
     "technical": "Tecnologíamanta",
-    "incident-tracker": "Sasachakuy qatiq"
+    "incident-tracker": "Sasachakuy qatiq",
+    "platform-ownership-opinion": "Plataforma dueño kay, yuyay ima",
+    "platform-accountability-opinion": "Plataforma ruwasqanmanta kutichiy, yuyay ima"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 waranqa millónqa aypanapaq karuraqmi.",
       "summary": "Meta-pa New Mexico-pi sapanchasqa kay sentencianmanta, sapaq wawa amachay casokunamanta, imarayku ruwasqanmanta kutichiy huk titularmanta aswan karuman rinanmanta yuyayniyku."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Huk campaña cuenta chinkarqan. Huk sut'inchay qunanraqmi.",
+      "summary": "Angie Nixonpa latino runakunaman chayanapaq Instagram cuentan mitin pachapi chinkarqan. Kutimurqan. Chayqa tapukuykunata mana tukuchinchu."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta No Kings-ta sayachirqan, wakichiqkuna aswan necesitasqan pachapi.",
+      "summary": "Meta nin No Kings-pa Instagram cuenta sayachiynin kikinmanta puriq sistemapa pantaynin kasqanta. Yaykuy chinkasqanqa chaninraqmi. ByteWave-pa huk ñannin kuyuy siq'i mast'arinapaq, qispisqa rimaypaqpas."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta técnica pantaymi nispa qatillan.",
+      "summary": "Lula, Albania protesta ruwaqkuna, Musk documentalpa publicidadnin, No Kings ima. Tawa saywachaykuna, Meta-pa sut'inchayninkuna, qhipaq tapukuykuna ima."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "X-pa qispisqa rimay willayninqa cuentayki kamachiyta mana qusunkichu.",
+      "summary": "Xqa chayayta saywachayta, post pichayta mañayta, cuentakunata sayachiytapas atin. Kikin kamachiyninkuna ima nisqanta, ByteWave-pa qispisqa rimay sutinchayninta ima."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "TikTokpa Estados Unidos acuerdonqa ByteDance-ta mana hurqurqanchu.",
+      "summary": "ByteDance-pa hap'illasqan participaciónnin, comercio rurayninkuna, licenciawan algoritmon ima. Estados Unidos acuerdo chiqaqta ima tikrasqan."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Sinriykiqa Rusia-pa yuyay tikrachina operaciónnin mana kananchu.",
+      "summary": "Imarayku ByteWave Rusia suyupi tariyta saywachan, suyuman hina hark'ay ima ruwayta atin, ima mana atinchu, imarayku willakuy logo video chiqaq kasqanpa prueba mana kasqan ima."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Starlink-pa Ucrania historianqa telefonoykipaq willaymi.",
+      "summary": "Starlink, Starshield, satélite celular serviciopa qhipanpi iñiy sasachakuy ima. Ucraniapa saywachayninkuna t'inkiykita pi kamachisqanmanta ima rikuchisqan."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Pago procesaqpas contenido qhawaqmi.",
+      "summary": "itch.io-pa 2025 watapi kuraqkunapaq contenidota maskanamanta hurqusqanqa pago saywachaykuna tariyta imayna tikray atisqanta qhawachin. Ima karqan, ima kutimurqan, imarayku paqarichiqkuna sapanchasqa copiasta necesitan ima."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Video allichanaykiqa Washingtonpa saqiyninta mana munananchu.",
+      "summary": "Adobe-pa 2019 watapi Venezuela servicio saywachayninkunaqa imarayku paqarichina ruwanakuna internet mana kaqpi huk ñanta munasqanta qhawachin. Ima karqan, ima kutichisqa karqan, paqarichiqkuna ima kamachiy atisqan ima."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Europapa tecnología dependencianqa llapanchikpa sasachakuyninmi.",
+      "summary": "Europapa digital sapanchakuy munaynin sapa paqarichiqpaq huk ruray tapukuyta paqarichin: pitaq ruwanaykikunaman yaykuyta kamachin, llank'asqaykiwan lluqsiyta atinkichu?"
     }
   }
 }

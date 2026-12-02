@@ -34,7 +34,9 @@
     "feature-guide": "Vodnik po funkcijah",
     "new-feature": "Nova funkcija",
     "technical": "Tehnično",
-    "incident-tracker": "Pregled incidentov"
+    "incident-tracker": "Pregled incidentov",
+    "platform-ownership-opinion": "Lastništvo platform in mnenje",
+    "platform-accountability-opinion": "Odgovornost platform in mnenje"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "25 milijard $ še zdaleč ni dovolj.",
       "summary": "Naš pogled na sodbo zoper Meto v Novi Mehiki, ločene primere glede varnosti otrok in zakaj mora odgovornost pomeniti več kot naslov članka."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Še en račun kampanje je izginil. Še eno pojasnilo manjka.",
+      "summary": "Instagram račun Angie Nixon za nagovarjanje latinoameriških volivcev je med shodom izginil. Vrnil se je. S tem vprašanja niso rešena."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta je začasno ukinila No Kings, ko so ga organizatorji najbolj potrebovali.",
+      "summary": "Meta pravi, da je bila začasna ukinitev Instagrama No Kings samodejna napaka. Izguba dostopa je še vedno pomembna. Alternativa ByteWave za objavljanje videa in svobodno izražanje."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta temu še naprej pravi tehnična napaka.",
+      "summary": "Lula, albanski protestniki, oglasi za dokumentarec o Musku in No Kings. Štiri omejitve, Metina pojasnila in vprašanja, ki ostajajo."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "X-ove obljube o svobodi govora ti ne dajejo nadzora nad računom.",
+      "summary": "X lahko omeji doseg, zahteva odstranitev objave in začasno ukine račune. Kaj pravijo njegova pravila in zaveza ByteWave svobodnemu izražanju."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "TikTokov dogovor v ZDA ni izločil ByteDanca.",
+      "summary": "ByteDancov obdržani delež, poslovne dejavnosti in licencirani algoritem. Kaj je ameriški dogovor dejansko spremenil."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Tvoj tok ne bi smel biti ruska vplivna operacija.",
+      "summary": "Zakaj ByteWave omejuje dostopnost v Rusiji, kaj geografsko blokiranje zmore in česa ne ter zakaj novičarski logotip ni dokaz pristnosti videa."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Starlinkovo ravnanje v Ukrajini je opozorilo za tvoj telefon.",
+      "summary": "Starlink, Starshield in vprašanje zaupanja pri satelitskih mobilnih storitvah. Kaj omejitve v Ukrajini razkrivajo o tem, kdo nadzoruje tvojo povezavo."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Obdelovalec plačil je tudi moderator.",
+      "summary": "Odstranitev vsebin za odrasle iz indeksa itch.io leta 2025 kaže, kako plačilne omejitve oblikujejo odkrivanje. Kaj se je zgodilo, kaj se je vrnilo in zakaj ustvarjalci potrebujejo neodvisne kopije."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Tvoj urejevalnik videa ne bi smel potrebovati dovoljenja Washingtona.",
+      "summary": "Adobejeve omejitve storitev v Venezueli leta 2019 kažejo, zakaj ustvarjalna orodja potrebujejo možnost dela brez povezave. Kaj se je zgodilo, kaj je bilo obnovljeno in kaj ustvarjalci lahko nadzorujejo."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Evropska tehnološka odvisnost je težava vseh.",
+      "summary": "Evropsko prizadevanje za digitalno neodvisnost vsakemu ustvarjalcu zastavlja praktično vprašanje: kdo nadzoruje dostop do tvojih orodij in ali lahko odideš s svojim delom?"
     }
   }
 }

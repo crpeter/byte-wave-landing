@@ -34,7 +34,9 @@
     "feature-guide": "Funkcijų vadovas",
     "new-feature": "Nauja funkcija",
     "technical": "Technologijos",
-    "incident-tracker": "Incidentų stebėjimas"
+    "incident-tracker": "Incidentų stebėjimas",
+    "platform-ownership-opinion": "Platformų nuosavybė ir nuomonė",
+    "platform-accountability-opinion": "Platformų atskaitomybė ir nuomonė"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 mlrd. nė iš tolo nepakanka.",
       "summary": "Mūsų požiūris į Meta privatumo bylos sprendimą Naujojoje Meksikoje, atskiras vaikų saugumo bylas ir kodėl atsakomybė turi siekti daugiau nei antraštę."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Dingo dar viena kampanijos paskyra. Vis dar trūksta dar vieno paaiškinimo.",
+      "summary": "Angie Nixon Instagram paskyra, skirta pasiekti Lotynų Amerikos kilmės rinkėjus, dingo per mitingą. Ji grįžo. Tai neatsako į klausimus."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta sustabdė No Kings tada, kai organizatoriams jos labiausiai reikėjo.",
+      "summary": "Meta teigia, kad No Kings Instagram paskyros sustabdymas buvo automatinė klaida. Prarasta prieiga vis tiek svarbi. ByteWave alternatyva vaizdo įrašų publikavimui ir saviraiškos laisvei."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta ir toliau tai vadina technine klaida.",
+      "summary": "Lula, Albanijos protestuotojai, dokumentinio filmo apie Musk reklamos ir No Kings. Keturi apribojimai, Meta paaiškinimai ir likę klausimai."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "X žodžio laisvės pažadai nesuteikia jums paskyros kontrolės.",
+      "summary": "X gali riboti pasiekiamumą, reikalauti pašalinti įrašus ir sustabdyti paskyras. Ką sako jos taisyklės ir ByteWave įsipareigojimas saugoti saviraiškos laisvę."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "TikTok JAV sandoris nepašalino ByteDance.",
+      "summary": "ByteDance išlaikyta dalis, komercinė veikla ir licencijuotas algoritmas. Ką JAV sandoris iš tikrųjų pakeitė."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Jūsų srautas neturėtų būti Rusijos įtakos operacija.",
+      "summary": "Kodėl ByteWave riboja prieinamumą Rusijoje, ką geografinis blokavimas gali ir ko negali padaryti ir kodėl naujienų logotipas neįrodo vaizdo įrašo autentiškumo."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Starlink istorija Ukrainoje yra įspėjimas jūsų telefonui.",
+      "summary": "Starlink, Starshield ir pasitikėjimo palydoviniu mobiliuoju ryšiu problema. Ką Ukrainos apribojimai atskleidžia apie tai, kas valdo jūsų ryšį."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Mokėjimų tvarkytojas taip pat yra moderatorius.",
+      "summary": "itch.io suaugusiųjų turinio pašalinimas iš paieškos 2025 m. rodo, kaip mokėjimų apribojimai formuoja atrandamumą. Kas nutiko, kas grįžo ir kodėl kūrėjams reikia nepriklausomų kopijų."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Jūsų vaizdo montavimo įrankiui neturėtų reikėti Vašingtono leidimo.",
+      "summary": "Adobe paslaugų apribojimai Venesueloje 2019 m. rodo, kodėl kūrybos įrankiams reikia atsarginio veikimo be interneto. Kas nutiko, kas buvo atkurta ir ką kūrėjai gali kontroliuoti."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Europos technologinė priklausomybė yra visų problema.",
+      "summary": "Europos siekis tapti skaitmeniškai nepriklausoma kiekvienam kūrėjui kelia praktinį klausimą: kas valdo prieigą prie jūsų įrankių ir ar galite išeiti su savo darbais?"
     }
   }
 }

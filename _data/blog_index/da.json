@@ -34,7 +34,9 @@
     "feature-guide": "Funktionsvejledning",
     "new-feature": "Ny funktion",
     "technical": "Teknik",
-    "incident-tracker": "Hændelsesoversigt"
+    "incident-tracker": "Hændelsesoversigt",
+    "platform-ownership-opinion": "Platformsejerskab og holdning",
+    "platform-accountability-opinion": "Platformansvar og holdning"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 milliarder er langtfra nok.",
       "summary": "Vores syn på privatlivsdommen mod Meta i New Mexico, de særskilte sager om børns sikkerhed, og hvorfor ansvar skal række ud over en overskrift."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Endnu en kampagnekonto væk. Endnu en forklaring mangler.",
+      "summary": "Angie Nixons Instagram-konto rettet mod latinamerikanske vælgere forsvandt under et vælgermøde. Den kom tilbage. Det besvarer ikke spørgsmålene."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta suspenderede No Kings, da arrangørerne havde mest brug for kontoen.",
+      "summary": "Meta siger, at suspenderingen af No Kings på Instagram var en automatisk fejl. Den mistede adgang betyder stadig noget. ByteWaves alternativ til videoudgivelse og ytringsfrihed."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta bliver ved med at kalde det en teknisk fejl.",
+      "summary": "Lula, albanske demonstranter, annoncer for Musk-dokumentaren og No Kings. Fire begrænsninger, Metas forklaringer og de spørgsmål, der består."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "X's budskab om ytringsfrihed giver dig ikke kontrol over din konto.",
+      "summary": "X kan begrænse rækkevidde, kræve opslag fjernet og suspendere konti. Hvad platformens egne regler siger, og ByteWaves løfte om ytringsfrihed."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "TikToks USA-aftale fjernede ikke ByteDance.",
+      "summary": "ByteDances bevarede ejerandel, kommercielle drift og licenserede algoritme. Hvad USA-aftalen faktisk ændrede."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Dit feed bør ikke være en russisk påvirkningsoperation.",
+      "summary": "Derfor begrænser ByteWave tilgængeligheden i Rusland, hvad geoblokering kan og ikke kan gøre, og hvorfor et nyhedslogo ikke beviser, at en video er ægte."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Starlinks historik i Ukraine er en advarsel til din telefon.",
+      "summary": "Starlink, Starshield og tillidsproblemet bag mobilservice via satellit. Hvad begrænsningerne i Ukraine viser om, hvem der styrer din forbindelse."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Betalingsformidleren er også moderator.",
+      "summary": "itch.ios fjernelse af voksenindhold fra søgning i 2025 viser, hvordan betalingsbegrænsninger kan forme synlighed. Hvad skete der, hvad kom tilbage, og hvorfor har skabere brug for uafhængige kopier?"
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Din videoeditor bør ikke behøve Washingtons tilladelse.",
+      "summary": "Adobes tjenestebegrænsninger i Venezuela i 2019 viser, hvorfor kreative værktøjer har brug for en offline reserve. Hvad skete der, hvad blev genoprettet, og hvad kan skabere styre?"
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Europas teknologiafhængighed er alles problem.",
+      "summary": "Europas indsats for digital uafhængighed rejser et praktisk spørgsmål for enhver skaber: Hvem styrer adgangen til dine værktøjer, og kan du tage dit arbejde med dig?"
     }
   }
 }

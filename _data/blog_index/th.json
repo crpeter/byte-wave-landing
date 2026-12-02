@@ -34,7 +34,9 @@
     "feature-guide": "คู่มือฟีเจอร์",
     "new-feature": "ฟีเจอร์ใหม่",
     "technical": "เทคนิค",
-    "incident-tracker": "ติดตามเหตุการณ์"
+    "incident-tracker": "ติดตามเหตุการณ์",
+    "platform-ownership-opinion": "ความเป็นเจ้าของแพลตฟอร์มและความเห็น",
+    "platform-accountability-opinion": "ความรับผิดชอบของแพลตฟอร์มและความเห็น"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 พันล้านยังห่างไกลจากคำว่าเพียงพอ",
       "summary": "มุมมองของเราต่อคำพิพากษาต่อ Meta ในนิวเม็กซิโก คดีความปลอดภัยเด็กที่แยกต่างหาก และเหตุใดความรับผิดชอบจึงต้องมากกว่าพาดหัวข่าว"
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "บัญชีหาเสียงหายไปอีกบัญชี คำอธิบายที่ยังค้างอยู่อีกครั้ง",
+      "summary": "บัญชี Instagram ที่ Angie Nixon ใช้เข้าถึงชาวลาติโนหายไประหว่างการปราศรัย แล้วกลับมา แต่นั่นไม่ได้ตอบทุกคำถาม"
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta ระงับ No Kings ในเวลาที่ผู้จัดงานต้องการบัญชีมากที่สุด",
+      "summary": "Meta ระบุว่าการระงับ Instagram ของ No Kings เป็นความผิดพลาดของระบบอัตโนมัติ การเสียสิทธิ์เข้าถึงยังสำคัญ ทางเลือกของ ByteWave สำหรับเผยแพร่วิดีโอและเสรีภาพในการแสดงออก"
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta ยังคงเรียกมันว่าข้อผิดพลาดทางเทคนิค",
+      "summary": "Lula ผู้ประท้วงแอลเบเนีย โฆษณาสารคดี Musk และ No Kings ข้อจำกัดสี่กรณี คำอธิบายของ Meta และคำถามที่ยังเหลืออยู่"
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "คำโฆษณาเรื่องเสรีภาพในการพูดของ X ไม่ได้ให้อำนาจคุณควบคุมบัญชี",
+      "summary": "X จำกัดการเข้าถึง บังคับให้ลบโพสต์ และระงับบัญชีได้ กฎของ X เองระบุอะไร และคำมั่นของ ByteWave เรื่องเสรีภาพในการแสดงออก"
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "ข้อตกลง TikTok ในสหรัฐฯ ไม่ได้ตัด ByteDance ออก",
+      "summary": "หุ้นที่ ByteDance เก็บไว้ การดำเนินงานเชิงพาณิชย์ และอัลกอริทึมที่ให้ใช้ภายใต้ใบอนุญาต ข้อตกลงสหรัฐฯ เปลี่ยนอะไรจริง ๆ"
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "ฟีดของคุณไม่ควรเป็นปฏิบัติการสร้างอิทธิพลของรัสเซีย",
+      "summary": "เหตุใด ByteWave จำกัดการให้บริการในรัสเซีย การบล็อกตามภูมิศาสตร์ทำอะไรได้และไม่ได้ และเหตุใดโลโก้ข่าวไม่ใช่หลักฐานว่าวิดีโอเป็นของจริง"
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "ประวัติของ Starlink ในยูเครนคือคำเตือนสำหรับโทรศัพท์ของคุณ",
+      "summary": "Starlink, Starshield และปัญหาความไว้วางใจเบื้องหลังบริการมือถือผ่านดาวเทียม ข้อจำกัดในยูเครนเผยอะไรเกี่ยวกับผู้ควบคุมการเชื่อมต่อของคุณ"
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "ผู้ประมวลผลการชำระเงินก็เป็นผู้กลั่นกรองด้วย",
+      "summary": "การนำเนื้อหาผู้ใหญ่ของ itch.io ออกจากดัชนีในปี 2025 แสดงว่าข้อจำกัดการชำระเงินกำหนดการค้นพบได้อย่างไร เกิดอะไรขึ้น อะไรกลับมา และทำไมผู้สร้างต้องมีสำเนาอิสระ"
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "ตัวตัดต่อวิดีโอของคุณไม่ควรต้องขออนุญาตวอชิงตัน",
+      "summary": "ข้อจำกัดบริการ Adobe ในเวเนซุเอลาปี 2019 แสดงว่าทำไมเครื่องมือสร้างสรรค์ต้องมีทางสำรองออฟไลน์ เกิดอะไรขึ้น อะไรได้คืน และผู้สร้างควบคุมอะไรได้"
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "การพึ่งพาเทคโนโลยีของยุโรปเป็นปัญหาของทุกคน",
+      "summary": "ความพยายามของยุโรปเพื่ออิสระทางดิจิทัลตั้งคำถามที่ใช้ได้จริงสำหรับผู้สร้างทุกคน: ใครควบคุมสิทธิ์เข้าถึงเครื่องมือ และคุณออกไปพร้อมผลงานได้หรือไม่?"
     }
   }
 }

@@ -34,7 +34,9 @@
     "feature-guide": "Hướng dẫn tính năng",
     "new-feature": "Tính năng mới",
     "technical": "Kỹ thuật",
-    "incident-tracker": "Theo dõi sự cố"
+    "incident-tracker": "Theo dõi sự cố",
+    "platform-ownership-opinion": "Sở hữu nền tảng và quan điểm",
+    "platform-accountability-opinion": "Trách nhiệm của nền tảng và quan điểm"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "25 tỷ $ còn xa mới đủ.",
       "summary": "Góc nhìn của chúng tôi về phán quyết đối với Meta tại New Mexico, các vụ kiện riêng về an toàn trẻ em và lý do trách nhiệm giải trình phải vượt xa một dòng tít."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Thêm một tài khoản tranh cử biến mất. Thêm một lời giải thích còn thiếu.",
+      "summary": "Tài khoản Instagram tiếp cận cử tri Latino của Angie Nixon biến mất giữa một cuộc mít tinh rồi trở lại. Điều đó chưa giải đáp các câu hỏi."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta đình chỉ No Kings đúng lúc ban tổ chức cần tài khoản nhất.",
+      "summary": "Meta nói việc đình chỉ Instagram của No Kings là lỗi tự động. Mất quyền truy cập vẫn có ý nghĩa. Lựa chọn ByteWave để đăng video và tự do biểu đạt."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta liên tục gọi đó là lỗi kỹ thuật.",
+      "summary": "Lula, người biểu tình Albania, quảng cáo phim tài liệu về Musk và No Kings. Bốn hạn chế, lời giải thích của Meta và những câu hỏi còn lại."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Lời quảng bá về tự do ngôn luận của X không cho bạn quyền kiểm soát tài khoản.",
+      "summary": "X có thể hạn chế mức tiếp cận, yêu cầu gỡ bài và đình chỉ tài khoản. Quy định của chính X nói gì, cùng cam kết tự do biểu đạt của ByteWave."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Thỏa thuận TikTok tại Mỹ không loại ByteDance ra ngoài.",
+      "summary": "Cổ phần ByteDance giữ lại, hoạt động thương mại và thuật toán được cấp phép. Thỏa thuận tại Mỹ thực sự đã thay đổi điều gì."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Bảng tin của bạn không nên là một chiến dịch gây ảnh hưởng của Nga.",
+      "summary": "Vì sao ByteWave hạn chế cung cấp tại Nga, chặn theo địa lý có thể và không thể làm gì, và vì sao logo hãng tin không chứng minh video là xác thực."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Lịch sử của Starlink tại Ukraine là lời cảnh báo cho điện thoại của bạn.",
+      "summary": "Starlink, Starshield và vấn đề lòng tin đằng sau dịch vụ di động vệ tinh. Những hạn chế tại Ukraine cho thấy gì về người kiểm soát kết nối của bạn."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Đơn vị xử lý thanh toán cũng là bên kiểm duyệt.",
+      "summary": "Việc itch.io loại nội dung người lớn khỏi chỉ mục năm 2025 cho thấy hạn chế thanh toán có thể định hình khả năng khám phá. Chuyện đã xảy ra, nội dung đã trở lại và vì sao nhà sáng tạo cần bản sao độc lập."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Trình chỉnh sửa video của bạn không nên cần sự cho phép của Washington.",
+      "summary": "Các hạn chế dịch vụ Adobe tại Venezuela năm 2019 cho thấy vì sao công cụ sáng tạo cần phương án ngoại tuyến dự phòng. Chuyện đã xảy ra, những gì được khôi phục và điều nhà sáng tạo có thể kiểm soát."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Sự phụ thuộc công nghệ của châu Âu là vấn đề của mọi người.",
+      "summary": "Nỗ lực độc lập số của châu Âu đặt ra câu hỏi thực tế cho mọi nhà sáng tạo: Ai kiểm soát quyền truy cập công cụ của bạn, và bạn có thể rời đi cùng tác phẩm không?"
     }
   }
 }

@@ -34,7 +34,9 @@
     "feature-guide": "Udhëzues veçorish",
     "new-feature": "Veçori e re",
     "technical": "Teknike",
-    "incident-tracker": "Ndjekja e incidenteve"
+    "incident-tracker": "Ndjekja e incidenteve",
+    "platform-ownership-opinion": "Pronësia e platformave dhe opinion",
+    "platform-accountability-opinion": "Llogaridhënia e platformave dhe opinion"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "25 miliardë $ nuk mjaftojnë as për së afërmi.",
       "summary": "Mendimi ynë për vendimin kundër Meta-s në New Mexico për privatësinë, çështjet e veçanta për sigurinë e fëmijëve dhe pse llogaridhënia duhet të shkojë përtej një titulli."
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "Edhe një llogari fushate e zhdukur. Edhe një shpjegim që mungon.",
+      "summary": "Llogaria Instagram e Angie Nixon për komunikimin me votuesit latino u zhduk gjatë një tubimi. U rikthye. Kjo nuk i mbyll pyetjet."
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta pezulloi No Kings kur organizatorët kishin më shumë nevojë për të.",
+      "summary": "Meta thotë se pezullimi i Instagramit të No Kings ishte një gabim automatik. Humbja e aksesit ka ende rëndësi. Alternativa e ByteWave për publikimin e videove dhe shprehjen e lirë."
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta vazhdon ta quajë gabim teknik.",
+      "summary": "Lula, protestuesit shqiptarë, reklamat e dokumentarit për Musk dhe No Kings. Katër kufizime, shpjegimet e Meta-s dhe pyetjet që mbeten."
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "Premtimi i X për fjalën e lirë nuk të jep kontroll mbi llogarinë tënde.",
+      "summary": "X mund të kufizojë shtrirjen, të kërkojë heqjen e postimeve dhe të pezullojë llogari. Çfarë thonë rregullat e tij dhe angazhimi i ByteWave për shprehjen e lirë."
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "Marrëveshja amerikane e TikTok nuk e përjashtoi ByteDance.",
+      "summary": "Pjesa e ruajtur nga ByteDance, operacionet tregtare dhe algoritmi i licencuar. Çfarë ndryshoi realisht marrëveshja amerikane."
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "Rrjedha jote nuk duhet të jetë një operacion rus ndikimi.",
+      "summary": "Pse ByteWave kufizon disponueshmërinë në Rusi, çfarë mund dhe çfarë nuk mund të bëjë gjeobllokimi dhe pse një logo lajmesh nuk provon se një video është autentike."
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "Historiku i Starlink në Ukrainë është një paralajmërim për telefonin tënd.",
+      "summary": "Starlink, Starshield dhe problemi i besimit pas shërbimit celular satelitor. Çfarë zbulojnë kufizimet në Ukrainë për atë se kush e kontrollon lidhjen tënde."
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "Përpunuesi i pagesave është edhe moderator.",
+      "summary": "Heqja nga indeksi e përmbajtjes për të rritur në itch.io në 2025 tregon si kufizimet e pagesave mund të ndikojnë zbulimin. Çfarë ndodhi, çfarë u rikthye dhe pse krijuesit kanë nevojë për kopje të pavarura."
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "Redaktori yt i videove nuk duhet të ketë nevojë për lejen e Uashingtonit.",
+      "summary": "Kufizimet e shërbimeve të Adobe në Venezuelë në 2019 tregojnë pse mjetet krijuese kanë nevojë për një alternativë jashtë linje. Çfarë ndodhi, çfarë u rikthye dhe çfarë mund të kontrollojnë krijuesit."
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "Varësia teknologjike e Evropës është problemi i të gjithëve.",
+      "summary": "Përpjekja e Evropës për pavarësi digjitale ngre një pyetje praktike për çdo krijues: kush e kontrollon aksesin në mjetet e tua dhe a mund të largohesh bashkë me punën tënde?"
     }
   }
 }

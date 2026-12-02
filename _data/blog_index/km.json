@@ -34,7 +34,9 @@
     "feature-guide": "មគ្គុទ្ទេសក៍មុខងារ",
     "new-feature": "មុខងារថ្មី",
     "technical": "បច្ចេកទេស",
-    "incident-tracker": "ការតាមដានហេតុការណ៍"
+    "incident-tracker": "ការតាមដានហេតុការណ៍",
+    "platform-ownership-opinion": "ភាពជាម្ចាស់វេទិកា និងមតិ",
+    "platform-accountability-opinion": "ការទទួលខុសត្រូវរបស់វេទិកា និងមតិ"
   },
   "card_order": [
     {
@@ -245,6 +247,46 @@
     {
       "href": "/blog/meta-25-billion-privacy-judgment.html",
       "tag": "privacy-opinion"
+    },
+    {
+      "href": "/blog/meta-angie-nixon-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-no-kings-instagram-suspension.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/meta-technical-errors-political-accounts.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/x-free-speech-account-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/tiktok-us-deal-bytedance-china-ties.html",
+      "tag": "platform-ownership-opinion"
+    },
+    {
+      "href": "/blog/russia-geoblocking-disinformation.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/starlink-ukraine-cell-service-trust.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/payment-processors-itch-io-content-control.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/adobe-venezuela-creative-cloud-access.html",
+      "tag": "platform-control-opinion"
+    },
+    {
+      "href": "/blog/europe-digital-sovereignty-cloud-dependence.html",
+      "tag": "platform-control-opinion"
     }
   ],
   "cards": {
@@ -451,6 +493,46 @@
     "/blog/meta-25-billion-privacy-judgment.html": {
       "title": "$25 ពាន់លាន នៅឆ្ងាយពីភាពគ្រប់គ្រាន់។",
       "summary": "ទស្សនៈរបស់យើងចំពោះសាលក្រមលើ Meta នៅ New Mexico ករណីសុវត្ថិភាពកុមារដាច់ដោយឡែក និងហេតុអ្វីការទទួលខុសត្រូវត្រូវលើសពីចំណងជើងព័ត៌មាន។"
+    },
+    "/blog/meta-angie-nixon-instagram-suspension.html": {
+      "title": "គណនីយុទ្ធនាការមួយទៀតបាត់។ ការពន្យល់មួយទៀតនៅខ្វះ។",
+      "summary": "គណនី Instagram របស់ Angie Nixon សម្រាប់ទាក់ទងអ្នកបោះឆ្នោត Latino បានបាត់ក្នុងពេលជួបជុំ ហើយបានត្រឡប់មកវិញ។ នោះមិនទាន់ដោះស្រាយសំណួរទេ។"
+    },
+    "/blog/meta-no-kings-instagram-suspension.html": {
+      "title": "Meta បានផ្អាក No Kings នៅពេលអ្នករៀបចំត្រូវការវាបំផុត។",
+      "summary": "Meta និយាយថាការផ្អាក Instagram របស់ No Kings ជាកំហុសស្វ័យប្រវត្តិ។ ការបាត់សិទ្ធិចូលប្រើនៅតែសំខាន់។ ជម្រើស ByteWave សម្រាប់ផ្សព្វផ្សាយវីដេអូ និងសេរីភាពបញ្ចេញមតិ។"
+    },
+    "/blog/meta-technical-errors-political-accounts.html": {
+      "title": "Meta បន្តហៅវាថាកំហុសបច្ចេកទេស។",
+      "summary": "Lula អ្នកតវ៉ាអាល់បានី ពាណិជ្ជកម្មភាពយន្តឯកសារ Musk និង No Kings។ ការរឹតត្បិតបួន ការពន្យល់របស់ Meta និងសំណួរដែលនៅសល់។"
+    },
+    "/blog/x-free-speech-account-control.html": {
+      "title": "ការផ្សព្វផ្សាយសេរីភាពនិយាយរបស់ X មិនផ្ដល់ឱ្យអ្នកនូវការគ្រប់គ្រងគណនីទេ។",
+      "summary": "X អាចកំណត់ការឈានដល់អ្នកទស្សនា តម្រូវឱ្យដកប្រកាស និងផ្អាកគណនី។ អ្វីដែលច្បាប់របស់ X ផ្ទាល់និយាយ និងការប្ដេជ្ញាសេរីភាពបញ្ចេញមតិរបស់ ByteWave។"
+    },
+    "/blog/tiktok-us-deal-bytedance-china-ties.html": {
+      "title": "កិច្ចព្រមព្រៀង TikTok នៅអាមេរិកមិនបានដក ByteDance ចេញទេ។",
+      "summary": "ភាគហ៊ុនដែល ByteDance រក្សាទុក ប្រតិបត្តិការពាណិជ្ជកម្ម និងអាល់ហ្គរីធម៍មានអាជ្ញាបណ្ណ។ អ្វីដែលកិច្ចព្រមព្រៀងអាមេរិកពិតជាបានផ្លាស់ប្តូរ។"
+    },
+    "/blog/russia-geoblocking-disinformation.html": {
+      "title": "ផ្ទាំងព័ត៌មានរបស់អ្នកមិនគួរជាប្រតិបត្តិការឥទ្ធិពលរុស្ស៊ីទេ។",
+      "summary": "ហេតុអ្វី ByteWave រឹតត្បិតភាពអាចប្រើបាននៅរុស្ស៊ី អ្វីដែលការរារាំងតាមភូមិសាស្ត្រអាច និងមិនអាចធ្វើបាន និងហេតុអ្វីស្លាកសញ្ញាសារព័ត៌មានមិនបញ្ជាក់ថាវីដេអូពិតប្រាកដ។"
+    },
+    "/blog/starlink-ukraine-cell-service-trust.html": {
+      "title": "ប្រវត្តិរបស់ Starlink នៅអ៊ុយក្រែនជាការព្រមានសម្រាប់ទូរស័ព្ទរបស់អ្នក។",
+      "summary": "Starlink, Starshield និងបញ្ហាទំនុកចិត្តនៅពីក្រោយសេវាទូរស័ព្ទចល័តតាមផ្កាយរណប។ អ្វីដែលការរឹតត្បិតនៅអ៊ុយក្រែនបង្ហាញអំពីអ្នកគ្រប់គ្រងការតភ្ជាប់របស់អ្នក។"
+    },
+    "/blog/payment-processors-itch-io-content-control.html": {
+      "title": "អ្នកដំណើរការទូទាត់ក៏ជាអ្នកគ្រប់គ្រងមាតិកាដែរ។",
+      "summary": "ការដកមាតិកាមនុស្សពេញវ័យរបស់ itch.io ចេញពីបញ្ជីស្វែងរកក្នុងឆ្នាំ 2025 បង្ហាញរបៀបដែលការរឹតត្បិតទូទាត់អាចកំណត់ការរកឃើញ។ អ្វីបានកើតឡើង អ្វីបានត្រឡប់ និងហេតុអ្វីអ្នកបង្កើតត្រូវការច្បាប់ចម្លងឯករាជ្យ។"
+    },
+    "/blog/adobe-venezuela-creative-cloud-access.html": {
+      "title": "ឧបករណ៍កាត់តវីដេអូរបស់អ្នកមិនគួរត្រូវការការអនុញ្ញាតពីវ៉ាស៊ីនតោនទេ។",
+      "summary": "ការរឹតត្បិតសេវារបស់ Adobe នៅវ៉េណេស៊ុយអេឡាក្នុងឆ្នាំ 2019 បង្ហាញហេតុអ្វីឧបករណ៍ច្នៃប្រឌិតត្រូវការជម្រើសបម្រុងគ្មានអ៊ីនធឺណិត។ អ្វីបានកើតឡើង អ្វីបានស្ដារវិញ និងអ្វីដែលអ្នកបង្កើតអាចគ្រប់គ្រង។"
+    },
+    "/blog/europe-digital-sovereignty-cloud-dependence.html": {
+      "title": "ការពឹងផ្អែកបច្ចេកវិទ្យារបស់អឺរ៉ុបជាបញ្ហារបស់មនុស្សគ្រប់គ្នា។",
+      "summary": "ការជំរុញឯករាជ្យឌីជីថលរបស់អឺរ៉ុបបង្កើតសំណួរជាក់ស្ដែងសម្រាប់អ្នកបង្កើតគ្រប់រូប៖ អ្នកណាគ្រប់គ្រងសិទ្ធិប្រើឧបករណ៍របស់អ្នក ហើយអ្នកអាចចាកចេញជាមួយស្នាដៃបានទេ?"
     }
   }
 }
