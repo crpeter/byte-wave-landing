@@ -14,7 +14,7 @@
   "make": "Lav et layout",
   "step1": "Åbn Layout fra ByteWave.",
   "step2": "Vælg en opstilling, og tilføj dine fotos og videoer.",
-  "step3": "Tilpas kompositionen, se den, og eksporter.",
+  "step3": "Tilpas kompositionen, gennemse forhåndsvisningen, og eksporter.",
   "pricing": "Gratis på iPhone, iPad og Mac med Apple Silicon. Redigeringen foregår lokalt på din enhed. Intet abonnement eller ByteWave-vandmærke ved eksport.",
   "date": "23. november 2026",
   "publisher": "Udgivet af ByteWave, som laver appen, der omtales her.",
@@ -31,7 +31,7 @@
   "stickers": "Tilføj bevægelige stickers",
   "videoTitles": [
     "Bikage",
-    "Kystgitter til strand",
+    "Fra kystgitter til strand",
     "Forvrænget solnedgang",
     "Solnedgangssekskanter · Stående",
     "Solnedgangssekskanter · Liggende"
@@ -45,7 +45,7 @@
   ],
   "schemaNames": [
     "Bikagelayout i ByteWave",
-    "Kystgitter til strand",
+    "Fra kystgitter til strand",
     "Forvrænget solnedgang",
     "Solnedgangssekskanter (stående)",
     "Solnedgangssekskanter (liggende)"

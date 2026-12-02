@@ -1,10 +1,10 @@
 {
   "title": "Tạo video ghép miễn phí cho iPhone, iPad và Mac",
-  "lead": "Xếp lớp video. Kết hợp ảnh và clip. Tạo bố cục lưới hoặc tổ ong với ByteWave, miễn phí trên iPhone, iPad và Mac dùng Apple Silicon.",
+  "lead": "Xếp video theo chiều dọc. Kết hợp ảnh và clip. Tạo bố cục lưới hoặc tổ ong với ByteWave, miễn phí trên iPhone, iPad và Mac dùng Apple Silicon.",
   "orientations": "Một bố cục, hai hướng",
   "honeyText": "Bảy ô lục giác hiển thị mặt trăng, một chú chó và cánh đồng đầy nắng.",
   "seasideText": "Sáu clip bên biển cùng xuất hiện trong một khung hình, rồi bản dựng chuyển sang chú chó chơi trên bãi biển.",
-  "warpedText": "Cảnh hoàng hôn trên biển được uốn thành các dải cong đối xứng.",
+  "warpedText": "Cảnh hoàng hôn trên biển được uốn thành các dải cong với hình ảnh phản chiếu như trong gương.",
   "hexText": "Hoàng hôn trên biển và sóng được xếp trong bốn ô lục giác trên nền hoàng hôn toàn khung hình trong ByteWave.",
   "features": "Hơn cả ghép ảnh",
   "feature1": "Kết hợp ảnh và video trong cùng bố cục.",
@@ -18,8 +18,8 @@
   "pricing": "Miễn phí trên iPhone, iPad và Mac dùng Apple Silicon. Chỉnh sửa ngay trên thiết bị. Không thuê bao hay hình mờ ByteWave khi xuất.",
   "date": "23 tháng 11, 2026",
   "publisher": "Được xuất bản bởi ByteWave, đơn vị tạo ứng dụng được nói đến ở đây.",
-  "description": "Tạo video ghép với ByteWave. Xếp clip, kết hợp ảnh và video, tạo bố cục lưới hoặc tổ ong. Miễn phí, không thuê bao hay hình mờ khi xuất.",
-  "socialAlt": "Ảnh và video. Cùng một bố cục. Xếp clip, tạo lưới và thử hình dạng mới.",
+  "description": "Tạo video ghép với ByteWave. Xếp clip theo chiều dọc, kết hợp ảnh và video, tạo bố cục lưới hoặc tổ ong. Miễn phí, không thuê bao hay hình mờ khi xuất.",
+  "socialAlt": "Ảnh và video. Cùng một bố cục. Xếp clip theo chiều dọc, tạo lưới và thử hình dạng mới.",
   "updated": "Cập nhật",
   "related": "Hướng dẫn liên quan",
   "open": "Mở video",
@@ -53,7 +53,7 @@
   "videoDescriptions": [
     "Bảy ô lục giác hiển thị mặt trăng, một chú chó và cánh đồng đầy nắng.",
     "Bố cục ven biển sáu ô rồi chuyển sang cảnh toàn khung hình một chú chó chơi trên bãi biển.",
-    "Cảnh hoàng hôn trên biển được uốn thành các dải cong đối xứng bằng Layout của ByteWave.",
+    "Cảnh hoàng hôn trên biển được uốn thành các dải cong với hình ảnh phản chiếu như trong gương bằng Layout của ByteWave.",
     "Hoàng hôn trên biển và sóng được xếp trong bốn ô lục giác trên nền hoàng hôn toàn khung hình trong ByteWave.",
     "Bốn ô lục giác cảnh hoàng hôn và sóng biển ở giữa nền hoàng hôn màu cam và biển rộng."
   ],

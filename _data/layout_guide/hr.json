@@ -3,7 +3,7 @@
   "lead": "Složi videozapise. Spoji fotografije i klipove. Napravi mreže ili raspored u obliku saća uz ByteWave, besplatno na iPhoneu, iPadu i Macu s Apple Silicon čipom.",
   "orientations": "Jedan raspored, dvije orijentacije",
   "honeyText": "Sedam šesterokutnih polja s mjesecom, psom i osunčanim poljem.",
-  "seasideText": "Šest morskih klipova dijeli jedan kadar, a zatim montaža prelazi na psa koji se igra na plaži.",
+  "seasideText": "Šest klipova s obale dijeli jedan kadar, a zatim montaža prelazi na psa koji se igra na plaži.",
   "warpedText": "Snimka zalaska sunca nad oceanom savijena u zakrivljene, zrcalne trake.",
   "hexText": "Zalasci sunca nad oceanom i valovi raspoređeni u četiri šesterokutna panela preko pozadine zalaska sunca koja ispunjava kadar u ByteWaveu.",
   "features": "Više od foto kolaža",
@@ -31,28 +31,28 @@
   "stickers": "Dodaj pokretne naljepnice",
   "videoTitles": [
     "Saće",
-    "Morska mreža do plaže",
+    "Od mrežnog prikaza obale do plaže",
     "Izobličeni zalazak sunca",
     "Šesterokuti zalaska sunca · Uspravno",
     "Šesterokuti zalaska sunca · Vodoravno"
   ],
   "videoAlt": [
     "Video rasporeda u obliku saća",
-    "Morski raspored sa šest panela, zatim pas na plaži",
+    "Mrežni raspored sa šest snimki obale, zatim pas na plaži",
     "Video rasporeda s izobličenim zalaskom sunca",
     "Uspravni video rasporeda šesterokuta zalaska sunca",
     "Vodoravni video rasporeda šesterokuta zalaska sunca"
   ],
   "schemaNames": [
     "Raspored u obliku saća u ByteWaveu",
-    "Morska mreža do plaže",
+    "Od mrežnog prikaza obale do plaže",
     "Izobličeni zalazak sunca",
     "Šesterokuti zalaska sunca (uspravno)",
     "Šesterokuti zalaska sunca (vodoravno)"
   ],
   "videoDescriptions": [
     "Sedam šesterokutnih polja s mjesecom, psom i osunčanim poljem.",
-    "Morski raspored sa šest panela, nakon kojeg slijedi klip psa koji se igra na plaži preko cijelog kadra.",
+    "Mrežni raspored sa šest snimki obale, nakon kojeg slijedi klip psa koji se igra na plaži preko cijelog kadra.",
     "Snimka zalaska sunca nad oceanom savijena u zakrivljene, zrcalne trake pomoću Layouta iz ByteWavea.",
     "Zalasci sunca nad oceanom i valovi raspoređeni u četiri šesterokutna panela preko pozadine zalaska sunca koja ispunjava kadar u ByteWaveu.",
     "Četiri šesterokutna panela sa zalascima sunca nad oceanom i valovima, centrirana preko široke pozadine narančastog zalaska sunca i oceana."
