@@ -44,7 +44,7 @@ home:
     logo_alt: 'ByteWave-logo'
   schema:
     description: 'Gratis video-editor voor iPhone, iPad en Mac. Lokale bewerking, meerdere audiosporen en Metal-effecten. Zonder watermerk of abonnement; online delen is optioneel.'
-    features: 'Eigen Metal-shadereditor, resolutieverbetering, bewegingsonscherpte, temporele ruisonderdrukking, communityfilters, onbeperkte audiosporen, verwerking op het apparaat, C2PA Content Credentials, ondertekende AI-verklaringen, cryptografische videoherkomst'
+    features: "Eigen Metal-shadereditor, resolutieverbetering, bewegingsonscherpte, temporele ruisonderdrukking, communityfilters, onbeperkte audiosporen, verwerking op het apparaat, lezen van ondersteunde C2PA Content Credentials, controle van ondertekende verklaringen over AI-generatie, cryptografische videoherkomst"
   hero:
     tag: 'ByteWave · Gratis video-editor'
     opening: 'Maak iets'
@@ -80,7 +80,7 @@ home:
     check_desc: 'ByteWave leest ondersteunde C2PA Content Credentials, waaronder ondertekende labels voor AI-gegenereerde inhoud. De controle gebeurt op je apparaat.'
     how: 'Zo controleer je een bestand →'
     signed: 'Je exports zijn ondertekend.'
-    signed_desc: 'Elke export naar Foto''s krijgt een digitaal ondertekend ByteWave-herkomststempel. Het helpt de herkomst en veranderingen na ondertekening te controleren.'
+    signed_desc: "Elke export naar Foto's krijgt een digitaal ondertekend ByteWave-herkomststempel. Het helpt te controleren of het bestand uit ByteWave komt en of het sinds de ondertekening is gewijzigd."
     signed_link: 'Hoe ondertekende exports werken →'
     caveat: 'Geen herkomstgegevens? Dat bewijst niet of iets echt of nep is. Een handtekening bewijst niet dat een scène heeft plaatsgevonden.'
     newsrooms: 'Beelden controleren voor een nieuwsverhaal? Begin hier →'
@@ -97,7 +97,7 @@ home:
     intro: 'Begin met momenten die je zelf vastlegde. Knip clips, bewerk het geluid en kies je effecten. ByteWave monteert en verwerkt lokaal op een geschikt Apple-apparaat.'
     local: 'ByteWave verwerkt je montage lokaal op je Apple-apparaat.'
     sharing: 'Voor lokale bewerking heb je geen account nodig. Je video''s worden alleen geüpload als je ze zelf via een online functie deelt of publiceert.'
-    stamp: 'Elke export naar Foto''s krijgt cryptografisch ondertekende ByteWave-herkomstgegevens om oorsprong en wijzigingen te helpen controleren. Een handtekening bewijst niet dat een afgebeelde gebeurtenis echt plaatsvond.'
+    stamp: "Elke export naar Foto's wordt cryptografisch ondertekend met ByteWave-herkomstgegevens. Dat helpt te controleren of het bestand uit ByteWave komt en of het sinds de ondertekening is gewijzigd. Een handtekening bewijst niet dat een afgebeelde gebeurtenis echt plaatsvond."
     stamp_link: 'Wat ondertekende exports aantonen.'
     guide: 'Video''s bewerken zonder ze te uploaden'
   creative:
@@ -169,7 +169,7 @@ home:
     - title: 'C2PA-controles en videoherkomst'
       body: 'Controleer ondersteunde Content Credentials in foto''s en video''s, inclusief AI-labels. Elke export naar Foto''s krijgt ook een ByteWave-stempel om latere wijzigingen te herkennen.'
     - title: 'Slowmotion en bewegingsonscherpte'
-      body: 'Maak slowmotion vloeiender met framerateconversie. Bewegingsonscherpte en temporele ruisonderdrukking worden ook lokaal verwerkt.'
+      body: "Maak slowmotion vloeiender met framerateconversie (FRC). Bewegingsonscherpte en temporele ruisonderdrukking worden ook lokaal op je apparaat verwerkt voordat je het voorbeeld bekijkt."
     - title: 'AI-opschaling'
       body: 'Verhoog de resolutie op je apparaat. Geen cloudverwerking en geen wachtrij op een server.'
     - title: 'Onbeperkte audiosporen'
@@ -177,7 +177,7 @@ home:
     - title: 'Tekst-naar-spraak'
       body: 'Maak gesproken tekst of genereer ondertitels op je apparaat. Optionele automatische tags bij gedeelde video''s vereisen een account en toestemming.'
     - title: 'Teksteffecten'
-      body: 'Glitters, glitch, neon en meer. Geanimeerde tekst zonder extra motion-graphicsproject.'
+      body: "Glitters, glitch, neon en meer. Geanimeerde tekst zonder dat je ervaring met motion graphics nodig hebt."
     - title: 'Onderwerp isoleren'
       body: 'Scheid onderwerp en achtergrond en geef ze elk een ander filter. Achtergrond onscherp en onderwerp scherp met één tik.'
     - title: 'Eigen filters met broncode'

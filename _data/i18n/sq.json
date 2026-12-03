@@ -113,13 +113,13 @@
       "guide": "Si të redaktosh pa ngarkuar xhirimet në internet"
     },
     "creative": {
-      "title": "Je lodhur nga videot me AI që pushtojnë furnizimin tënd?",
+      "title": "Je lodhur nga videot me AI që pushtojnë rrjedhën tënde të postimeve?",
       "intro": "Nëse Facebook apo TikTok duken të mbushur me klipe të gjeneruara, ose veçoritë AI të CapCut nuk janë ato me të cilat dëshiron të redaktosh, mund të nisësh me xhirimet e tua.",
       "choice": "Regjistrimet e tua, montazhet e tua, zgjedhja jote për t'i ndarë.",
-      "tools": "ByteWave të jep mjete për të punuar me atë që ke xhiruar: titra të animuar, filtra të personalizuar, lëvizje të ngadalësuar dhe audio me shtresa. Veçori ndihmëse si rritja e rezolucionit janë të disponueshme; nuk duhet të gjenerosh një skenë nga një udhëzim tekstual për të redaktuar një video.",
-      "feed": "Shfleto në mënyrë anonime furnizimin publik të ByteWave, me personalizim sipas dëshirës të llogaritur në pajisjen tënde dhe pa histori shikimi në server.",
-      "feed_link": "Shiko si funksionon furnizimi.",
-      "facebook": "Si të pakësosh videot me AI në furnizimin tënd në Facebook",
+      "tools": "ByteWave të jep mjete për të punuar me atë që ke xhiruar: titra të animuar, filtra të personalizuar, lëvizje të ngadalësuar dhe audio me shtresa. Veçori ndihmëse si rritja e rezolucionit janë të disponueshme; nuk është e nevojshme të gjenerosh një skenë nga një udhëzim tekstual për të redaktuar një video.",
+      "feed": "Shfleto në mënyrë anonime rrjedhën publike të postimeve në ByteWave, me personalizim sipas dëshirës të llogaritur në pajisjen tënde dhe pa histori shikimi në server.",
+      "feed_link": "Shiko si funksionon rrjedha e postimeve.",
+      "facebook": "Si të pakësosh videot me AI në rrjedhën tënde të postimeve në Facebook",
       "tiktok": "Si të shohësh më pak përmbajtje AI në TikTok",
       "real": "Përmbajtja e dobët AI, xhirimet reale dhe rimarrja e kontrollit krijues",
       "capcut": "Një alternativë falas e CapCut për redaktimin e xhirimeve të tua",

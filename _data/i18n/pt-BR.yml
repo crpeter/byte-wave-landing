@@ -80,7 +80,7 @@ home:
     check_desc: 'O ByteWave lê credenciais de conteúdo C2PA compatíveis, incluindo identificações assinadas de conteúdo gerado por IA. A verificação é feita no dispositivo.'
     how: 'Como verificar um arquivo →'
     signed: 'As exportações são assinadas.'
-    signed_desc: 'Cada vídeo salvo no app Fotos recebe um selo de procedência ByteWave com assinatura digital. Ele ajuda a verificar a origem do arquivo e se houve alterações após a assinatura.'
+    signed_desc: "Cada exportação para o app Fotos recebe um selo de procedência ByteWave com assinatura digital. Ele ajuda a verificar que o arquivo veio do ByteWave e se foi alterado desde a assinatura."
     signed_link: 'Como funcionam as exportações assinadas →'
     caveat: 'Sem credenciais? Isso não prova que um conteúdo seja real ou falso. Uma assinatura não prova que uma cena tenha acontecido.'
     newsrooms: 'Vai verificar um vídeo para uma reportagem? Comece aqui →'
@@ -97,7 +97,7 @@ home:
     intro: 'Comece com os momentos que você gravou. Corte clipes, ajuste o som e escolha os efeitos. O ByteWave edita e processa vídeos no seu dispositivo Apple compatível.'
     local: 'A edição acontece localmente no seu dispositivo Apple.'
     sharing: 'Você não precisa criar uma conta para editar no dispositivo. Seus vídeos só são enviados se você escolher publicá-los ou compartilhá-los usando uma função on-line.'
-    stamp: 'Cada exportação para Fotos é assinada criptograficamente com dados de proveniência ByteWave, para ajudar a verificar sua origem e possíveis alterações. A assinatura não prova que uma cena realmente aconteceu.'
+    stamp: "Cada exportação para Fotos é assinada criptograficamente com dados de proveniência ByteWave, para ajudar a verificar que o arquivo veio do ByteWave e se foi alterado desde a assinatura. A assinatura não prova que uma cena realmente aconteceu."
     stamp_link: 'O que comprovam as exportações assinadas.'
     guide: 'Editar vídeos sem enviar as gravações'
   creative:
@@ -111,7 +111,7 @@ home:
     tiktok: 'Ver menos conteúdo de IA no TikTok'
     real: 'Vídeos de IA, imagens reais e liberdade criativa'
     capcut: 'Uma alternativa gratuita ao CapCut para editar suas gravações'
-    gallery: 'Ver vídeos feitos com o ByteWave'
+    gallery: "Veja vídeos feitos com o ByteWave"
     or: 'ou'
     tutorial: 'experimente o tutorial de desfoque de movimento.'
     download: 'Edite suas gravações gratuitamente'
@@ -167,17 +167,17 @@ home:
     title: 'O que está incluído'
     items:
     - title: 'Verificação C2PA e proveniência'
-      body: 'Verifique as credenciais de conteúdo compatíveis em fotos e vídeos, incluindo identificações de geração por IA. Cada exportação para Fotos recebe um selo ByteWave para detectar alterações.'
+      body: "Verifique as credenciais de conteúdo compatíveis em fotos e vídeos, incluindo identificações de geração por IA. Cada exportação para Fotos recebe um selo ByteWave para ajudar a detectar alterações posteriores."
     - title: 'Câmera lenta e desfoque de movimento'
-      body: 'Deixe a câmera lenta mais fluida com a conversão de taxa de quadros. O desfoque de movimento e a redução de ruído também são processados no dispositivo.'
+      body: "Deixe a câmera lenta mais fluida com a conversão de taxa de quadros (FRC). O desfoque de movimento e a redução temporal do ruído também são processados no dispositivo antes da prévia."
     - title: 'Aumento da resolução por IA'
       body: 'Aumente a resolução no dispositivo. Sem processamento na nuvem nem espera por servidores.'
     - title: 'Trilhas de áudio ilimitadas'
       body: 'Sobreponha quantos clipes de áudio quiser na linha do tempo. Efeitos sonoros incluídos, sem limite de trilhas.'
     - title: 'Texto para voz'
-      body: 'Transforme texto em voz ou gere legendas no dispositivo. A identificação automática opcional de vídeos compartilhados exige conta e consentimento.'
+      body: "Transforme texto em voz ou gere legendas no dispositivo. A adição automática e opcional de etiquetas ajuda outras pessoas a descobrir os vídeos compartilhados e exige uma conta e consentimento explícito."
     - title: 'Efeitos de texto'
-      body: 'Brilhos, glitch, neon e muito mais. Texto animado sem precisar criar gráficos em movimento complexos.'
+      body: "Brilhos, glitch, neon e muito mais. Texto animado sem precisar de experiência em animação gráfica."
     - title: 'Isolamento do sujeito'
       body: 'Separe o sujeito do fundo e aplique filtros distintos. Desfoque o fundo e mantenha o sujeito nítido com um toque.'
     - title: 'Filtros personalizados com código-fonte'

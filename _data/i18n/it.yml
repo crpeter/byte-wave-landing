@@ -80,7 +80,7 @@ home:
     check_desc: 'ByteWave legge le credenziali C2PA supportate, comprese le etichette firmate che indicano contenuti generati dall''IA. La verifica avviene sul dispositivo.'
     how: 'Come verificare un file →'
     signed: 'Le esportazioni sono firmate.'
-    signed_desc: 'Ogni video salvato in Foto riceve un timbro di provenienza ByteWave con firma digitale. Aiuta a verificare l''origine e eventuali modifiche dopo la firma.'
+    signed_desc: "Ogni esportazione in Foto riceve un timbro di provenienza ByteWave con firma digitale. Aiuta a verificare che il file provenga da ByteWave e se sia stato modificato dopo la firma."
     signed_link: 'Come funzionano le esportazioni firmate →'
     caveat: 'Non ci sono credenziali? Questo non dimostra che il contenuto sia vero o falso. Una firma non prova che una scena sia realmente avvenuta.'
     newsrooms: 'Devi verificare un filmato per una notizia? Inizia qui →'
@@ -97,7 +97,7 @@ home:
     intro: 'Parti dai momenti che hai registrato. Taglia i clip, regola l''audio e scegli gli effetti. ByteWave monta ed elabora il video sul tuo dispositivo Apple compatibile.'
     local: 'ByteWave elabora il montaggio localmente sul tuo dispositivo Apple.'
     sharing: 'Non serve un account per montare in locale. I video vengono caricati solo quando scegli esplicitamente di pubblicarli o condividerli tramite una funzione online.'
-    stamp: 'Ogni esportazione in Foto è firmata crittograficamente con i dati di provenienza ByteWave per aiutare a verificare origine e modifiche. La firma non dimostra che la scena mostrata sia realmente accaduta.'
+    stamp: "Ogni esportazione in Foto è firmata crittograficamente con i dati di provenienza ByteWave per aiutare a verificare che il file provenga da ByteWave e se sia stato modificato dopo la firma. La firma non dimostra che la scena mostrata sia realmente accaduta."
     stamp_link: 'Cosa dimostrano le esportazioni firmate.'
     guide: 'Come montare senza caricare i tuoi filmati'
   creative:
@@ -169,7 +169,7 @@ home:
     - title: 'Verifica C2PA e provenienza video'
       body: 'Verifica le Content Credentials supportate in foto e video, comprese le etichette di generazione IA. Ogni salvataggio in Foto riceve inoltre un timbro ByteWave per rilevare modifiche successive.'
     - title: 'Rallentatore e sfocatura movimento'
-      body: 'Rendi più fluido il rallentatore con la conversione del frame rate. Anche la sfocatura movimento e la riduzione del rumore temporale sono elaborate sul dispositivo.'
+      body: "Rendi più fluido il rallentatore con la conversione del frame rate (FRC). Anche la sfocatura movimento e la riduzione del rumore temporale sono elaborate sul dispositivo prima dell’anteprima."
     - title: 'Aumento risoluzione con IA'
       body: 'Aumenta la risoluzione sul dispositivo, senza cloud e senza attendere un server.'
     - title: 'Tracce audio illimitate'
@@ -177,7 +177,7 @@ home:
     - title: 'Sintesi vocale'
       body: 'Trasforma testo in voce o genera sottotitoli sul dispositivo. L''etichettatura automatica facoltativa dei video condivisi richiede account e consenso.'
     - title: 'Effetti di testo'
-      body: 'Scintille, glitch, neon e altro. Testo animato senza creare grafiche in movimento complesse.'
+      body: "Scintille, glitch, neon e altro. Testo animato senza bisogno di esperienza nella grafica animata."
     - title: 'Isolamento del soggetto'
       body: 'Separa i soggetti dagli sfondi e applica filtri diversi. Sfoca lo sfondo mantenendo il soggetto nitido con un tocco.'
     - title: 'Filtri personalizzati con codice'

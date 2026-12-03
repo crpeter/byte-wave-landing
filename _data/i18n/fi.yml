@@ -44,7 +44,7 @@ home:
     logo_alt: 'ByteWave-logo'
   schema:
     description: 'Maksuton videoeditori iPhonelle, iPadille ja Macille. Paikallinen käsittely, useita ääniraitoja ja Metal-tehosteita. Ei vesileimoja tai tilauksia, verkkojako vapaaehtoista.'
-    features: 'Mukautettu Metal-varjostineditori, tarkkuuden parannus, liike-epäterävyys, ajallinen kohinanpoisto, yhteisösuodattimet, rajattomat ääniraidat, käsittely laitteella, C2PA Content Credentials, allekirjoitetut tekoälymerkinnät, kryptografinen videon alkuperätieto'
+    features: "Mukautettu Metal-varjostineditori, tarkkuuden parannus superresoluutiolla, liike-epäterävyys, ajallinen kohinanpoisto, yhteisösuodattimet, rajattomat ääniraidat, käsittely laitteella, C2PA Content Credentials -tietojen lukeminen, varmennetut ilmoitukset tekoälyllä luodusta sisällöstä, kryptografinen videon alkuperätieto"
   hero:
     tag: 'ByteWave · Maksuton videoeditori'
     opening: 'Luo jotain'
@@ -80,7 +80,7 @@ home:
     check_desc: 'ByteWave lukee tuettuja C2PA Content Credentials -alkuperätietoja, myös allekirjoitettuja tekoälymerkintöjä. Tarkistus tehdään laitteellasi.'
     how: 'Näin tarkistat tiedoston →'
     signed: 'Viemäsi videot allekirjoitetaan.'
-    signed_desc: 'Jokainen Kuvat-sovellukseen tallennettu vienti saa ByteWaven digitaalisesti allekirjoitetun alkuperäleiman. Se auttaa tunnistamaan alkuperän ja myöhemmät muutokset.'
+    signed_desc: "Jokainen Kuvat-sovellukseen tallennettu vienti saa ByteWaven digitaalisesti allekirjoitetun alkuperäleiman. Se auttaa osoittamaan, että tiedosto on peräisin ByteWavesta, ja selvittämään, onko sitä muutettu allekirjoittamisen jälkeen."
     signed_link: 'Miten allekirjoitetut viennit toimivat →'
     caveat: 'Puuttuuko alkuperätieto? Se ei todista aitoutta eikä väärennöstä. Allekirjoitus ei todista, että tapahtuma olisi oikeasti sattunut.'
     newsrooms: 'Tarkistatko materiaalia uutisiin? Aloita tästä →'
@@ -97,7 +97,7 @@ home:
     intro: 'Aloita itse kuvaamistasi hetkistä. Leikkaa klippejä, muokkaa ääntä ja valitse tehosteet. ByteWave käsittelee videot paikallisesti yhteensopivalla Apple-laitteella.'
     local: 'ByteWave muokkaa videot paikallisesti Apple-laitteellasi.'
     sharing: 'Paikalliseen muokkaukseen ei tarvita tiliä. Videot lähetetään verkkoon vain, jos erikseen valitset julkaisun tai jakamisen verkkotoiminnolla.'
-    stamp: 'Jokainen Kuvat-vienti allekirjoitetaan kryptografisesti ByteWaven alkuperätiedoilla. Niiden avulla voidaan tarkistaa alkuperä ja myöhemmät muutokset. Allekirjoitus ei todista videon tapahtumia todeksi.'
+    stamp: "Jokainen Kuvat-vienti allekirjoitetaan kryptografisesti ByteWaven alkuperätiedoilla. Niiden avulla voidaan tarkistaa tiedoston ByteWave-alkuperä ja se, onko sitä muutettu allekirjoittamisen jälkeen. Allekirjoitus ei todista videon tapahtumia todeksi."
     stamp_link: 'Mitä allekirjoitettu vienti todistaa.'
     guide: 'Muokkaa lataamatta videoitasi palvelimelle'
   creative:
@@ -169,7 +169,7 @@ home:
     - title: 'C2PA-tarkistukset ja videon alkuperä'
       body: 'Tarkista kuvien ja videoiden tuetut Content Credentials -tiedot ja tekoälymerkinnät. Jokainen Kuvat-vienti saa myös ByteWave-leiman myöhempien muutosten havaitsemiseen.'
     - title: 'Hidastus ja liike-epäterävyys'
-      body: 'Tee hidastuksesta sulavampaa ruutunopeuden muunnoksella. Liike-epäterävyys ja ajallinen kohinanpoisto käsitellään myös laitteella.'
+      body: "Tee hidastuksesta sulavampaa ruutunopeuden muunnoksella (FRC). Liike-epäterävyys ja ajallinen kohinanpoisto käsitellään myös paikallisesti laitteellasi ennen esikatselua."
     - title: 'Tekoälypohjainen tarkkuuden parannus'
       body: 'Paranna tarkkuutta omalla laitteella. Ei pilvikäsittelyä tai palvelinjonoa.'
     - title: 'Rajattomat ääniraidat'
@@ -177,7 +177,7 @@ home:
     - title: 'Tekstistä puheeksi'
       body: 'Muunna teksti puheeksi tai luo tekstityksiä laitteella. Jaettujen videoiden valinnaiset automaattiset tunnisteet vaativat tilin ja suostumuksen.'
     - title: 'Tekstitehosteet'
-      body: 'Kipinät, glitch, neon ja muuta. Animoi teksti ilman erillisiä liikegrafiikoita.'
+      body: "Kipinät, glitch, neon ja muuta. Animoitu teksti ei vaadi kokemusta liikegrafiikasta."
     - title: 'Kohteen erottelu'
       body: 'Erottele kohde taustasta ja käytä eri suodattimia. Sumennettu tausta ja terävä kohde yhdellä napautuksella.'
     - title: 'Omat suodattimet lähdekoodilla'

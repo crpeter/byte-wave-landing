@@ -50,7 +50,7 @@
     },
     "schema": {
       "description": "Kihariri cha video cha bure kwa iPhone, iPad na Mac. Hariri video zako kwa uchakataji kwenye kifaa, tabaka za sauti na madoido yanayotumia Metal. Hakuna alama za maji wala usajili; kushiriki mtandaoni ni kwa hiari.",
-      "features": "Kihariri Maalumu cha Shader za Metal, Ukuzaji wa Mwonekano wa Juu, Ukungu wa Mwendo, Upunguzaji wa Kelele kwa Fremu Mfululizo, Vichujio vya Jumuiya, Nyimbo za Sauti Bila Kikomo, Uchakataji kwenye Kifaa, Usomaji wa Content Credentials za C2PA, Matamko Yaliyothibitishwa ya Utengenezaji kwa AI, Uthibitisho wa Asili ya Video kwa Kriptografia"
+      "features": "Kihariri Maalumu cha Shader za Metal, Ukuzaji wa Mwonekano wa Juu, Ukungu wa Mwendo, Upunguzaji wa Kelele za Picha kwa Fremu Mfululizo, Vichujio vya Jumuiya, Tabaka za Sauti Bila Kikomo, Uchakataji kwenye Kifaa, Usomaji wa Content Credentials za C2PA, Matamko Yaliyothibitishwa ya Utengenezaji kwa AI, Uthibitisho wa Asili ya Video kwa Kriptografia"
     },
     "hero": {
       "tag": "ByteWave · Kihariri cha video cha bure",
@@ -101,7 +101,7 @@
       "desc": "Hakuna usajili. Hakuna alama za maji kwenye faili unazohifadhi. Huhitaji akaunti kuhariri kwenye kifaa.",
       "fallback": "Fungua nakala inayooana",
       "caption": "Bata bukini wakiogelea katika maji yanayotiririka, huku “Free as in geese” ikionekana kwenye skrini.",
-      "alt": "Huru kama bata bukini: hakikisho la programu ya ByteWave"
+      "alt": "Huru kama bata bukini: onyesho la awali la programu ya ByteWave"
     },
     "privacy": {
       "title": "Video zako hubaki kwenye kifaa chako",
@@ -114,7 +114,7 @@
     },
     "creative": {
       "title": "Umechoka video za AI kutawala mlisho wako?",
-      "intro": "Ikiwa Facebook au TikTok imejaa klipu zilizozalishwa, au vipengele vya AI vya CapCut si ulivyotaka kuhariria, unaweza kuanza na video zako mwenyewe.",
+      "intro": "Ikiwa unaona kuwa Facebook au TikTok imejaa klipu zilizozalishwa, au vipengele vya AI vya CapCut si ulivyotaka kuhariria, unaweza kuanza na video zako mwenyewe.",
       "choice": "Rekodi zako, uhariri wako, uamuzi wako wa kushiriki.",
       "tools": "ByteWave hukupa zana za kufanyia kazi ulichorekodi: manukuu yaliyohuishwa, vichujio maalumu, mwendo wa polepole na tabaka za sauti. Vipengele vya kusaidia kama kuongeza mwonekano vinapatikana; huhitaji kuzalisha tukio kwa agizo la maandishi ili kuhariri video.",
       "feed": "Vinjari mlisho wa umma wa ByteWave bila kutambulika, kwa ubinafsishaji wa hiari unaokokotolewa kwenye kifaa chako na bila historia ya kutazama kuhifadhiwa kwenye seva.",
@@ -186,15 +186,15 @@
         },
         {
           "title": "Mwendo wa polepole na ukungu wa mwendo",
-          "body": "Fanya video za polepole ziende kwa ulaini zaidi kwa FRC. Ukungu wa mwendo na upunguzaji wa kelele kwa fremu mfululizo pia huchakatwa kwenye kifaa chako kabla ya hakikisho."
+          "body": "Fanya video za polepole ziende kwa ulaini zaidi kwa FRC. Ukungu wa mwendo na upunguzaji wa kelele za picha kwa fremu mfululizo pia huchakatwa kwenye kifaa chako kabla ya onyesho la awali."
         },
         {
           "title": "Ukuzaji wa mwonekano kwa AI",
           "body": "Ongeza mwonekano kwenye kifaa. Hakuna uchakataji wa wingu wala kusubiri seva."
         },
         {
-          "title": "Nyimbo za sauti bila kikomo",
-          "body": "Panga klipu nyingi za sauti kadiri unavyohitaji katika tabaka kwenye mstari wa muda unaoonekana. Madoido ya sauti yaliyojengewa ndani. Hakuna kikomo cha nyimbo."
+          "title": "Tabaka za sauti bila kikomo",
+          "body": "Panga klipu nyingi za sauti kadiri unavyohitaji katika tabaka kwenye mstari wa muda unaoonekana. Madoido ya sauti yaliyojengewa ndani. Hakuna kikomo cha tabaka za sauti."
         },
         {
           "title": "Maandishi kuwa sauti",

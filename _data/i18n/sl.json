@@ -91,7 +91,7 @@
       "signed": "Vaši izvozi so podpisani.",
       "signed_desc": "Vsak izvoz prek možnosti Shrani v Fotografije dobi žig izvora ByteWave z digitalnim podpisom. Pomaga pokazati, da datoteka izvira iz ByteWave in ali se je od podpisa spremenila.",
       "signed_link": "Kako delujejo podpisani izvozi →",
-      "caveat": "Ni podatkov o izvoru? To ne pomeni resnično ali lažno. Podpis ne more dokazati, da se je prizor zgodil.",
+      "caveat": "Ni podatkov o izvoru? To samo po sebi ne pomeni, da je vsebina pristna ali lažna. Podpis ne more dokazati, da se je prizor zgodil.",
       "newsrooms": "Preverjate posnetke za prispevek? Začnite tukaj →"
     },
     "geese": {
@@ -206,7 +206,7 @@
         },
         {
           "title": "Izločanje motiva",
-          "body": "Ločite motive od ozadja in na vsakega neodvisno uporabite filtre. Z enim tapom zameglite ozadje in ohranite oster motiv."
+          "body": "Ločite motive od ozadja in filtre uporabite ločeno na motivih in ozadju. Z enim tapom zameglite ozadje in ohranite oster motiv."
         },
         {
           "title": "Lastni filtri z izvorno kodo",

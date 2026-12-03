@@ -92,7 +92,7 @@ home:
     layout_alt: Composition Layout de ByteWave réunissant six photos et vidéos de l’océan
   credentials:
     tag: Photos, vidéos et IA
-    title: Cette image a-t-elle été créée par IA ?
+    title: "Ce contenu a-t-il été créé par IA ?"
     check: Vérifiez une photo ou une vidéo.
     check_desc: >-
       ByteWave lit les Content Credentials C2PA compatibles, dont les déclarations signées
@@ -126,10 +126,7 @@ home:
       Aucun compte n’est nécessaire pour monter en local. Vos vidéos ne sont pas envoyées
       en ligne, sauf si vous choisissez explicitement de les publier ou de les partager
       avec une fonction connectée.
-    stamp: >-
-      Chaque exportation vers Photos est signée de manière cryptographique avec des données
-      de provenance ByteWave pour aider à vérifier son origine et d’éventuelles modifications.
-      Cette signature ne prouve pas que les événements montrés ont eu lieu.
+    stamp: "Chaque exportation vers Photos est signée de manière cryptographique avec des données de provenance ByteWave pour aider à vérifier que le fichier provient de ByteWave et s’il a été modifié depuis la signature. Cette signature ne prouve pas que les événements montrés ont eu lieu."
     stamp_link: Ce que prouvent réellement les exportations signées.
     guide: Monter une vidéo sans envoyer ses fichiers en ligne
   creative:
@@ -150,7 +147,7 @@ home:
     tiktok: Voir moins de contenus d’IA sur TikTok
     real: Vidéos d’IA, images réelles et liberté de création
     capcut: Une alternative gratuite à CapCut pour monter vos propres images
-    gallery: Voir des vidéos réalisées avec ByteWave
+    gallery: "Regardez des vidéos réalisées avec ByteWave"
     or: ou
     tutorial: essayez le tutoriel sur le flou de mouvement.
     download: Montez vos propres vidéos gratuitement
@@ -227,14 +224,9 @@ home:
           Superposez autant de clips audio que nécessaire sur la timeline.
           Effets sonores intégrés, sans limite de pistes.
       - title: Synthèse vocale
-        body: >-
-          Écrivez du texte pour le transformer en voix ou générez des sous-titres
-          sur votre appareil. L’identification automatique facultative des sujets
-          aide à découvrir les vidéos partagées et nécessite un compte et un accord explicite.
+        body: "Écrivez du texte pour le transformer en voix ou générez des sous-titres sur votre appareil. L’ajout automatique facultatif de tags aide les autres à découvrir les vidéos partagées et nécessite un compte et un accord explicite."
       - title: Effets de texte
-        body: >-
-          Étincelles, glitch, néon et bien plus. Du texte animé sans devoir
-          créer une composition d’animation.
+        body: "Étincelles, glitch, néon et bien plus. Du texte animé sans avoir besoin d’expérience en animation graphique."
       - title: Détourage du sujet
         body: >-
           Séparez le sujet de l’arrière-plan pour appliquer des filtres différents.

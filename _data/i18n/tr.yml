@@ -35,16 +35,16 @@ player:
   failed: 'Video yüklenemedi. Yeniden deneyin veya aşağıdaki bağlantıyı açın.'
 home:
   seo:
-    title: 'ByteWave - iPhone, iPad ve Mac için Ücretsiz Video Editörü'
+    title: "ByteWave - iPhone, iPad ve Mac için GPU Destekli Ücretsiz Video Editörü"
     description: 'ByteWave ile iPhone, iPad ve Mac''te videolarınızı ücretsiz düzenleyin. Filigran veya abonelik yok. Cihazda düzenleme, altyazılar, efektler ve ses.'
-    keywords: 'ücretsiz video editörü, iphone video düzenleme, filigransız, capcut alternatifi, çevrimdışı video düzenleme, Metal filtreleri, aboneliksiz'
+    keywords: "ücretsiz video editörü, iphone video düzenleme, filigransız, capcut alternatifi, çevrimdışı video düzenleme, Metal shader'ları, aboneliksiz"
     social_title: 'ByteWave - iPhone, iPad ve Mac için Ücretsiz Video Editörü'
-    og_description: 'Görüntüleriniz, seçimleriniz. iPhone, iPad ve Mac''te filigransız ve aboneliksiz yerel video düzenleme.'
+    og_description: "Görüntüleriniz, seçimleriniz. iPhone, iPad ve Mac'te filigransız ve aboneliksiz ücretsiz yerel video düzenleme."
     twitter_description: 'Kendi videolarınızı cihazda ücretsiz düzenleyin. Filigran ve abonelik yok. Paylaşım isteğe bağlı.'
     logo_alt: 'ByteWave logosu'
   schema:
     description: 'iPhone, iPad ve Mac için ücretsiz video editörü. Yerel işleme, çoklu ses katmanları ve Metal efektleri. Filigran veya abonelik yok; çevrimiçi paylaşım isteğe bağlı.'
-    features: 'Özel Metal shader düzenleyicisi, çözünürlük yükseltme, hareket bulanıklığı, zamansal gürültü azaltma, topluluk filtreleri, sınırsız ses kanalı, cihaz üzerinde işleme, C2PA Content Credentials okuma, imzalı yapay zekâ beyanları, kriptografik video kökeni'
+    features: "Özel Metal shader düzenleyicisi, çözünürlük yükseltme, hareket bulanıklığı, zamansal gürültü azaltma, topluluk filtreleri, sınırsız ses kanalı, cihaz üzerinde işleme, C2PA Content Credentials okuma, doğrulanmış yapay zekâ ile üretim beyanları, kriptografik video kökeni"
   hero:
     tag: 'ByteWave · Ücretsiz video editörü'
     opening: 'Gerçek bir şey'
@@ -80,7 +80,7 @@ home:
     check_desc: 'ByteWave, yapay zekâ ile üretilmiş içeriği belirten imzalı etiketler dâhil desteklenen C2PA Content Credentials bilgilerini okur. Kontrol cihazda yapılır.'
     how: 'Dosya nasıl kontrol edilir →'
     signed: 'Dışa aktarımlarınız imzalanır.'
-    signed_desc: 'Fotoğraflar''a kaydedilen her video, dijital imzalı ByteWave köken damgası alır. Dosyanın nereden geldiğini ve imzadan sonra değişip değişmediğini kontrol etmeye yardımcı olur.'
+    signed_desc: "Fotoğraflar'a Kaydet ile yapılan her dışa aktarım, dijital imzalı bir ByteWave köken damgası alır. Bu damga, dosyanın ByteWave'den geldiğini ve imzalandıktan sonra değişip değişmediğini göstermeye yardımcı olur."
     signed_link: 'İmzalı dışa aktarımlar nasıl çalışır →'
     caveat: 'Köken bilgisi yok mu? Bu, içeriğin gerçek veya sahte olduğunu kanıtlamaz. İmza da olayın gerçekten yaşandığını kanıtlamaz.'
     newsrooms: 'Haber için görüntü mü doğruluyorsunuz? Buradan başlayın →'
@@ -97,7 +97,7 @@ home:
     intro: 'Kaydettiğiniz anlarla başlayın. Klipleri kırpın, sesi düzenleyin ve efektleri seçin. ByteWave, desteklenen Apple cihazınızda yerel olarak düzenler ve işler.'
     local: 'ByteWave düzenlemeyi Apple cihazınızda yerel olarak gerçekleştirir.'
     sharing: 'Yerel düzenleme için hesap gerekmez. Videolarınız yalnızca çevrimiçi bir özellik üzerinden açıkça yayınlamayı veya paylaşmayı seçtiğinizde yüklenir.'
-    stamp: 'Fotoğraflar''a yapılan her dışa aktarım, kaynağı ve değişiklikleri doğrulamaya yardımcı olan ByteWave köken verileriyle kriptografik olarak imzalanır. İmza, sahnenin gerçekleştiğini kanıtlamaz.'
+    stamp: "Fotoğraflar'a Kaydet ile yapılan her dışa aktarım, dosyanın ByteWave'den geldiğini ve imzalandıktan sonra değişip değişmediğini doğrulamaya yardımcı olan ByteWave köken meta verileriyle kriptografik olarak imzalanır. İmza, sahnenin gerçekleştiğini kanıtlamaz."
     stamp_link: 'İmzalı videoların gerçekten kanıtladıkları.'
     guide: 'Görüntülerinizi yüklemeden düzenleyin'
   creative:
@@ -167,23 +167,23 @@ home:
     title: 'Neler sunuyoruz'
     items:
     - title: 'C2PA kontrolü ve video kökeni'
-      body: 'Fotoğraf ve videolarda yapay zekâ etiketleri dâhil desteklenen Content Credentials bilgilerini kontrol edin. Fotoğraflar''a kaydedilen videolar sonradan yapılan değişiklikleri belirlemeye yardımcı olan ByteWave damgası alır.'
+      body: "Fotoğraf ve videolarda yapay zekâ ile üretim etiketleri dâhil desteklenen Content Credentials bilgilerini kontrol edin. Fotoğraflar'a Kaydet ile yapılan her dışa aktarım, sonradan yapılan değişiklikleri belirlemeye yardımcı olan bir ByteWave damgası da alır."
     - title: 'Ağır çekim ve hareket bulanıklığı'
-      body: 'Kare hızı dönüştürme ile ağır çekimi yumuşatın. Hareket bulanıklığı ve zamansal gürültü azaltma da cihazda işlenir.'
+      body: "Kare hızı dönüştürme (FRC) ile ağır çekimi daha akıcı hâle getirin. Hareket bulanıklığı ve zamansal gürültü azaltma da önizlemeden önce cihazınızda yerel olarak işlenir."
     - title: 'Yapay zekâ ile çözünürlük yükseltme'
       body: 'Çözünürlüğü cihazınızda yükseltin. Bulutta işleme ve sunucu bekleme süresi yok.'
     - title: 'Sınırsız ses kanalı'
       body: 'Zaman çizelgesine istediğiniz kadar ses klibi ekleyin. Ses efektleri dahil, kanal sınırı yok.'
     - title: 'Metinden konuşmaya'
-      body: 'Metni sese dönüştürün veya cihazda altyazı oluşturun. Paylaşılan videolar için isteğe bağlı otomatik etiketleme hesap ve onay gerektirir.'
+      body: "Metni sese dönüştürün veya cihazda altyazı oluşturun. İsteğe bağlı otomatik etiketleme, başkalarının paylaşılan videoları keşfetmesine yardımcı olur ve hesap ile bu özelliği etkinleştirme onayı gerektirir."
     - title: 'Metin efektleri'
-      body: 'Işıltı, glitch, neon ve daha fazlası. Karmaşık hareketli grafikler olmadan animasyonlu metin.'
+      body: "Işıltı, glitch, neon ve daha fazlası. Hareketli grafikler konusunda deneyim gerektirmeyen animasyonlu metin."
     - title: 'Nesne ayırma'
       body: 'Özne ile arka planı ayırıp farklı filtreler uygulayın. Tek dokunuşla arka planı bulanık, özneyi net tutun.'
     - title: 'Kaynak kodlu özel filtreler'
       body: 'Her filtre shader kodunu gösterir. Doğrudan düzenleyin veya kopyalayıp ChatGPT''den yenisini oluşturmasını isteyin.'
     - title: 'Topluluk filtreleri'
-      body: 'Kendi filtrelerinizi yayınlayın, başkalarının filtrelerini keşfedin ve kütüphanenize ekleyin.'
+      body: "Kendi filtrelerinizi yayınlayın, diğer içerik üreticilerinin filtrelerine göz atın ve onları tek dokunuşla kütüphanenize ekleyin."
   filters:
     title: 'Gerçekten düzenleyebileceğiniz filtreler'
     desc: 'Çoğu editör filtre kodunu gizler. ByteWave size gösterir. Değiştirin, öğrenin veya yapay zekâya uyarlatıp sonucu geri yapıştırın.'

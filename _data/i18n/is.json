@@ -50,7 +50,7 @@
     },
     "schema": {
       "description": "Ókeypis myndvinnsluforrit fyrir iPhone, iPad og Mac. Klipptu eigin upptökur með staðbundinni myndgerð, hljóði í mörgum lögum og Metal-knúnum brellum. Engin vatnsmerki eða áskrift; deiling á netinu er valfrjáls.",
-      "features": "Ritill fyrir sérsniðna Metal-skyggjara, uppskalun í ofurupplausn, hreyfiþoka, tímabundin suðminnkun, síur frá samfélaginu, ótakmarkaður fjöldi hljóðrása, vinnsla í tækinu, lestur C2PA Content Credentials, staðfestar yfirlýsingar um gervigreindargerð, dulritaður uppruni myndskeiða"
+      "features": "Ritill fyrir sérsniðna Metal-skyggjara, uppskalun í ofurupplausn, hreyfiþoka, suðminnkun yfir marga myndramma, síur frá samfélaginu, ótakmarkaður fjöldi hljóðrása, vinnsla í tækinu, lestur C2PA Content Credentials, staðfestar yfirlýsingar um gervigreindargerð, dulritunarvarin upprunagögn myndskeiða"
     },
     "hero": {
       "tag": "ByteWave · Ókeypis myndvinnsla",
@@ -186,7 +186,7 @@
         },
         {
           "title": "Hægmynd og hreyfiþoka",
-          "body": "Gerðu hægmyndir mýkri með FRC. Hreyfiþoka og tímabundin suðminnkun eru líka unnar staðbundið í tækinu áður en forskoðun hefst."
+          "body": "Gerðu hægmyndir mýkri með FRC. Hreyfiþoka og suðminnkun yfir marga myndramma eru líka unnar staðbundið í tækinu áður en forskoðun hefst."
         },
         {
           "title": "Uppskalun með gervigreind",
@@ -206,7 +206,7 @@
         },
         {
           "title": "Einangrun myndefnis",
-          "body": "Aðskildu myndefni frá bakgrunni og beittu síum á hvort tveggja sjálfstætt. Þokaðu bakgrunninn og haltu myndefninu skörpu með einum snertingi."
+          "body": "Aðskildu myndefni frá bakgrunni og beittu síum á hvort tveggja sjálfstætt. Þokaðu bakgrunninn og haltu myndefninu skörpu með einni snertingu."
         },
         {
           "title": "Sérsniðnar síur með frumkóða",
@@ -214,7 +214,7 @@
         },
         {
           "title": "Síur frá samfélaginu",
-          "body": "Birtu síur sem þú hefur búið til. Skoðaðu og sæktu síur frá öðrum sköpurum. Einn snertingur bætir þeim í safnið þitt."
+          "body": "Birtu síur sem þú hefur búið til. Skoðaðu og sæktu síur frá öðrum sköpurum. Bættu þeim í safnið þitt með einni snertingu."
         }
       ]
     },

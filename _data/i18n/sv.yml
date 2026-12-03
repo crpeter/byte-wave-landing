@@ -44,7 +44,7 @@ home:
     logo_alt: 'ByteWave-logotyp'
   schema:
     description: 'Gratis videoredigerare för iPhone, iPad och Mac. Lokal redigering, flera ljudspår och Metal-effekter. Inga vattenstämplar eller prenumerationer; delning online är frivillig.'
-    features: 'Egen Metal-shaderredigerare, uppskalning, rörelseoskärpa, tidsbaserad brusreducering, communityfilter, obegränsade ljudspår, behandling på enheten, C2PA Content Credentials, signerade AI-deklarationer, kryptografisk videoverifiering'
+    features: "Egen Metal-shaderredigerare, uppskalning med superupplösning, rörelseoskärpa, tidsbaserad brusreducering, communityfilter, obegränsade ljudspår, behandling på enheten, läsning av C2PA Content Credentials, verifierade deklarationer om AI-genererat innehåll, kryptografiska ursprungsuppgifter för video"
   hero:
     tag: 'ByteWave · Gratis videoredigerare'
     opening: 'Skapa något'
@@ -80,7 +80,7 @@ home:
     check_desc: 'ByteWave läser C2PA Content Credentials som stöds, inklusive signerade etiketter som anger AI-genererat innehåll. Kontroll sker på enheten.'
     how: 'Så kontrollerar du en fil →'
     signed: 'Dina exporter signeras.'
-    signed_desc: 'Varje export till Bilder får en digitalt signerad ByteWave-stämpel för ursprung. Den hjälper till att visa var filen kommer från och om den ändrats efter signering.'
+    signed_desc: "Varje export till Bilder får en digitalt signerad ByteWave-stämpel för ursprung. Den hjälper till att visa att filen kommer från ByteWave och om den ändrats efter signeringen."
     signed_link: 'Så fungerar signerade exporter →'
     caveat: 'Saknas uppgifter? Det bevisar varken att något är äkta eller falskt. En signatur bevisar inte att en händelse inträffat.'
     newsrooms: 'Granskar du material för nyheter? Börja här →'
@@ -97,7 +97,7 @@ home:
     intro: 'Utgå från ögonblick du själv filmat. Klipp, justera ljudet och välj effekter. ByteWave redigerar och renderar lokalt på din kompatibla Apple-enhet.'
     local: 'ByteWave utför redigeringen lokalt på din Apple-enhet.'
     sharing: 'Du behöver inget konto för lokal redigering. Videor laddas bara upp om du aktivt väljer att publicera eller dela dem via en onlinetjänst.'
-    stamp: 'Varje export till Bilder signeras kryptografiskt med ByteWaves ursprungsdata så att ursprung och senare ändringar kan kontrolleras. Signaturen bevisar inte att det som visas verkligen hänt.'
+    stamp: "Varje export till Bilder signeras kryptografiskt med ByteWaves ursprungsdata för att hjälpa till att kontrollera att filen kommer från ByteWave och om den ändrats efter signeringen. Signaturen bevisar inte att det som visas verkligen hänt."
     stamp_link: 'Vad signerade exporter visar.'
     guide: 'Redigera utan att ladda upp dina klipp'
   creative:
@@ -169,7 +169,7 @@ home:
     - title: 'C2PA-kontroller och videoursprung'
       body: 'Kontrollera Content Credentials som stöds i foton och videor, även AI-etiketter. Varje export till Bilder får också en ByteWave-stämpel som hjälper till att upptäcka senare ändringar.'
     - title: 'Slowmotion och rörelseoskärpa'
-      body: 'Gör slowmotion mjukare med bildruteomvandling. Rörelseoskärpa och tidsbaserad brusreducering bearbetas också på enheten.'
+      body: "Gör slowmotion mjukare med bildfrekvenskonvertering (FRC). Rörelseoskärpa och tidsbaserad brusreducering bearbetas också lokalt på din enhet före förhandsvisningen."
     - title: 'AI-uppskalning'
       body: 'Skala upp upplösningen på din enhet. Ingen molnbehandling och ingen väntan på servrar.'
     - title: 'Obegränsade ljudspår'
