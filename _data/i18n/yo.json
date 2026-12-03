@@ -50,7 +50,7 @@
     },
     "schema": {
       "description": "Olóòtú fídíò ọ̀fẹ́ fún iPhone, iPad àti Mac. Ṣàtúnṣe àwòrán tí o ya pẹ̀lú ìṣètò lórí ẹrọ, ohùn ní fẹ́lẹ́fẹ́lẹ́ àti ipa tó ń lo Metal. Kò sí àmì omi tàbí ìforúkọsílẹ̀ owó; pípín lórí ayélujára jẹ́ àṣàyàn.",
-      "features": "Olóòtú Shader Metal Àdáni, Ìgbéga Ìpinnu Gíga, Ìríru Ìṣípò, Ìdínkù Ariwo Àkókò, Àlẹ̀mọ́ Àwùjọ, Àwọn Ipa Ohùn Láìlópin, Ìṣètò Lórí Ẹrọ, Kíkà Content Credentials C2PA, Ìkéde Ìṣẹ̀dá AI Tí A Jẹ́rìí Sí, Ìtàn Orísun Fídíò Pẹ̀lú Kriptógíráfì"
+      "features": "Olóòtú Shader Metal Àdáni, Fífi Iye Pixel Àwòrán Pọ̀ Sí I, Ìríru Ìṣípò, Ìdínkù Ariwo Àwòrán Nípasẹ̀ Àwọn Férémù Tó Tẹ̀ Lé Ara Wọn, Àlẹ̀mọ́ Àwùjọ, Àwọn Ìlà Ohùn Láìlópin, Ìṣètò Lórí Ẹrọ, Kíkà Content Credentials C2PA, Ìkéde Ìṣẹ̀dá AI Tí A Jẹ́rìí Sí, Ìtàn Orísun Fídíò Pẹ̀lú Kriptógíráfì"
     },
     "hero": {
       "tag": "ByteWave · Olóòtú fídíò ọ̀fẹ́",
@@ -100,8 +100,8 @@
       "emphasis": "ẹyẹ gúúsì.",
       "desc": "Kò sí ìforúkọsílẹ̀ owó. Kò sí àmì omi lórí fídíò tí o kó jáde. O kò nílò àkọọ́lẹ̀ fún àtúnṣe lórí ẹrọ.",
       "fallback": "Ṣí ẹ̀dà tó bá ẹrọ mu",
-      "caption": "Àwọn ẹyẹ gúúsì ń rìn lórí omi tó ń ṣàn, pẹ̀lú “Free as in geese” lójú ìbòjú.",
-      "alt": "Òmìnira bí ẹyẹ gúúsì: àwòkọ́ṣe ohun èlò ByteWave"
+      "caption": "Àwọn ẹyẹ gúúsì ń lọ nínú omi tó ń ṣàn, pẹ̀lú “Free as in geese” lójú ìbòjú.",
+      "alt": "Òmìnira bí ẹyẹ gúúsì: àwotẹ́lẹ̀ ohun èlò ByteWave"
     },
     "privacy": {
       "title": "Fídíò rẹ ń dúró lórí ẹrọ rẹ",
@@ -116,11 +116,11 @@
       "title": "Ṣé ó rẹ̀ ọ́ bí fídíò AI ṣe ń gba ojúewé rẹ?",
       "intro": "Tí Facebook tàbí TikTok bá dà bí ibi tó kún fún fídíò tí a dá sílẹ̀, tàbí tí àwọn àbùdá AI CapCut kì í ṣe ohun tí o wá láti lò fún àtúnṣe, o lè bẹ̀rẹ̀ pẹ̀lú àwòrán tí o ya fúnra rẹ.",
       "choice": "Àwọn ohun tí o gbà sílẹ̀, àtúnṣe rẹ, ìpinnu rẹ láti pín.",
-      "tools": "ByteWave fún ọ ní irinṣẹ́ láti ṣiṣẹ́ lórí ohun tí o ya: àkọlé ọ̀rọ̀ tó ń rìn, àlẹ̀mọ́ àdáni, ìṣípò díẹ̀díẹ̀ àti ohùn ní fẹ́lẹ́fẹ́lẹ́. Àwọn àbùdá ìrànlọ́wọ́ bí ìgbéga ìpinnu wà; o kò nílò láti ṣẹ̀dá ìran kan láti àṣẹ ọ̀rọ̀ kí o tó lè ṣàtúnṣe fídíò.",
+      "tools": "ByteWave fún ọ ní irinṣẹ́ láti ṣiṣẹ́ lórí ohun tí o ya: àkọlé ọ̀rọ̀ tó ń rìn, àlẹ̀mọ́ àdáni, ìṣípò díẹ̀díẹ̀ àti ohùn ní fẹ́lẹ́fẹ́lẹ́. Àwọn àbùdá ìrànlọ́wọ́ bí fífi iye pixel àwòrán pọ̀ sí i wà; o kò nílò láti ṣẹ̀dá ìran kan láti àṣẹ ọ̀rọ̀ kí o tó lè ṣàtúnṣe fídíò.",
       "feed": "Wo ojúewé gbangba ByteWave láìfi orúkọ hàn, pẹ̀lú àṣàyàn àtúnṣe ara ẹni tí a ń ṣe lórí ẹrọ rẹ àti láìsí ìtàn ohun tí o wò lórí sáfà.",
       "feed_link": "Wo bí ojúewé náà ṣe ń ṣiṣẹ́.",
       "facebook": "Bí o ṣe lè dín fídíò AI kù lórí ojúewé Facebook rẹ",
-      "tiktok": "Bí o ṣe lè rí àkóónú AI díẹ̀ sí i lórí TikTok",
+      "tiktok": "Bí o ṣe lè dín àkóónú AI tí o ń rí lórí TikTok kù",
       "real": "Àkóónú AI tí kò níye, àwòrán gidi àti gbígba àṣẹ ìṣẹ̀dá padà",
       "capcut": "Àfidípò CapCut ọ̀fẹ́ fún àtúnṣe àwòrán tí o ya",
       "gallery": "Wo àwọn fídíò tí a ṣe pẹ̀lú ByteWave",
@@ -186,15 +186,15 @@
         },
         {
           "title": "Ìṣípò díẹ̀díẹ̀ àti ìríru ìṣípò",
-          "body": "Jẹ́ kí fídíò ìṣípò díẹ̀díẹ̀ rọrùn sí i pẹ̀lú FRC. A tún ń ṣe ìríru ìṣípò àti ìdínkù ariwo àkókò lórí ẹrọ rẹ kí àwòkọ́ṣe tó hàn."
+          "body": "Jẹ́ kí ìṣípò inú fídíò tó lọ díẹ̀díẹ̀ dán sí i pẹ̀lú FRC. A tún ń ṣe ìríru ìṣípò àti ìdínkù ariwo àwòrán nípasẹ̀ àwọn férémù tó tẹ̀ lé ara wọn lórí ẹrọ rẹ kí àwotẹ́lẹ̀ náà tó hàn."
         },
         {
-          "title": "Ìgbéga ìpinnu pẹ̀lú AI",
-          "body": "Gbé ìpinnu àwòrán ga lórí ẹrọ. Kò sí ìṣètò àwọsánmà, kò sí dídúró de sáfà."
+          "title": "Fífi iye pixel àwòrán pọ̀ sí i pẹ̀lú AI",
+          "body": "Fi iye pixel àwòrán pọ̀ sí i lórí ẹrọ. Kò sí ìṣètò àwọsánmà, kò sí dídúró de sáfà."
         },
         {
-          "title": "Àwọn ipa ohùn láìlópin",
-          "body": "To apá ohùn bí o ṣe nílò tó ní fẹ́lẹ́fẹ́lẹ́ lórí ìlà àkókò tí o lè rí. Ipa ohùn inú ohun èlò. Kò sí ààlà ipa ohùn."
+          "title": "Àwọn ìlà ohùn láìlópin",
+          "body": "To apá ohùn bí o ṣe nílò tó ní fẹ́lẹ́fẹ́lẹ́ lórí ìlà àkókò tí o lè rí. Ipa ohùn inú ohun èlò. Kò sí ààlà iye àwọn ìlà ohùn."
         },
         {
           "title": "Ọ̀rọ̀ sí ohùn",

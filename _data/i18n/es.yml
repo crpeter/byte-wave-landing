@@ -109,16 +109,13 @@ home:
     intro: Empieza por lo que grabaste. Recorta los clips, ajusta el sonido y elige los efectos. ByteWave edita
       y procesa el video en tu dispositivo Apple compatible.
     local: La edición se hace en tu dispositivo Apple.
-    sharing: No necesitas una cuenta para editar. Tus videos solo se suben si eliges publicarlos o compartirlos
-      mediante una función en línea.
-    stamp: Cada vez que guardas un video en Fotos, ByteWave firma los datos de procedencia para que se pueda comprobar
-      su origen y si ha cambiado desde entonces. La firma no demuestra que lo que aparece en el video haya ocurrido.
+    sharing: "No necesitas una cuenta para editar en tu dispositivo. Tus videos solo se suben si eliges explícitamente publicarlos o compartirlos mediante una función en línea."
+    stamp: "Cada exportación a Fotos se firma criptográficamente con metadatos de procedencia de ByteWave. Esto ayuda a comprobar que el archivo procede de ByteWave y si ha cambiado desde que se firmó. La firma no demuestra que lo que aparece en el video haya ocurrido."
     stamp_link: Qué puedes comprobar con la firma.
     guide: Cómo editar sin subir tus videos a la nube
   creative:
     title: ¿Te cansa ver tantos videos de IA en tu feed?
-    intro: Si Facebook o TikTok se han llenado de videos generados y las funciones de IA de CapCut no te interesan,
-      puedes empezar por tus propias grabaciones.
+    intro: "Si te parece que Facebook o TikTok se han llenado de videos generados, o si las funciones de IA de CapCut no te interesan, puedes empezar por tus propias grabaciones."
     choice: Tú grabas, tú editas y tú decides si lo compartes.
     tools: Con ByteWave puedes aplicar subtítulos animados, filtros personalizados, cámara lenta y varias pistas
       de audio a lo que grabaste. También puedes aumentar la resolución. No tienes que generar escenas a partir
@@ -192,8 +189,7 @@ home:
       body: Busca credenciales de contenido compatibles en fotos y videos, incluidas las etiquetas de generación
         con IA. Al guardar en Fotos, el sello de ByteWave permite comprobar si el archivo cambia después.
     - title: Cámara lenta y desenfoque de movimiento
-      body: Suaviza la cámara lenta con la conversión de fotogramas. El desenfoque de movimiento y la reducción
-        de ruido temporal también se procesan en tu dispositivo antes de la vista previa.
+      body: "Suaviza la cámara lenta con la conversión de la frecuencia de fotogramas (FRC). El desenfoque de movimiento y la reducción de ruido temporal también se procesan en tu dispositivo antes de la vista previa."
     - title: Aumento de resolución con IA
       body: Aumenta la resolución en tu dispositivo. Sin procesamiento en la nube ni esperas por un servidor.
     - title: Pistas de audio ilimitadas

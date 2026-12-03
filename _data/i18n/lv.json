@@ -91,7 +91,7 @@
       "signed": "Tavi eksportētie faili ir parakstīti.",
       "signed_desc": "Katrs eksports ar Saglabāt fotoattēlos iegūst ByteWave izcelsmes zīmogu ar digitālu parakstu. Tas palīdz parādīt, ka fails nāk no ByteWave un vai pēc parakstīšanas tas ir mainīts.",
       "signed_link": "Kā darbojas parakstīts eksports →",
-      "caveat": "Nav izcelsmes apliecinājumu? Tas nenozīmē ne īsts, ne viltots. Paraksts nevar pierādīt, ka aina tiešām notikusi.",
+      "caveat": "Nav izcelsmes apliecinājumu? Tas nenozīmē, ka saturs ir īsts vai viltots. Paraksts nevar pierādīt, ka aina tiešām notikusi.",
       "newsrooms": "Pārbaudi ierakstus publikācijai? Sāc šeit →"
     },
     "geese": {

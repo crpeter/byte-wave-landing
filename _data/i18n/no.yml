@@ -44,7 +44,7 @@ home:
     logo_alt: 'ByteWave-logo'
   schema:
     description: 'Gratis videoredigering for iPhone, iPad og Mac. Lokal behandling, flere lydspor og Metal-effekter. Ingen vannmerker eller abonnement. Deling på nettet er valgfritt.'
-    features: 'Egen Metal-shadereditor, oppskalering, bevegelsesuskarphet, tidsbasert støyreduksjon, fellesskapsfiltre, ubegrensede lydspor, behandling på enheten, C2PA Content Credentials, signerte KI-erklæringer, kryptografisk videoopprinnelse'
+    features: "Egen Metal-shadereditor, oppskalering med superoppløsning, bevegelsesuskarphet, tidsbasert støyreduksjon, fellesskapsfiltre, ubegrensede lydspor, behandling på enheten, lesing av C2PA Content Credentials, verifiserte erklæringer om KI-generert innhold, kryptografisk videoopprinnelse"
   hero:
     tag: 'ByteWave · Gratis videoredigering'
     opening: 'Skap noe'
@@ -80,7 +80,7 @@ home:
     check_desc: 'ByteWave leser støttede C2PA Content Credentials, inkludert signerte merker for KI-generert innhold. Kontrollen skjer på enheten.'
     how: 'Slik kontrollerer du en fil →'
     signed: 'Eksportene dine signeres.'
-    signed_desc: 'Hver eksport til Bilder får et digitalt signert opprinnelsesstempel fra ByteWave. Det hjelper med å sjekke opprinnelse og endringer etter signering.'
+    signed_desc: "Hver eksport til Bilder får et digitalt signert opprinnelsesstempel fra ByteWave. Det hjelper med å vise at filen kommer fra ByteWave og om den er endret etter signeringen."
     signed_link: 'Slik fungerer signerte eksporter →'
     caveat: 'Ingen legitimasjon for innholdet? Det beviser ikke om noe er ekte eller falskt. En signatur beviser ikke at en scene fant sted.'
     newsrooms: 'Sjekker du opptak til en nyhet? Begynn her →'
@@ -97,7 +97,7 @@ home:
     intro: 'Ta utgangspunkt i øyeblikk du selv filmet. Klipp, juster lyden og velg effekter. ByteWave redigerer og behandler video på en kompatibel Apple-enhet.'
     local: 'ByteWave utfører redigeringen lokalt på Apple-enheten.'
     sharing: 'Du trenger ikke konto for lokal redigering. Videoer lastes bare opp dersom du selv velger å publisere eller dele dem via en nettfunksjon.'
-    stamp: 'Hver eksport til Bilder signeres kryptografisk med ByteWave-opprinnelsesdata for å bidra til å verifisere hvor den kommer fra og om noe er endret. Signaturen beviser ikke at hendelsen faktisk skjedde.'
+    stamp: "Hver eksport til Bilder signeres kryptografisk med ByteWave-opprinnelsesdata for å bidra til å verifisere at filen kommer fra ByteWave og om den er endret etter signeringen. Signaturen beviser ikke at hendelsen faktisk skjedde."
     stamp_link: 'Hva signerte eksporter kan bevise.'
     guide: 'Rediger videoer uten å laste opp opptakene'
   creative:
@@ -169,7 +169,7 @@ home:
     - title: 'C2PA-kontroller og videoopprinnelse'
       body: 'Kontroller støttede Content Credentials i bilder og videoer, inkludert KI-merker. Hver eksport til Bilder får også et ByteWave-stempel som kan vise senere endringer.'
     - title: 'Sakte film og bevegelsesuskarphet'
-      body: 'Gjør sakte film jevnere med bildefrekvenskonvertering. Bevegelsesuskarphet og tidsbasert støyreduksjon behandles også lokalt.'
+      body: "Gjør sakte film jevnere med bildefrekvenskonvertering (FRC). Bevegelsesuskarphet og tidsbasert støyreduksjon behandles også lokalt på enheten din før forhåndsvisningen."
     - title: 'KI-oppskalering'
       body: 'Øk oppløsningen på enheten uten skybehandling eller venting på serveren.'
     - title: 'Ubegrensede lydspor'

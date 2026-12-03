@@ -50,7 +50,7 @@
     },
     "schema": {
       "description": "Editan bidiyo na kyauta don iPhone, iPad da Mac. Gyara bidiyoyinka da sarrafawa a kan na'ura, shimfiɗun sauti da tasirin Metal. Babu alamar ruwa ko biyan kuɗin rajista; rabawa a intanet zaɓi ne.",
-      "features": "Editan Shader na Metal na Musamman, Ƙara Ingancin Hoto, Dishewar Motsi, Rage Ƙurar Hoto ta Firam Masu Jere, Matatun Al'umma, Layukan Sauti Ba Iyaka, Sarrafawa a Kan Na'ura, Karanta Content Credentials na C2PA, Tabbatattun Bayanan Samarwa da AI, Asalin Bidiyo Mai Kariyar Kriptografi"
+      "features": "Editan Shader na Metal na Musamman, Ƙara Ƙudurin Hoto, Dishewar Motsi, Rage Ƙurar Hoto ta Firam Masu Jere, Matatun Al'umma, Layukan Sauti Ba Iyaka, Sarrafawa a Kan Na'ura, Karanta Content Credentials na C2PA, Tabbatattun Bayanan Samarwa da AI, Asalin Bidiyo Mai Kariyar Kriptografi"
     },
     "hero": {
       "tag": "ByteWave · Editan bidiyo na kyauta",
@@ -114,9 +114,9 @@
     },
     "creative": {
       "title": "Ka gaji da bidiyon AI da ke cika shafin saƙonninka?",
-      "intro": "Idan Facebook ko TikTok sun cika da guntayen bidiyon da aka samar, ko fasalolin AI na CapCut ba su ne ka zo gyara da su ba, za ka iya farawa da bidiyoyinka.",
+      "intro": "Idan kana ganin Facebook ko TikTok sun cika da guntayen bidiyon da aka samar, ko fasalolin AI na CapCut ba su ne ka zo gyara da su ba, za ka iya farawa da bidiyoyinka.",
       "choice": "Ɗaukarka, gyaranka, zaɓinka na rabawa.",
-      "tools": "ByteWave yana ba ka kayan aiki don abin da ka ɗauka: rubutun magana mai motsi, matatu na musamman, motsi a hankali da shimfiɗun sauti. Akwai fasalolin taimako kamar ƙara ingancin hoto; ba sai ka samar da yanayi daga umarnin rubutu ba kafin ka gyara bidiyo.",
+      "tools": "ByteWave yana ba ka kayan aiki don abin da ka ɗauka: rubutun magana mai motsi, matatu na musamman, motsi a hankali da shimfiɗun sauti. Akwai fasalolin taimako kamar ƙara ƙudurin hoto; ba sai ka samar da yanayi daga umarnin rubutu ba kafin ka gyara bidiyo.",
       "feed": "Duba shafin saƙonnin jama'a na ByteWave ba tare da bayyana sunanka ba, tare da keɓancewa ta zaɓi da ake lissafawa a kan na'urarka, ba tare da tarihin kallo a uwar garke ba.",
       "feed_link": "Duba yadda shafin saƙonnin ke aiki.",
       "facebook": "Yadda ake rage bidiyon AI a shafin Facebook",
@@ -189,7 +189,7 @@
           "body": "Sa bidiyon motsi a hankali ya yi santsi da FRC. Ana sarrafa dishewar motsi da rage ƙurar hoto ta firam masu jere a kan na'urarka kafin samfoti."
         },
         {
-          "title": "Ƙara ingancin hoto da AI",
+          "title": "Ƙara ƙudurin hoto da AI",
           "body": "Ƙara ƙudurin hoto a kan na'ura. Babu sarrafawa a gajimare, babu jiran uwar garke."
         },
         {
@@ -205,8 +205,8 @@
           "body": "Walƙiya, glitch, neon da ƙari. Rubutu mai motsi ba tare da buƙatar ƙwarewar zane mai motsi ba."
         },
         {
-          "title": "Ware jigo",
-          "body": "Ware jigo daga bango ka shafa mataci a kowanne daban. Dusashe bango, ka bar jigo a sarari; da taɓawa ɗaya."
+          "title": "Ware mutum ko abu daga bango",
+          "body": "Ware mutum ko abu daga bangon hoto, ka shafa matatu ga kowannensu daban. Dusashe bangon hoto, ka bar mutum ko abin a sarari; da taɓawa ɗaya."
         },
         {
           "title": "Matatu na musamman masu lambar asali",
@@ -221,7 +221,7 @@
     "filters": {
       "title": "Matatun da za ka iya gyarawa da gaske",
       "desc": "Yawancin editoci suna ɓoye yadda matatu ke aiki. ByteWave yana nuna maka lambar. Canza ta, koyi daga gare ta, ko kwafe ta ka bayyana wa AI abin da kake so; manna sakamakon a ciki.",
-      "comment": "// Bango irin salon Impressionism, jigo a sarari"
+      "comment": "// Bango irin salon Impressionism, abin da aka ɗauka a sarari"
     },
     "cta": {
       "desc": "Gyara ba tare da intanet ba. Ba a buƙatar asusu. Ɗora kawai lokacin da ka zaɓi wallafawa.",

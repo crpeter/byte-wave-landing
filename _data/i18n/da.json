@@ -91,7 +91,7 @@
       "signed": "Dine eksporter bliver signeret.",
       "signed_desc": "Hver eksport via Gem i Fotos får et ByteWave-oprindelsesstempel med en digital signatur. Det hjælper med at vise, at filen kommer fra ByteWave, og om den er ændret efter signeringen.",
       "signed_link": "Sådan fungerer signerede eksporter →",
-      "caveat": "Ingen legitimationsoplysninger? Det betyder hverken ægte eller falsk. En signatur kan ikke bevise, at en scene fandt sted.",
+      "caveat": "Ingen Content Credentials? Det betyder hverken ægte eller falsk. En signatur kan ikke bevise, at en scene fandt sted.",
       "newsrooms": "Tjekker du optagelser til en historie? Start her →"
     },
     "geese": {

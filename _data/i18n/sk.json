@@ -91,7 +91,7 @@
       "signed": "Vaše exporty sú podpísané.",
       "signed_desc": "Každý export cez Uložiť do Fotiek získa pečiatku pôvodu ByteWave s digitálnym podpisom. Pomáha doložiť, že súbor pochádza z ByteWave a či sa od podpísania zmenil.",
       "signed_link": "Ako fungujú podpísané exporty →",
-      "caveat": "Chýbajú údaje o pôvode? To neznamená pravé ani falošné. Podpis nedokáže preukázať, že sa scéna odohrala.",
+      "caveat": "Chýbajú údaje o pôvode? To samo osebe neznamená, že je obsah pravý alebo falošný. Podpis nedokáže preukázať, že sa scéna odohrala.",
       "newsrooms": "Overujete zábery pre reportáž? Začnite tu →"
     },
     "geese": {

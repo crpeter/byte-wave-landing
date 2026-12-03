@@ -59,11 +59,7 @@ home:
       Kostenloser Videoeditor für iPhone, iPad und Mac mit lokaler Verarbeitung,
       mehreren Audiospuren und Metal-Effekten. Ohne Wasserzeichen oder Abos.
       Das Teilen im Internet ist optional.
-    features: >-
-      Eigener Metal-Shader-Editor, Auflösungsverbesserung, Bewegungsunschärfe,
-      zeitliche Rauschreduzierung, Community-Filter, unbegrenzte Audiospuren,
-      lokale Verarbeitung, C2PA Content Credentials, signierte KI-Erklärungen,
-      kryptografischer Herkunftsnachweis für Videos
+    features: "Eigener Metal-Shader-Editor, Auflösungsverbesserung, Bewegungsunschärfe, zeitliche Rauschreduzierung, Community-Filter, unbegrenzte Audiospuren, lokale Verarbeitung, Lesen unterstützter C2PA Content Credentials, Prüfung signierter Erklärungen zur KI-Generierung, kryptografischer Herkunftsnachweis für Videos"
   hero:
     tag: ByteWave · Kostenloser Videoeditor
     opening: Erschaffe etwas
@@ -101,9 +97,7 @@ home:
       signierter Kennzeichnungen für KI-generierte Inhalte. Die Prüfung erfolgt auf dem Gerät.
     how: So prüfst du eine Datei →
     signed: Deine Exporte sind signiert.
-    signed_desc: >-
-      Jeder Export in Fotos erhält einen digital signierten Herkunftsnachweis
-      von ByteWave. Er hilft, den Ursprung und Änderungen nach dem Signieren zu prüfen.
+    signed_desc: "Jeder Export in Fotos erhält einen digital signierten Herkunftsnachweis von ByteWave. Er hilft zu prüfen, ob die Datei aus ByteWave stammt und ob sie seit dem Signieren verändert wurde."
     signed_link: So funktionieren signierte Exporte →
     caveat: >-
       Keine Herkunftsdaten? Das beweist weder Echtheit noch Fälschung.
@@ -126,10 +120,7 @@ home:
     sharing: >-
       Für lokales Bearbeiten brauchst du kein Konto. Deine Videos werden
       nur hochgeladen, wenn du sie ausdrücklich über eine Onlinefunktion teilst oder veröffentlichst.
-    stamp: >-
-      Jeder Export in Fotos wird mit signierten ByteWave-Herkunftsdaten versehen.
-      So lassen sich der Ursprung und mögliche spätere Änderungen prüfen.
-      Eine Signatur beweist nicht, dass die gezeigte Szene passiert ist.
+    stamp: "Jeder Export in Fotos wird mit ByteWave-Herkunftsdaten kryptografisch signiert. Das hilft zu prüfen, ob die Datei aus ByteWave stammt und ob sie seit dem Signieren verändert wurde. Eine Signatur beweist nicht, dass die gezeigte Szene passiert ist."
     stamp_link: Was signierte Exporte wirklich nachweisen.
     guide: Videos bearbeiten, ohne Aufnahmen hochzuladen
   creative:
@@ -150,7 +141,7 @@ home:
     tiktok: Weniger KI-Inhalte auf TikTok sehen
     real: KI-Müll, echte Aufnahmen und kreative Kontrolle zurückgewinnen
     capcut: Kostenlose CapCut-Alternative für eigene Aufnahmen
-    gallery: Mit ByteWave erstellte Videos ansehen
+    gallery: "Sieh dir mit ByteWave erstellte Videos an"
     or: oder
     tutorial: probiere die Anleitung für Bewegungsunschärfe.
     download: Eigene Aufnahmen kostenlos bearbeiten
@@ -209,13 +200,9 @@ home:
     title: Das ist enthalten
     items:
       - title: C2PA-Prüfung und Videoherkunft
-        body: >-
-          Prüfe unterstützte Content Credentials von Fotos und Videos, einschließlich
-          KI-Kennzeichnungen. Jeder Export in Fotos bekommt außerdem eine ByteWave-Signatur.
+        body: "Prüfe unterstützte Content Credentials von Fotos und Videos, einschließlich Kennzeichnungen für KI-generierte Inhalte. Jeder Export in Fotos bekommt außerdem eine ByteWave-Signatur, die hilft, spätere Änderungen zu erkennen."
       - title: Zeitlupe und Bewegungsunschärfe
-        body: >-
-          Erzeuge flüssigere Zeitlupe durch Bildratenumwandlung.
-          Bewegungsunschärfe und zeitliche Rauschreduzierung laufen lokal.
+        body: "Erzeuge flüssigere Zeitlupe durch Bildratenumwandlung (FRC). Bewegungsunschärfe und zeitliche Rauschreduzierung werden ebenfalls lokal auf deinem Gerät vor der Vorschau verarbeitet."
       - title: KI-Hochskalierung
         body: >-
           Verbessere die Auflösung direkt auf deinem Gerät, ohne Cloud oder Serverwarteschlange.
@@ -228,8 +215,7 @@ home:
           Wandle Text in Sprache um oder erstelle Untertitel auf dem Gerät.
           Optionale automatische Tags für geteilte Videos erfordern Konto und Zustimmung.
       - title: Texteffekte
-        body: >-
-          Funkeln, Glitch, Neon und mehr. Animierte Schrift ohne eigene Motion-Graphics-Komposition.
+        body: "Funkeln, Glitch, Neon und mehr. Animierte Schrift ohne Vorkenntnisse in Motion Graphics."
       - title: Motive freistellen
         body: >-
           Trenne Motiv und Hintergrund und verwende unterschiedliche Filter.
