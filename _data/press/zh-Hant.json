@@ -29,7 +29,7 @@
   "anglesTitle": "採訪角度",
   "anglesIntro": "依報導方向可從以下三個角度切入。",
   "privacyTitle": "剪輯與隱私",
-  "privacyText": "ByteWave 將裝置端剪輯與選用的線上互動分開。編輯器不會上傳原始素材，剪輯也無須登入。ByteWave 不在伺服器上保留觀看紀錄。影片自動標記是另一項功能，必須有帳號並取得使用者明確同意。",
+  "privacyText": "ByteWave 將裝置端剪輯與選用的線上互動分開。編輯器不會上傳原始素材，剪輯也無須帳號。ByteWave 不在伺服器上保留觀看紀錄。影片自動標記是另一項功能，必須有帳號並取得使用者明確同意。請參閱：",
   "hardwareTitle": "最低系統需求帶來的好處",
   "hardwareText": "ByteWave 支援所有相容於 iOS 26 的 iPhone 和搭載 iPadOS 26 的 iPad。Mac 需要 macOS 26 與 M1 或更新的晶片。這些條件讓 ByteWave 能使用 Apple 現行框架，在裝置上完成剪輯和算圖。個別特效仍取決於硬體與已安裝的語言資源。",
   "freeTitle": "一開始就能使用完整編輯器",

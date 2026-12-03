@@ -29,7 +29,7 @@
   "anglesTitle": "Propozycje tematów",
   "anglesIntro": "Trzy punkty wyjścia do materiałów o aplikacji.",
   "privacyTitle": "Prywatność podczas montażu",
-  "privacyText": "ByteWave oddziela lokalny montaż od opcjonalnego udziału w sieci. Edytor nie wysyła surowych nagrań i nie wymaga konta. ByteWave nie przechowuje historii oglądania na serwerach. Automatyczne oznaczanie filmów to oddzielna funkcja wymagająca konta i wyraźnej zgody.",
+  "privacyText": "ByteWave oddziela lokalny montaż od opcjonalnego udziału w sieci. Edytor nie wysyła surowych nagrań i nie wymaga konta. ByteWave nie przechowuje historii oglądania na serwerach. Automatyczne oznaczanie filmów to oddzielna funkcja wymagająca konta i wyraźnej zgody. Więcej informacji:",
   "hardwareTitle": "Co umożliwiają wymagania systemowe",
   "hardwareText": "ByteWave działa na każdym iPhonie obsługującym iOS 26 oraz na iPadach z iPadOS 26. Na Macu wymaga macOS 26 i układu M1 lub nowszego. Umożliwia to wykorzystanie aktualnych technologii Apple do lokalnego montażu i renderowania. Dostępność poszczególnych efektów zależy od sprzętu i zainstalowanych zasobów językowych.",
   "freeTitle": "Cały edytor bez opłat",
