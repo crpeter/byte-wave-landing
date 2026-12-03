@@ -23,7 +23,7 @@ disclosure:
   label: 'Aviso sobre IA:'
   text: 'Este artigo inclui texto gerado com um modelo de linguagem de inteligência artificial (LLM).'
   by: 'Por'
-  review: 'As informações do produto foram revistas pelo ByteWave. As comparações refletem interesses comerciais e não são análises independentes.'
+  review: "As afirmações sobre o produto foram revistas pelo ByteWave. As comparações refletem os interesses comerciais do ByteWave e não são análises independentes."
 player:
   play: 'Reproduzir vídeo'
   replay: 'Reproduzir novamente'

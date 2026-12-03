@@ -35,7 +35,7 @@ player:
   tap: Zum Abspielen tippen
   tap_hint: Tippe auf Wiedergabe, um das Video zu starten.
   loading: Video wird geladen…
-  fallback: Kompatibles Video wird versucht…
+  fallback: "Es wird versucht, die kompatible Videoversion zu laden…"
   failed: Video konnte nicht geladen werden. Versuche es erneut oder öffne den Link unten.
 home:
   seo:
