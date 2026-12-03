@@ -29,7 +29,7 @@
   "anglesTitle": "Sugestões de pauta",
   "anglesIntro": "Três caminhos para abordar o aplicativo.",
   "privacyTitle": "Privacidade na edição",
-  "privacyText": "O ByteWave separa a edição local da participação online. O editor não envia as gravações originais nem exige conta para editar. O ByteWave não guarda o histórico de visualização nos servidores. A aplicação automática de etiquetas aos vídeos é um recurso separado que exige conta e adesão expressa.",
+  "privacyText": "O ByteWave separa a edição local da participação online opcional. O editor não envia as gravações originais nem exige conta para editar. O ByteWave não guarda o histórico de visualização nos servidores. A aplicação automática de etiquetas aos vídeos é um recurso separado que exige conta e adesão expressa. Saiba mais:",
   "hardwareTitle": "O que os requisitos mínimos permitem",
   "hardwareText": "O ByteWave roda em qualquer iPhone compatível com iOS 26 e em iPads com iPadOS 26. No Mac, exige macOS 26 e chip M1 ou posterior. Esses requisitos permitem usar tecnologias recentes da Apple para edição e renderização locais. Alguns efeitos dependem do hardware e dos recursos de idioma instalados.",
   "freeTitle": "O editor completo é gratuito",
