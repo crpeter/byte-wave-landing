@@ -50,10 +50,10 @@
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
-      "title": "Conversión de fotogramas para cámara lenta",
-      "description": "Compara un clip de un colibrí a 0,1× y observa cómo la conversión de fotogramas cambia el movimiento ralentizado.",
+      "title": "Conversión de la frecuencia de fotogramas para cámara lenta",
+      "description": "Compara un clip de un colibrí a 0,1× y observa cómo la conversión de la frecuencia de fotogramas cambia el movimiento ralentizado.",
       "format": "iPhone · Comparación de 30 s",
-      "alt": "Comparación de un colibrí: ralentización normal a 0,1× a la izquierda, conversión de fotogramas de ByteWave a la derecha.",
+      "alt": "Comparación de un colibrí: ralentización normal a 0,1× a la izquierda, conversión de la frecuencia de fotogramas de ByteWave a la derecha.",
       "left": "Normal · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },

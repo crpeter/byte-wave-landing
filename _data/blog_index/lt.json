@@ -384,7 +384,7 @@
     },
     "/tutorials/check-c2pa-content-credentials/": {
       "title": "Patikrinkite C2PA turinio kilmės duomenis",
-      "summary": "Atverkite kilmės ženklelį ir sužinokite, ką reiškia patvirtinti AI sukūrimo įrašai, metaduomenų vertinimai ir trūkstami įrodymai."
+      "summary": "Atverkite kilmės ženklelį ir sužinokite, ką reiškia patvirtinti pranešimai apie AI sugeneruotą turinį, metaduomenų vertinimai ir trūkstami įrodymai."
     },
     "/tutorials/remove-location-metadata/": {
       "title": "Pašalinkite vietovės metaduomenis",

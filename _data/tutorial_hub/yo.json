@@ -69,7 +69,7 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Ṣàyẹ̀wò Content Credentials C2PA",
-      "description": "Ṣí àmì orísun kí o sì kọ́ ìtumọ̀ ìkéde ìṣẹ̀dá AI tí a jẹ́rìí sí, ìṣirò metadata àti àìsí ẹ̀rí.",
+      "description": "Ṣí àmì orísun kí o sì kọ́ ìtumọ̀ ìkéde ìṣẹ̀dá AI tí a jẹ́rìí sí, àyẹ̀wò metadata àti àìsí ẹ̀rí.",
       "format": "Àwòrán àti fídíò · Ìtọ́sọ́nà tí a kọ",
       "alt": "Ṣàyẹ̀wò Content Credentials nínú ByteWave: ẹ̀kọ́ orísun àwòrán àti fídíò."
     },
@@ -78,7 +78,7 @@
       "title": "Yọ metadata ibi kúrò",
       "description": "Ṣàyẹ̀wò ẹ̀dà fídíò tí o ń ṣiṣẹ́ lórí, yọ àwọn ààyè tí a lè ṣàtúnṣe kúrò, kí o sì ṣàyẹ̀wò ohun tó kù kí o tó pín.",
       "format": "Àṣírí · Ìtọ́sọ́nà tí a kọ",
-      "alt": "Mọ̀ sí i. Pín díẹ̀ sí i. Ṣàyẹ̀wò kí o sì yọ metadata tí a lè ṣàtúnṣe kúrò kí o tó pín fídíò rẹ."
+      "alt": "Mọ̀ sí i. Pín díẹ̀. Ṣàyẹ̀wò kí o sì yọ metadata tí a lè ṣàtúnṣe kúrò kí o tó pín fídíò rẹ."
     },
     {
       "href": "/tutorials/translate-video-captions/",

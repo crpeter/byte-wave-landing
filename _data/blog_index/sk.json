@@ -384,7 +384,7 @@
     },
     "/tutorials/check-c2pa-content-credentials/": {
       "title": "Skontrolovať C2PA Content Credentials",
-      "summary": "Otvorte odznak pôvodu a zistite, čo znamenajú overené vyhlásenia o generovaní AI, posúdenia metadát a chýbajúce dôkazy."
+      "summary": "Otvorte odznak pôvodu a zistite, čo znamenajú overené vyhlásenia o generovaní pomocou AI, posúdenia metadát a chýbajúce dôkazy."
     },
     "/tutorials/remove-location-metadata/": {
       "title": "Odstrániť metadáta polohy",
