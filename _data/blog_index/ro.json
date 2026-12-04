@@ -380,7 +380,7 @@
     },
     "/tutorials/motion-blur/": {
       "title": "Adaugă estomparea mișcării",
-      "summary": "Compară rezultatul alăturat, găsește Estomparea mișcării în editor și reglează intensitatea pentru clip."
+      "summary": "Compară cele două variante una lângă cealaltă, găsește Estomparea mișcării în editor și reglează intensitatea pentru clip."
     },
     "/tutorials/check-c2pa-content-credentials/": {
       "title": "Verifică acreditările de conținut C2PA",

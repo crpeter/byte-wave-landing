@@ -1,6 +1,6 @@
 {
   "title": "Poradniki montażu wideo",
-  "description": "Naucz się tworzyć kolaże wideo, animowane napisy, naklejki z klatkami kluczowymi, rozmycie ruchu i kontrole C2PA w ByteWave.",
+  "description": "Naucz się tworzyć kolaże wideo, animowane napisy i naklejki z klatkami kluczowymi, dodawać rozmycie ruchu oraz sprawdzać C2PA Content Credentials w ByteWave.",
   "intro": "Stwórz układ, dodaj napisy, animuj naklejki lub sprawdź plik. Krótkie poradniki o narzędziach ByteWave.",
   "action": "Zobacz poradnik",
   "cards": [
@@ -50,10 +50,10 @@
     },
     {
       "href": "/tutorials/frame-rate-conversion/",
-      "title": "Konwersja liczby klatek dla zwolnionego tempa",
-      "description": "Porównaj nagranie kolibra spowolnione do 0,1× i zobacz, jak konwersja liczby klatek zmienia zwolniony ruch.",
+      "title": "Konwersja częstotliwości klatek dla zwolnionego tempa",
+      "description": "Porównaj nagranie kolibra spowolnione do 0,1× i zobacz, jak konwersja częstotliwości klatek zmienia zwolniony ruch.",
       "format": "iPhone · Porównanie 30 s",
-      "alt": "Porównanie kolibra: zwykłe zwolnienie do 0,1× po lewej, konwersja liczby klatek ByteWave po prawej.",
+      "alt": "Porównanie kolibra: zwykłe zwolnienie do 0,1× po lewej, konwersja częstotliwości klatek ByteWave po prawej.",
       "left": "Zwykłe · 0,1×",
       "right": "ByteWave FRC · 0,1×"
     },
@@ -69,9 +69,9 @@
     {
       "href": "/tutorials/check-c2pa-content-credentials/",
       "title": "Sprawdź C2PA Content Credentials",
-      "description": "Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane informacje o wygenerowaniu przez AI, oceny na podstawie metadanych i brak dowodów.",
+      "description": "Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane deklaracje o wygenerowaniu treści przez AI, oceny na podstawie metadanych i brak dowodów.",
       "format": "Zdjęcia i filmy · Poradnik",
-      "alt": "Sprawdź C2PA Content Credentials. Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane informacje o wygenerowaniu przez AI, oceny na podstawie metadanych i brak dowodów."
+      "alt": "Sprawdź C2PA Content Credentials. Otwórz oznaczenie pochodzenia i dowiedz się, co oznaczają zweryfikowane deklaracje o wygenerowaniu treści przez AI, oceny na podstawie metadanych i brak dowodów."
     },
     {
       "href": "/tutorials/remove-location-metadata/",

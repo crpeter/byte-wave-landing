@@ -1,6 +1,6 @@
 {
   "title": "影片編輯教學",
-  "description": "學習在 ByteWave 製作影片拼貼、動態字幕、貼圖關鍵影格、動態模糊，以及 C2PA 內容查證。",
+  "description": "學習在 ByteWave 製作影片拼貼、動態字幕、貼圖關鍵影格、動態模糊，以及檢查 C2PA Content Credentials。",
   "intro": "建立 Layout、加入字幕、讓貼圖動起來或檢查檔案。用簡短教學認識 ByteWave 的工具。",
   "action": "查看教學",
   "cards": [
@@ -90,7 +90,7 @@
     {
       "href": "/tutorials/audio-reactive-video-effects/",
       "title": "讓效果隨音樂變化",
-      "description": "選擇音訊濾鏡、比較動態幾何圖形預設效果，並檢查安靜與較大聲段落中的反應。",
+      "description": "選擇「Audio」類別中的濾鏡、比較動態幾何圖形預設效果，並檢查安靜與較大聲段落中的反應。",
       "format": "iPhone 與 iPad · 文字教學",
       "alt": "讓效果隨音樂變化. 選擇音訊濾鏡、比較動態幾何圖形預設效果，並檢查安靜與較大聲段落中的反應。"
     }

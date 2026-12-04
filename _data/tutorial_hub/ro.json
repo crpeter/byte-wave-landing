@@ -42,9 +42,9 @@
     {
       "href": "/tutorials/motion-blur/",
       "title": "Adaugă estomparea mișcării",
-      "description": "Compară rezultatul alăturat, găsește Estomparea mișcării în editor și reglează intensitatea pentru clip.",
+      "description": "Compară cele două variante una lângă cealaltă, găsește Estomparea mișcării în editor și reglează intensitatea pentru clip.",
       "format": "iPhone · Comparație de 20 de secunde",
-      "alt": "Comparație cu port: originalul în stânga, estomparea mișcării ByteWave în dreapta.",
+      "alt": "Comparație video din port: originalul în stânga, estomparea mișcării ByteWave în dreapta.",
       "left": "Original",
       "right": "Estomparea mișcării ByteWave"
     },
