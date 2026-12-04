@@ -132,7 +132,7 @@ home:
     no_tracking: '行動追跡なし。アカウントと投稿は任意'
     policy: 'CapCutのプライバシーポリシーを見る'
     provenance: '動画の来歴'
-    stamp: '写真への保存時にByteWave署名'
+    stamp: "「写真」への書き出し時にByteWave署名"
     export_options: '現在の書き出し設定を確認'
     slow_motion: 'スローモーション'
     included: '利用可能'
@@ -154,14 +154,14 @@ home:
     captions: '自動字幕'
     pro_captions: '全機能はPro'
     code: '編集可能なフィルターのソースコード'
-    metal: 'Metalシェーダーのコードを公開'
+    metal: "Metalシェーダーのソースコードを提供"
     filter_tools: '現在のフィルターツールを確認'
     community: 'コミュニティフィルター'
     shared: '共有・編集可能なシェーダー'
     effects: '無料とProのエフェクト・テンプレート'
     subject: 'フィルター用の被写体切り抜き'
     masks: 'マスク・切り抜きツール'
-    note: '2026年10月18日時点。Proは有料サブスクです。*CapCutはモーションブラーをProとして掲載していますが、無料版も案内しています。利用可否は端末、地域、プランによって変わります。'
+    note: "2026年10月18日時点。Proは有料サブスクです。*CapCutはモーションブラーをProとして掲載していますが、無料版も案内しています。利用可否はプラットフォーム、地域、提供条件によって変わります。"
     full: '詳しい比較を見る'
   features:
     title: 'できること'

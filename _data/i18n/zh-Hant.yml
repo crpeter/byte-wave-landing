@@ -129,7 +129,7 @@ home:
     offline: '裝置端，不需帳號'
     cloud: '本機及雲端工具'
     data: '資料處理'
-    no_tracking: '不追蹤觀看行為；帳號與發布皆可選'
+    no_tracking: "不進行行為追蹤；帳號與發布功能皆可選用"
     policy: '查看 CapCut 隱私權政策'
     provenance: '影片來源驗證'
     stamp: '儲存至「照片」時附加 ByteWave 簽章'

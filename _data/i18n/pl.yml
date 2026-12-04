@@ -117,7 +117,7 @@ home:
     download: 'Edytuj własne filmy za darmo'
   compare:
     title: 'ByteWave kontra CapCut'
-    intro: 'Narzędzia ByteWave są darmowe. CapCut udostępnia część podobnych funkcji w płatnych planach.'
+    intro: "Narzędzia do montażu w ByteWave są darmowe. CapCut udostępnia część podobnych funkcji w płatnych planach."
     feature: 'Funkcja'
     price: 'Cena'
     free: '0 zł'
@@ -142,10 +142,10 @@ home:
     noise: 'Redukcja szumów wideo'
     pro: 'Plan Pro'
     desktop: 'Komputer'
-    upscale: 'Poprawa rozdzielczości AI'
+    upscale: "Zwiększanie rozdzielczości za pomocą AI"
     device: 'Na urządzeniu'
     paid: 'Płatny abonament'
-    mobile: 'Ulepszanie AI na telefonie'
+    mobile: "Ulepszanie za pomocą AI na urządzeniach mobilnych"
     tracks: 'Ścieżki dźwiękowe'
     unlimited: 'Bez limitu ścieżek'
     limits: 'Sprawdź limity platformy'
@@ -158,7 +158,7 @@ home:
     filter_tools: 'Sprawdź aktualne narzędzia filtrów'
     community: 'Filtry społeczności'
     shared: 'Udostępnione edytowalne shadery'
-    effects: 'Darmowe efekty i szablony oraz Pro'
+    effects: "Efekty i szablony: darmowe oraz Pro"
     subject: 'Wyodrębnianie obiektu do filtrów'
     masks: 'Narzędzia masek i wycinania'
     note: 'Sprawdzono 18 października 2026 r. Pro to płatny abonament. *CapCut wymienia rozmycie ruchu w Pro, ale reklamuje też bezpłatne wersje. Dostępność zależy od platformy, regionu i oferty.'
