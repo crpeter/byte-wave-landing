@@ -142,7 +142,7 @@ home:
     noise: 'Videon kohinanpoisto'
     pro: 'Pro-tilaus'
     desktop: 'Tietokone'
-    upscale: 'Tekoälypohjainen skaalaus'
+    upscale: "Resoluution kasvattaminen tekoälyllä"
     device: 'Laitteella'
     paid: 'Maksullinen tilaus'
     mobile: 'Mobiilin tekoälyparannus'
@@ -159,8 +159,8 @@ home:
     community: 'Yhteisösuodattimet'
     shared: 'Jaetut muokattavat varjostimet'
     effects: 'Maksuttomat ja Pro-tehosteet ja mallit'
-    subject: 'Kohteen erottelu suodattimiin'
-    masks: 'Maski- ja rajaustyökalut'
+    subject: "Kohteen erottelu suodattimia varten"
+    masks: "Maskaus- ja kohteen irrotustyökalut"
     note: 'Tarkistettu 18. lokakuuta 2026. Pro on maksullinen tilaus. *CapCut luettelee liike-epäterävyyden Pro-ominaisuutena, mutta mainostaa myös ilmaisversioita. Saatavuus riippuu alustasta, alueesta ja tarjouksesta.'
     full: 'Koko vertailu'
   features:

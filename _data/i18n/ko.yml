@@ -132,7 +132,7 @@ home:
     no_tracking: '행동 추적 없음; 계정과 게시 선택 가능'
     policy: 'CapCut 개인정보 처리방침 보기'
     provenance: '영상 출처'
-    stamp: '사진에 저장할 때 ByteWave 서명'
+    stamp: "사진 앱으로 내보낼 때 ByteWave 서명"
     export_options: '현재 내보내기 옵션 확인'
     slow_motion: '슬로 모션'
     included: '포함'
@@ -161,7 +161,7 @@ home:
     effects: '무료 및 Pro 효과와 템플릿'
     subject: '필터용 피사체 분리'
     masks: '마스크 및 잘라내기 도구'
-    note: '2026년 10월 18일 기준. Pro는 유료 구독입니다. *CapCut은 모션 블러를 Pro로 표시하지만 무료 버전도 홍보합니다. 사용 여부는 기기, 지역, 요금제에 따라 다릅니다.'
+    note: "2026년 10월 18일 기준. Pro는 유료 구독입니다. *CapCut은 모션 블러를 Pro로 표시하지만 무료 버전도 홍보합니다. 사용 여부는 플랫폼, 지역, 제공 조건에 따라 다릅니다."
     full: '전체 비교'
   features:
     title: '사용할 수 있는 기능'
