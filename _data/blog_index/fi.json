@@ -95,7 +95,7 @@
       "summary": "Ray-Ban Metan käyttäjät kertoivat odottamattomista tallennuksista. Meta sanoo korjanneensa vian."
     },
     "/blog/meta-muse-shared-chats-exposed.html": {
-      "title": "Vieraat saattoivat löytää Muse-keskustelusi",
+      "title": "Vieraat saattoivat löytää jakamasi Muse-keskustelun",
       "summary": "GhostShares, Metan vastaus ja syyt pitää yksityiset tiedot poissa Musesta."
     },
     "/blog/whatsapp-ai-support-hidden-instructions.html": {
@@ -116,7 +116,7 @@
     },
     "/blog/meta-ai-chats-feed-ads-personalization.html": {
       "title": "Keskustelusta suosituksiin",
-      "summary": "Metan mukaan keskustelu voi vaikuttaa julkaisuihin, keloihin ja mainoksiin."
+      "summary": "Metan mukaan keskustelu voi vaikuttaa julkaisuihin, Reels-videoihin ja mainoksiin."
     },
     "/blog/does-emoji-protect-child-face-facebook.html": {
       "title": "Suojaako emoji lapsen kasvoja?",
@@ -368,7 +368,7 @@
     },
     "/blog/meta-muse-ai-privacy-concerns.html": {
       "title": "Meta Musen tietosuoja: Viestisi eivät ole kutsu",
-      "summary": "Signal-viesteihin pääsy ja selittämättömät tilisaldot herättävät kysymyksiä Meta Musesta. Hallusinaatioselitys tarvitsee näyttöä ja suostumus selvät rajat."
+      "summary": "Raportit Signal-viesteihin pääsystä ja selittämättömistä tilisaldoista herättävät kysymyksiä Meta Musesta. Hallusinaatioselitys tarvitsee näyttöä ja suostumus selvät rajat."
     },
     "/blog/gta-online-anger-scores-player-privacy.html": {
       "title": "GTA Online mittaa pelaajien vihaa",
