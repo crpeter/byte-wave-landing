@@ -35,7 +35,7 @@
     "tap": "Klepnutím prehráte video",
     "tap_hint": "Video spustíte klepnutím na tlačidlo prehrávania.",
     "loading": "Načítava sa video…",
-    "fallback": "Skúša sa kompatibilné video…",
+    "fallback": "Skúša sa načítať kompatibilná verzia videa…",
     "failed": "Video sa nepodarilo načítať. Skúste to znova alebo otvorte odkaz na video nižšie."
   },
   "home": {

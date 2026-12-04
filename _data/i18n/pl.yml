@@ -23,7 +23,7 @@ disclosure:
   label: 'Informacja o AI:'
   text: 'Ten artykuł zawiera tekst wygenerowany przez model językowy sztucznej inteligencji (LLM).'
   by: 'Autor'
-  review: 'Twierdzenia o produkcie zweryfikowano w ByteWave. Porównania odzwierciedlają interesy firmy i nie są niezależnymi recenzjami.'
+  review: "Twierdzenia o produkcie zostały sprawdzone przez ByteWave; porównania odzwierciedlają interes komercyjny ByteWave i nie są niezależnymi recenzjami."
 player:
   play: 'Odtwórz wideo'
   replay: 'Odtwórz ponownie'

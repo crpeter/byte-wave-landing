@@ -2,7 +2,7 @@
   "name": "Yorùbá",
   "nav": {
     "skip": "Lọ sí àkóónú",
-    "label": "Ìrìnàjò àkọ́kọ́",
+    "label": "Àkójọ àkọ́kọ́",
     "menu": "Àkójọ",
     "home": "Ilé",
     "features": "Àwọn àbùdá",
@@ -21,19 +21,19 @@
     "devices": "iPhone tó ní iOS 26 tàbí tuntun jù bẹ́ẹ̀ lọ · iPad tó ní iPadOS 26 tàbí tuntun jù bẹ́ẹ̀ lọ · Mac tó ní macOS 26 tàbí tuntun jù bẹ́ẹ̀ lọ àti Apple M1 tàbí tuntun jù bẹ́ẹ̀ lọ."
   },
   "get_free": "Gba ByteWave lọ́fẹ̀ẹ́",
-  "social_alt": "Àwòkọ́ṣe ByteWave fún ìkànnì àjọṣepọ̀",
+  "social_alt": "Àwòrán àwotẹ́lẹ̀ tó ní àmì ByteWave fún ìkànnì àjọṣepọ̀",
   "disclosure": {
     "label": "Ìkéde nípa AI:",
     "text": "Àpilẹ̀kọ yìí ní ọ̀rọ̀ tí àwòṣe èdè AI (LLM) ṣe.",
     "by": "Látọwọ́",
-    "review": "ByteWave ṣàyẹ̀wò àwọn ẹ̀sùn nípa ọja; àwọn ìfiwéra ń fi èrè òwò ByteWave hàn, wọn kì í ṣe àyẹ̀wò olómìnira."
+    "review": "ByteWave ṣàyẹ̀wò àwọn ohun tí a sọ nípa ọjà; àwọn ìfiwéra ń fi àǹfààní òwò ByteWave hàn, wọn kì í ṣe àyẹ̀wò olómìnira."
   },
   "player": {
-    "play": "Ṣeré fídíò",
-    "replay": "Ṣeré fídíò lẹ́ẹ̀kan sí i",
+    "play": "Mu fídíò ṣiṣẹ́",
+    "replay": "Mu fídíò ṣiṣẹ́ lẹ́ẹ̀kan sí i",
     "retry": "Gbìyànjú fídíò lẹ́ẹ̀kan sí i",
-    "tap": "Fọwọ́ kàn án láti ṣeré fídíò",
-    "tap_hint": "Fọwọ́ kan ṣeré láti bẹ̀rẹ̀ fídíò náà.",
+    "tap": "Fọwọ́ kàn án láti mú fídíò ṣiṣẹ́",
+    "tap_hint": "Fọwọ́ kan “Mu fídíò ṣiṣẹ́” láti bẹ̀rẹ̀ fídíò náà.",
     "loading": "Ń kó fídíò wá…",
     "fallback": "Ń gbìyànjú ẹ̀dà fídíò tó bá ẹrọ mu…",
     "failed": "A kò lè kó fídíò náà wá. Gbìyànjú lẹ́ẹ̀kan sí i tàbí ṣí ìjápọ̀ fídíò ní ìsàlẹ̀."

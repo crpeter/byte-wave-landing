@@ -22,7 +22,7 @@ social_alt: 'ByteWaven esikatselukuva'
 disclosure:
   label: 'Tekoälyilmoitus:'
   text: 'Tämä artikkeli sisältää tekoälyn kielimallilla (LLM) tuotettua tekstiä.'
-  by: 'Julkaisija'
+  by: "Kirjoittaja"
   review: 'ByteWave on tarkistanut tuotetta koskevat väitteet. Vertailut heijastavat kaupallisia etujamme eivätkä ole riippumattomia arvioita.'
 player:
   play: 'Toista video'
