@@ -268,7 +268,7 @@
     },
     "/blog/provenance.html": {
       "title": "Czego dowodzą dane o pochodzeniu?",
-      "summary": "Podpis potwierdza pochodzenie i integralność pliku, ale nie prawdziwość sceny."
+      "summary": "Prawidłowy podpis pomaga potwierdzić pochodzenie i integralność pliku, ale nie prawdziwość sceny."
     },
     "/blog/photo-access-ai-privacy-inferences.html": {
       "title": "Co zdradza dostęp do zdjęć?",
