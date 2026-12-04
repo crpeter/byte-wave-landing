@@ -192,18 +192,18 @@
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Napredno urejanje videa na iPhonu v ByteWave: ključne sličice, prevajanje podnapisov in učinki Metal",
-      "summary": "Kako delujejo podnapisi s ključnimi sličicami, preneseni Applovi jeziki prevajanja, uredljiva senčila in geometrija, odzivna na zvok."
+      "summary": "Kako delujejo podnapisi s ključnimi sličicami, preneseni Applovi jeziki prevajanja, uredljivi senčilniki in geometrija, odzivna na zvok."
     },
     "/blog/custom-video-filters-ai-tutorial.html": {
-      "title": "Kako ustvariti lastne video filtre z UI in kodo senčil",
+      "title": "Kako ustvariti lastne video filtre z UI in kodo senčilnikov",
       "summary": "Oglejte si kodo katerega koli filtra, opišite UI, kaj želite, in jo prilepite nazaj. Vodnik po korakih."
     },
     "/blog/community-filters-bytewave.html": {
       "title": "Filtri skupnosti so tu: objavite in odkrijte lastne učinke",
-      "summary": "Delite svoje filtre s senčili s skupnostjo ByteWave ali brskajte po učinkih drugih ustvarjalcev in jih dodajte."
+      "summary": "Delite svoje filtre na osnovi senčilnikov s skupnostjo ByteWave ali brskajte po učinkih drugih ustvarjalcev in jih dodajte."
     },
     "/blog/what-are-metal-shaders-iphone-gpu.html": {
-      "title": "Kaj so senčila Metal? Kako ByteWave uporablja GPU vašega iPhona",
+      "title": "Kaj so senčilniki Metal? Kako ByteWave uporablja GPU vašega iPhona",
       "summary": "Pogled na ogrodje za programiranje GPU, na katerem temelji sistem prilagodljivih filtrov ByteWave."
     },
     "/blog/meta-muse-ai-privacy-concerns.html": {
