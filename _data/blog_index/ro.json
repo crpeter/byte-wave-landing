@@ -42,6 +42,10 @@
     "provenance-tutorial": "Tutorial despre proveniență"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin spune că Meta i-a dat 30 de zile pe WhatsApp.",
+      "summary": "Notificarea WhatsApp pe care Twin spune că a primit-o ridică întrebări despre restricțiile Meta privind IA: termenul din ianuarie 2027, excepții și dependența de platforme."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Cum editezi videoclipuri pe iPhone fără să creezi un cont",
       "summary": "Editează și exportă videoclipuri cu ByteWave fără cont pentru editare, înscriere prin e-mail, abonament sau filigran. Și pe iPad și Mac cu Apple Silicon."

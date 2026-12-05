@@ -66,6 +66,10 @@
     "vs-capcut": "與 CapCut 比較"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin 表示，Meta 給了它 30 天停止在 WhatsApp 提供服務。",
+      "summary": "Twin 據稱收到的 WhatsApp 通知，引出 Meta AI 限制的爭議。了解 2027 年 1 月期限、地區例外，以及依賴平台的風險。"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook 與手機相簿的存取權",
       "summary": "義大利因 Android 照片存取問題對 Meta 開罰 8.05 億歐元。Meta 提出上訴。"

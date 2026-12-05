@@ -42,6 +42,10 @@
     "provenance-tutorial": "Päritolu kontrollimise õpetus"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twini sõnul andis Meta neile WhatsAppis 30 päeva.",
+      "summary": "Twini kirjeldatud WhatsAppi teade tõstatab küsimusi Meta tehisintellektipiirangute kohta. Jaanuari 2027 tähtaeg, piirkondlikud erandid ja platvormisõltuvus."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kuidas iPhone'is videoid töödelda kontot loomata",
       "summary": "Töötle ja ekspordi videoid ByteWave'iga ilma töötluskonto, e-postiga registreerumise, tellimuse või vesimärgita. Ka iPadis ja Apple Siliconiga Macis."

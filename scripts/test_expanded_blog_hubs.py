@@ -14,6 +14,7 @@ SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 CATALOG = json.loads((SOURCE / '_data/blog_sections.json').read_text())
 INCOMING = (
+    'whatsapp-twin-ai-restrictions',
     'meta-25-billion-privacy-judgment',
     'meta-italy-facebook-camera-roll-fine',
     'meta-ray-ban-glasses-unwanted-recordings',
@@ -28,7 +29,7 @@ def text(markup):
 def main():
     entries = [card for section in CATALOG.values() for card in section]
     expected = {card['href'] for card in entries}
-    assert len(CATALOG) == 5 and len(entries) == len(expected) == 87
+    assert len(CATALOG) == 5 and len(entries) == len(expected) == 88
     for lang in LANGUAGES:
         copy = json.loads((SOURCE / '_data/blog_index' / f'{lang}.json').read_text())
         hub = json.loads((SOURCE / '_data/tutorial_hub' / f'{lang}.json').read_text())

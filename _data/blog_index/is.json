@@ -42,6 +42,10 @@
     "provenance-tutorial": "Leiðbeiningar um uppruna"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin segist hafa fengið 30 daga frest frá Meta á WhatsApp.",
+      "summary": "Tilkynningin sem Twin segist hafa fengið vekur spurningar um gervigreindartakmarkanir Meta á WhatsApp. Frestur í janúar 2027, svæðisundanþágur og háð kerfum."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Hvernig á að breyta myndskeiðum á iPhone án þess að stofna aðgang",
       "summary": "Breyttu og flyttu út myndskeið með ByteWave án vinnsluaðgangs, tölvupóstskráningar, áskriftar eða vatnsmerkis. Líka á iPad og Mac með Apple Silicon."

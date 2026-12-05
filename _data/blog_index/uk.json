@@ -66,6 +66,10 @@
     "vs-capcut": "Порівняння з CapCut"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin стверджує, що Meta дала йому 30 днів у WhatsApp.",
+      "summary": "Повідомлення, про яке заявив Twin, порушує питання щодо обмежень ШІ у WhatsApp: термін у січні 2027 року, регіональні винятки й залежність від платформи."
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook і фотографії у вашому телефоні",
       "summary": "Італія оштрафувала Meta на 805 млн євро за доступ до фото на Android. Компанія оскаржує рішення."

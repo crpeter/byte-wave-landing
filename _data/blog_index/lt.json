@@ -42,6 +42,10 @@
     "provenance-tutorial": "Turinio kilmės pamoka"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin teigia, kad Meta suteikė jam 30 dienų platformoje WhatsApp.",
+      "summary": "Twin aprašytas WhatsApp įspėjimas kelia klausimų apie Meta DI ribojimus. 2027 m. sausio terminas, regioninės išimtys ir priklausomybė nuo platformų."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kaip redaguoti vaizdo įrašus iPhone nesukuriant paskyros",
       "summary": "Redaguokite ir eksportuokite įrašus su ByteWave be redagavimo paskyros, registracijos el. paštu, prenumeratos ar vandens ženklo. Taip pat iPad ir Mac su Apple Silicon."

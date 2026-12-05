@@ -42,6 +42,10 @@
     "provenance-tutorial": "Udhëzues për prejardhjen e përmbajtjes"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin thotë se Meta i dha 30 ditë në WhatsApp.",
+      "summary": "Njoftimi për WhatsApp që Twin thotë se ka marrë ngre pyetje për kufizimet e Meta-s ndaj IA: afati i janarit 2027, përjashtimet rajonale dhe varësia nga platformat."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Si të montoni video në iPhone pa krijuar llogari",
       "summary": "Montoni dhe eksportoni video me ByteWave pa llogari montazhi, regjistrim me email, abonim ose filigran. Edhe në iPad dhe Mac me Apple Silicon."
