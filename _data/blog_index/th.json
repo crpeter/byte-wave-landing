@@ -42,6 +42,10 @@
     "provenance-tutorial": "บทสอนเรื่องที่มาของเนื้อหา"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin ระบุว่า Meta ให้เวลา 30 วันก่อนหยุดให้บริการบน WhatsApp",
+      "summary": "หนังสือแจ้ง WhatsApp ที่ Twin อ้างว่าได้รับ ทำให้เกิดคำถามต่อข้อจำกัด AI ของ Meta ทั้งกำหนดเดือนมกราคม 2027 ข้อยกเว้นรายภูมิภาค และการพึ่งพาแพลตฟอร์ม"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "วิธีตัดต่อวิดีโอบน iPhone โดยไม่ต้องสร้างบัญชี",
       "summary": "ตัดต่อและส่งออกวิดีโอด้วย ByteWave โดยไม่ต้องมีบัญชีตัดต่อ สมัครด้วยอีเมล จ่ายค่าสมาชิก หรือมีลายน้ำ ใช้ได้บน iPad และ Mac ที่ใช้ Apple Silicon ด้วย"

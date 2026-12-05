@@ -42,6 +42,10 @@
     "provenance-tutorial": "Izcelsmes pārbaudes pamācība"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin apgalvo, ka Meta tam devusi 30 dienas platformā WhatsApp.",
+      "summary": "Twin aprakstītais WhatsApp paziņojums rada jautājumus par Meta MI ierobežojumiem. 2027. gada janvāra termiņš, reģionālie izņēmumi un atkarība no platformām."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kā rediģēt video iPhone tālrunī, neveidojot kontu",
       "summary": "Rediģē un eksportē video ar ByteWave bez rediģēšanas konta, e-pasta reģistrācijas, abonementa vai ūdenszīmes. Arī iPad un Mac ar Apple Silicon."

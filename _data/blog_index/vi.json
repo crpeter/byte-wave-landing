@@ -42,6 +42,10 @@
     "provenance-tutorial": "Hướng dẫn về nguồn gốc nội dung"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin nói Meta cho họ 30 ngày trước khi ngừng hoạt động trên WhatsApp.",
+      "summary": "Thông báo WhatsApp mà Twin cho biết đã nhận đặt ra câu hỏi về hạn chế AI của Meta: thời hạn tháng 1/2027, ngoại lệ theo khu vực và sự phụ thuộc nền tảng."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Cách chỉnh sửa video trên iPhone mà không cần tạo tài khoản",
       "summary": "Chỉnh sửa và xuất video với ByteWave, không cần tài khoản chỉnh sửa, đăng ký email, gói thuê bao hay hình mờ. Dùng được trên iPad và Mac có Apple Silicon."

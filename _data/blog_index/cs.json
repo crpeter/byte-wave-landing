@@ -42,6 +42,10 @@
     "provenance-tutorial": "Návod k původu obsahu"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin tvrdí, že mu Meta dala na WhatsAppu 30 dní.",
+      "summary": "Oznámení pro Twin podle zveřejněné zprávy otevírá otázky kolem omezení AI na WhatsAppu: termín v lednu 2027, regionální výjimky a závislost na platformě."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Jak upravovat videa na iPhonu bez vytvoření účtu",
       "summary": "Upravujte a exportujte videa v ByteWave bez účtu pro střih, registrace e-mailem, předplatného či vodoznaku. Také na iPadu a Macu s Apple Silicon."

@@ -42,6 +42,10 @@
     "provenance-tutorial": "درس عن توثيق المصدر"
   },
   "cards": {
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "تقول Twin إن Meta منحتها 30 يومًا على WhatsApp.",
+      "summary": "يثير إشعار WhatsApp الذي تقول Twin إنها تلقته تساؤلات حول قيود Meta على الذكاء الاصطناعي: مهلة يناير 2027، والاستثناءات الإقليمية، والاعتماد على المنصات."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "كيفية تحرير الفيديو على iPhone دون إنشاء حساب",
       "summary": "حرّر الفيديو وصدّره باستخدام ByteWave دون حساب للتحرير أو تسجيل بالبريد الإلكتروني أو اشتراك أو علامة مائية. ويعمل أيضًا على iPad وMac بمعالج Apple Silicon."
