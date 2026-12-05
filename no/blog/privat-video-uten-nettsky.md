@@ -3,7 +3,7 @@ layout: localized-guide
 translation_key: private-editor
 lang: 'no'
 title: 'Privat videoredigering: rediger uten skyopplasting'
-description: Rediger og eksporter videoer lokalt på iPhone, iPad og Mac. ByteWave fungerer offline uten konto, abonnement eller vannmerke.
+description: "Rediger og eksporter videoer lokalt med ByteWave på iPhone, iPad og Mac. Redigering og eksport fungerer offline uten konto, abonnement eller vannmerke."
 category_label: Personvern
 read_time: 2 min lesetid
 published_on: '2026-11-15'

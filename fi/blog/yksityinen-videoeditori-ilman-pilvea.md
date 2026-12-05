@@ -3,7 +3,7 @@ layout: localized-guide
 translation_key: private-editor
 lang: fi
 title: 'Yksityinen videoeditori: muokkaa ilman pilvipalvelua'
-description: Muokkaa ja vie videoita paikallisesti iPhonella, iPadilla ja Macilla. ByteWave toimii offline ilman tiliä, tilausta tai vesileimaa.
+description: "Muokkaa ja vie videoita paikallisesti ByteWavella iPhonella, iPadilla ja Macilla. Muokkaus ja vienti toimivat offline ilman tiliä, tilausta tai vesileimaa."
 category_label: Tietosuoja
 read_time: 2 min lukuaika
 published_on: '2026-11-15'

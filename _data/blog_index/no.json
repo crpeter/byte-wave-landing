@@ -164,7 +164,7 @@
     },
     "/blog/turn-off-youtube-automatic-dubbing.html": {
       "title": "Din video med andres ord",
-      "summary": "Slå av automatisk dubbing, sjekk oversettelser og fjern eksisterende lydspor."
+      "summary": "Slå av automatisk dubbing, sjekk oversettelser og fjern en eksisterende dubbet versjon."
     },
     "/blog/google-photos-ai-memories-dont-need-fixing.html": {
       "title": "Minnene dine trenger ingen retusj",
@@ -207,7 +207,7 @@
       "summary": "ByteWave, CapCut, iMovie og InShot vurdert etter arbeidsflyt, personvern og plattformer."
     },
     "/blog/chatgpt-fake-artist-signatures.html": {
-      "title": "Ekte signaturer på genererte tegninger",
+      "title": "Ekte kunstneres navn på genererte tegninger",
       "summary": "ChatGPT-bilder har båret kunstneres navn. Hva bør sjekkes før deling?"
     },
     "/blog/tiktok-ai-avatars-product-ads.html": {
