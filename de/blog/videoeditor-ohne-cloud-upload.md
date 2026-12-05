@@ -14,7 +14,7 @@ date_label: Veröffentlicht am
 display_date: "29. November 2026"
 store_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_de&mt=8
 download_url: https://apps.apple.com/app/apple-store/id6752225642?pt=126768479&ct=blog_private_editor_de&mt=8
-cta_title: Deine Videos bleiben auf deinem Gerät.
+cta_title: "Bearbeite deine Videos auf deinem Gerät."
 cta_text: Kostenlos für iPhone, iPad und Mac mit Apple-Chip.
 ---
 
