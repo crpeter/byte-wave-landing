@@ -28,7 +28,8 @@ def text(markup):
 def main():
     entries = [card for section in CATALOG.values() for card in section]
     expected = {card['href'] for card in entries}
-    assert len(CATALOG) == 5 and len(entries) == len(expected) == 87
+    assert len(CATALOG) == 5 and len(entries) == len(expected)
+    assert expected == set(json.loads((SOURCE / "_data/blog_index/en.json").read_text())["cards"])
     for lang in LANGUAGES:
         copy = json.loads((SOURCE / '_data/blog_index' / f'{lang}.json').read_text())
         hub = json.loads((SOURCE / '_data/tutorial_hub' / f'{lang}.json').read_text())

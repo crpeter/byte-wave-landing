@@ -11,6 +11,7 @@ SOURCE = Path(__file__).resolve().parents[1]
 SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 SLUGS = (
+    'tiktok-privacy-settlement-trump-arch',
     'apple-app-store-commissions-free-alternatives',
     'free-software-movement-2.0',
     'gates-foundation-ai-in-schools',
