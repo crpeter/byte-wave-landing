@@ -262,6 +262,10 @@
   ],
   "protect-your-privacy": [
     {
+      "href": "/blog/perfect-ai-feed-behavioral-tracking.html",
+      "tag": "privacy-opinion"
+    },
+    {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
     },
@@ -312,6 +316,10 @@
       "tag": "platform-control-opinion",
       "brand": "X / Twitter",
       "image": "/assets/brands/x.svg"
+    },
+    {
+      "href": "/blog/perfect-ai-feed-people-over-slop.html",
+      "tag": "perspective"
     },
     {
       "href": "/blog/tiktok-privacy-settlement-trump-arch.html",

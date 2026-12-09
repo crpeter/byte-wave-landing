@@ -397,6 +397,14 @@
     "/blog/tiktok-privacy-settlement-trump-arch.html": {
       "title": "TikTokin 300 miljoonan dollarin lasten tietosuojasovinnolla rahoitettaisiin Trumpin riemukaarta",
       "summary": "Uutiset yhdistävät TikTokin tietosuojasovinnon Trumpin suunnittelemaan kaareen. Maksut, viranomaisten vastaus ja vastuu lapsista."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfectin tekoälysyöte himoitsee tietojasi tutulla tavalla",
+      "summary": "Perfect tekoälyn ostosyöte lupaa personointia. Sen tietosuojailmoitus kuvaa käyttäytymisanalytiikkaa, säilytettyä katseluhistoriaa ja verkkosivustojen ostoraportteja Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfectin tekoälysyöte unohtaa olennaisen: ihmisiä kiinnostavat ihmiset",
+      "summary": "Voiko tekoälyn luoma syöte korvata ihmissuhteen? Perfect vision kritiikki, synteettinen täyteaine ja huomion sekoittaminen merkitykselliseen sosiaaliseen elämään."
     }
   }
 }
