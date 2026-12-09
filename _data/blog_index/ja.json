@@ -397,6 +397,14 @@
     "/blog/tiktok-privacy-settlement-trump-arch.html": {
       "title": "TikTokの子どものプライバシー訴訟和解金3億ドル、トランプ氏の凱旋門建設に充当との報道",
       "summary": "TikTokの和解金とトランプ氏の凱旋門計画を結び付ける報道。支払い条件、当局の説明、問われる説明責任を整理します。"
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "PerfectのAIフィードに見る、変わらないデータ収集への欲求",
+      "summary": "Perfectの AI ショッピング フィードはパーソナライゼーションを約束します。そのプライバシー通知には、行動分析、保持される閲覧履歴、およびMetaへの Web サイト購入レポートについて説明されています。"
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "PerfectのAIフィードが見落とす本質：人は人に関心を持つ",
+      "summary": "AI が生成したフィードは人間のつながりに取って代わることができるでしょうか? Perfectのビジョン、合成フィラー、注意を有意義な社会生活と混同することに対する批判。"
     }
   }
 }

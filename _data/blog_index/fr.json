@@ -397,6 +397,14 @@
     "/blog/tiktok-privacy-settlement-trump-arch.html": {
       "title": "Les 300 millions de dollars de l’accord TikTok sur la vie privée des enfants serviraient à financer l’arche de Trump",
       "summary": "Des articles relient l’accord TikTok au projet d’arche de Trump. Montants, réponse des autorités et enjeux de responsabilité."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Le fil d’IA de Perfect a un appétit familier pour vos données",
+      "summary": "Le flux d'achat AI de Perfect promet la personnalisation. Son avis de confidentialité décrit l'analyse comportementale, l'historique de visionnage conservé et les rapports d'achat de sites Web à Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Le fil d’IA de Perfect oublie l’essentiel : les gens s’intéressent aux gens",
+      "summary": "Un flux généré par l’IA peut-il remplacer la connexion humaine ? Une critique de la vision de Perfect, du remplissage synthétique et de la confusion entre l'attention et la vie sociale significative."
     }
   }
 }

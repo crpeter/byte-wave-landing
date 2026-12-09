@@ -417,6 +417,14 @@
     "/blog/tiktok-privacy-settlement-trump-arch.html": {
       "title": "TikTok’s $300 Million Child-Privacy Settlement Reportedly Tapped to Fund Trump’s Arch",
       "summary": "Reports link TikTok’s privacy settlement to Trump’s planned arch. What the payment covers, what officials say, and why accountability matters."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfect’s AI Feed Has a Familiar Appetite for Your Data",
+      "summary": "Perfect’s AI shopping feed promises personalization. Its privacy notice describes behavioral analytics, retained viewing history, and website purchase reports to Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfect’s AI Feed Misses the Point: People Care About People",
+      "summary": "Can an AI-generated feed replace human connection? A critique of Perfect’s vision, synthetic filler, and confusing attention with meaningful social life."
     }
   }
 }
