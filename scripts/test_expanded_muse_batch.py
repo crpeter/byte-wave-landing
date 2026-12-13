@@ -33,6 +33,10 @@ def numbers(text):
 def main():
     for slug in SLUGS:
         original = (ROOT / 'blog' / f'{slug}.html').read_text()
+        if slug == 'disconnect-meta-muse':
+            # These 23 locales still carry the earlier complete guide. The
+            # December refresh currently covers en, es, pt-BR and zh-Hant.
+            original = json.loads((ROOT / 'scripts/fixtures/disconnect-meta-muse-2026-10-01.json').read_text())['source']
         original_meta = front(original)
         source = Structure(original.split('---', 2)[2])
         for lang in LANGUAGES:

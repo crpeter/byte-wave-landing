@@ -386,6 +386,19 @@ for name, counts in article_counts.items():
     source_download = re.search(r'<a class="site-download" href="([^"]+)"', (RENDERED / path).read_text())[1]
     for lang, slug in LOCALES.items():
         rendered = (RENDERED / slug / path).read_text()
+        expected_counts = counts
+        reference_links = links
+        if name == "disconnect-meta-muse":
+            if lang in {"es", "pt-BR", "zh-Hant"}:
+                expected_counts = (7, 17, 0)
+                assert '<time datetime="2026-12-13">' in rendered, (lang, name, "refresh date")
+                for anchor in ("disconnect", "revoke", "reset", "delete-account", "uninstall", "check"):
+                    assert f'href="#{anchor}"' in rendered and f'id="{anchor}"' in rendered, (lang, name, anchor)
+            else:
+                # Keep checking the unchanged translations against their own
+                # complete English revision, including every original citation.
+                baseline = json.loads((SOURCE / "scripts/fixtures/disconnect-meta-muse-2026-10-01.json").read_text())["source"]
+                reference_links = ["/about.html"] + re.findall(r'<a [^>]*href="([^"]+)"', baseline.split('---', 2)[2])
         if name in {
             "bytewave-vs-meta-creative-control",
             "meta-italy-facebook-camera-roll-fine",
@@ -407,7 +420,7 @@ for name, counts in article_counts.items():
         }:
             assert f'<a class="site-download" href="{source_download}"' in rendered, (lang, name, "download destination")
         article = rendered.split("<article>")[1].split("</article>")[0]
-        assert tuple(article.count(f"</{tag}>") for tag in ("h2", "p", "li")) == counts, (lang, name)
+        assert tuple(article.count(f"</{tag}>") for tag in ("h2", "p", "li")) == expected_counts, (lang, name)
         assert original.split('<time datetime="')[1].split('"')[0] in article
         assert 'class="disclosure ai-disclosure"' in article and article != original
         if name == "the-ai-teacher-was-wrong":
@@ -480,7 +493,7 @@ for name, counts in article_counts.items():
             assert re.findall(r'<time datetime="([^"]+)"', article) == re.findall(r'<time datetime="([^"]+)"', original), (lang, name, "original source dates")
             assert re.findall(r'href="(#[^"]+)"', article) == re.findall(r'href="(#[^"]+)"', original), (lang, name, "section navigation")
         expected = []
-        for link in links:
+        for link in reference_links:
             if link.startswith("/"):
                 link_path, separator, fragment = link.partition("#")
                 target = RENDERED / link_path.strip("/")
