@@ -31,12 +31,15 @@ def main():
     assert len(CATALOG) == 5 and len(entries) == len(expected)
     assert expected == set(json.loads((SOURCE / "_data/blog_index/en.json").read_text())["cards"])
     for lang in LANGUAGES:
+        visible_catalog = {section: [card for card in cards if 'locales' not in card or lang in card['locales']] for section, cards in CATALOG.items()}
+        visible_entries = [card for cards in visible_catalog.values() for card in cards]
+        visible_expected = {card['href'] for card in visible_entries}
         copy = json.loads((SOURCE / '_data/blog_index' / f'{lang}.json').read_text())
         hub = json.loads((SOURCE / '_data/tutorial_hub' / f'{lang}.json').read_text())
         assert not any(key in copy for key in ('starter', 'card_order', 'all_articles_label')), lang
-        assert set(copy['cards']) == expected, (lang, 'incomplete catalogue')
+        assert set(copy['cards']) == visible_expected, (lang, 'incomplete catalogue')
         assert set(copy['sections']) == set(CATALOG), (lang, 'incomplete topic sections')
-        assert {card['tag'] for card in entries}.issubset(copy['tags']), (lang, 'missing category label')
+        assert {card['tag'] for card in visible_entries}.issubset(copy['tags']), (lang, 'missing category label')
         assert 'LLM' in copy['disclosure'] and 'ByteWave' in copy['disclosure'], lang
         for key in ('seo', 'description', 'subtitle', 'disclosure', 'topics', 'english'):
             assert isinstance(copy[key], str) and copy[key].strip(), (lang, key)
@@ -58,7 +61,7 @@ def main():
         assert '/blog/' not in page.footer_links and f'/{lang}/blog/' in page.footer_links, lang
         if lang == 'ar':
             assert 'dir="rtl"' in raw.split('<head>')[0], lang
-        for section, cards in CATALOG.items():
+        for section, cards in visible_catalog.items():
             match = re.search(r'<section\b[^>]*aria-labelledby="' + re.escape(section) + r'"[^>]*>(.*?)</section>', raw, re.S)
             assert match, (lang, section, 'missing topic target')
             rendered_section = match[1]
@@ -89,7 +92,7 @@ def main():
             if parsed.footer_links:
                 assert f'/{lang}/blog/' in parsed.footer_links, (path, 'missing local blog footer link')
                 assert '/blog/' not in parsed.footer_links, (path, 'obsolete English archive shortcut')
-    print(f'Validated {len(LANGUAGES)} complete blog hubs, {len(LANGUAGES)*len(entries)} ordered cards, and {len(LANGUAGES)*len(INCOMING)} local Meta-section links.')
+    print(f'Validated {len(LANGUAGES)} complete blog hubs, locale-scoped ordered cards, and {len(LANGUAGES)*len(INCOMING)} local Meta-section links.')
 
 
 if __name__ == '__main__':

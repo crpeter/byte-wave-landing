@@ -83,10 +83,10 @@ def main():
             for slug in targets:
                 assert f'href="/{lang}/blog/{slug}.html"' in raw, (lang, source_slug, slug, 'missing local reading link')
                 assert f'href="/blog/{slug}.html"' not in raw, (lang, source_slug, slug, 'stale English reading link')
-    # The final batch closes the entire English article catalogue for these locales.
-    english_cards = json.loads((ROOT / '_data/blog_index/en.json').read_text())['cards']
-    expected = {url for url in english_cards if url.startswith('/blog/')}
+    # The final batch covers the article catalogue available in each locale.
+    catalog = json.loads((ROOT / '_data/blog_sections.json').read_text())
     for lang in LANGUAGES:
+        expected = {card['href'] for cards in catalog.values() for card in cards if card['href'].startswith('/blog/') and ('locales' not in card or lang in card['locales'])}
         cards = json.loads((ROOT / '_data/blog_index' / f'{lang}.json').read_text())['cards']
         assert {url for url in cards if url.startswith('/blog/')} == expected, (lang, 'article catalogue gap')
         for slug in SLUGS:

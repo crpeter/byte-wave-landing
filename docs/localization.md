@@ -180,3 +180,11 @@ The secondary-page suite also runs it, and its browser checks include DMCA pages
 Translations are machine-assisted; native-speaker review of legal terminology,
 especially Quechua and Khmer, remains pending. Structural checks do not establish
 linguistic accuracy or legal equivalence.
+
+New articles may declare a `locales` list in `_data/blog_sections.json` when
+they launch before translations. Cards without that field retain their existing
+visibility in every language. Scoped cards render only in the named languages;
+each visible card must have copy and an article in that language. The five
+December 13, 2026 Meta updates currently use `locales: ["en"]`. Add verified
+translations and localized card copy before extending their locale lists.
+Existing translated articles and their coverage remain unchanged.

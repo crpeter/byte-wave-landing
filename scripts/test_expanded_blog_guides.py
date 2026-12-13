@@ -132,7 +132,8 @@ def main():
         data = json.loads((SOURCE / '_data/blog_index' / f'{lang}.json').read_text())
         urls = {f'/{lang}/blog/{slug}.html' for slug in (*SLUGS, PRIVATE_SLUG)}
         assert not data.get('starter'), lang
-        expected_cards = set(json.loads((SOURCE / '_data/blog_index/en.json').read_text())['cards'])
+        catalog = json.loads((SOURCE / '_data/blog_sections.json').read_text())
+        expected_cards = {card['href'] for cards in catalog.values() for card in cards if 'locales' not in card or lang in card['locales']}
         assert set(data['cards']) == expected_cards, lang
         expected_urls = {f'/{lang}{url}' for url in expected_cards}
         index = (SITE / lang / 'blog/index.html').read_text()

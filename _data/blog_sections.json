@@ -1,6 +1,41 @@
 {
   "meta-record": [
     {
+      "href": "/blog/meta-scam-ads-eu-findings.html",
+      "tag": "platform-accountability-opinion",
+      "locales": [
+        "en"
+      ]
+    },
+    {
+      "href": "/blog/meta-smart-glasses-face-blurring-dispute.html",
+      "tag": "privacy-opinion",
+      "locales": [
+        "en"
+      ]
+    },
+    {
+      "href": "/blog/meta-behavioral-advertising-eu-court.html",
+      "tag": "privacy-opinion",
+      "locales": [
+        "en"
+      ]
+    },
+    {
+      "href": "/blog/meta-account-recovery-canada.html",
+      "tag": "platform-control-opinion",
+      "locales": [
+        "en"
+      ]
+    },
+    {
+      "href": "/blog/meta-teen-safety-ofcom-commitments.html",
+      "tag": "platform-accountability-opinion",
+      "locales": [
+        "en"
+      ]
+    },
+    {
       "href": "/blog/meta-muse-ai-privacy-concerns.html",
       "tag": "privacy-opinion"
     },

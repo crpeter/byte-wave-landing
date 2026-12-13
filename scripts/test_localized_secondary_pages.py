@@ -189,12 +189,13 @@ entries = [entry for section in catalog.values() for entry in section]
 assert len(entries) == len(json.loads((SOURCE / "_data/blog_index/en.json").read_text())["cards"]) and len(catalog) == 5
 assert catalog["platforms-creators"][0]["brand"] == "X / Twitter"
 for lang, slug in {"en": "", **LOCALES}.items():
+    visible_entries = [entry for entry in entries if "locales" not in entry or lang in entry["locales"]]
     rendered = (RENDERED / slug / "blog/index.html").read_text()
     strings = json.loads((SOURCE / "_data/blog_index" / f"{lang}.json").read_text())
     cards = re.findall(r'<a href="([^"]+)" hreflang="([^"]+)" class="post-card">(.*?)</a>', rendered, re.S)
-    assert len(cards) == len(entries), (lang, "blog card count", len(cards))
+    assert len(cards) == len(visible_entries), (lang, "blog card count", len(cards))
     assert strings["disclosure"] in unescape(rendered), (lang, "AI disclosure")
-    for entry, (href, destination_lang, body) in zip(entries, cards):
+    for entry, (href, destination_lang, body) in zip(visible_entries, cards):
         path = entry["href"]
         english_file = RENDERED / path.lstrip("/")
         if english_file.is_dir():
@@ -214,7 +215,7 @@ for lang, slug in {"en": "", **LOCALES}.items():
     for key, section in strings["sections"].items():
         assert f'href="#{key}"' in rendered and f'id="{key}"' in rendered and section["title"] in unescape(rendered)
     assert all(f"ct=blog_{campaign}" in rendered for campaign in ("edit_videos", "check_ai_media", "protect_your_privacy"))
-print(f"Verified {len(entries)} ordered blog cards in {len(LOCALES)+1} languages.")
+print(f"Verified locale-scoped blog card order in {len(LOCALES)+1} languages.")
 
 # Feature tutorials must remain complete in every language and belong to the
 # tutorial collection, even though they share the editorial page layout.

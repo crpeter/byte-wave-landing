@@ -1,3 +1,4 @@
+{%- if card.locales == nil or card.locales contains page.lang -%}
 {%- assign original = english_pages | where: "url", card.href | first -%}
 {%- assign destination = nil -%}
 {%- if original.translation_key -%}
@@ -27,3 +28,4 @@
   <p>{{ summary | escape }}</p>
   {% if article_lang != page.lang %}<small class="article-language">{{ b.english | escape }}</small>{% endif %}
 </a>
+{%- endif -%}
