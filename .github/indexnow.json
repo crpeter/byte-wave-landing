@@ -1,0 +1,15 @@
+{
+  "origin": "https://bytewaveai.com",
+  "key": "edc6817f9fb2db9bcfae06fba92b8d97",
+  "baseline_sha": "99de7373fc69243541c15bc6372766e298a58d2d",
+  "initial_paths": [
+    "/blog/disconnect-meta-muse.html",
+    "/blog/",
+    "/zh-hant/blog/disconnect-meta-muse.html",
+    "/zh-hant/blog/",
+    "/pt-br/blog/disconnect-meta-muse.html",
+    "/pt-br/blog/",
+    "/es/blog/disconnect-meta-muse.html",
+    "/es/blog/"
+  ]
+}
