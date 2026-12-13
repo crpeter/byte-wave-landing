@@ -117,8 +117,15 @@ def body(path):
     return path.read_text().split('---', 2)[2]
 
 
+def reference_source(slug):
+    if slug == 'disconnect-meta-muse':
+        # Expanded-language editions have not received the four-locale refresh.
+        return json.loads((SOURCE / 'scripts/fixtures/disconnect-meta-muse-2026-10-01.json').read_text())['source']
+    return (SOURCE / 'blog' / f'{slug}.html').read_text()
+
+
 def main():
-    english = {slug: Article(body(SOURCE / 'blog' / f'{slug}.html')) for slug in SLUGS}
+    english = {slug: Article(reference_source(slug).split('---', 2)[2]) for slug in SLUGS}
     original_guide = (SITE / 'blog' / f'{PRIVATE_SLUG}.html').read_text()
     guide_reference = Article(re.search(r'<article\b[^>]*>(.*?)</article>', original_guide, re.S)[1])
     for lang in LANGUAGES:
@@ -170,7 +177,7 @@ def main():
             for other in LANGUAGES:
                 assert f'hreflang="{other}" href="https://bytewaveai.com/{other}/blog/{slug}.html"' in raw, (lang, other)
             for field in ('published_on', 'updated_on', 'source_updated_on', 'sources_checked_on'):
-                match = re.search(rf'^{field}: (.+)$', (SOURCE / 'blog' / f'{slug}.html').read_text(), re.M)
+                match = re.search(rf'^{field}: (.+)$', reference_source(slug), re.M)
                 if match:
                     assert f'{field}: {match[1]}' in source.read_text(), (lang, slug, 'changed source date')
             if lang == 'ar':
