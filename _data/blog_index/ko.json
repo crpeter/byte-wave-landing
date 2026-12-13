@@ -397,6 +397,26 @@
     "/blog/tiktok-privacy-settlement-trump-arch.html": {
       "title": "틱톡 아동 개인정보 합의금 3억 달러, 트럼프 개선문 건설 재원으로 쓰일 예정이라는 보도",
       "summary": "틱톡 합의금과 트럼프의 개선문 계획을 연결하는 보도. 지급 조건, 당국의 설명, 책임 문제를 살펴봅니다."
+    },
+    "/blog/meta-scam-ads-eu-findings.html": {
+      "title": "수백만 건의 사기 광고. 수십억 회의 노출.",
+      "summary": "EU 조사 당국은 Meta가 Facebook과 Instagram의 사기 광고에 충분히 대응하지 않았다고 밝혔습니다. 예비 판단과 Meta의 입장, 이용자가 받아야 할 보호를 살펴봅니다."
+    },
+    "/blog/meta-smart-glasses-face-blurring-dispute.html": {
+      "title": "Meta는 얼굴을 가린다고 말합니다. 네덜란드의 실험 결과는 달랐습니다.",
+      "summary": "네덜란드 연구진은 스마트 안경의 AI 질의 중 얼굴을 흐림 처리한다는 Meta의 설명에 이의를 제기합니다. 제시된 증거와 Meta의 입장, 진행 중인 소송을 살펴봅니다."
+    },
+    "/blog/meta-behavioral-advertising-eu-court.html": {
+      "title": "Meta는 추적이 필요하다고 했습니다. 법원의 판단은 달랐습니다.",
+      "summary": "EU 일반법원은 Meta가 과거 행동 기반 광고에 적용했던 법적 근거에 대한 제한을 유지했습니다. 12월 9일 판결이 확립한 내용과 그 한계를 살펴봅니다."
+    },
+    "/blog/meta-account-recovery-canada.html": {
+      "title": "계정을 되찾는 데 규제기관까지 나서야 해서는 안 됩니다.",
+      "summary": "캐나다 개인정보 보호 감독기관이 해킹되거나 비활성화된 계정에 관한 Meta의 개선 약속을 확보했습니다. 변화와 15일 목표의 의미, 아직 끝나지 않은 일을 살펴봅니다."
+    },
+    "/blog/meta-teen-safety-ofcom-commitments.html": {
+      "title": "청소년 안전에 이만큼의 압력이 필요해서는 안 됩니다.",
+      "summary": "Ofcom은 영국 청소년의 연결 목록을 숨기고 연결 추천을 중단하겠다는 Meta의 약속을 확보했습니다. 적용 일정과 계속 물어야 할 질문을 살펴봅니다."
     }
   }
 }

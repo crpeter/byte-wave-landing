@@ -28,6 +28,11 @@ SITE_LOCALES = {
     "no", "fi", "pl", "tr", "uk", "ja", "ko", "zh-Hant",
 }
 EXPANDED_LOCALES = set(json.loads((SOURCE_ROOT / '_data/expanded_languages.json').read_text()))
+BLOG_LOCALE_SCOPES = {
+    card['href']: set(card['locales'])
+    for cards in json.loads((SOURCE_ROOT / '_data/blog_sections.json').read_text()).values()
+    for card in cards if 'locales' in card
+}
 APP_STORE_LOCALES = {
     "de-DE", "en-CA", "en-GB", "en-US", "es-ES", "es-MX",
     "fi", "fr-FR", "it", "ja", "ko", "nl-NL", "no", "pl",
@@ -151,6 +156,43 @@ def validate_sitemap(path: Path, canonical_urls: set[str], today: date | None = 
     return dates, errors
 
 
+def validate_language_alternates(url, page, relative, pages_by_url, locale_scopes):
+    """Require declared article locales without relaxing reciprocal-link checks."""
+    is_localized = page.lang != 'en' and relative.parts[0] == locale_slug(page.lang)
+    section = Path(*relative.parts[1:]) if is_localized else relative
+    scoped_locales = locale_scopes.get('/' + section.as_posix())
+    if not page.alternates and not is_localized and scoped_locales is None:
+        return []
+
+    if scoped_locales is not None:
+        required = set(scoped_locales)
+        required |= {
+            alias for alias in APP_STORE_LOCALES
+            if REGION_ALIASES.get(alias, alias) in scoped_locales
+        }
+    else:
+        required = SITE_LOCALES | APP_STORE_LOCALES
+        if section == Path('index.html') or section.parts[0] in {'tutorials', 'layout'}:
+            required |= EXPANDED_LOCALES
+
+    errors = []
+    versions = dict(page.alternates)
+    if (len(versions) != len(page.alternates)
+            or not required.issubset(versions)
+            or versions.get(page.lang) != url
+            or versions.get('x-default') != versions.get('en')):
+        errors.append(f'{relative}: missing or incorrect language alternates')
+    for lang, target in versions.items():
+        if lang == 'x-default': continue
+        expected_lang = REGION_ALIASES.get(lang, lang)
+        peer = pages_by_url.get(target)
+        if not peer or peer.lang != expected_lang or dict(peer.alternates) != versions:
+            errors.append(f'{relative}: missing reciprocal {lang} alternate: {target}')
+        if expected_lang != page.lang and urlparse(target).path not in page.links:
+            errors.append(f'{relative}: missing visible switch to {lang}')
+    return errors
+
+
 def main(config_path=SOURCE_ROOT / "_config.yml") -> int:
     if not (ROOT / "index.html").is_file():
         print("Build the site with Jekyll first (expected _site/index.html).")
@@ -261,30 +303,10 @@ def main(config_path=SOURCE_ROOT / "_config.yml") -> int:
                     errors.append(f"{file.relative_to(ROOT)}: malformed Brazilian Portuguese copy: {fragment}")
 
 
+    pages_by_url = {url: pages[file] for url, file in canon.items()}
     for url, file in canon.items():
-        page = pages[file]
-        rel = file.relative_to(ROOT)
-        is_localized = page.lang != "en" and rel.parts[0] == locale_slug(page.lang)
-        if not page.alternates and not is_localized: continue
-        versions = dict(page.alternates)
-        section = Path(*rel.parts[1:]) if is_localized else rel
-        expected_locales = SITE_LOCALES
-        if section == Path('index.html') or section.parts[0] in {'tutorials', 'layout'}:
-            expected_locales = SITE_LOCALES | EXPANDED_LOCALES
-        if (len(versions) != len(page.alternates)
-                or not expected_locales.issubset(versions)
-                or not APP_STORE_LOCALES.issubset(versions)
-                or versions.get(page.lang) != url
-                or versions.get("x-default") != versions.get("en")):
-            errors.append(f"{rel}: missing or incorrect language alternates")
-        for lang, target in versions.items():
-            if lang == "x-default": continue
-            expected_lang = REGION_ALIASES.get(lang, lang)
-            peer = pages.get(canon.get(target))
-            if not peer or peer.lang != expected_lang or dict(peer.alternates) != versions:
-                errors.append(f"{rel}: missing reciprocal {lang} alternate: {target}")
-            if expected_lang != page.lang and urlparse(target).path not in page.links:
-                errors.append(f"{rel}: missing visible switch to {lang}")
+        errors.extend(validate_language_alternates(
+            url, pages[file], file.relative_to(ROOT), pages_by_url, BLOG_LOCALE_SCOPES))
 
     for file, destination in redirects.items():
         target, frag = local_path(destination, file)

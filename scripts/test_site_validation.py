@@ -3,9 +3,112 @@
 import contextlib
 import io
 import shutil
+import sys
 import tempfile
+import unittest
 from pathlib import Path
 import validate_site
+
+
+class LanguageAlternatesTests(unittest.TestCase):
+    article = '/blog/meta-scam-ads-eu-findings.html'
+    url = validate_site.BASE + article
+
+    def fixture(self, locales=('en',)):
+        urls = {lang: validate_site.BASE + ('' if lang == 'en' else '/' + validate_site.locale_slug(lang)) + self.article
+                for lang in locales}
+        versions = dict(urls)
+        for alias, lang in validate_site.REGION_ALIASES.items():
+            if lang in urls:
+                versions[alias] = urls[lang]
+        versions['x-default'] = urls['en']
+        pages = {}
+        for lang, url in urls.items():
+            page = validate_site.PageParser()
+            page.feed(f'<html lang="{lang}">' + ''.join(
+                f'<link rel="alternate" hreflang="{key}" href="{target}">'
+                for key, target in versions.items()) + ''.join(
+                f'<a href="{target.removeprefix(validate_site.BASE)}">Language</a>'
+                for target in urls.values()))
+            pages[url] = page
+        return pages, {self.article: set(locales)}
+
+    def check(self, pages, scopes, url=None, relative=None):
+        url = url or self.url
+        return validate_site.validate_language_alternates(
+            url, pages[url], relative or Path(url.removeprefix(validate_site.BASE).lstrip('/')),
+            pages, scopes)
+
+    def test_explicit_english_only_article_scope(self):
+        pages, scopes = self.fixture()
+        self.assertEqual(self.check(pages, scopes), [])
+
+    def test_article_uses_every_locale_in_its_catalogue_scope(self):
+        locales = validate_site.BLOG_LOCALE_SCOPES[self.article]
+        pages, _ = self.fixture(tuple(sorted(locales)))
+        self.assertEqual(self.check(pages, validate_site.BLOG_LOCALE_SCOPES), [])
+
+    def test_added_translation_requires_matching_regional_alias_and_reciprocity(self):
+        pages, scopes = self.fixture(('en', 'fr'))
+        for url in pages:
+            self.assertEqual(self.check(pages, scopes, url), [])
+        for page in pages.values():
+            page.alternates = [(lang, url) for lang, url in page.alternates if lang != 'fr-FR']
+        self.assertTrue(any('missing or incorrect' in e for e in self.check(pages, scopes)))
+
+    def test_scoped_article_still_requires_english_aliases(self):
+        pages, scopes = self.fixture()
+        pages[self.url].alternates = [(lang, url) for lang, url in pages[self.url].alternates if lang != 'en-GB']
+        self.assertTrue(any('missing or incorrect' in e for e in self.check(pages, scopes)))
+
+    def test_scoped_article_cannot_drop_all_alternates(self):
+        pages, scopes = self.fixture()
+        pages[self.url].alternates = []
+        self.assertTrue(any('missing or incorrect' in e for e in self.check(pages, scopes)))
+
+    def test_duplicate_alternates_are_rejected(self):
+        pages, scopes = self.fixture()
+        pages[self.url].alternates.append(('en', self.url))
+        self.assertTrue(any('missing or incorrect' in e for e in self.check(pages, scopes)))
+
+    def test_wrong_default_is_rejected(self):
+        pages, scopes = self.fixture()
+        pages[self.url].alternates = [(lang, self.url + '/wrong' if lang == 'x-default' else url)
+                                       for lang, url in pages[self.url].alternates]
+        self.assertTrue(any('missing or incorrect' in e for e in self.check(pages, scopes)))
+
+    def test_missing_translated_page_is_rejected(self):
+        pages, scopes = self.fixture(('en', 'fr'))
+        del pages[validate_site.BASE + '/fr' + self.article]
+        self.assertTrue(any('missing reciprocal fr' in e for e in self.check(pages, scopes)))
+
+    def test_nonreciprocal_translation_is_rejected(self):
+        pages, scopes = self.fixture(('en', 'fr'))
+        pages[validate_site.BASE + '/fr' + self.article].alternates.pop()
+        self.assertTrue(any('missing reciprocal fr' in e for e in self.check(pages, scopes)))
+
+    def test_missing_visible_language_switch_is_rejected(self):
+        pages, scopes = self.fixture(('en', 'fr'))
+        pages[self.url].links = []
+        self.assertTrue(any('missing visible switch to fr' in e for e in self.check(pages, scopes)))
+
+    def test_unscoped_articles_keep_existing_locale_requirements(self):
+        pages, _ = self.fixture()
+        self.assertTrue(any('missing or incorrect' in e for e in self.check(pages, {})))
+        pages, _ = self.fixture(tuple(sorted(validate_site.SITE_LOCALES)))
+        self.assertEqual(self.check(pages, {}), [])
+
+    def test_homepage_still_requires_expanded_languages(self):
+        pages, _ = self.fixture(tuple(sorted(validate_site.SITE_LOCALES)))
+        self.assertTrue(any('missing or incorrect' in e
+                            for e in self.check(pages, {}, relative=Path('index.html'))))
+
+
+result = unittest.TextTestRunner().run(unittest.defaultTestLoader.loadTestsFromTestCase(LanguageAlternatesTests))
+if not result.wasSuccessful():
+    sys.exit(1)
+if '--alternates-only' in sys.argv:
+    sys.exit(0)
 
 root = validate_site.ROOT
 with tempfile.TemporaryDirectory() as folder:

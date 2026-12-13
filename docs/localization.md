@@ -15,7 +15,7 @@ Gallery, About, Press, Privacy Policy, and Free Expression / Appeals also cover
 all 40 locale variants. The 23 additional locales include the full source text,
 metadata, gallery descriptions, press copy controls, and policy/appeal details.
 Each additional language has a complete blog index with five translated topic
-sections, all 81 translated articles, and six localized tutorial cards.
+sections, all 87 translated articles, and six localized tutorial cards.
 The original nine guides cover:
 editing without an account, the airplane-mode editing test, private editing without
 cloud uploads, free video editors without watermarks, free slow-motion editing
@@ -47,7 +47,7 @@ education, Nest support, classroom AI and spelling errors, Meta’s youth-safety
 settlement, the editor-first network strategy, and TikTok child-safety accountability.
 This completes the current English blog article catalogue in all 23 expanded languages.
 The indexes use the shared editorial catalogue and full layout, including the Meta
-topic section and its 20 articles. Article, tutorial, and Meta-section links stay
+topic section and its 25 articles. Article, tutorial, and Meta-section links stay
 in the selected language; the old partial-archive footer shortcut is removed.
 Language menus and hreflang alternates list only real translations
 of the current page. The sitemap discovers the new pages automatically.
@@ -180,3 +180,27 @@ The secondary-page suite also runs it, and its browser checks include DMCA pages
 Translations are machine-assisted; native-speaker review of legal terminology,
 especially Quechua and Khmer, remains pending. Structural checks do not establish
 linguistic accuracy or legal equivalence.
+
+New articles may declare a `locales` list in `_data/blog_sections.json` when
+they launch before translations. Cards without that field retain their existing
+visibility in every language. Scoped cards render only in the named languages;
+each visible card must have copy and an article in that language. Add complete translations and localized card copy before extending a card’s locale list.
+
+The five December 13, 2026 Meta updates now declare all 40 website locales,
+including European and Brazilian Portuguese. The rollout adds 195 complete
+translations with localized titles, descriptions, source labels, related reading,
+and blog cards. The catalogue now contains 87 articles and six tutorial cards
+per locale; the Meta section contains 25 articles. Publication, modification,
+and source-check dates remain December 13, 2026 for these five article families.
+Blog hub modification dates record the new coverage. Shared layouts provide
+reciprocal language alternates, language menus, metadata, disclosures, and Arabic
+RTL; the sitemap discovers all 200 article variants automatically.
+
+Run `python3 scripts/test_meta_december_translations.py` after building for this
+batch, or use `--source-only` for source checks without a Jekyll build. It checks
+full HTML/text-node coverage, original citations and anchors, numerical facts,
+source dates, localized metadata and related links, five cards in the expected
+order, reciprocal alternates, JSON-LD, disclosures, and Arabic RTL. Named months
+and written-out source numbers may become digits in localized text. Translation
+uses ChatGPT; structural checks do not establish native-level linguistic accuracy.
+Native-speaker review remains useful, particularly for Quechua and Khmer.
