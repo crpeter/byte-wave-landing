@@ -397,6 +397,26 @@
     "/blog/tiktok-privacy-settlement-trump-arch.html": {
       "title": "TikToks 300-Millionen-Dollar-Vergleich zum Kinderdatenschutz soll Trumps Triumphbogen mitfinanzieren",
       "summary": "Berichte verbinden TikToks Datenschutzvergleich mit Trumps geplantem Triumphbogen. Zahlungen, Stellungnahmen und die Frage nach Verantwortung."
+    },
+    "/blog/meta-scam-ads-eu-findings.html": {
+      "title": "Millionen betrügerische Anzeigen. Milliarden Einblendungen.",
+      "summary": "EU-Ermittler werfen Meta vor, betrügerische Anzeigen auf Facebook und Instagram nicht ausreichend zu bekämpfen. Die vorläufigen Feststellungen, Metas Antwort und was Nutzer verdienen."
+    },
+    "/blog/meta-smart-glasses-face-blurring-dispute.html": {
+      "title": "Meta sagt, Gesichter seien verborgen. Niederländische Tests widersprechen dem.",
+      "summary": "Niederländische Forscher widersprechen Metas Zusicherungen zur Gesichtsverpixelung bei KI-Anfragen über Datenbrillen. Die beschriebenen Belege, Metas Position und das laufende Gerichtsverfahren."
+    },
+    "/blog/meta-behavioral-advertising-eu-court.html": {
+      "title": "Meta hielt das Tracking für notwendig. Das Gericht widersprach.",
+      "summary": "Das Gericht der EU bestätigte Einschränkungen für Metas frühere Rechtsgrundlagen für verhaltensbezogene Werbung. Was das Urteil vom 9. Dezember feststellt und wo seine Grenzen liegen."
+    },
+    "/blog/meta-account-recovery-canada.html": {
+      "title": "Um sein Konto zurückzubekommen, sollte man keine Aufsichtsbehörde brauchen.",
+      "summary": "Kanadas Datenschutzbeauftragter erreichte Zusagen von Meta zu gehackten und deaktivierten Konten. Was sich ändert, was das 15-Tage-Ziel bedeutet und was noch aussteht."
+    },
+    "/blog/meta-teen-safety-ofcom-commitments.html": {
+      "title": "Jugendschutz sollte nicht so viel Druck brauchen.",
+      "summary": "Ofcom erreichte Metas Zusage, Kontaktlisten britischer Jugendlicher zu verbergen und Kontaktvorschläge zu beenden. Die Einführungsfristen und die weiterhin wichtigen Fragen."
     }
   }
 }

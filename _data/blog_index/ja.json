@@ -397,6 +397,26 @@
     "/blog/tiktok-privacy-settlement-trump-arch.html": {
       "title": "TikTokの子どものプライバシー訴訟和解金3億ドル、トランプ氏の凱旋門建設に充当との報道",
       "summary": "TikTokの和解金とトランプ氏の凱旋門計画を結び付ける報道。支払い条件、当局の説明、問われる説明責任を整理します。"
+    },
+    "/blog/meta-scam-ads-eu-findings.html": {
+      "title": "数百万件の詐欺広告。数十億回の表示。",
+      "summary": "EUの調査当局は、MetaがFacebookとInstagramの詐欺広告に十分に対処しなかったとしています。暫定判断、Metaの反論、そして利用者が受けるべき保護を整理します。"
+    },
+    "/blog/meta-smart-glasses-face-blurring-dispute.html": {
+      "title": "Metaは顔が隠されると説明。オランダの検証結果は異なります。",
+      "summary": "オランダの研究者は、スマートグラスでAIに質問する際の顔ぼかしについてMetaの説明に異議を唱えています。報告された証拠、Metaの立場、係争中の裁判を整理します。"
+    },
+    "/blog/meta-behavioral-advertising-eu-court.html": {
+      "title": "Metaは追跡が必要だと主張。裁判所は認めませんでした。",
+      "summary": "EU一般裁判所は、Metaが以前用いていた行動ターゲティング広告の法的根拠に対する制限を支持しました。12月9日の判決が示すことと、その範囲を整理します。"
+    },
+    "/blog/meta-account-recovery-canada.html": {
+      "title": "アカウントを取り戻すために、規制当局の介入が必要であってはならない。",
+      "summary": "カナダのプライバシー・コミッショナーが、不正アクセスや無効化されたアカウントについてMetaの改善約束を確保しました。変更点、15日という目標の意味、残る課題を整理します。"
+    },
+    "/blog/meta-teen-safety-ofcom-commitments.html": {
+      "title": "十代の安全のために、これほどの圧力が必要であってはならない。",
+      "summary": "Ofcomは、英国の十代のつながり一覧を非表示にし、つながりの推薦を停止する約束をMetaから取りつけました。導入期限と、引き続き問うべきことを整理します。"
     }
   }
 }

@@ -39,8 +39,13 @@ class LanguageAlternatesTests(unittest.TestCase):
             url, pages[url], relative or Path(url.removeprefix(validate_site.BASE).lstrip('/')),
             pages, scopes)
 
-    def test_english_only_article_uses_declared_catalogue_scope(self):
-        pages, _ = self.fixture()
+    def test_explicit_english_only_article_scope(self):
+        pages, scopes = self.fixture()
+        self.assertEqual(self.check(pages, scopes), [])
+
+    def test_article_uses_every_locale_in_its_catalogue_scope(self):
+        locales = validate_site.BLOG_LOCALE_SCOPES[self.article]
+        pages, _ = self.fixture(tuple(sorted(locales)))
         self.assertEqual(self.check(pages, validate_site.BLOG_LOCALE_SCOPES), [])
 
     def test_added_translation_requires_matching_regional_alias_and_reciprocity(self):
