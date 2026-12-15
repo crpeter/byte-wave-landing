@@ -437,6 +437,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Teen Safety Shouldn’t Need This Much Pressure.",
       "summary": "Ofcom secured Meta commitments to hide UK teens’ connection lists and stop connection recommendations. The rollout deadlines and the questions still worth asking."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Social Media Without Behavioral Tracking",
+      "summary": "Useful recommendations should not require companies to accumulate lasting behavioral profiles. Local personalization offers a different data boundary."
     }
   }
 }
