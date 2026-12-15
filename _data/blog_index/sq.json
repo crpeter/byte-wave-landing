@@ -413,6 +413,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Siguria e adoleshentëve nuk duhet të kërkojë kaq shumë presion.",
       "summary": "Ofcom siguroi angazhime nga Meta për të fshehur listat e lidhjeve të adoleshentëve në Mbretërinë e Bashkuar dhe për të ndalur rekomandimet e lidhjeve. Afatet e zbatimit dhe pyetjet që ende ia vlen të bëhen."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Rrjete sociale pa gjurmim të sjelljes",
+      "summary": "Rekomandimet e dobishme nuk duhet të kërkojnë që kompanitë të grumbullojnë profile afatgjata të sjelljes. Personalizimi lokal vendos një kufi tjetër për të dhënat."
     }
   },
   "topics": "Temat e blogut",

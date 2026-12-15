@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Bezpieczeństwo nastolatków nie powinno wymagać aż takiej presji.",
       "summary": "Ofcom uzyskał zobowiązania Meta do ukrycia list kontaktów brytyjskich nastolatków i zakończenia rekomendowania kontaktów. Terminy wdrożenia i pytania, które nadal warto zadawać."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Media społecznościowe bez śledzenia zachowań",
+      "summary": "Trafne rekomendacje nie powinny wymagać gromadzenia trwałych profili zachowań przez firmy. Lokalna personalizacja wyznacza inną granicę wykorzystania danych."
     }
   }
 }

@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Gençlerin güvenliği bu kadar baskı gerektirmemeli.",
       "summary": "Ofcom, Birleşik Krallık'taki gençlerin bağlantı listelerini gizlemek ve bağlantı önerilerini durdurmak için Meta'dan taahhüt aldı. Uygulama takvimi ve hâlâ sorulmaya değer sorular."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Davranış Takibi Olmadan Sosyal Medya",
+      "summary": "Yararlı öneriler, şirketlerin kalıcı davranış profilleri biriktirmesini gerektirmemeli. Cihaz üzerinde kişiselleştirme, veriler için farklı bir sınır sunar."
     }
   }
 }

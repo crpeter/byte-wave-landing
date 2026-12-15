@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "청소년 안전에 이만큼의 압력이 필요해서는 안 됩니다.",
       "summary": "Ofcom은 영국 청소년의 연결 목록을 숨기고 연결 추천을 중단하겠다는 Meta의 약속을 확보했습니다. 적용 일정과 계속 물어야 할 질문을 살펴봅니다."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "행동 추적 없는 소셜 미디어",
+      "summary": "유용한 추천을 위해 기업이 지속적인 행동 프로필을 쌓아야 하는 것은 아닙니다. 기기 내 개인화는 데이터에 다른 경계를 설정합니다."
     }
   }
 }

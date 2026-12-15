@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "十代の安全のために、これほどの圧力が必要であってはならない。",
       "summary": "Ofcomは、英国の十代のつながり一覧を非表示にし、つながりの推薦を停止する約束をMetaから取りつけました。導入期限と、引き続き問うべきことを整理します。"
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "行動を追跡しないソーシャルメディア",
+      "summary": "役立つおすすめのために、企業が長期的な行動プロファイルを蓄積する必要はないはずです。端末内でのパーソナライズなら、データの境界を変えられます。"
     }
   }
 }

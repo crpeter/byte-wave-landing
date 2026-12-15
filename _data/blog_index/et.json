@@ -413,6 +413,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Teismeliste turvalisus ei peaks nõudma nii suurt survet.",
       "summary": "Ofcom saavutas Meta lubadused peita Ühendkuningriigi teismeliste kontaktinimekirjad ja lõpetada kontaktisoovitused. Rakendamise tähtajad ning küsimused, mida tasub endiselt esitada."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sotsiaalmeedia ilma käitumise jälgimiseta",
+      "summary": "Kasulikud soovitused ei peaks eeldama, et ettevõtted koguvad püsivaid käitumisprofiile. Kohalik isikupärastamine seab andmetele teistsuguse piiri."
     }
   },
   "topics": "Blogi teemad",

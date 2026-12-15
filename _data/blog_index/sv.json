@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Tonåringars säkerhet borde inte kräva så mycket påtryckningar.",
       "summary": "Ofcom fick Meta att lova dolda kontaktlistor för brittiska tonåringar och ett stopp för kontaktrekommendationer. Tidsfristerna och frågorna som fortfarande behöver ställas."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sociala medier utan beteendespårning",
+      "summary": "Användbara rekommendationer bör inte kräva att företag bygger bestående beteendeprofiler. Lokal anpassning sätter en annan gräns för data."
     }
   }
 }

@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Nuorten turvallisuuden ei pitäisi vaatia näin paljon painostusta.",
       "summary": "Ofcom sai Metan sitoutumaan brittinuorten yhteyslistojen piilottamiseen ja yhteyssuositusten lopettamiseen. Toteutusaikataulu ja yhä tärkeät kysymykset."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sosiaalinen media ilman käyttäytymisen seurantaa",
+      "summary": "Hyödyllisten suositusten ei pitäisi edellyttää pysyvien käyttäytymisprofiilien keräämistä yrityksille. Paikallinen personointi tarjoaa toisenlaisen rajan tiedoille."
     }
   }
 }
