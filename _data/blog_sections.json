@@ -492,6 +492,13 @@
   ],
   "protect-your-privacy": [
     {
+      "href": "/blog/social-media-without-behavioral-tracking.html",
+      "tag": "privacy-opinion",
+      "locales": [
+        "en"
+      ]
+    },
+    {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
       "tag": "privacy-opinion"
     },
