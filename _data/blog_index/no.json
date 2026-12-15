@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Tenåringers sikkerhet bør ikke kreve så mye press.",
       "summary": "Ofcom fikk Meta til å forplikte seg til å skjule britiske tenåringers kontaktlister og stanse kontaktanbefalinger. Fristene og spørsmålene som fortsatt bør stilles."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sosiale medier uten atferdssporing",
+      "summary": "Nyttige anbefalinger bør ikke kreve at selskaper bygger varige atferdsprofiler. Lokal tilpasning setter en annen grense for data."
     }
   }
 }

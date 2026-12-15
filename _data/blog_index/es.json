@@ -417,6 +417,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "La seguridad de los adolescentes no debería exigir tanta presión.",
       "summary": "Ofcom obtuvo compromisos de Meta para ocultar las listas de contactos de adolescentes británicos y detener las recomendaciones de contactos que los involucran. Los plazos y las preguntas que aún merecen respuesta."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Redes sociales sin seguimiento del comportamiento",
+      "summary": "Las recomendaciones útiles no deberían exigir que las empresas acumulen perfiles de comportamiento duraderos. La personalización local ofrece otro límite para los datos."
     }
   }
 }

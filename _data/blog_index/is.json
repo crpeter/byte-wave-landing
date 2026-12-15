@@ -413,6 +413,10 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Öryggi unglinga ætti ekki að krefjast svona mikils þrýstings.",
       "summary": "Ofcom fékk Meta til að skuldbinda sig til að fela tengslalista breskra unglinga og stöðva tillögur að tengingum. Tímafrestirnir og spurningarnar sem enn þarf að spyrja."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Samfélagsmiðlar án atferlisrakningar",
+      "summary": "Gagnlegar tillögur ættu ekki að krefjast þess að fyrirtæki safni varanlegum atferlissniðum. Persónusniðin vinnsla á tækinu setur gögnunum önnur mörk."
     }
   },
   "topics": "Umfjöllunarefni bloggsins",
