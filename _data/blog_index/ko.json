@@ -387,8 +387,8 @@
       "summary": "Oracle의 자금 조달, 연준의 AI 부채 우려, 헤지펀드 손실이 보여 주는 AI 확장의 재무 위험과 보도의 한계."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "학교는 AI에 반대했다. 구글은 검색 접근을 끊겠다고 위협했다.",
-      "summary": "로스앤젤레스가 AI 개요를 일시적으로 차단했습니다. 학교는 구글 검색을 잃지 않고도 생성형 AI를 거부할 수 있어야 합니다."
+      "title": "학교는 AI 없는 검색을 요청했다. Google이 마침내 동의했다.",
+      "summary": "Google이 FTC와의 10억 달러 합의안 이후 학교와 가정을 위한 검색 제어 기능을 발표했다. 달라지는 점과 아직 미정인 사항, 선택권이 중요한 이유."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "당신들의 기계 신을 뽑은 사람은 없다.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "청소년 안전에 이만큼의 압력이 필요해서는 안 됩니다.",
       "summary": "Ofcom은 영국 청소년의 연결 목록을 숨기고 연결 추천을 중단하겠다는 Meta의 약속을 확보했습니다. 적용 일정과 계속 물어야 할 질문을 살펴봅니다."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta는 책을 샀다. 작가의 동의도 산 걸까?",
+      "summary": "Meta의 Project Vellum은 작가의 동의와 보상에 관한 질문을 던진다. 보도된 도서 스캔 계획, 법적 분쟁, 그리고 우리의 견해."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "마트비이추크의 Facebook 페이지가 돌아왔다. Meta의 설명 책임은 남아 있다.",
+      "summary": "올렉산드라 마트비이추크의 Facebook 페이지가 12월 17일 복구됐다고 보도됐다. 알려진 사실과 설명되지 않은 점, 공정한 이의제기가 중요한 이유."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "비산의 계정은 돌아왔다. 질문은 남아 있다.",
+      "summary": "비산 오우다의 Instagram 계정이 약 10시간 만에 복구됐다고 보도됐다. 복구는 중요하지만 접근 중단에는 여전히 설명이 필요하다."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "피드는 당신이 떠날 수 있게 해야 한다.",
+      "summary": "EU가 중독을 유도하는 설계를 이유로 TikTok에 19억 1,000만 유로의 과징금을 부과했다. TikTok은 불복할 계획이다. 유용한 피드가 시청을 멈추려는 결정을 존중해야 하는 이유."
     }
   }
 }

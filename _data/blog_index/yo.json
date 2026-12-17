@@ -79,8 +79,8 @@
       "summary": "Facebook fi deepfake sílẹ̀ lórí ayélujára láìsí àmì AI. Mọ ìdí tí àìsí àmì àti Content Credentials kò fi lè jẹ́ ẹ̀rí pé fídíò jẹ́ òtítọ́."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Àwọn ilé ẹ̀kọ́ sọ pé àwọn kò fẹ́ AI. Google sì halẹ̀ láti gé ọ̀nà ìwádìí wọn kúrò.",
-      "summary": "Los Angeles ti dá àkótán AI dúró fún ìgbà díẹ̀. Ilé ẹ̀kọ́ yẹ kí ó lè kọ AI tí ń dá àkóónú sílẹ̀ láì pàdánù Google Search."
+      "title": "Àwọn ilé-ẹ̀kọ́ béèrè fún ìṣàwárí láìsí AI. Google gbà nígbẹ̀yìn.",
+      "summary": "Google kéde àwọn ohun ìdarí ìṣàwárí fún ilé-ẹ̀kọ́ àti ẹbí lẹ́yìn àbá àdéhùn láti yanjú ẹjọ́ FTC fún $1 bílíọ̀nù. Ohun tó yí padà, ohun tí kò tíì parí, àti ìdí tí àǹfààní láti yan fi ṣe pàtàkì."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Kò sí ẹni tó yan ọlọ́run ẹ̀rọ yín.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Ààbò ọ̀dọ́ kò yẹ kí ó nílò gbogbo ìtẹ́numọ́ yìí.",
       "summary": "Ofcom gba ìlérí Meta láti fi àtòjọ ìbáṣepọ̀ ọ̀dọ́ UK pamọ́ àti dá àbá ìbáṣepọ̀ dúró. Àkókò ìmúṣẹ àti ìbéèrè tó ṣì yẹ kí a béèrè."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta ra àwọn ìwé. Ṣé ó ra ìfọwọ́sí àwọn òǹkọ̀wé pẹ̀lú?",
+      "summary": "Project Vellum ti Meta gbé ìbéèrè dìde nípa ìfọwọ́sí àti owó ẹ̀san àwọn òǹkọ̀wé. Ètò fífi ẹ̀rọ ṣe ẹ̀dà oní-nọ́ńbà àwọn ìwé tí a ròyìn, àríyànjiyàn òfin, àti èrò wa."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Ojú-ìwé Facebook Matviichuk ti padà. Meta ṣì gbọdọ̀ ṣàlàyé.",
+      "summary": "A ròyìn pé ojú-ìwé Facebook Oleksandra Matviichuk ti padà. Ìdádúró náà, àwọn ìbéèrè láìní ìdáhùn, àti ìdí tí ọ̀nà láti béèrè àyẹ̀wò ìpinnu fi ṣe pàtàkì."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Àkọọ́lẹ̀ Bisan ti padà. Àwọn ìbéèrè ṣì wà.",
+      "summary": "A ròyìn pé àkọọ́lẹ̀ Instagram Bisan Owda padà lẹ́yìn nǹkan bí wákàtí mẹ́wàá. Ìpadà náà ṣe pàtàkì, ìdádúró náà sì ṣì yẹ fún àlàyé."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Ìṣàn àkóónú yẹ kí ó jẹ́ kí o dáwọ́ dúró.",
+      "summary": "EU fi owó ìtanràn €1.91 bílíọ̀nù lé TikTok nítorí àgbékalẹ̀ ohun èlò rẹ̀ tó ń fa afẹ́sódì. TikTok ń gbèrò láti pe ẹjọ́ kòtẹ́milọ́rùn. Ìdí tí ìṣàn àkóónú tó wúlò fi yẹ kí ó bọ̀wọ̀ fún ìpinnu ènìyàn láti dá wíwò dúró."
     }
   },
   "topics": "Àwọn kókó búlóògù",

@@ -407,8 +407,8 @@
       "summary": "Oracle’s fundraising, the Fed’s AI-debt concerns and hedge-fund losses reveal the financial risks behind the AI buildout. What the reports establish."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Schools Said No to AI. Google Threatened Their Search Access.",
-      "summary": "Los Angeles temporarily blocks AI Overviews. Schools should be able to reject generative AI without losing Google Search."
+      "title": "Schools Asked for Search Without AI. Google Finally Agreed.",
+      "summary": "Google announces school and family search controls after a proposed $1 billion FTC settlement. What changes, what remains pending, and why choice matters."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Nobody Elected Your Machine God.",
@@ -441,6 +441,22 @@
     "/blog/social-media-without-behavioral-tracking.html": {
       "title": "Social Media Without Behavioral Tracking",
       "summary": "Useful recommendations should not require companies to accumulate lasting behavioral profiles. Local personalization offers a different data boundary."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta Bought the Books. Did That Buy the Authors’ Consent?",
+      "summary": "Meta’s Project Vellum raises questions about authors’ consent and compensation. The reported book-scanning plans, the legal dispute, and our view."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matviichuk’s Facebook Page Is Back. Meta Still Owes an Explanation.",
+      "summary": "Oleksandra Matviichuk’s Facebook page was reportedly restored. The interruption, unanswered questions, and why access to appeals matters."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisan’s Account Came Back. The Questions Remain.",
+      "summary": "Bisan Owda’s Instagram account was reportedly restored after roughly ten hours. The return matters, and the interruption still deserves an explanation."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "A Feed Should Let You Leave.",
+      "summary": "The EU fined TikTok €1.91 billion over addictive design. TikTok plans to appeal. Why useful feeds should respect people’s decision to stop watching."
     }
   }
 }

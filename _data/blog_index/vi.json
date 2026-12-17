@@ -79,8 +79,8 @@
       "summary": "Facebook đã để một deepfake trực tuyến mà không gắn nhãn AI. Tìm hiểu vì sao thiếu nhãn và Content Credentials không thể chứng minh video là thật."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Các trường nói không với AI. Google đe dọa cắt quyền tìm kiếm của họ.",
-      "summary": "Los Angeles tạm chặn phần tổng quan bằng AI. Trường học phải có quyền từ chối AI tạo sinh mà không mất Google Tìm kiếm."
+      "title": "Trường học muốn tìm kiếm không có AI. Google cuối cùng đã đồng ý.",
+      "summary": "Google công bố công cụ kiểm soát tìm kiếm cho trường học và gia đình sau đề xuất dàn xếp 1 tỷ USD với FTC. Điều thay đổi, điều còn chờ và ý nghĩa của quyền lựa chọn."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Không ai bầu ra vị thần máy móc của các anh.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "An toàn của thanh thiếu niên không nên cần nhiều sức ép đến vậy.",
       "summary": "Ofcom đạt được cam kết từ Meta về việc ẩn danh sách kết nối của thanh thiếu niên tại Anh và dừng gợi ý kết nối. Thời hạn triển khai và những câu hỏi vẫn cần đặt ra."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta đã mua sách. Liệu có mua được sự đồng ý của tác giả?",
+      "summary": "Project Vellum của Meta đặt ra câu hỏi về sự đồng ý và thù lao của tác giả. Kế hoạch quét sách theo báo chí, tranh chấp pháp lý và góc nhìn của chúng tôi."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Trang Facebook của Matviichuk đã trở lại. Meta vẫn cần đưa ra lời giải thích.",
+      "summary": "Theo tin ngày 17 tháng 12, trang Facebook của Oleksandra Matviichuk đã được khôi phục. Điều đã biết, điều chưa được giải thích và tầm quan trọng của khiếu nại công bằng."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Tài khoản của Bisan đã trở lại. Những câu hỏi vẫn còn.",
+      "summary": "Tài khoản Instagram của Bisan Owda được báo chí cho biết đã khôi phục sau khoảng 10 giờ. Việc trở lại có ý nghĩa, nhưng gián đoạn vẫn cần lời giải thích."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Bảng tin cần để bạn rời đi.",
+      "summary": "EU phạt TikTok 1,91 tỷ euro vì thiết kế gây nghiện. TikTok dự định kháng cáo. Vì sao bảng tin hữu ích cần tôn trọng quyết định ngừng xem của người dùng."
     }
   },
   "topics": "Chủ đề blog",

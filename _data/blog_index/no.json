@@ -387,8 +387,8 @@
       "summary": "Oracles finansiering, Feds bekymringer om KI-gjeld og hedgefondtap viser risikoene bak KI-utbyggingen. Hva rapportene dokumenterer."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Skolene sa nei til KI. Google truet med å stenge søketilgangen.",
-      "summary": "Los Angeles blokkerer KI-sammendrag midlertidig. Skoler bør kunne si nei til generativ KI uten å miste Google Søk."
+      "title": "Skoler ba om søk uten KI. Google sa endelig ja.",
+      "summary": "Google kunngjør søkekontroller for skoler og familier etter et foreslått FTC-forlik på 1 milliard dollar. Hva endres, hva gjenstår, og hvorfor valgfrihet betyr noe."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Ingen har valgt maskinguden deres.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Tenåringers sikkerhet bør ikke kreve så mye press.",
       "summary": "Ofcom fikk Meta til å forplikte seg til å skjule britiske tenåringers kontaktlister og stanse kontaktanbefalinger. Fristene og spørsmålene som fortsatt bør stilles."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta kjøpte bøkene. Kjøpte det også forfatternes samtykke?",
+      "summary": "Metas Project Vellum reiser spørsmål om forfatternes samtykke og betaling. De omtalte planene om bokskanning, den rettslige striden og vårt syn."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matviichuks Facebook-side er tilbake. Meta skylder fortsatt en forklaring.",
+      "summary": "Oleksandra Matviichuks Facebook-side er ifølge mediene gjenopprettet. Avbruddet, ubesvarte spørsmål og hvorfor tilgang til klageordninger er viktig."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisans konto kom tilbake. Spørsmålene gjenstår.",
+      "summary": "Bisan Owdas Instagram-konto ble ifølge mediene gjenopprettet etter omtrent ti timer. Tilbakekomsten er viktig, og avbruddet fortjener fortsatt en forklaring."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "En feed bør la deg gå.",
+      "summary": "EU ga TikTok en bot på 1,91 milliarder euro for avhengighetsskapende design. TikTok vil anke. Hvorfor nyttige feeder bør respektere folks valg om å slutte å se."
     }
   }
 }

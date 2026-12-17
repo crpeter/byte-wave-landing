@@ -55,6 +55,7 @@ jobs:
       - name: Verify rendered translations and tutorial content
         run: |
           python3 scripts/test_meta_december_translations.py
+          python3 scripts/test_platform_december_articles.py
           python3 scripts/test_localized_secondary_pages.py
           python3 scripts/test_expanded_secondary_pages.py
           python3 scripts/test_creation_tutorials.py

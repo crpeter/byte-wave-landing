@@ -79,8 +79,8 @@
       "summary": "Facebook a lăsat un deepfake online fără etichetă AI. Află de ce lipsa etichetelor și a Content Credentials nu poate dovedi că un videoclip este real."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Școlile au spus nu inteligenței artificiale. Google le-a amenințat accesul la căutare.",
-      "summary": "Los Angeles blochează temporar rezumatele AI. Școlile ar trebui să poată refuza AI generativă fără să piardă Căutarea Google."
+      "title": "Școlile au cerut căutare fără IA. Google a acceptat în sfârșit.",
+      "summary": "Google anunță opțiuni de control al căutării pentru școli și familii după un acord propus de un miliard de dolari cu FTC. Ce se schimbă, ce rămâne în așteptare și de ce contează alegerea."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Nimeni nu v-a ales zeul-mașină.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Siguranța adolescenților nu ar trebui să necesite atâta presiune.",
       "summary": "Ofcom a obținut angajamente de la Meta pentru ascunderea listelor de contacte ale adolescenților britanici și oprirea recomandărilor de contacte care îi implică. Termenele și întrebările care merită puse în continuare."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta a cumpărat cărțile. A cumpărat și consimțământul autorilor?",
+      "summary": "Proiectul Vellum al Meta ridică întrebări despre consimțământul și remunerarea autorilor. Planurile relatate de scanare a cărților, disputa juridică și punctul nostru de vedere."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Pagina de Facebook a lui Matviichuk a revenit. Meta încă datorează o explicație.",
+      "summary": "Potrivit relatărilor, pagina de Facebook a Oleksandrei Matviichuk a fost restabilită. Întreruperea, întrebările fără răspuns și importanța accesului la contestații."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Contul lui Bisan a revenit. Întrebările rămân.",
+      "summary": "Potrivit relatărilor, contul de Instagram al lui Bisan Owda a fost restabilit după aproximativ zece ore. Revenirea contează, iar întreruperea merită în continuare o explicație."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Un flux ar trebui să te lase să pleci.",
+      "summary": "UE a amendat TikTok cu 1,91 miliarde de euro pentru designul care creează dependență. TikTok intenționează să conteste decizia. Un flux util ar trebui să respecte decizia de a opri vizionarea."
     }
   },
   "topics": "Subiectele blogului",

@@ -387,8 +387,8 @@
       "summary": "Oraclen rahoitus, Fedin tekoälyvelkahuolet ja hedge-rahastojen tappiot kertovat tekoälyrakentamisen taloudellisista riskeistä."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Koulut sanoivat tekoälylle ei. Google uhkasi viedä hakupalvelun.",
-      "summary": "Los Angeles estää tekoälykoosteet väliaikaisesti. Koulujen pitäisi voida kieltäytyä generatiivisesta tekoälystä menettämättä Google-hakua."
+      "title": "Koulut pyysivät hakua ilman tekoälyä. Google suostui viimein.",
+      "summary": "Google ilmoittaa koulujen ja perheiden hakuasetuksista ehdotetun miljardin dollarin FTC-sovinnon jälkeen. Mikä muuttuu, mikä on kesken ja miksi valinnanvara on tärkeä."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Kukaan ei valinnut konejumalaanne.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Nuorten turvallisuuden ei pitäisi vaatia näin paljon painostusta.",
       "summary": "Ofcom sai Metan sitoutumaan brittinuorten yhteyslistojen piilottamiseen ja yhteyssuositusten lopettamiseen. Toteutusaikataulu ja yhä tärkeät kysymykset."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta osti kirjat. Ostiko se myös kirjailijoiden suostumuksen?",
+      "summary": "Metan Project Vellum herättää kysymyksiä kirjailijoiden suostumuksesta ja korvauksista. Raportoidut kirjojen skannaussuunnitelmat, oikeuskiista ja näkemyksemme."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matviichukin Facebook-sivu on palannut. Meta on yhä selityksen velkaa.",
+      "summary": "Oleksandra Matviichukin Facebook-sivu on tietojen mukaan palautettu. Katkos, avoimet kysymykset ja se, miksi mahdollisuus valittaa päätöksistä on tärkeä."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisanin tili palasi. Kysymykset jäivät.",
+      "summary": "Bisan Owdan Instagram-tili palautettiin tietojen mukaan noin kymmenen tunnin kuluttua. Palauttaminen on tärkeää, ja katkos ansaitsee yhä selityksen."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Syötteen pitäisi antaa sinun lähteä.",
+      "summary": "EU määräsi TikTokille 1,91 miljardin euron sakon koukuttavasta suunnittelusta. TikTok aikoo valittaa. Miksi hyödyllisten syötteiden pitäisi kunnioittaa päätöstä lopettaa katselu."
     }
   }
 }

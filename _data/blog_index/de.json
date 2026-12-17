@@ -387,8 +387,8 @@
       "summary": "Oracles Finanzierung, die KI-Schuldensorgen der Fed und Hedgefonds-Verluste zeigen Risiken hinter dem KI-Ausbau. Was die Berichte belegen."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Schulen sagten Nein zu KI. Google drohte mit dem Entzug der Suche.",
-      "summary": "Los Angeles blockiert vorübergehend KI-Zusammenfassungen. Schulen sollten generative KI ablehnen können, ohne die Google-Suche zu verlieren."
+      "title": "Schulen wollten Suche ohne KI. Google hat endlich zugestimmt.",
+      "summary": "Google kündigt Suchsteuerungen für Schulen und Familien nach einem vorgeschlagenen FTC-Vergleich über 1 Milliarde Dollar an. Was sich ändert, was offenbleibt und warum Wahlfreiheit wichtig ist."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Niemand hat euren Maschinengott gewählt.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Jugendschutz sollte nicht so viel Druck brauchen.",
       "summary": "Ofcom erreichte Metas Zusage, Kontaktlisten britischer Jugendlicher zu verbergen und Kontaktvorschläge zu beenden. Die Einführungsfristen und die weiterhin wichtigen Fragen."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta hat die Bücher gekauft. Auch die Zustimmung der Autoren?",
+      "summary": "Metas Project Vellum wirft Fragen zur Zustimmung und Vergütung von Autoren auf. Die berichteten Pläne zum Scannen von Büchern, der Rechtsstreit und unsere Einschätzung."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matviichuks Facebook-Seite ist zurück. Meta schuldet weiterhin eine Erklärung.",
+      "summary": "Oleksandra Matviichuks Facebook-Seite wurde Berichten zufolge wiederhergestellt. Die Unterbrechung, offene Fragen und warum der Zugang zu Beschwerdeverfahren wichtig ist."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisans Konto ist zurück. Die Fragen bleiben.",
+      "summary": "Bisan Owdas Instagram-Konto wurde Berichten zufolge nach etwa zehn Stunden wiederhergestellt. Die Rückkehr ist wichtig, und die Unterbrechung verdient weiterhin eine Erklärung."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Ein Feed sollte Sie gehen lassen.",
+      "summary": "Die EU hat TikTok wegen suchtfördernden Designs mit einer Geldbuße von 1,91 Milliarden Euro belegt. TikTok will dagegen vorgehen. Warum nützliche Feeds die Entscheidung respektieren sollten, nicht weiterzuschauen."
     }
   }
 }

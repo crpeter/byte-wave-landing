@@ -79,8 +79,8 @@
       "summary": "Facebook atstāja dziļviltojumu internetā bez MI marķējuma. Uzziniet, kāpēc marķējuma un Content Credentials trūkums nevar pierādīt, ka video ir īsts."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Skolas teica mākslīgajam intelektam nē. Google draudēja liegt tām piekļuvi meklēšanai.",
-      "summary": "Losandželosa īslaicīgi bloķē MI kopsavilkumus. Skolām jāvar atteikties no ģeneratīvā MI, nezaudējot Google meklēšanu."
+      "title": "Skolas lūdza meklēšanu bez MI. Google beidzot piekrita.",
+      "summary": "Google paziņo par meklēšanas vadības iespējām skolām un ģimenēm pēc ierosināta 1 miljarda dolāru izlīguma ar FTC. Kas mainās, kas vēl nav izlemts un kāpēc izvēle ir svarīga."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Neviens nav ievēlējis jūsu mašīnu dievu.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Pusaudžu drošībai nevajadzētu prasīt tik lielu spiedienu.",
       "summary": "Ofcom panāca Meta saistības slēpt Apvienotās Karalistes pusaudžu kontaktu sarakstus un pārtraukt kontaktu ieteikumus. Ieviešanas termiņi un jautājumi, kurus joprojām vērts uzdot."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta nopirka grāmatas. Vai tā nopirka arī autoru piekrišanu?",
+      "summary": "Meta Project Vellum rada jautājumus par autoru piekrišanu un atlīdzību. Ziņotie grāmatu skenēšanas plāni, juridiskais strīds un mūsu viedoklis."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matvijčukas Facebook lapa ir atgriezusies. Meta joprojām ir parādā paskaidrojumu.",
+      "summary": "Saskaņā ar ziņojumiem Oleksandras Matvijčukas Facebook lapa ir atjaunota. Pārtraukums, neatbildētie jautājumi un pārsūdzības pieejamības nozīme."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisanas konts atgriezās. Jautājumi paliek.",
+      "summary": "Bisanas Ovdas Instagram konts esot atjaunots pēc aptuveni desmit stundām. Atgriešanās ir svarīga, un pārtraukums joprojām pelna paskaidrojumu."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Plūsmai būtu jāļauj jums aiziet.",
+      "summary": "ES piemēroja TikTok 1,91 miljarda eiro sodu par atkarību veicinošu dizainu. TikTok plāno pārsūdzību. Kāpēc noderīgām plūsmām būtu jāciena lēmums beigt skatīties."
     }
   },
   "topics": "Bloga tēmas",

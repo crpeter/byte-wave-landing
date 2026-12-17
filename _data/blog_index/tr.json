@@ -387,8 +387,8 @@
       "summary": "Oracle’ın finansmanı, Fed’in yapay zekâ borcu kaygıları ve fon kayıpları, yapay zekâ yatırımlarının mali risklerini gösteriyor."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Okullar yapay zekâya hayır dedi. Google, arama erişimlerini kesmekle tehdit etti.",
-      "summary": "Los Angeles, yapay zekâ özetlerini geçici olarak engelliyor. Okullar, Google Arama’yı kaybetmeden üretken yapay zekâyı reddedebilmeli."
+      "title": "Okullar Yapay Zekâsız Arama İstedi. Google Sonunda Kabul Etti.",
+      "summary": "Önerilen 1 milyar dolarlık FTC uzlaşmasının ardından Google okul ve aileler için arama kontrolleri duyurdu. Neler değişiyor, neler beklemede ve seçim neden önemli?"
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Makine tanrınızı kimse seçmedi.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Gençlerin güvenliği bu kadar baskı gerektirmemeli.",
       "summary": "Ofcom, Birleşik Krallık'taki gençlerin bağlantı listelerini gizlemek ve bağlantı önerilerini durdurmak için Meta'dan taahhüt aldı. Uygulama takvimi ve hâlâ sorulmaya değer sorular."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta Kitapları Satın Aldı. Yazarların Onayını da Satın Almış Oldu mu?",
+      "summary": "Meta’nın Project Vellum projesi, yazarların onayı ve ücretlendirme hakkında sorular doğuruyor. Haberlerdeki kitap tarama planları, hukuki anlaşmazlık ve görüşümüz."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matviyçuk’un Facebook Sayfası Geri Geldi. Meta Hâlâ Bir Açıklama Borçlu.",
+      "summary": "Oleksandra Matviyçuk’un Facebook sayfasının geri açıldığı bildirildi. Kesinti, yanıtsız sorular ve itiraz yollarına erişimin önemi."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisan’ın Hesabı Geri Geldi. Sorular Sürüyor.",
+      "summary": "Bisan Uda’nın Instagram hesabının yaklaşık on saat sonra geri açıldığı bildirildi. Geri dönüş önemli; kesinti hâlâ bir açıklamayı hak ediyor."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Bir Akış Ayrılmanıza İzin Vermeli.",
+      "summary": "AB, bağımlılık yaratan tasarım nedeniyle TikTok’a 1,91 milyar avro ceza verdi. TikTok itiraz etmeyi planlıyor. Yararlı akışların izlemeyi bırakma kararına neden saygı duyması gerektiği."
     }
   }
 }

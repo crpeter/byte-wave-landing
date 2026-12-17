@@ -387,8 +387,8 @@
       "summary": "La financiación de Oracle, las preocupaciones de la Fed y las pérdidas de fondos muestran los riesgos financieros de la expansión de la IA."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Las escuelas dijeron no a la IA. Google amenazó su acceso al buscador.",
-      "summary": "Los Ángeles bloquea temporalmente los resúmenes de IA. Las escuelas deberían poder rechazar la IA generativa sin perder Google Search."
+      "title": "Las escuelas pidieron búsquedas sin IA. Google por fin aceptó.",
+      "summary": "Google anuncia controles de búsqueda para escuelas y familias tras una propuesta de acuerdo de mil millones de dólares con la FTC. Qué cambia, qué sigue pendiente y por qué importa poder elegir."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Nadie eligió a tu dios de las máquinas.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "La seguridad de los adolescentes no debería exigir tanta presión.",
       "summary": "Ofcom obtuvo compromisos de Meta para ocultar las listas de contactos de adolescentes británicos y detener las recomendaciones de contactos que los involucran. Los plazos y las preguntas que aún merecen respuesta."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta compró los libros. ¿Compró también el consentimiento de sus autores?",
+      "summary": "El Proyecto Vellum de Meta plantea preguntas sobre el consentimiento y la remuneración de los autores. Los planes de escaneo de libros publicados, la disputa legal y nuestra opinión."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "La página de Facebook de Matviichuk ha vuelto. Meta aún debe una explicación.",
+      "summary": "Según las informaciones publicadas, la página de Facebook de Oleksandra Matviichuk fue restablecida. La interrupción, las preguntas sin respuesta y por qué importa poder recurrir."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "La cuenta de Bisan volvió. Las preguntas siguen ahí.",
+      "summary": "Según las informaciones publicadas, la cuenta de Instagram de Bisan Owda fue restablecida tras unas diez horas. La vuelta importa, y la interrupción sigue mereciendo una explicación."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Un feed debería dejarte marchar.",
+      "summary": "La UE multó a TikTok con 1,91 mil millones de euros por su diseño adictivo. TikTok prevé recurrir. Por qué los feeds útiles deberían respetar la decisión de dejar de ver vídeos."
     }
   }
 }

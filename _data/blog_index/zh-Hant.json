@@ -387,8 +387,8 @@
       "summary": "Oracle募資、聯準會對AI債務的擔憂及避險基金虧損，揭示AI擴張背後的財務風險。報導究竟證明了什麼？"
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "學校對 AI 說不。Google 卻威脅切斷搜尋服務。",
-      "summary": "洛杉磯學區暫時停用 AI 摘要。學校應能拒絕生成式 AI，同時保有 Google 搜尋。"
+      "title": "學校要求不含AI的搜尋，Google終於同意了。",
+      "summary": "Google在FTC提出10億美元和解方案後，宣布學校與家庭的搜尋控制功能。哪些將改變、哪些仍待定，以及選擇為何重要。"
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "沒有人選出你們的機器之神。",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "青少年安全，不應需要這麼大的壓力。",
       "summary": "Ofcom取得Meta承諾，隱藏英國青少年的連結名單，並停止推薦建立連結。本文整理導入期限，以及仍值得追問的問題。"
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta買了書。也買到作者的同意了嗎？",
+      "summary": "Meta的Project Vellum引發作者同意與報酬的問題。本文整理媒體報導的書籍掃描計畫、法律爭議，以及我們的看法。"
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "馬特維丘克的Facebook專頁恢復了，Meta仍有責任解釋。",
+      "summary": "據報導，奧列克桑德拉・馬特維丘克的Facebook專頁於12月17日恢復。哪些事已知、哪些仍未獲解釋，以及公平申訴為何重要。"
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "比桑的帳號回來了，疑問依然存在。",
+      "summary": "據報導，比桑・奧達的Instagram帳號在約10小時後恢復。恢復很重要，中斷的原因仍值得解釋。"
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "動態消息應讓你自在離開。",
+      "summary": "歐盟因成癮性設計對TikTok處以19.1億歐元罰款，TikTok計畫上訴。為何有用的動態消息應尊重人們停止觀看的決定。"
     }
   }
 }
