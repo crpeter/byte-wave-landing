@@ -187,7 +187,9 @@ print("Verified 17 press kits, 68 copy blocks, source facts, asset links and loc
 catalog = json.loads((SOURCE / "_data/blog_sections.json").read_text())
 entries = [entry for section in catalog.values() for entry in section]
 assert len(entries) == len(json.loads((SOURCE / "_data/blog_index/en.json").read_text())["cards"]) and len(catalog) == 5
-assert catalog["platforms-creators"][0]["brand"] == "X / Twitter"
+x_cards = [entry for entry in catalog["platforms-creators"]
+           if entry["href"] == "/blog/x-free-speech-account-control.html"]
+assert len(x_cards) == 1 and x_cards[0]["brand"] == "X / Twitter", "X article brand"
 for lang, slug in {"en": "", **LOCALES}.items():
     visible_entries = [entry for entry in entries if "locales" not in entry or lang in entry["locales"]]
     rendered = (RENDERED / slug / "blog/index.html").read_text()
@@ -361,7 +363,7 @@ article_counts = {
     "facebook-camera-roll-unposted-photos": (2, 14, 0),
     "meta-ai-chats-feed-ads-personalization": (2, 13, 0),
     "keep-ai-out-of-the-classroom": (0, 9, 0),
-    "google-schools-ai-search-access": (0, 15, 0),
+    "google-schools-ai-search-access": (4, 16, 0),
     "the-ai-teacher-was-wrong": (0, 7, 0),
     "meta-ray-ban-glasses-unwanted-recordings": (3, 11, 0),
     "tiktok-ai-avatars-product-ads": (2, 11, 3),
