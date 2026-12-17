@@ -79,8 +79,8 @@
       "summary": "Facebook jättis süvavõltsingu veebi ilma tehisintellekti märgiseta. Loe, miks puuduvad märgised ja Content Credentialsi päritolutõendid ei tõesta video ehtsust."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Koolid ütlesid tehisarule ei. Google ähvardas nende otsingule ligipääsu sulgeda.",
-      "summary": "Los Angeles blokeerib ajutiselt tehisaru ülevaated. Koolid peaksid saama generatiivsest tehisarust keelduda Google’i otsingut kaotamata."
+      "title": "Koolid palusid otsingut ilma tehisintellektita. Google nõustus lõpuks.",
+      "summary": "Google teatab koolide ja perede otsinguseadetest pärast kavandatavat miljardi dollari suurust FTC kokkulepet. Mis muutub, mis on pooleli ja miks valik loeb."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Keegi ei valinud teie masinjumalat.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Teismeliste turvalisus ei peaks nõudma nii suurt survet.",
       "summary": "Ofcom saavutas Meta lubadused peita Ühendkuningriigi teismeliste kontaktinimekirjad ja lõpetada kontaktisoovitused. Rakendamise tähtajad ning küsimused, mida tasub endiselt esitada."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta ostis raamatud. Kas see ostis ka autorite nõusoleku?",
+      "summary": "Meta Project Vellum tõstatab küsimusi autorite nõusoleku ja tasustamise kohta. Kajastatud raamatuskannimisplaanid, õigusvaidlus ja meie seisukoht."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matviitšuki Facebooki leht on tagasi. Meta võlgneb endiselt selgituse.",
+      "summary": "Oleksandra Matviitšuki Facebooki leht on teadete kohaselt taastatud. Katkestus, vastuseta küsimused ja vaidlustamisvõimaluse tähtsus."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisani konto tuli tagasi. Küsimused jäävad.",
+      "summary": "Bisan Owda Instagrami konto taastati teadete kohaselt umbes kümne tunni järel. Tagasitulek on oluline ja katkestus väärib endiselt selgitust."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Voog peaks laskma teil lahkuda.",
+      "summary": "EL trahvis TikToki sõltuvust tekitava disaini eest 1,91 miljardi euroga. TikTok kavatseb otsuse vaidlustada. Miks kasulikud vood peaksid austama otsust vaatamine lõpetada."
     }
   },
   "topics": "Blogi teemad",

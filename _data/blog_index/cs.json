@@ -79,8 +79,8 @@
       "summary": "Facebook ponechal deepfake online bez označení AI. Zjistěte, proč chybějící označení ani Content Credentials nemohou prokázat, že je video skutečné."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Školy řekly AI ne. Google jim pohrozil ztrátou přístupu k vyhledávání.",
-      "summary": "Los Angeles dočasně blokuje přehledy od AI. Školy by měly mít možnost odmítnout generativní AI bez ztráty vyhledávání Google."
+      "title": "Školy žádaly vyhledávání bez AI. Google konečně souhlasil.",
+      "summary": "Google oznamuje nastavení vyhledávání pro školy a rodiny po návrhu dohody s FTC za miliardu dolarů. Co se mění, co ještě není vyřešeno a proč záleží na volbě."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Vašeho strojového boha nikdo nezvolil.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Bezpečí dospívajících by nemělo vyžadovat takový tlak.",
       "summary": "Ofcom získal závazky společnosti Meta skrýt seznamy kontaktů britských dospívajících a zastavit doporučování spojení. Termíny zavádění a otázky, které stále stojí za položení."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta koupila knihy. Koupila tím i souhlas autorů?",
+      "summary": "Projekt Vellum společnosti Meta vyvolává otázky ohledně souhlasu autorů a jejich odměňování. Zveřejněné plány skenování knih, právní spor a náš pohled."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Facebooková stránka Matvijčukové je zpět. Meta stále dluží vysvětlení.",
+      "summary": "Facebooková stránka Oleksandry Matvijčukové byla podle zpráv obnovena. Přerušení, nezodpovězené otázky a význam dostupného odvolání."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisan má účet zpět. Otázky zůstávají.",
+      "summary": "Instagramový účet Bisan Owdy byl podle zpráv obnoven zhruba po deseti hodinách. Návrat je důležitý a přerušení si stále zaslouží vysvětlení."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Kanál příspěvků vám má umožnit odejít.",
+      "summary": "EU uložila TikToku pokutu 1,91 miliardy eur za návykový design. TikTok se hodlá odvolat. Proč mají užitečné kanály obsahu respektovat rozhodnutí přestat sledovat."
     }
   },
   "topics": "Témata blogu",

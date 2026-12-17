@@ -387,8 +387,8 @@
       "summary": "Finansowanie Oracle, obawy Fed o dług AI i straty funduszy pokazują ryzyka finansowe rozbudowy AI. Co wynika z doniesień."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Szkoły powiedziały „nie” AI. Google zagroziło im utratą wyszukiwarki.",
-      "summary": "Los Angeles tymczasowo blokuje podsumowania AI. Szkoły powinny móc odrzucić generatywną AI bez utraty wyszukiwarki Google."
+      "title": "Szkoły prosiły o wyszukiwanie bez AI. Google wreszcie się zgodziło.",
+      "summary": "Google zapowiada ustawienia wyszukiwania dla szkół i rodzin po proponowanej ugodzie z FTC na 1 miliard dolarów. Co się zmienia, co czeka na rozstrzygnięcie i dlaczego wybór ma znaczenie."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Nikt nie wybrał waszego maszynowego boga.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Bezpieczeństwo nastolatków nie powinno wymagać aż takiej presji.",
       "summary": "Ofcom uzyskał zobowiązania Meta do ukrycia list kontaktów brytyjskich nastolatków i zakończenia rekomendowania kontaktów. Terminy wdrożenia i pytania, które nadal warto zadawać."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta kupiła książki. Czy kupiła też zgodę autorów?",
+      "summary": "Project Vellum firmy Meta rodzi pytania o zgodę autorów i wynagrodzenie. Opisywane plany skanowania książek, spór prawny i nasze stanowisko."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Strona Matwijczuk na Facebooku wróciła. Meta nadal jest winna wyjaśnienie.",
+      "summary": "Według doniesień stronę Ołeksandry Matwijczuk na Facebooku przywrócono. Przerwa w dostępie, pytania bez odpowiedzi i znaczenie możliwości odwołania."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Konto Bisan wróciło. Pytania pozostają.",
+      "summary": "Według doniesień konto Bisan Owdy na Instagramie przywrócono po około dziesięciu godzinach. Powrót ma znaczenie, a przerwa nadal wymaga wyjaśnienia."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Kanał powinien pozwalać ci odejść.",
+      "summary": "UE ukarała TikToka kwotą 1,91 miliarda euro za uzależniający projekt. TikTok planuje odwołanie. Dlaczego użyteczne kanały powinny szanować decyzję o zakończeniu oglądania."
     }
   }
 }

@@ -387,8 +387,8 @@
       "summary": "Oracleの資金調達、FRBのAI債務への懸念、ヘッジファンドの損失。AIインフラ拡張の財務リスクについて報道が示すこと。"
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "学校はAIにノーと言った。Googleは検索へのアクセス停止を持ち出した。",
-      "summary": "ロサンゼルスの学校区がAIによる概要を一時的に無効化。学校はGoogle検索を失うことなく生成AIを断れるべきです。"
+      "title": "学校はAIのない検索を求めた。Googleはついに応じた。",
+      "summary": "GoogleはFTCとの10億ドルの和解案を受け、学校と家庭向けの検索設定を発表した。何が変わり、何が未確定で、なぜ選択が重要なのか。"
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "あなたたちの機械の神を、誰も選んでいない。",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "十代の安全のために、これほどの圧力が必要であってはならない。",
       "summary": "Ofcomは、英国の十代のつながり一覧を非表示にし、つながりの推薦を停止する約束をMetaから取りつけました。導入期限と、引き続き問うべきことを整理します。"
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Metaは本を買った。著者の同意も買えたのか。",
+      "summary": "MetaのProject Vellumは、著者の同意と報酬をめぐる問題を提起する。報じられた書籍スキャン計画、法的紛争、そして私たちの見解。"
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "マトヴィイチュクのFacebookページは戻った。Metaにはまだ説明責任がある。",
+      "summary": "オレクサンドラ・マトヴィイチュクのFacebookページは12月17日に復旧したと報じられた。判明していること、説明されていない点、公正な異議申立てが重要な理由。"
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "ビサンのアカウントは戻った。疑問は残っている。",
+      "summary": "ビサン・オウダのInstagramアカウントは、約10時間後に復旧したと報じられている。復旧は重要だが、中断の理由にはなお説明が必要だ。"
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "フィードは、あなたがやめることを尊重すべきだ。",
+      "summary": "EUは依存を誘う設計を理由にTikTokへ19億1,000万ユーロの制裁金を科した。TikTokは不服申立てを予定している。役立つフィードが視聴をやめる判断を尊重すべき理由。"
     }
   }
 }

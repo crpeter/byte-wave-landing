@@ -79,8 +79,8 @@
       "summary": "Facebook iliacha deepfake mtandaoni bila lebo ya AI. Jifunze kwa nini kukosekana kwa lebo na Content Credentials hakuwezi kuthibitisha video ni halisi."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Shule zilikataa AI. Google ikatishia kuzinyima huduma ya utafutaji.",
-      "summary": "Los Angeles inazuia muhtasari wa AI kwa muda. Shule zinapaswa kuweza kukataa AI zalishi bila kupoteza Google Search."
+      "title": "Shule Ziliomba Utafutaji Bila AI. Hatimaye Google Imekubali.",
+      "summary": "Google inatangaza udhibiti wa utafutaji kwa shule na familia baada ya suluhu iliyopendekezwa ya FTC ya dola bilioni 1. Kinachobadilika, kinachosubiri, na umuhimu wa uchaguzi."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Hakuna aliyemchagua mungu wenu wa mashine.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Usalama wa vijana haupaswi kuhitaji shinikizo lote hili.",
       "summary": "Ofcom ilipata ahadi za Meta kuficha orodha za miunganisho ya vijana wa Uingereza na kuzuia mapendekezo ya miunganisho. Muda wa utekelezaji na maswali yanayostahili kuendelea kuulizwa."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta Ilinunua Vitabu. Je, Ilinunua Pia Ridhaa ya Waandishi?",
+      "summary": "Project Vellum ya Meta inaibua maswali kuhusu ridhaa na malipo kwa waandishi. Mipango ya kuskani vitabu iliyoripotiwa, mgogoro wa kisheria, na mtazamo wetu."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Ukurasa wa Facebook wa Matviichuk Umerudi. Meta Bado Inadaiwa Maelezo.",
+      "summary": "Imeripotiwa kuwa ukurasa wa Facebook wa Oleksandra Matviichuk umerejeshwa. Kukatizwa kwake, maswali yasiyojibiwa, na umuhimu wa upatikanaji wa rufaa."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Akaunti ya Bisan Imerudi. Maswali Yanabaki.",
+      "summary": "Imeripotiwa kuwa akaunti ya Instagram ya Bisan Owda ilirejeshwa baada ya takriban saa kumi. Kurudi kwake ni muhimu, na kukatizwa bado kunahitaji maelezo."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Mfululizo wa Maudhui Unapaswa Kukuruhusu Kuondoka.",
+      "summary": "EU imeipiga TikTok faini ya euro bilioni 1.91 kwa muundo unaosababisha uraibu. TikTok inapanga kukata rufaa. Kwa nini milisho yenye manufaa inapaswa kuheshimu uamuzi wa kuacha kutazama."
     }
   },
   "topics": "Mada za blogu",

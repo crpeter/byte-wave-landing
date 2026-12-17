@@ -79,8 +79,8 @@
       "summary": "Facebook la një deepfake në internet pa etiketë AI. Mësoni pse mungesa e etiketave dhe e Content Credentials nuk provon se një video është reale."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Shkollat i thanë jo AI-së. Google kërcënoi t’u hiqte qasjen në kërkim.",
-      "summary": "Los Angeles bllokon përkohësisht përmbledhjet me AI. Shkollat duhet të mund ta refuzojnë AI-në gjeneruese pa humbur Google Search."
+      "title": "Shkollat Kërkuan Kërkim Pa Inteligjencë Artificiale. Google Më në Fund Pranoi.",
+      "summary": "Google njofton kontrolle kërkimi për shkollat dhe familjet pas një marrëveshjeje të propozuar me FTC për 1 miliard dollarë. Çfarë ndryshon, çfarë mbetet pezull dhe pse zgjedhja ka rëndësi."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Askush nuk e zgjodhi zotin tuaj makinë.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Siguria e adoleshentëve nuk duhet të kërkojë kaq shumë presion.",
       "summary": "Ofcom siguroi angazhime nga Meta për të fshehur listat e lidhjeve të adoleshentëve në Mbretërinë e Bashkuar dhe për të ndalur rekomandimet e lidhjeve. Afatet e zbatimit dhe pyetjet që ende ia vlen të bëhen."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta Blerë Librat. A Bleu Edhe Pëlqimin e Autorëve?",
+      "summary": "Project Vellum i Meta ngre pyetje për pëlqimin dhe shpërblimin e autorëve. Planet e raportuara për skanimin e librave, mosmarrëveshja ligjore dhe qëndrimi ynë."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Faqja e Matviichuk në Facebook Është Kthyer. Meta Ende Duhet të Japë Shpjegime.",
+      "summary": "Sipas raportimeve, faqja e Oleksandra Matviichuk në Facebook u rikthye. Ndërprerja, pyetjet pa përgjigje dhe rëndësia e mundësisë për ankim."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Llogaria e Bisan u Kthye. Pyetjet Mbeten.",
+      "summary": "Sipas raportimeve, llogaria e Bisan Owda në Instagram u rikthye pas rreth dhjetë orësh. Rikthimi ka rëndësi dhe ndërprerja ende meriton shpjegim."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Një Rrjedhë Përmbajtjeje Duhet të të Lejojë të Largohesh.",
+      "summary": "BE-ja gjobiti TikTok me 1,91 miliardë euro për dizajn që nxit varësinë. TikTok planifikon ankim. Pse rrjedhat e dobishme duhet të respektojnë vendimin për të ndalur shikimin."
     }
   },
   "topics": "Temat e blogut",

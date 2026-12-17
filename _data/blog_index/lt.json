@@ -79,8 +79,8 @@
       "summary": "Facebook paliko sintetinę vaizdo klastotę internete be DI žymos. Sužinokite, kodėl žymų ir Content Credentials nebuvimas neįrodo vaizdo įrašo tikrumo."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Mokyklos pasakė „ne“ dirbtiniam intelektui. „Google“ pagrasino atimti jų prieigą prie paieškos.",
-      "summary": "Los Andželas laikinai blokuoja DI apžvalgas. Mokyklos turėtų galėti atsisakyti generatyvinio DI neprarasdamos „Google“ paieškos."
+      "title": "Mokyklos prašė paieškos be DI. „Google“ pagaliau sutiko.",
+      "summary": "„Google“ skelbia paieškos valdiklius mokykloms ir šeimoms po siūlomo 1 milijardo dolerių susitarimo su FTC. Kas keičiasi, kas dar neišspręsta ir kodėl svarbus pasirinkimas."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Jūsų mašinų dievo niekas neišrinko.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Paauglių saugumui neturėtų reikėti tiek spaudimo.",
       "summary": "„Ofcom“ gavo „Meta“ įsipareigojimus slėpti JK paauglių ryšių sąrašus ir sustabdyti ryšių rekomendacijas. Įdiegimo terminai ir klausimai, kuriuos vis dar verta užduoti."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "„Meta“ nupirko knygas. Ar ji nupirko ir autorių sutikimą?",
+      "summary": "„Meta“ projektas „Project Vellum“ kelia klausimų dėl autorių sutikimo ir atlygio. Skelbiami knygų skenavimo planai, teisinis ginčas ir mūsų požiūris."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matvijčuk „Facebook“ puslapis grįžo. „Meta“ vis dar skolinga paaiškinimą.",
+      "summary": "Pranešama, kad Oleksandros Matvijčuk „Facebook“ puslapis atkurtas. Pertrauka, neatsakyti klausimai ir apskundimo prieinamumo svarba."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisan paskyra grįžo. Klausimai lieka.",
+      "summary": "Pranešama, kad Bisan Owdos „Instagram“ paskyra atkurta po maždaug dešimties valandų. Sugrįžimas svarbus, o pertrauka vis dar verta paaiškinimo."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Srautas turėtų leisti jums išeiti.",
+      "summary": "ES skyrė „TikTok“ 1,91 milijardo eurų baudą už priklausomybę skatinantį dizainą. „TikTok“ planuoja apskųsti. Kodėl naudingi srautai turėtų gerbti sprendimą nustoti žiūrėti."
     }
   },
   "topics": "Tinklaraščio temos",

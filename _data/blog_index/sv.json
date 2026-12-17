@@ -387,8 +387,8 @@
       "summary": "Oracles finansiering, Feds oro över AI-skulder och hedgefonders förluster visar riskerna bakom AI-utbyggnaden. Vad rapporterna belägger."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Skolorna sa nej till AI. Google hotade deras tillgång till sökning.",
-      "summary": "Los Angeles blockerar tillfälligt AI-sammanfattningar. Skolor ska kunna avstå från generativ AI utan att förlora Google Sök."
+      "title": "Skolor bad om sökning utan AI. Google sa äntligen ja.",
+      "summary": "Google presenterar sökinställningar för skolor och familjer efter en föreslagen FTC-uppgörelse på 1 miljard dollar. Vad ändras, vad återstår och varför valfrihet är viktig."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Ingen har valt er maskingud.",
@@ -417,6 +417,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Tonåringars säkerhet borde inte kräva så mycket påtryckningar.",
       "summary": "Ofcom fick Meta att lova dolda kontaktlistor för brittiska tonåringar och ett stopp för kontaktrekommendationer. Tidsfristerna och frågorna som fortfarande behöver ställas."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta köpte böckerna. Köpte det också författarnas samtycke?",
+      "summary": "Metas Project Vellum väcker frågor om författares samtycke och ersättning. De rapporterade planerna på bokskanning, den rättsliga tvisten och vår syn."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Matviichuks Facebook-sida är tillbaka. Meta är fortfarande skyldigt en förklaring.",
+      "summary": "Oleksandra Matviichuks Facebook-sida har enligt rapporter återställts. Avbrottet, de obesvarade frågorna och varför möjligheten att överklaga är viktig."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisans konto kom tillbaka. Frågorna kvarstår.",
+      "summary": "Bisan Owdas Instagram-konto återställdes enligt rapporter efter ungefär tio timmar. Återkomsten är viktig, och avbrottet förtjänar fortfarande en förklaring."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Ett flöde ska låta dig lämna.",
+      "summary": "EU gav TikTok böter på 1,91 miljarder euro för beroendeframkallande design. TikTok tänker överklaga. Varför användbara flöden bör respektera människors beslut att sluta titta."
     }
   }
 }

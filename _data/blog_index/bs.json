@@ -79,8 +79,8 @@
       "summary": "Facebook je ostavio deepfake online bez AI oznake. Saznajte zašto nedostatak oznaka i Content Credentials ne može dokazati da je video stvaran."
     },
     "/blog/google-schools-ai-search-access.html": {
-      "title": "Škole su rekle ne umjetnoj inteligenciji. Google im je zaprijetio ukidanjem pristupa pretrazi.",
-      "summary": "Los Angeles privremeno blokira AI sažetke. Škole bi trebale moći odbiti generativnu umjetnu inteligenciju bez gubitka Google pretrage."
+      "title": "Škole su tražile pretragu bez AI-ja. Google je konačno pristao.",
+      "summary": "Google najavljuje postavke pretrage za škole i porodice nakon predložene nagodbe s FTC-om u iznosu od milijardu dolara. Šta se mijenja, šta još nije riješeno i zašto je izbor važan."
     },
     "/blog/anthropic-tegmark-democratic-control.html": {
       "title": "Niko nije izabrao vašeg mašinskog boga.",
@@ -413,6 +413,22 @@
     "/blog/meta-teen-safety-ofcom-commitments.html": {
       "title": "Sigurnost tinejdžera ne bi trebala zahtijevati toliki pritisak.",
       "summary": "Ofcom je osigurao Metine obaveze skrivanja popisa kontakata britanskih tinejdžera i zaustavljanja preporuka povezivanja. Rokovi uvođenja i pitanja koja i dalje vrijedi postavljati."
+    },
+    "/blog/meta-project-vellum-books-ai-training.html": {
+      "title": "Meta je kupila knjige. Je li time kupila i pristanak autora?",
+      "summary": "Metin Project Vellum otvara pitanja o pristanku autora i naknadi za njihov rad. Objavljeni planovi skeniranja knjiga, pravni spor i naš stav."
+    },
+    "/blog/meta-oleksandra-matviichuk-facebook-disabled.html": {
+      "title": "Facebook stranica Matvijčuk je vraćena. Meta i dalje duguje objašnjenje.",
+      "summary": "Prema izvještajima, Facebook stranica Oleksandre Matvijčuk je vraćena. Prekid, neodgovorena pitanja i zašto je pristup žalbi važan."
+    },
+    "/blog/meta-bisan-owda-instagram-restored.html": {
+      "title": "Bisanin račun je vraćen. Pitanja ostaju.",
+      "summary": "Prema izvještajima, Instagram račun Bisan Owde vraćen je nakon otprilike deset sati. Povratak je važan, a prekid i dalje zaslužuje objašnjenje."
+    },
+    "/blog/tiktok-eu-addictive-design-fine.html": {
+      "title": "Tok sadržaja treba vam dozvoliti da odete.",
+      "summary": "EU je kaznila TikTok s 1,91 milijardom eura zbog dizajna koji potiče ovisnost. TikTok planira žalbu. Zašto korisni tokovi sadržaja trebaju poštovati odluku ljudi da prestanu gledati."
     }
   },
   "topics": "Teme bloga",
