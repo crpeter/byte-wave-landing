@@ -4,7 +4,7 @@ lang: "zh-Hant"
 translation_key: "bytewave-advanced-editing-keyframes-translation"
 permalink: "/zh-hant/blog/bytewave-advanced-editing-keyframes-translation.html"
 published_on: "2026-11-14"
-updated_on: "2026-11-19"
+updated_on: "2026-12-29"
 published_label: "發布日期"
 display_date: "2026年11月14日"
 article_title: "在 iPhone 用 ByteWave 進階剪輯：關鍵影格、字幕翻譯與 Metal 特效"
@@ -16,8 +16,17 @@ publisher_note: "這是我們對 ByteWave 自家工具的說明，並非獨立�
 social_image: "/assets/og-image.jpg"
 image_alt: "ByteWave 品牌預覽圖片"
 reading_time: "閱讀時間約 5 分鐘"
+source_updated_on: "2026-12-29"
+display_source_update: "2026年12月29日"
+updated_label: "更新日期"
 ---
 <p>ByteWave 是適用於支援的 iPhone、iPad，以及可執行 iPad App 的相容 Apple silicon Mac 的免費影片編輯器。進階工具不需要訂閱或付費方案，輸出也沒有可見的 ByteWave 浮水印。以下介紹編輯器實際能做什麼，以及原生字幕翻譯如何運作。</p>
+
+  <h2>範本 · ByteWave 1.3.23</h2>
+  <p>在「進階 → 範本」描述想要的剪輯效果。範本會在裝置上生成，生成時需要 <a href="https://support.apple.com/en-us/121115">Apple Intelligence</a>。調整濾鏡、調色、時間安排和轉場，再儲存範本，供其他片段重複使用。</p>
+
+  <h2>變速曲線 · ByteWave 1.3.16</h2>
+  <p>在同一段影片中，讓跳躍動作在最高點放慢，再於落地時平順地恢復正常速度。</p>
 
   <h2>關鍵影格可以讓什麼動起來？</h2>
   <p>ByteWave 支援<strong>字幕與貼圖的關鍵影格動畫</strong>。你不必只放置靜止的標題或圖形，也能讓它們隨影片播放而變化。文字還可使用內建字幕特效與動畫；貼圖則有移動及外觀控制。</p>
@@ -26,7 +35,7 @@ reading_time: "閱讀時間約 5 分鐘"
   <h2>自動字幕與翻譯如何運作？</h2>
 <p>自動字幕轉錄會在裝置上執行。ByteWave 使用 <strong>Apple 的原生 Translation 框架</strong>和支援的裝置端語言模型翻譯字幕文字。原始文字和字幕時間設定都會保留。</p>
 <p>在字幕翻譯控制項中選擇原文語言與支援的目標語言。如果需要下載語言，請在離線工作前允許系統的下載提示。安裝 Apple 的「翻譯」App 後，也可以在<strong>設定 → App → 翻譯</strong>管理下載。<a href="https://developer.apple.com/documentation/translation/translating-text-within-your-app">Apple 提供了語言下載運作方式的說明</a>。</p>
-<p>翻譯支援取決於 Apple 可用的語言及語言配對，而不是 ByteWave 的介面語言清單。請按照<a href="/zh-hant/tutorials/translate-video-captions/">字幕翻譯教學</a>對照原文、檢查翻譯文字，並排解找不到語言的問題。</p>
+<p>ByteWave 1.3.23 的版本說明宣布，App 介面支援 59 種語言和地區變體。翻譯支援取決於 Apple 可用的語言及語言配對，而不是 ByteWave 的介面語言清單。請按照<a href="/zh-hant/tutorials/translate-video-captions/">字幕翻譯教學</a>對照原文、檢查翻譯文字，並排解找不到語言的問題。</p>
 
   <h2>為什麼視覺特效可以自訂？</h2>
   <p>ByteWave 的 <strong>Metal Shader Editor</strong> 會顯示視覺濾鏡背後的原始碼。你可以查看、修改，或製作全新的濾鏡或轉場。這不只是選擇預設樣式再調整強度。你可以請 AI 助理協助撰寫著色器程式碼，但編輯與算圖流程在你的裝置上運行。</p>
@@ -34,19 +43,19 @@ reading_time: "閱讀時間約 5 分鐘"
 
   <h2>音訊反應濾鏡與 3D 幾何</h2>
   <p>ByteWave 1.3.14 加入了<strong>音訊反應濾鏡與動態幾何特效</strong>。這些視覺效果會回應影片聲音，讓音訊變成濾鏡或形狀的變化，例如動態地景。結合多條音軌、音效與混音控制，就能製作隨音樂變化的影片，不必把片段輸出到另一個特效 App。</p>
-  <p>App 也支援結合照片與影片的動態版面、主體分離，以及動態模糊、時域降噪、影格率轉換等本機處理工具。特效與輸出效能取決於裝置和原始素材。 請參閱<a href="/zh-hant/tutorials/audio-reactive-video-effects/">音訊反應式效果教學</a>，選擇預設效果並檢查它對配樂的反應。</p>
+  <p>App 也支援結合照片與影片的動態版面、主體分離，以及動態模糊、時域降噪、影格率轉換等本機處理工具。特效與輸出效能取決於裝置和原始素材。請參閱<a href="/zh-hant/tutorials/audio-reactive-video-effects/">音訊反應式效果教學</a>，選擇預設效果並檢查它對配樂的反應。</p>
 
   <h2>進階編輯需要帳號或訂閱嗎？</h2>
-  <p>本機編輯不需要帳號。ByteWave 所有編輯工具都免費，輸出影片沒有可見的 ByteWave 浮水印。App Store 隱私權標籤依開發者申報顯示<strong>「不會收集資料」</strong>。選用的個人檔案、發布、分享與社群功能會使用線上服務，與本機編輯流程不同。詳情請見我們的<a href="/zh-hant/privacy.html">隱私權政策</a>。</p>
+  <p>本機編輯不需要帳號。ByteWave 所有編輯工具都免費，輸出影片沒有可見的 ByteWave 浮水印。App Store 隱私權標籤依開發者申報顯示<strong>未與使用者身分連結的當機與效能診斷資料</strong>。選用的個人檔案、發布、分享與社群功能會使用線上服務，與本機編輯流程不同。詳情請見我們的<a href="/zh-hant/privacy.html">隱私權政策</a>。</p>
 
   <h2>哪些裝置可以執行 ByteWave？</h2>
   <p>ByteWave 在 iPhone 需要 iOS 26，在 iPad 需要 iPadOS 26。App Store 也列出 macOS 26 與 Apple M1 或更新的 Mac 相容性；在 Mac 上，ByteWave 是「專為 iPad 設計」的 App，而非另外開發的原生 Mac 應用程式。下載前請檢查<a href="https://apps.apple.com/us/app/bytewave/id6752225642">App Store 最新的相容性資訊</a>。</p>
 
   <h2>與其他免費編輯器相比如何？</h2>
-  <p>如果需要內建社群範本、可調整的關鍵影格曲線，以及較舊手機的支援，這些可能是選擇成熟編輯器的理由。如果你要完全免費的進階工具、使用已下載 Apple 語言的原生字幕翻譯，以及可修改的 GPU 著色器程式碼，ByteWave 有不同的優勢。請參閱附來源的<a href="/zh-hant/blog/bytewave-vs-vn-video-editor-2026.html">ByteWave 與 VN 比較</a>。</p>
+  <p>ByteWave 和 VN 都支援重複使用範本和變速曲線。請參閱附來源的<a href="/zh-hant/blog/bytewave-vs-vn-video-editor-2026.html">ByteWave 與 VN 比較</a>。</p>
 
   <h2>來源與範圍</h2>
-  <p>於 2026年11月14日檢查：<a href="https://apps.apple.com/us/app/bytewave/id6752225642">ByteWave 的 App Store 說明與 1.3.14 版本資訊</a>、<a href="https://support.apple.com/en-my/guide/iphone/iphddb6e7264/26/ios/26">Apple 的 iOS 26 翻譯設定指南</a>及<a href="/zh-hant/privacy.html">ByteWave 隱私權政策</a>。翻譯語言的可用性取決於 Apple 系統支援及已安裝的語言套件。</p>
+  <p>於 2026年12月29日檢查：<a href="https://apps.apple.com/us/app/bytewave/id6752225642">ByteWave 的 App Store 說明與 1.3.14, 1.3.16, 1.3.23 版本資訊</a>、<a href="https://support.apple.com/en-my/guide/iphone/iphddb6e7264/26/ios/26">Apple 的 iOS 26 翻譯設定指南</a>及<a href="/zh-hant/privacy.html">ByteWave 隱私權政策</a>。翻譯語言的可用性取決於 Apple 系統支援及已安裝的語言套件。</p>
 
   <div class="callout">
     <h3>創作真實的作品，而不只是一段 Reel。</h3>

@@ -1,9 +1,25 @@
 # Website localization
 
-The homepage, tutorial directory and twelve tutorial destinations cover all 39
-ByteWave app languages. The website has 40 locale variants because it retains
-both European and Brazilian Portuguese. Existing Norwegian pages use `no` and
-cover the app's Norwegian Bokmål (`nb`); there is no duplicate `/nb/` tree.
+The [ByteWave 1.3.23 release notes](https://apps.apple.com/us/app/bytewave-video-editor/id6752225642)
+announce **59 app interface languages and regional variants**. The U.S. listing
+showed version 1.3.23 on December 29, 2026. The count comes from the release
+notes. At that check, the separate Languages field showed “English and 57 more.”
+Availability varies by storefront. Caption translation depends on Apple’s supported language pairs
+and downloaded resources. [Apple Intelligence availability](https://support.apple.com/en-us/121115)
+also varies by device, language and region.
+
+The homepage, tutorial directory and twelve tutorial destinations cover **40
+website locales**, including both European and Brazilian Portuguese. Existing
+Norwegian pages use `no` for Norwegian Bokmål (`nb`). There is no duplicate
+`/nb/` tree. The app announcement adds no website routes or hreflang entries.
+
+`_data/editor_features.json` supplies the shared product copy keyed by website
+locale. The 1.3.23 release added on-device generation of editable, reusable
+templates under Advanced → Templates. Generation requires Apple Intelligence.
+Speed ramps were introduced in 1.3.16. The [VN listing](https://apps.apple.com/us/app/vn-photo-video-editor/id1343581380)
+also describes reusable templates, beat-synced editing and speed curves.
+Keep these distinctions in the localized comparison, guide and blog cards.
+New translations are machine-assisted and need native-speaker review.
 
 The 23 additional locales are listed in `_data/expanded_languages.json`.
 Each has a homepage, tutorial index, Layout guide, and eleven pages under

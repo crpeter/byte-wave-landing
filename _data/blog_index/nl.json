@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave of VN Video Editor?",
-      "summary": "Vergelijk watermerkvrije export, abonnementen, keyframes, effecten en ondertitelvertaling."
+      "summary": "ByteWave en VN ondersteunen allebei herbruikbare sjablonen en snelheidsverlopen."
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Geavanceerde montage in ByteWave",
-      "summary": "Keyframes, gedownloade talen, aanpasbare shaders en geometrie die op geluid reageert."
+      "summary": "Beschrijf je montage via Geavanceerd → Sjablonen. Het sjabloon wordt op je apparaat gegenereerd. Daarvoor is Apple Intelligence vereist. Pas filters, kleurcorrectie, timing en overgangen aan en bewaar het sjabloon voor andere clips."
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "Een video afmaken in vliegtuigstand",

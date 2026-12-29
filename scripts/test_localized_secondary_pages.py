@@ -316,10 +316,10 @@ article_counts = {
     "meta-muse-privacy-security-incidents": (11, 26, 0),
     "meta-muse-privacy-security": (7, 23, 0),
     "the-next-tiktok-may-start-as-a-video-editor": (8, 22, 8),
-    "bytewave-advanced-editing-keyframes-translation": (8, 19, 0),
+    "bytewave-advanced-editing-keyframes-translation": (10, 21, 0),
     "what-are-metal-shaders-iphone-gpu": (6, 18, 0),
-    "bytewave-vs-vn-video-editor-2026": (7, 18, 2),
-    "free-capcut-alternative-2026": (9, 19, 4),
+    "bytewave-vs-vn-video-editor-2026": (7, 19, 2),
+    "free-capcut-alternative-2026": (9, 22, 4),
     "how-to-check-ai-generated-photos-videos": (8, 19, 0),
     "reduce-ai-content-tiktok-feed": (7, 18, 4),
     "reduce-ai-videos-facebook-feed": (6, 16, 4),
@@ -331,9 +331,9 @@ article_counts = {
     "free-software-movement-2.0": (4, 21, 0),
     "meta-settlement-youth-safety-social-media-design": (6, 14, 5),
     "tiktok-congress-child-safety-platform-accountability": (6, 20, 4),
-    "video-editing-app-comparison-2026": (7, 13, 0),
+    "video-editing-app-comparison-2026": (7, 14, 2),
     "best-free-video-editor-no-watermark": (6, 12, 0),
-    "slow-motion-video-iphone-free": (4, 18, 0),
+    "slow-motion-video-iphone-free": (4, 19, 0),
     "custom-video-filters-ai-tutorial": (4, 19, 0),
     "community-filters-bytewave": (5, 15, 0),
     "tools-newsrooms-check-ai-generated-media": (4, 11, 4),
@@ -467,7 +467,7 @@ for name, counts in article_counts.items():
             code = r'<pre class="code-block"><code>(.*?)</code></pre>'
             assert re.search(code, article, re.S)[1] == re.search(code, original, re.S)[1], (lang, "Metal code")
         if name == "bytewave-vs-vn-video-editor-2026":
-            assert article.count('<th scope="row">') == 8 and article.count('</td>') == 16, lang
+            assert article.count('<th scope="row">') == 10 and article.count('</td>') == 20, lang
             assert '<caption>' in article and article.count('<th scope="col">') == 3, lang
             assert 'role="region"' in article and 'tabindex="0"' in article, (lang, "accessible table")
             for platform in ("iOS 26", "iOS 16"):

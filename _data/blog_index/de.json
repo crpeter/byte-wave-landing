@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave und VN Video Editor",
-      "summary": "Exporte ohne Wasserzeichen, Abos, Keyframes, Effekte und Apples Untertitelübersetzung im Vergleich."
+      "summary": "ByteWave und VN unterstützen beide wiederverwendbare Vorlagen und Geschwindigkeitsrampen."
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Fortgeschrittener Schnitt mit ByteWave",
-      "summary": "Keyframes, geladene Sprachpakete, eigene Shader und Geometrie, die auf Ton reagiert."
+      "summary": "Beschreibe deinen Schnitt unter Erweitert → Vorlagen. Die Vorlage wird auf deinem Gerät erstellt. Dafür ist Apple Intelligence erforderlich. Passe Filter, Farbkorrektur, Timing und Übergänge an und speichere die Vorlage für weitere Clips."
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "Ein Video im Flugmodus fertigstellen",

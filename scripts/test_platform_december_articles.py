@@ -97,7 +97,7 @@ def check_sources(locales):
                 if lang!='en' and localized.is_file():
                     assert parsed.path.startswith(prefix(lang)+'/'),(path,'missed local reading link',link)
             hub=(ROOT/(prefix(lang)+'/blog/index.html').lstrip('/')).read_text()
-            assert 'last_modified_at: "2026-12-17"' in hub,(lang,'hub modification date')
+            assert 'last_modified_at: "2026-12-29"' in hub,(lang,'hub modification date')
     return scopes
 
 def check_rendered(site,scopes):
@@ -127,7 +127,7 @@ def check_rendered(site,scopes):
             assert schema['inLanguage']==lang,(relative,'schema language')
             assert dates[url]=='2026-12-17',(relative,'sitemap date')
             pages[url]=page;records.append((url,page,relative))
-        assert dates[BASE+prefix(lang)+'/blog/']=='2026-12-17',(lang,'hub sitemap date')
+        assert dates[BASE+prefix(lang)+'/blog/']=='2026-12-29',(lang,'hub sitemap date')
     for url,page,relative in records:
         assert not validate_language_alternates(url,page,relative,pages,scopes),(relative,'language links')
 

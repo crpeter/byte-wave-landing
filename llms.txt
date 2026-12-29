@@ -8,18 +8,21 @@ Canonical site: https://bytewaveai.com/
 Developer and App Store seller: Cody Peter
 Apple App Store app ID: 6752225642
 Primary language of this index: English
-Last reviewed: 2026-11-28
+Last reviewed: 2026-12-29
 
 Current platform requirements are iOS 26 or later, iPadOS 26 or later, or macOS 26 or later on a Mac with Apple M1 or later. Check the App Store listing for current compatibility and regional availability. Individual effects depend on supported hardware; speech and translation models may need downloading before offline use.
 
+The [1.3.23 release notes](https://apps.apple.com/us/app/bytewave-video-editor/id6752225642) announce 59 app interface languages and regional variants. The website has 40 locales. Caption translation and Apple Intelligence each have separate language requirements.
+
 Key capabilities:
 
+- In ByteWave 1.3.23, open Advanced → Templates and describe an edit for your footage. Generation runs on the device and requires Apple Intelligence. Adjust filters, color grading, timing and transitions, then save the template for reuse.
 - Custom filters and transitions: inspect and edit Metal shader source, build your own effects, and use shared community filters.
 - Space FX and Draw: combine filters within shapes or painted regions, contain a filter's shape within the selected space, and draw directly on video.
 - Animation and composition: keyframe captions, stickers, Space FX, and drawings; combine photos and videos in animated layouts.
 - Audio-aware effects and audio editing: drive visual effects and animated geometry with analyzed sound; mix multiple audio tracks, music, and sound effects.
 - Captions: transcribe speech on-device, style and animate text, import fonts, and translate caption text using supported Apple language models.
-- Color and motion: RGB curves, HSL, white balance, histogram feedback, speed ramps, slow motion, motion blur, temporal noise reduction, and on-device upscaling. HDR editing includes 16-bit floating-point processing and 10-bit HLG export.
+- Color and motion: RGB curves, HSL, white balance, histogram feedback, speed ramps (smooth changes within a clip since 1.3.16), slow motion, motion blur, temporal noise reduction, and on-device upscaling. HDR editing includes 16-bit floating-point processing and 10-bit HLG export.
 
 ## Official product information
 

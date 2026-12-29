@@ -9,6 +9,7 @@
 {%- assign layout_page = locale_pages | where: "translation_key", "layout-guide" | first -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign h = t.home -%}
+{%- assign editor = site.data.editor_features[page.lang] -%}
 {%- assign home_previews = site.data.home_previews[page.lang] -%}
 {%- assign emphasis_class = '' -%}
 {%- if site.data.expanded_languages contains page.lang -%}
@@ -106,7 +107,7 @@
                 "name": "ByteWave",
                 "url": "https://bytewaveai.com/"
             },
-            "featureList": {{ h.schema.features | jsonify }}
+            "featureList": {{ h.schema.features | append: ", " | append: editor.templates | append: " (Apple Intelligence), " | append: editor.speed_ramps | jsonify }}
         }
     </script>
 
@@ -289,6 +290,7 @@
             margin-bottom: 2.5rem;
         }
         .comp-table {
+            overflow-wrap: anywhere;
             width: 100%;
             border-collapse: collapse;
         }
@@ -688,10 +690,12 @@
 <tr><th scope="row">{{ h.compare.editing | escape }}</th><td>{{ h.compare.offline | escape }}</td><td>{{ h.compare.cloud | escape }}</td></tr>
 <tr><th scope="row">{{ h.compare.data | escape }}</th><td>{{ h.compare.no_tracking | escape }}</td><td>{{ h.compare.policy | escape }}</td></tr>
 <tr><th scope="row">{{ h.compare.provenance | escape }}</th><td>{{ h.compare.stamp | escape }}</td><td>{{ h.compare.export_options | escape }}</td></tr>
+<tr><th scope="row">{{ editor.templates | escape }}</th><td>{{ editor.template_summary | escape }}</td><td>{{ editor.capcut_templates | escape }}</td></tr>
+<tr><th scope="row">{{ editor.speed_ramps | escape }}</th><td>{{ h.compare.included | escape }}</td><td>{{ editor.capcut_speed | escape }}</td></tr>
 <tr><th scope="row">{{ h.compare.slow_motion | escape }}</th><td>{{ h.compare.included | escape }}</td><td>{{ h.compare.optical | escape }}</td></tr>
 <tr><th scope="row">{{ h.compare.motion | escape }}</th><td>{{ h.compare.included | escape }}</td><td><span class="price-paid">{{ h.compare.pro_motion | escape }}</span></td></tr>
-<tr><th scope="row">{{ h.compare.noise | escape }}</th><td>{{ h.compare.included | escape }}</td><td><span class="price-paid">{{ h.compare.pro | escape }}</span><br><small>{{ h.compare.desktop | escape }}</small></td></tr>
-<tr><th scope="row">{{ h.compare.upscale | escape }}</th><td>{{ h.compare.device | escape }}</td><td><span class="price-paid">{{ h.compare.paid | escape }}</span><br><small>{{ h.compare.mobile | escape }}</small></td></tr>
+<tr><th scope="row">{{ h.compare.noise | escape }}</th><td>{{ h.compare.included | escape }}</td><td>{{ h.compare.varies | escape }}<br><small>{{ h.compare.desktop | escape }}</small></td></tr>
+<tr><th scope="row">{{ h.compare.upscale | escape }}</th><td>{{ h.compare.device | escape }}</td><td>{{ h.compare.varies | escape }}<br><small>{{ h.compare.mobile | escape }}</small></td></tr>
 <tr><th scope="row">{{ h.compare.tracks | escape }}</th><td>{{ h.compare.unlimited | escape }}</td><td>{{ h.compare.limits | escape }}</td></tr>
 <tr><th scope="row">{{ h.compare.tts | escape }}</th><td>{{ h.compare.included | escape }}</td><td>{{ h.compare.voices | escape }}</td></tr>
 <tr><th scope="row">{{ h.compare.captions | escape }}</th><td>{{ h.compare.included | escape }}</td><td><span class="price-paid">{{ h.compare.pro_captions | escape }}</span></td></tr>
@@ -715,6 +719,18 @@
             <p>{{ item.body | escape }}</p>
         </div>
         {% endfor %}
+        <div class="feature-item">
+            <h3>{{ editor.templates | escape }}</h3>
+            <p>{{ editor.generation | escape }} {{ editor.customization | escape }}</p>
+        </div>
+        <div class="feature-item">
+            <h3>{{ editor.speed_ramps | escape }}</h3>
+            <p>{{ editor.speed_example | escape }}</p>
+        </div>
+        <div class="feature-item">
+            <h3>ByteWave 1.3.23</h3>
+            <p>{{ editor.interface | escape }}</p>
+        </div>
     </div>
 </section>
 

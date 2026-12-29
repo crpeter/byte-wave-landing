@@ -180,7 +180,7 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave và VN Video Editor: Tính năng miễn phí, quyền riêng tư và dịch thuật (2026)",
-      "summary": "So sánh xuất không hình mờ, thuê bao, biên tập bằng khung hình chính, hiệu ứng tùy chỉnh và dịch phụ đề bằng công nghệ gốc của Apple."
+      "summary": "Cả ByteWave và VN đều hỗ trợ dùng lại mẫu và thay đổi tốc độ mượt mà."
     },
     "/blog/video-editing-app-comparison-2026.html": {
       "title": "So sánh ứng dụng biên tập video: ByteWave, CapCut, iMovie và InShot (2026)",
@@ -192,7 +192,7 @@
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Biên tập video iPhone nâng cao trong ByteWave: Khung hình chính, dịch phụ đề và hiệu ứng Metal",
-      "summary": "Cách hoạt động của phụ đề có khung hình chính, ngôn ngữ dịch Apple đã tải, shader có thể chỉnh sửa và hình học phản ứng với âm thanh."
+      "summary": "Mô tả cách bạn muốn dựng video trong Nâng cao → Mẫu. Quá trình tạo mẫu diễn ra trên thiết bị và cần có Apple Intelligence. Điều chỉnh bộ lọc, màu sắc, thời gian và hiệu ứng chuyển cảnh, rồi lưu mẫu để dùng lại cho các đoạn phim khác."
     },
     "/blog/custom-video-filters-ai-tutorial.html": {
       "title": "Cách tạo bộ lọc video tùy chỉnh bằng AI và mã shader",

@@ -3,11 +3,12 @@
 import json
 import re
 from collections import Counter
+from html import unescape
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from test_expanded_feed_batch import Structure, front
-from validate_site import PageParser, REQUIRED
+from validate_site import PageParser, REQUIRED, locale_slug
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = json.loads((ROOT / '_data/expanded_languages.json').read_text())
@@ -25,7 +26,39 @@ SLUGS = (
 )
 
 
+def check_editor_features():
+    """Check the shared product facts and the two comparison rows in every locale."""
+    features = json.loads((ROOT / '_data/editor_features.json').read_text())
+    locales = {path.stem for path in (ROOT / '_data/i18n').iterdir() if path.is_file()}
+    assert set(features) == locales, 'editor copy must cover the website locales'
+    for lang, copy in features.items():
+        site = ROOT / '_site' / ('' if lang == 'en' else locale_slug(lang))
+        assert copy.keys() == features['en'].keys() and all(copy.values()), lang
+        assert '59' in copy['interface'] and '1.3.23' in copy['interface'], lang
+        assert 'Apple Intelligence' in copy['generation'], lang
+        for name in ('index.html', 'about.html', 'press.html'):
+            page = unescape((site / name).read_text())
+            assert copy['interface'] in page, (lang, name, 'interface coverage')
+            if name == 'index.html':
+                for key in ('template_summary', 'capcut_templates', 'capcut_speed'):
+                    assert copy[key] in page, (lang, name, key)
+            if name != 'about.html':
+                for key in ('generation', 'customization', 'speed_example'):
+                    assert copy[key] in page, (lang, name, key)
+        article = unescape((site / 'blog/bytewave-vs-vn-video-editor-2026.html').read_text())
+        rows = dict(re.findall(r'<tr><th scope="row">([^<]+)</th>(.*?)</tr>', article, re.S))
+        for key in ('templates', 'speed_ramps'):
+            cells = re.findall(r'<td>(.*?)</td>', rows[copy[key]], re.S)
+            assert len(cells) == 2 and all(cell.strip() for cell in cells), (lang, key)
+            if key == 'templates':
+                assert 'Apple Intelligence' in cells[0], (lang, 'generation requirement')
+        for fact in ('1.3.16', '1.3.23', '59', 'VN Pro', 'id1343581380', 'ai-disclosure'):
+            assert fact in article, (lang, fact)
+    print(f'Validated product copy and template and speed comparisons in {len(locales)} locales.')
+
+
 def main():
+    check_editor_features()
     for slug in SLUGS:
         original = (ROOT / 'blog' / f'{slug}.html').read_text()
         original_meta = front(original)

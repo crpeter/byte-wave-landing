@@ -180,7 +180,7 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave vs VN Video Editor: bezplatné funkce, soukromí a překlad (2026)",
-      "summary": "Srovnání exportů bez vodoznaku, předplatného, úprav s klíčovými snímky, vlastních efektů a nativního překladu titulků od Applu."
+      "summary": "ByteWave i VN podporují opakovaně použitelné šablony a plynulé změny rychlosti."
     },
     "/blog/video-editing-app-comparison-2026.html": {
       "title": "Srovnání aplikací pro střih videa: ByteWave vs CapCut vs iMovie vs InShot (2026)",
@@ -192,7 +192,7 @@
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Pokročilý střih videa na iPhonu v ByteWave: klíčové snímky, překlad titulků a efekty v Metalu",
-      "summary": "Jak fungují titulky s klíčovými snímky, stažené překladové jazyky Apple, upravitelné shadery a geometrie reagující na zvuk."
+      "summary": "V nabídce Pokročilé → Šablony popište požadovaný střih. Generování probíhá na zařízení a vyžaduje Apple Intelligence. Upravte filtry, barevné ladění, načasování a přechody. Šablonu si uložte pro další klipy."
     },
     "/blog/custom-video-filters-ai-tutorial.html": {
       "title": "Jak vytvořit vlastní videofiltry pomocí AI a shaderového kódu",
