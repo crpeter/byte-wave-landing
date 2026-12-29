@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave vai VN Video Editor?",
-      "summary": "Vertaa vesileimattomia vientejä, tilauksia, avainruutuja, tehosteita ja tekstitysten käännöksiä."
+      "summary": "Sekä ByteWave että VN tukevat uudelleenkäytettäviä mallipohjia ja nopeusramppeja."
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Edistynyt editointi ByteWavessa",
-      "summary": "Avainruudut, ladatut kielet, muokattavat varjostimet ja ääneen reagoiva geometria."
+      "summary": "Kuvaile haluamasi editointi kohdassa Lisäasetukset → Mallipohjat. Mallipohja luodaan laitteellasi, ja luomiseen tarvitaan Apple Intelligence. Säädä suotimia, värimäärittelyä, ajoitusta ja siirtymiä. Tallenna mallipohja muita leikkeitä varten."
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "Video valmiiksi lentotilassa",

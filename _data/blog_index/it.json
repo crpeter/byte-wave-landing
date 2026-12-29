@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave e VN Video Editor",
-      "summary": "Confronto tra esportazioni, abbonamenti, fotogrammi chiave, effetti e traduzione nativa dei sottotitoli."
+      "summary": "Sia ByteWave che VN offrono modelli riutilizzabili e rampe di velocità."
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Montaggio avanzato con ByteWave",
-      "summary": "Fotogrammi chiave, lingue scaricate, shader modificabili e geometria che reagisce all’audio."
+      "summary": "Descrivi il montaggio in Avanzate → Modelli. La generazione avviene sul dispositivo e richiede Apple Intelligence. Regola filtri, color grading, tempi e transizioni, poi salva il modello per riutilizzarlo in altre clip."
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "Montare in modalità aereo",

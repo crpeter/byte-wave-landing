@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave eller VN Video Editor?",
-      "summary": "Jämför export utan vattenstämpel, abonnemang, nyckelbilder, effekter och textöversättning."
+      "summary": "Både ByteWave och VN har återanvändbara mallar och hastighetsramper."
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Avancerad redigering i ByteWave",
-      "summary": "Nyckelbilder, hämtade språk, egna shaders och geometri som reagerar på ljud."
+      "summary": "Beskriv din redigering under Avancerat → Mallar. Mallen genereras på din enhet och kräver Apple Intelligence för att skapas. Justera filter, färgsättning, tajmning och övergångar. Spara sedan mallen för att återanvända den i andra klipp."
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "Gör klart en video i flygplansläge",

@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWaveとVN Video Editor",
-      "summary": "透かしなしの書き出し、サブスクリプション、キーフレーム、字幕翻訳を比較します。"
+      "summary": "ByteWave と VN はどちらもテンプレートの再利用とスピードランプに対応しています。"
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "ByteWaveの高度な編集機能",
-      "summary": "キーフレーム、ダウンロードした言語、編集可能なシェーダ、音に反応する図形を紹介します。"
+      "summary": "「詳細 → テンプレート」で希望の編集内容を入力します。生成はデバイス上で行われ、Apple Intelligence が必要です。フィルタ、色調、タイミング、トランジションを調整し、テンプレートを保存して別のクリップでも使えます。"
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "機内モードで動画を完成させる",

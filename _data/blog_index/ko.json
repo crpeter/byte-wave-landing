@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave와 VN Video Editor",
-      "summary": "워터마크 없는 내보내기, 구독, 키프레임, 효과, 자막 번역을 비교합니다."
+      "summary": "ByteWave와 VN 모두 템플릿 재사용과 속도 램핑을 지원합니다."
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "ByteWave 고급 편집",
-      "summary": "키프레임, 다운로드한 언어, 편집 가능한 셰이더와 소리에 반응하는 도형을 소개합니다."
+      "summary": "고급 → 템플릿에서 원하는 편집 방식을 설명하세요. 템플릿은 기기에서 생성되며 생성하려면 Apple Intelligence가 필요합니다. 필터, 색 보정, 타이밍, 전환을 조정한 다음 템플릿을 저장해 다른 클립에서도 사용하세요."
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "비행기 모드에서 영상 완성하기",

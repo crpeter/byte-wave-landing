@@ -180,7 +180,7 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave un VN Video Editor: bezmaksas funkcijas, privātums un tulkošana (2026)",
-      "summary": "Salīdzini eksportus bez ūdenszīmes, abonementus, montāžu ar atslēgkadriem, pielāgotus efektus un Apple iebūvēto subtitru tulkošanu."
+      "summary": "Gan ByteWave, gan VN atbalsta atkārtoti izmantojamas veidnes un pakāpenisku ātruma maiņu."
     },
     "/blog/video-editing-app-comparison-2026.html": {
       "title": "Video montāžas lietotņu salīdzinājums: ByteWave, CapCut, iMovie un InShot (2026)",
@@ -192,7 +192,7 @@
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Paplašināta iPhone video montāža ByteWave: atslēgkadri, subtitru tulkošana un Metal efekti",
-      "summary": "Kā darbojas subtitri ar atslēgkadriem, lejupielādētās Apple tulkošanas valodas, rediģējami ēnotāji un uz audio reaģējoša ģeometrija."
+      "summary": "Izvēlnē Papildu iestatījumi → Veidnes aprakstiet vēlamo montāžu. Ģenerēšana notiek ierīcē, un tai nepieciešams Apple Intelligence. Pielāgojiet filtrus, krāsu toņus, laika iestatījumus un pārejas. Saglabājiet veidni citiem klipiem."
     },
     "/blog/custom-video-filters-ai-tutorial.html": {
       "title": "Kā veidot savus video filtrus ar MI un ēnotāju kodu",

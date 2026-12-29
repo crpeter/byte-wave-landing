@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave 與 VN Video Editor 比較",
-      "summary": "比較無浮水印匯出、訂閱、關鍵影格、自訂效果及字幕翻譯。"
+      "summary": "ByteWave 和 VN 都支援重複使用範本和變速曲線。"
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "ByteWave 進階剪輯",
-      "summary": "認識關鍵影格、已下載的語言、可編輯的著色器與隨聲音變化的幾何圖形。"
+      "summary": "在「進階 → 範本」描述想要的剪輯效果。範本會在裝置上生成，生成時需要 Apple Intelligence。調整濾鏡、調色、時間安排和轉場，再儲存範本，供其他片段重複使用。"
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "在飛航模式完成影片",

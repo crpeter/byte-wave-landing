@@ -1,6 +1,7 @@
 {%- assign locale_pages = site.pages | where: "lang", page.lang -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign p = site.data.press[page.lang] -%}
+{%- assign editor = site.data.editor_features[page.lang] -%}
 {%- assign a = site.data.about[page.lang] -%}
 {%- assign variants = site.pages | where: "translation_key", page.translation_key | sort: "lang" -%}
 {%- assign home = locale_pages | where: "translation_key", "home" | first -%}
@@ -384,11 +385,11 @@ footer p { margin: 0 0 0.5rem; }
       <h2>{{ p.factsTitle | escape }}</h2>
       <p class="lede">{{ p.factsIntro | escape }}</p>
 
-      <div class="fact-row"><span class="fact-label">{{ p.app | escape }}</span><span class="fact-value">ByteWave</span></div>
+      <div class="fact-row"><span class="fact-label">{{ p.app | escape }}</span><span class="fact-value">ByteWave<br>{{ editor.interface | escape }}</span></div>
       <div class="fact-row"><span class="fact-label">{{ p.developer | escape }}</span><span class="fact-value">{{ p.developerText | escape }}</span></div>
       <div class="fact-row"><span class="fact-label">{{ p.platforms | escape }}</span><span class="fact-value">{{ p.platformText | escape }}</span></div>
       <div class="fact-row"><span class="fact-label">{{ p.price | escape }}</span><span class="fact-value">{{ p.priceText | escape }}</span></div>
-      <div class="fact-row"><span class="fact-label">{{ p.local | escape }}</span><span class="fact-value">{{ p.localText | escape }}</span></div>
+      <div class="fact-row"><span class="fact-label">{{ p.local | escape }}</span><span class="fact-value">{{ p.localText | escape }}<br>{{ editor.generation | escape }} {{ editor.customization | escape }}<br>{{ editor.speed_ramps | escape }} · {{ editor.speed_example | escape }}</span></div>
       <div class="fact-row"><span class="fact-label">{{ p.online | escape }}</span><span class="fact-value">{{ p.onlineText | escape }}</span></div>
       <div class="fact-row"><span class="fact-label">{{ p.website | escape }}</span><span class="fact-value"><a href="{{ home.url | absolute_url | escape }}">bytewaveai.com</a></span></div>
       <div class="fact-row"><span class="fact-label">App Store</span><span class="fact-value"><a href="{{ page.store_url | escape }}">App Store</a></span></div>

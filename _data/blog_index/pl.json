@@ -144,11 +144,11 @@
     },
     "/blog/bytewave-vs-vn-video-editor-2026.html": {
       "title": "ByteWave czy VN Video Editor?",
-      "summary": "Porównanie eksportu bez znaku wodnego, subskrypcji, klatek kluczowych i tłumaczeń napisów."
+      "summary": "Zarówno ByteWave, jak i VN obsługują szablony wielokrotnego użytku i płynne zmiany prędkości."
     },
     "/blog/bytewave-advanced-editing-keyframes-translation.html": {
       "title": "Zaawansowany montaż w ByteWave",
-      "summary": "Klatki kluczowe, pobrane języki, własne shadery i geometria reagująca na dźwięk."
+      "summary": "Opisz montaż w menu Zaawansowane → Szablony. Generowanie odbywa się na urządzeniu i wymaga Apple Intelligence. Dostosuj filtry, kolorystykę, czas i przejścia. Zapisz szablon, by użyć go w innych klipach."
     },
     "/blog/offline-video-editor-airplane-mode-test.html": {
       "title": "Dokończ film w trybie samolotowym",

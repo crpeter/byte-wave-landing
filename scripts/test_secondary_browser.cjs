@@ -262,7 +262,7 @@ function test(ok, label, result) {
            fits:bounds.left>=0&&bounds.right<=innerWidth+1,
            scrollable:region.scrollWidth>region.clientWidth,scrolled:region.scrollLeft>0};
        });
-       test(table.rows===8&&table.cells===16&&table.label&&table.focused&&table.fits,
+       test(table.rows===10&&table.cells===20&&table.label&&table.focused&&table.fits,
             key+' complete accessible comparison table',table);
        if(size.width<=390) test(table.scrollable&&table.scrolled,key+' comparison table scrolls within mobile width',table);
      }
