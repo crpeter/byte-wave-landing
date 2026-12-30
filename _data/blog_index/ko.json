@@ -66,6 +66,10 @@
     "vs-capcut": "CapCut과 비교"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Claude Desktop은 왜 내 컴퓨터를 검사했을까?",
+      "summary": "앱은 Anthropic 서버에 허락을 구했다. 당신에게도 물었을까?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "페이스북과 휴대폰 사진 접근 권한",
       "summary": "이탈리아는 안드로이드 사진 접근 문제로 메타에 8억 500만 유로의 벌금을 부과했습니다. 메타는 불복했습니다."

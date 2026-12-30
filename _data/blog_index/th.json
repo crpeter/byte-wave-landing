@@ -42,6 +42,10 @@
     "provenance-tutorial": "บทสอนเรื่องที่มาของเนื้อหา"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "ทำไม Claude Desktop จึงตรวจสอบคอมพิวเตอร์ของคุณ?",
+      "summary": "แอปขออนุญาตเซิร์ฟเวอร์ของ Anthropic แล้วได้ขออนุญาตคุณไหม?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "วิธีตัดต่อวิดีโอบน iPhone โดยไม่ต้องสร้างบัญชี",
       "summary": "ตัดต่อและส่งออกวิดีโอด้วย ByteWave โดยไม่ต้องมีบัญชีตัดต่อ สมัครด้วยอีเมล จ่ายค่าสมาชิก หรือมีลายน้ำ ใช้ได้บน iPad และ Mac ที่ใช้ Apple Silicon ด้วย"

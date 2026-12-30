@@ -42,6 +42,10 @@
     "provenance-tutorial": "មេរៀនអំពីប្រភពដើម"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "ហេតុអ្វីបានជា Claude Desktop ពិនិត្យកុំព្យូទ័ររបស់អ្នក?",
+      "summary": "កម្មវិធីបានសុំការអនុញ្ញាតពីម៉ាស៊ីនមេរបស់ Anthropic។ ចុះពីអ្នកវិញ?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "របៀបកាត់តវីដេអូលើ iPhone ដោយមិនបង្កើតគណនី",
       "summary": "កាត់ត និងនាំចេញវីដេអូជាមួយ ByteWave ដោយមិនបាច់មានគណនីកាត់ត ចុះឈ្មោះតាមអ៊ីមែល បង់ជាវ ឬមានស្នាមទឹក។ ក៏ប្រើបានលើ iPad និង Mac ដែលមាន Apple Silicon។"

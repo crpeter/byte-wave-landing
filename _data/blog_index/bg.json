@@ -42,6 +42,10 @@
     "provenance-tutorial": "Урок за произхода на съдържанието"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Защо Claude Desktop провери компютъра ви?",
+      "summary": "Приложението поиска разрешение от сървърите на Anthropic. А от вас?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Как да редактирате видео на iPhone, без да създавате акаунт",
       "summary": "Редактирайте и експортирайте видео с ByteWave без акаунт за редактиране, регистрация с имейл, абонамент или воден знак. Също на iPad и Mac с Apple Silicon."

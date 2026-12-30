@@ -42,6 +42,10 @@
     "provenance-tutorial": "Упатство за потекло"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Зошто Claude Desktop го провери вашиот компјутер?",
+      "summary": "Апликацијата побара дозвола од серверите на Anthropic. А од вас?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Како да уредувате видео на iPhone без да создадете сметка",
       "summary": "Уредувајте и извезувајте видео со ByteWave без сметка за уредување, регистрација со е-пошта, претплата или воден жиг. И на iPad и Mac со Apple Silicon."

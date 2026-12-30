@@ -42,6 +42,10 @@
     "provenance-tutorial": "Οδηγός προέλευσης περιεχομένου"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Γιατί το Claude Desktop έλεγξε τον υπολογιστή σας;",
+      "summary": "Η εφαρμογή ζήτησε άδεια από τους διακομιστές της Anthropic. Από εσάς;"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Πώς να επεξεργαστείτε βίντεο στο iPhone χωρίς να δημιουργήσετε λογαριασμό",
       "summary": "Επεξεργαστείτε και εξαγάγετε βίντεο με το ByteWave χωρίς λογαριασμό επεξεργασίας, εγγραφή με email, συνδρομή ή υδατογράφημα. Και σε iPad και Mac με Apple Silicon."

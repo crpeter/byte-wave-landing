@@ -66,6 +66,10 @@
     "vs-capcut": "CapCut ile karşılaştırma"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Claude Desktop bilgisayarınızı neden kontrol etti?",
+      "summary": "Uygulama Anthropic sunucularından izin istedi. Peki ya sizden?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook ve telefonunuzdaki fotoğraflar",
       "summary": "İtalya, Android’de fotoğraf erişimi nedeniyle Meta’ya 805 milyon avro ceza verdi. Meta itiraz ediyor."

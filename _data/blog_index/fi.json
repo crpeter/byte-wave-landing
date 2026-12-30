@@ -66,6 +66,10 @@
     "vs-capcut": "Vertailussa CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Miksi Claude Desktop tarkisti tietokoneesi?",
+      "summary": "Sovellus pyysi luvan Anthropicin palvelimilta. Kysyikö se sinulta?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook ja puhelimesi kuvat",
       "summary": "Italia määräsi Metalle 805 miljoonan euron sakon Androidin kuvien käytöstä. Meta valittaa päätöksestä."

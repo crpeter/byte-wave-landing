@@ -66,6 +66,10 @@
     "vs-capcut": "Sammenlignet med CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Hvorfor sjekket Claude Desktop datamaskinen din?",
+      "summary": "Appen ba serverne til Anthropic om lov. Spurte den deg også?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook og bildene på mobilen din",
       "summary": "Italia ila Meta en bot på 805 millioner euro for bildetilgang på Android. Meta anker."

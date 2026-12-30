@@ -42,6 +42,10 @@
     "provenance-tutorial": "Udhëzues për prejardhjen e përmbajtjes"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Pse e kontrolloi Claude Desktop kompjuterin tuaj?",
+      "summary": "Aplikacioni u kërkoi leje serverëve të Anthropic. Po juve?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Si të montoni video në iPhone pa krijuar llogari",
       "summary": "Montoni dhe eksportoni video me ByteWave pa llogari montazhi, regjistrim me email, abonim ose filigran. Edhe në iPad dhe Mac me Apple Silicon."

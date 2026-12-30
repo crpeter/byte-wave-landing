@@ -66,6 +66,10 @@
     "vs-capcut": "Порівняння з CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Навіщо Claude Desktop перевіряв ваш комп’ютер?",
+      "summary": "Застосунок попросив дозволу в серверів Anthropic. А у вас?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook і фотографії у вашому телефоні",
       "summary": "Італія оштрафувала Meta на 805 млн євро за доступ до фото на Android. Компанія оскаржує рішення."

@@ -42,6 +42,10 @@
     "provenance-tutorial": "Vodič za provjeru podrijetla"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Zašto je Claude Desktop provjeravao vaše računalo?",
+      "summary": "Aplikacija je zatražila dopuštenje od Anthropicovih poslužitelja. A od vas?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kako uređivati video na iPhoneu bez otvaranja računa",
       "summary": "Uređujte i izvozite video u ByteWaveu bez računa za uređivanje, prijave e-poštom, pretplate ili vodenog žiga. I na iPadu i Macu s Apple Silicon čipom."

@@ -66,6 +66,10 @@
     "vs-capcut": "與 CapCut 比較"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Claude Desktop 為什麼要檢查你的電腦？",
+      "summary": "應用程式向 Anthropic 的伺服器請求許可。它問過你嗎？"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook 與手機相簿的存取權",
       "summary": "義大利因 Android 照片存取問題對 Meta 開罰 8.05 億歐元。Meta 提出上訴。"

@@ -66,6 +66,10 @@
     "vs-capcut": "Face à CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Pourquoi Claude Desktop a-t-il inspecté votre ordinateur ?",
+      "summary": "L’application a demandé la permission aux serveurs d’Anthropic. Et à vous ?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook et votre photothèque",
       "summary": "L’Italie a infligé à Meta une amende de 805 millions d’euros pour l’accès aux photos sur Android. Meta fait appel."

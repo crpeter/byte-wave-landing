@@ -66,6 +66,10 @@
     "vs-capcut": "vs CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Why Did Claude Desktop Check Your Computer?",
+      "summary": "The app asked Anthropic’s servers for permission. Did anyone ask you?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Your Camera Roll Wasn’t Part of the Deal.",
       "summary": "Italy fined Meta €805 million over Facebook Android photo access. What the regulator found, why Meta is appealing, and what consent should mean."

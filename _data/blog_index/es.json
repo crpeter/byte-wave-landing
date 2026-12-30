@@ -66,6 +66,10 @@
     "vs-capcut": "Frente a CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "¿Por qué examinó Claude Desktop tu ordenador?",
+      "summary": "La aplicación pidió permiso a los servidores de Anthropic. ¿Y a ti?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook y tu carrete",
       "summary": "Italia multó a Meta con 805 millones de euros por el acceso a fotos en Android. Meta recurre la decisión."

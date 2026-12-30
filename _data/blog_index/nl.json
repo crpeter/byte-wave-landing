@@ -66,6 +66,10 @@
     "vs-capcut": "Vergeleken met CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Waarom controleerde Claude Desktop je computer?",
+      "summary": "De app vroeg de servers van Anthropic om toestemming. En jou?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook en je filmrol",
       "summary": "Italië legde Meta een boete van 805 miljoen euro op voor fototoegang op Android. Meta gaat in beroep."

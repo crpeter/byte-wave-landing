@@ -42,6 +42,10 @@
     "provenance-tutorial": "Darasin asalin fayil"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Me ya sa Claude Desktop ya duba kwamfutarka?",
+      "summary": "Manhajar ta nemi izini daga sabobin Anthropic. Ta tambaye ka kuwa?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Yadda za ka gyara bidiyo a iPhone ba tare da ƙirƙirar asusu ba",
       "summary": "Gyara ka fitar da bidiyo da ByteWave ba tare da asusun gyara, rajistar imel, biyan kuɗin rajista ko alamar ruwa ba. Har da iPad da Mac mai Apple Silicon."

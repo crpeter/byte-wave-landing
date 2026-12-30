@@ -630,6 +630,12 @@
   ],
   "protect-your-privacy": [
     {
+      "href": "/blog/claude-desktop-device-check.html",
+      "tag": "privacy-opinion",
+      "brand": "Anthropic",
+      "image": "/assets/brands/anthropic.svg"
+    },
+    {
       "href": "/blog/social-media-without-behavioral-tracking.html",
       "tag": "privacy-opinion",
       "locales": [

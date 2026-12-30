@@ -42,6 +42,10 @@
     "provenance-tutorial": "Turinio kilmės pamoka"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Kodėl „Claude Desktop“ tikrino jūsų kompiuterį?",
+      "summary": "Programėlė paprašė „Anthropic“ serverių leidimo. O jūsų?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kaip redaguoti vaizdo įrašus iPhone nesukuriant paskyros",
       "summary": "Redaguokite ir eksportuokite įrašus su ByteWave be redagavimo paskyros, registracijos el. paštu, prenumeratos ar vandens ženklo. Taip pat iPad ir Mac su Apple Silicon."

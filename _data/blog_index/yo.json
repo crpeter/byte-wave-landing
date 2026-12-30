@@ -42,6 +42,10 @@
     "provenance-tutorial": "Ẹ̀kọ́ orísun àkóónú"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Kí ló dé tí Claude Desktop fi yẹ kọ̀ǹpútà rẹ wò?",
+      "summary": "Ìṣàfilọ́lẹ̀ náà béèrè àṣẹ lọ́wọ́ àwọn ẹ̀rọ ìpèsè Anthropic. Ṣé ó béèrè lọ́wọ́ rẹ?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Bí o ṣe lè ṣàtúnṣe fídíò lórí iPhone láìdá àkọọ́lẹ̀ sílẹ̀",
       "summary": "Ṣàtúnṣe kí o sì fi fídíò jáde pẹ̀lú ByteWave láìsí àkọọ́lẹ̀ àtúnṣe, ìforúkọsílẹ̀ ímeèlì, ìsanwó àkókò tàbí àmì omi. Ó tún ṣiṣẹ́ lórí iPad àti Mac pẹ̀lú Apple Silicon."

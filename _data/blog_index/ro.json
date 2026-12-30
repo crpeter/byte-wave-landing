@@ -42,6 +42,10 @@
     "provenance-tutorial": "Tutorial despre proveniență"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "De ce ți-a verificat Claude Desktop calculatorul?",
+      "summary": "Aplicația a cerut permisiunea serverelor Anthropic. Dar ție?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Cum editezi videoclipuri pe iPhone fără să creezi un cont",
       "summary": "Editează și exportă videoclipuri cu ByteWave fără cont pentru editare, înscriere prin e-mail, abonament sau filigran. Și pe iPad și Mac cu Apple Silicon."

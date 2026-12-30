@@ -66,6 +66,10 @@
     "vs-capcut": "Vergleich mit CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Warum prüfte Claude Desktop deinen Rechner?",
+      "summary": "Die App bat die Server von Anthropic um Erlaubnis. Und dich?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook und deine Fotoaufnahmen",
       "summary": "Italien verhängte wegen des Fotozugriffs unter Android 805 Millionen Euro Bußgeld. Meta legt Rechtsmittel ein."

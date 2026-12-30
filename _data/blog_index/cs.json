@@ -42,6 +42,10 @@
     "provenance-tutorial": "Návod k původu obsahu"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Proč Claude Desktop kontroloval váš počítač?",
+      "summary": "Aplikace požádala servery Anthropic o svolení. A vás?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Jak upravovat videa na iPhonu bez vytvoření účtu",
       "summary": "Upravujte a exportujte videa v ByteWave bez účtu pro střih, registrace e-mailem, předplatného či vodoznaku. Také na iPadu a Macu s Apple Silicon."

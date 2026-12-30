@@ -66,6 +66,10 @@
     "vs-capcut": "Porównanie z CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Dlaczego Claude Desktop sprawdzał twój komputer?",
+      "summary": "Aplikacja poprosiła serwery Anthropic o zgodę. A ciebie?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook i zdjęcia w twoim telefonie",
       "summary": "Włochy nałożyły na Metę karę 805 mln euro za dostęp do zdjęć w Androidzie. Firma się odwołuje."

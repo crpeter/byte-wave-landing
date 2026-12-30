@@ -42,6 +42,10 @@
     "provenance-tutorial": "Hướng dẫn về nguồn gốc nội dung"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Vì sao Claude Desktop kiểm tra máy tính của bạn?",
+      "summary": "Ứng dụng đã xin phép máy chủ của Anthropic. Còn bạn thì sao?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Cách chỉnh sửa video trên iPhone mà không cần tạo tài khoản",
       "summary": "Chỉnh sửa và xuất video với ByteWave, không cần tài khoản chỉnh sửa, đăng ký email, gói thuê bao hay hình mờ. Dùng được trên iPad và Mac có Apple Silicon."

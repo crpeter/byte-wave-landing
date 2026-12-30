@@ -42,6 +42,10 @@
     "provenance-tutorial": "Vejledning om indholdets oprindelse"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Hvorfor tjekkede Claude Desktop din computer?",
+      "summary": "Appen bad Anthropics servere om lov. Spurgte den også dig?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Sådan redigerer du video på iPhone uden at oprette en konto",
       "summary": "Rediger og eksporter video med ByteWave uden redigeringskonto, e-mailtilmelding, abonnement eller vandmærke. Også på iPad og Mac med Apple Silicon."

@@ -42,6 +42,10 @@
     "provenance-tutorial": "Leiðbeiningar um uppruna"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Hvers vegna skoðaði Claude Desktop tölvuna þína?",
+      "summary": "Forritið bað netþjóna Anthropic um leyfi. Spurði það þig líka?"
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Hvernig á að breyta myndskeiðum á iPhone án þess að stofna aðgang",
       "summary": "Breyttu og flyttu út myndskeið með ByteWave án vinnsluaðgangs, tölvupóstskráningar, áskriftar eða vatnsmerkis. Líka á iPad og Mac með Apple Silicon."

@@ -66,6 +66,10 @@
     "vs-capcut": "Jämfört med CapCut"
   },
   "cards": {
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Varför kontrollerade Claude Desktop din dator?",
+      "summary": "Appen bad Anthropics servrar om lov. Frågade den dig också?"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook och din kamerarulle",
       "summary": "Italien bötfällde Meta med 805 miljoner euro för fototillgång i Android. Meta överklagar."
