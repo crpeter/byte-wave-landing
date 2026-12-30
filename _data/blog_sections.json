@@ -551,6 +551,10 @@
   ],
   "check-ai-media": [
     {
+      "href": "/blog/ai-ad-labels-fake-endorsements.html",
+      "tag": "current-analysis"
+    },
+    {
       "href": "/blog/chatgpt-fake-artist-signatures.html",
       "tag": "creator-opinion",
       "brand": "OpenAI",
