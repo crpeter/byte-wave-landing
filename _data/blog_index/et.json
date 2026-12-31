@@ -42,6 +42,14 @@
     "provenance-tutorial": "Päritolu kontrollimise õpetus"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kas populaarset profiili saab usaldada?",
+      "summary": "Fotograaf tahab osta su video kasutusõigust. Tema tööd meeldivad sadadele. Kui paljudega oled rääkinud?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Mida näitab tehisarumärgis?",
+      "summary": "Kaamera võib allkirjastada ehtsa video mullusest üleujutusest. Allkiri pildi all võib aga väita, et see näitab hommikust tormi."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kuidas iPhone'is videoid töödelda kontot loomata",
       "summary": "Töötle ja ekspordi videoid ByteWave'iga ilma töötluskonto, e-postiga registreerumise, tellimuse või vesimärgita. Ka iPadis ja Apple Siliconiga Macis."

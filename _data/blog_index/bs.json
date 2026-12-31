@@ -42,6 +42,14 @@
     "provenance-tutorial": "Uputstvo za porijeklo sadržaja"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Možete li vjerovati popularnom profilu?",
+      "summary": "Fotograf želi kupiti licencu za vaš video. Stotinama ljudi sviđaju se njegovi radovi. S koliko ste ih razgovarali?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Što otkriva oznaka umjetne inteligencije?",
+      "summary": "Kamera može potpisati autentičnu snimku lanjske poplave. Opis je ipak može pripisati jutrošnjem nevremenu."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kako uređivati video na iPhoneu bez kreiranja računa",
       "summary": "Uređujte i izvozite video u ByteWaveu bez računa za uređivanje, registracije e-poštom, pretplate ili vodenog žiga. I na iPadu i Macu s Apple Silicon čipom."

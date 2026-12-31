@@ -42,6 +42,14 @@
     "provenance-tutorial": "درس عن توثيق المصدر"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "هل تثق بحساب واسع الشعبية؟",
+      "summary": "يريد مصور ترخيصًا لاستخدام مقطعك. مئات الأشخاص أعجبوا بأعماله. مع كم منهم تحدثت؟"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "ماذا وراء وسم الذكاء الاصطناعي؟",
+      "summary": "قد توقّع كاميرا رقميًا مقطعًا حقيقيًا لفيضان العام الماضي. وقد ينسبه الوصف إلى عاصفة هذا الصباح."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "كيفية تحرير الفيديو على iPhone دون إنشاء حساب",
       "summary": "حرّر الفيديو وصدّره باستخدام ByteWave دون حساب للتحرير أو تسجيل بالبريد الإلكتروني أو اشتراك أو علامة مائية. ويعمل أيضًا على iPad وMac بمعالج Apple Silicon."

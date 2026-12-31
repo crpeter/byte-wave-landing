@@ -66,6 +66,14 @@
     "vs-capcut": "Vertailussa CapCut"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Voiko suosittuun profiiliin luottaa?",
+      "summary": "Valokuvaaja haluaa ostaa videosi käyttöoikeuden. Sadat pitävät hänen töistään. Monenko kanssa olet puhunut?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Mitä tekoälymerkintä kertoo?",
+      "summary": "Kamera voi allekirjoittaa aidon videon viime vuoden tulvasta. Kuvateksti voi silti väittää sen näyttävän aamun myrskyn."
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook ja puhelimesi kuvat",
       "summary": "Italia määräsi Metalle 805 miljoonan euron sakon Androidin kuvien käytöstä. Meta valittaa päätöksestä."

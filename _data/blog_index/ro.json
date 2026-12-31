@@ -42,6 +42,14 @@
     "provenance-tutorial": "Tutorial despre proveniență"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Poți avea încredere într-un profil popular?",
+      "summary": "Un fotograf vrea să cumpere licența pentru clipul tău. Sute de oameni îi apreciază portofoliul. Cu câți ai vorbit?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Ce ascunde eticheta IA?",
+      "summary": "O cameră poate semna o filmare autentică a inundației de anul trecut. Descrierea o poate atribui totuși furtunii de azi dimineață."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Cum editezi videoclipuri pe iPhone fără să creezi un cont",
       "summary": "Editează și exportă videoclipuri cu ByteWave fără cont pentru editare, înscriere prin e-mail, abonament sau filigran. Și pe iPad și Mac cu Apple Silicon."

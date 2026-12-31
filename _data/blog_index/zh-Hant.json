@@ -66,6 +66,14 @@
     "vs-capcut": "與 CapCut 比較"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "熱門帳號值得信任嗎？",
+      "summary": "一位攝影師想取得你的影片授權。作品集有數百人按讚，你和其中幾人聊過？"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "AI 標籤背後有什麼證據？",
+      "summary": "相機可以為去年水災的真實影片加上數位簽章，說明文字卻能把它說成今天早上的暴雨。"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook 與手機相簿的存取權",
       "summary": "義大利因 Android 照片存取問題對 Meta 開罰 8.05 億歐元。Meta 提出上訴。"

@@ -42,6 +42,14 @@
     "provenance-tutorial": "Darasin asalin fayil"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Za ka yarda da shafin da ya shahara?",
+      "summary": "Mai ɗaukar hoto yana neman lasisin amfani da bidiyonka. Ɗaruruwa sun so aikinsa. Da nawa ka yi magana?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Me ke bayan alamar AI?",
+      "summary": "Kyamarar na iya sa hannun dijital a kan sahihin bidiyon ambaliyar bara. Bayanin na iya cewa guguwar safiyar yau ce."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Yadda za ka gyara bidiyo a iPhone ba tare da ƙirƙirar asusu ba",
       "summary": "Gyara ka fitar da bidiyo da ByteWave ba tare da asusun gyara, rajistar imel, biyan kuɗin rajista ko alamar ruwa ba. Har da iPad da Mac mai Apple Silicon."

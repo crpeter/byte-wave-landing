@@ -42,6 +42,14 @@
     "provenance-tutorial": "Udhëzues për prejardhjen e përmbajtjes"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "A mund t’i besosh një profili popullor?",
+      "summary": "Një fotograf kërkon licencë për videon tënde. Qindra vetë pëlqejnë punët e tij. Me sa ke folur?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Çfarë tregon etiketa e IA-së?",
+      "summary": "Kamera mund të nënshkruajë një video të vërtetë të përmbytjes së vjetshme. Përshkrimi mund t’ia atribuojë stuhisë së mëngjesit të sotëm."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Si të montoni video në iPhone pa krijuar llogari",
       "summary": "Montoni dhe eksportoni video me ByteWave pa llogari montazhi, regjistrim me email, abonim ose filigran. Edhe në iPad dhe Mac me Apple Silicon."

@@ -42,6 +42,14 @@
     "provenance-tutorial": "Mafunzo ya asili ya maudhui"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Je, wasifu maarufu unaaminika?",
+      "summary": "Mpiga picha anataka leseni ya kutumia video yako. Mamia wamependa kazi zake. Umezungumza na wangapi?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Lebo ya AI inaonyesha nini?",
+      "summary": "Kamera inaweza kutia sahihi ya kidijitali kwenye video halisi ya mafuriko ya mwaka jana. Maelezo bado yanaweza kudai ni dhoruba ya asubuhi hii."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Jinsi ya kuhariri video kwenye iPhone bila kufungua akaunti",
       "summary": "Hariri na kuhamisha video kwa ByteWave bila akaunti ya kuhariri, usajili wa barua pepe, ada ya usajili au alama ya maji. Pia kwenye iPad na Mac yenye Apple Silicon."

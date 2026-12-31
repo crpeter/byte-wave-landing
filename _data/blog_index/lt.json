@@ -42,6 +42,14 @@
     "provenance-tutorial": "Turinio kilmės pamoka"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Ar galima pasitikėti populiaria paskyra?",
+      "summary": "Fotografas nori įsigyti teisę naudoti jūsų vaizdo įrašą. Šimtams patinka jo darbai. Su keliais kalbėjotės?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Ką rodo DI žyma?",
+      "summary": "Kamera gali pasirašyti tikrą pernykščio potvynio įrašą. Aprašas vis tiek gali skelbti apie šio ryto audrą."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kaip redaguoti vaizdo įrašus iPhone nesukuriant paskyros",
       "summary": "Redaguokite ir eksportuokite įrašus su ByteWave be redagavimo paskyros, registracijos el. paštu, prenumeratos ar vandens ženklo. Taip pat iPad ir Mac su Apple Silicon."

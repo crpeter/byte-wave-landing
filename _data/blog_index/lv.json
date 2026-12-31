@@ -42,6 +42,14 @@
     "provenance-tutorial": "Izcelsmes pārbaudes pamācība"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Vai var uzticēties populāram profilam?",
+      "summary": "Fotogrāfs vēlas iegādāties tava video lietošanas tiesības. Simtiem cilvēku patīk viņa darbi. Ar cik esi runājis?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Ko rāda MI marķējums?",
+      "summary": "Kamera var parakstīt īstu video par pērnā gada plūdiem. Apraksts var vēstīt, ka redzama šī rīta vētra."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Kā rediģēt video iPhone tālrunī, neveidojot kontu",
       "summary": "Rediģē un eksportē video ar ByteWave bez rediģēšanas konta, e-pasta reģistrācijas, abonementa vai ūdenszīmes. Arī iPad un Mac ar Apple Silicon."

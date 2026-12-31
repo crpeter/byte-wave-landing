@@ -42,6 +42,14 @@
     "provenance-tutorial": "Návod k původu obsahu"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Dá se věřit oblíbenému profilu?",
+      "summary": "Fotograf chce koupit licenci na vaše video. Stovkám lidí se líbí jeho práce. S kolika jste mluvili?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Co skrývá štítek AI?",
+      "summary": "Kamera může podepsat pravé video loňské povodně. Popisek ho přesto může vydávat za záběr dnešní ranní bouře."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Jak upravovat videa na iPhonu bez vytvoření účtu",
       "summary": "Upravujte a exportujte videa v ByteWave bez účtu pro střih, registrace e-mailem, předplatného či vodoznaku. Také na iPadu a Macu s Apple Silicon."

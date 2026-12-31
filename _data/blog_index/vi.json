@@ -42,6 +42,14 @@
     "provenance-tutorial": "Hướng dẫn về nguồn gốc nội dung"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Hồ sơ nổi tiếng có đáng tin?",
+      "summary": "Một nhiếp ảnh gia muốn mua quyền dùng video của bạn. Hàng trăm người thích bộ ảnh. Bạn đã nói chuyện với bao nhiêu người trong số đó?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Đằng sau nhãn AI là gì?",
+      "summary": "Máy quay có thể ký số cho video thật về trận lũ năm ngoái. Chú thích vẫn có thể nói đó là cơn bão sáng nay."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Cách chỉnh sửa video trên iPhone mà không cần tạo tài khoản",
       "summary": "Chỉnh sửa và xuất video với ByteWave, không cần tài khoản chỉnh sửa, đăng ký email, gói thuê bao hay hình mờ. Dùng được trên iPad và Mac có Apple Silicon."

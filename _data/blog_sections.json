@@ -555,6 +555,10 @@
   ],
   "check-ai-media": [
     {
+      "href": "/blog/california-platform-provenance.html",
+      "tag": "ai-media-guide"
+    },
+    {
       "href": "/blog/chatgpt-fake-artist-signatures.html",
       "tag": "creator-opinion",
       "brand": "OpenAI",
@@ -686,6 +690,10 @@
     }
   ],
   "platforms-creators": [
+    {
+      "href": "/blog/popular-profile-identity-check.html",
+      "tag": "platform-accountability-opinion"
+    },
     {
       "href": "/blog/google-schools-ai-search-access.html",
       "tag": "platform-control-opinion",

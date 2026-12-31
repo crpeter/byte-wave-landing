@@ -66,6 +66,14 @@
     "vs-capcut": "vs CapCut"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Can you trust a popular profile?",
+      "summary": "A photographer wants to license your video. Hundreds of people like the portfolio. How many have you spoken to?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "What’s behind an AI label?",
+      "summary": "A camera can sign a genuine video of last year’s flood. A caption can still call it this morning’s storm."
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Your Camera Roll Wasn’t Part of the Deal.",
       "summary": "Italy fined Meta €805 million over Facebook Android photo access. What the regulator found, why Meta is appealing, and what consent should mean."

@@ -66,6 +66,14 @@
     "vs-capcut": "Jämfört med CapCut"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kan du lita på en populär profil?",
+      "summary": "En fotograf vill licensiera din film. Hundratals gillar bilderna. Hur många har du pratat med?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Vad visar AI-märkningen?",
+      "summary": "En kamera kan signera en äkta film från fjolårets översvämning. Bildtexten kan ändå påstå att filmen visar morgonens oväder."
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook och din kamerarulle",
       "summary": "Italien bötfällde Meta med 805 miljoner euro för fototillgång i Android. Meta överklagar."

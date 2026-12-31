@@ -66,6 +66,14 @@
     "vs-capcut": "CapCut ile karşılaştırma"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Popüler bir profile güvenilir mi?",
+      "summary": "Bir fotoğrafçı videonuzun kullanım hakkını istiyor. Yüzlerce kişi çalışmalarını beğenmiş. Kaçıyla konuştunuz?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Yapay zekâ etiketi ne gösterir?",
+      "summary": "Kamera geçen yılki selin gerçek görüntülerini imzalayabilir. Açıklama yine de bu sabahki fırtınayı gösterdiğini söyleyebilir."
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook ve telefonunuzdaki fotoğraflar",
       "summary": "İtalya, Android’de fotoğraf erişimi nedeniyle Meta’ya 805 milyon avro ceza verdi. Meta itiraz ediyor."

@@ -66,6 +66,14 @@
     "vs-capcut": "Comparação com o CapCut"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "É possível confiar num perfil popular?",
+      "summary": "Um fotógrafo quer licenciar o seu vídeo. Centenas de pessoas gostaram do o portfólio. Com quantas falou?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "O que há por trás do rótulo de IA?",
+      "summary": "Uma câmara pode assinar um vídeo autêntico da cheia do ano passado. A legenda ainda pode atribuí-lo à tempestade desta manhã."
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "O Facebook e as suas fotografias",
       "summary": "Itália multou a Meta em 805 milhões de euros pelo acesso a fotografias no Android. A empresa recorreu."

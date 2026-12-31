@@ -42,6 +42,14 @@
     "provenance-tutorial": "Vejledning om indholdets oprindelse"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kan man stole på en populær profil?",
+      "summary": "En fotograf vil købe brugsret til din video. Hundredvis synes om billederne. Hvor mange har du talt med?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Hvad viser et AI-mærke?",
+      "summary": "Et kamera kan signere en ægte video af sidste års oversvømmelse. Billedteksten kan stadig påstå, at optagelsen viser morgenens storm."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Sådan redigerer du video på iPhone uden at oprette en konto",
       "summary": "Rediger og eksporter video med ByteWave uden redigeringskonto, e-mailtilmelding, abonnement eller vandmærke. Også på iPad og Mac med Apple Silicon."

@@ -66,6 +66,14 @@
     "vs-capcut": "Porównanie z CapCut"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Czy można ufać popularnemu profilowi?",
+      "summary": "Fotograf chce kupić licencję na twój film. Setki osób lubią jego prace. Z iloma udało ci się porozmawiać?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Co kryje oznaczenie AI?",
+      "summary": "Kamera może podpisać autentyczny film z zeszłorocznej powodzi. Opis może jednak sugerować, że to dzisiejsza poranna burza."
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebook i zdjęcia w twoim telefonie",
       "summary": "Włochy nałożyły na Metę karę 805 mln euro za dostęp do zdjęć w Androidzie. Firma się odwołuje."

@@ -66,6 +66,14 @@
     "vs-capcut": "CapCutとの比較"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "人気のアカウントなら信用できる？",
+      "summary": "写真家から動画の使用許諾を求められました。作品には何百もの「いいね」。そのうち何人と話しましたか。"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "AIラベルの根拠は？",
+      "summary": "昨年の洪水を写した本物の映像にカメラが電子署名を付けても、説明文には今朝の嵐と書けます。"
+    },
     "/blog/meta-italy-facebook-camera-roll-fine.html": {
       "title": "Facebookとスマホの写真へのアクセス",
       "summary": "Androidの写真へのアクセスをめぐり、イタリアがMetaに8億500万ユーロの制裁金を科しました。Metaは不服を申し立てています。"

@@ -42,6 +42,14 @@
     "provenance-tutorial": "Leiðbeiningar um uppruna"
   },
   "cards": {
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Má treysta vinsælum prófíl?",
+      "summary": "Ljósmyndari vill kaupa afnotarétt að myndbandinu þínu. Hundruðum líkar verkin. Við hve marga hefurðu talað?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Hvað segir gervigreindarmerking?",
+      "summary": "Myndavél getur undirritað ósvikið myndband af flóði síðasta árs. Textinn getur samt sagt að það sýni óveðrið í morgun."
+    },
     "/blog/edit-videos-no-account-iphone.html": {
       "title": "Hvernig á að breyta myndskeiðum á iPhone án þess að stofna aðgang",
       "summary": "Breyttu og flyttu út myndskeið með ByteWave án vinnsluaðgangs, tölvupóstskráningar, áskriftar eða vatnsmerkis. Líka á iPad og Mac með Apple Silicon."
