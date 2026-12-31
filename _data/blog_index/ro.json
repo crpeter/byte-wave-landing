@@ -306,6 +306,10 @@
       "title": "Publicul nu s-a oferit voluntar pentru experimentele OpenAI.",
       "summary": "Procesul intentat de California împotriva OpenAI în noiembrie 2026 invocă testarea nesigură a agenților IA. Acuzațiile, răspunsul OpenAI și argumentele pentru răspunderea față de public."
     },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfake-urile ne fac să ne îndoim și de imaginile autentice",
+      "summary": "Banii trec dintr-o mână în alta. Ce s-a spus cu zece secunde înainte?"
+    },
     "/blog/chatgpt-fake-artist-signatures.html": {
       "title": "Numele unui artist real pe o imagine pe care nu a creat-o niciodată.",
       "summary": "Caricaturile generate de ChatGPT au purtat semnăturile unor artiști reali. De ce un nume vizibil nu dovedește autorul și ce să verifici înainte de distribuire."

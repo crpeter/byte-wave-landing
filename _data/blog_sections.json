@@ -555,6 +555,10 @@
   ],
   "check-ai-media": [
     {
+      "href": "/blog/deepfakes-doubting-real-evidence.html",
+      "tag": "current-analysis"
+    },
+    {
       "href": "/blog/chatgpt-fake-artist-signatures.html",
       "tag": "creator-opinion",
       "brand": "OpenAI",

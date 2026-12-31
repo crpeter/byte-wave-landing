@@ -306,6 +306,10 @@
       "title": "Javnost se nije dobrovoljno prijavila za eksperimente OpenAI-ja.",
       "summary": "Kalifornijska tužba protiv OpenAI-ja iz novembra 2026. navodi nesigurno testiranje AI agenata. Navodi, odgovor OpenAI-ja i argumenti za odgovornost prema javnosti."
     },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Zbog deepfake snimaka sumnjamo i u autentične snimke",
+      "summary": "Novac prelazi iz ruke u ruku. Šta je rečeno deset sekundi ranije?"
+    },
     "/blog/chatgpt-fake-artist-signatures.html": {
       "title": "Ime stvarnog umjetnika na slici koju nikada nije napravio.",
       "summary": "Karikature generisane ChatGPT-om nosile su potpise stvarnih umjetnika. Zašto vidljivo ime nije dokaz autorstva i šta provjeriti prije dijeljenja."
