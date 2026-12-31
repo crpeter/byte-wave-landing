@@ -555,6 +555,10 @@
   ],
   "check-ai-media": [
     {
+      "href": "/blog/malaysia-section-23-video-editing-fraud.html",
+      "tag": "current-analysis"
+    },
+    {
       "href": "/blog/chatgpt-fake-artist-signatures.html",
       "tag": "creator-opinion",
       "brand": "OpenAI",
