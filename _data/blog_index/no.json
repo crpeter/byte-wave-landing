@@ -127,8 +127,8 @@
       "summary": "Følgerne ser hjertet. Hvilket bilde fikk Facebook først?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metas forlik om unges sikkerhet",
-      "summary": "Utbetalinger, kontrolltiltak og begrensninger i forliket på 17,1 milliarder dollar."
+      "title": "Hva krever forliket med Meta om ungdoms sikkerhet?",
+      "summary": "Den daglige tidsgrensen og nattmodus er standardinnstillinger. Meldinger er fortsatt tilgjengelige, og tiden som brukes på meldinger, teller ikke med i den daglige grensen."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Hva sier merket «laget med KI»?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta sier at ansikter skjules. Nederlandske tester sier noe annet.",
-      "summary": "Nederlandske forskere bestrider Metas forsikringer om ansiktssladding ved KI-spørsmål gjennom smartbriller. Bevisene de beskriver, Metas standpunkt og den pågående rettssaken."
+      "summary": "Nederlandske tester av ansiktssladding, to midlertidige avgjørelser og hvorfor Marktplaats også fjerner brukte Meta-briller."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta sa at sporingen var nødvendig. Domstolen var uenig.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "En feed bør la deg gå.",
       "summary": "EU ga TikTok en bot på 1,91 milliarder euro for avhengighetsskapende design. TikTok vil anke. Hvorfor nyttige feeder bør respektere folks valg om å slutte å se."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin sier at Meta ga dem 30 dager på WhatsApp.",
+      "summary": "Twins opplysninger om et WhatsApp-varsel reiser spørsmål om Metas KI-begrensninger. Fristen i januar 2027, regionale unntak og plattformavhengighet."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfects KI-feed har en velkjent appetitt på dataene dine",
+      "summary": "Perfect sin AI-shopping-feed lover personalisering. Personvernerklæringen beskriver atferdsanalyser, beholdt visningshistorikk og kjøpsrapporter til Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfects KI-feed overser poenget: mennesker bryr seg om mennesker",
+      "summary": "Kan en AI-generert feed erstatte menneskelig forbindelse? En kritikk av Perfect visjon, syntetiske fyllstoff og forvirrende oppmerksomhet med meningsfylt sosialt liv."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sosiale medier uten atferdssporing",
+      "summary": "Nyttige anbefalinger bør ikke kreve at selskaper bygger varige atferdsprofiler. Lokal tilpasning setter en annen grense for data."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Hvorfor sjekket Claude Desktop datamaskinen din?",
+      "summary": "Appen ba serverne til Anthropic om lov. Spurte den deg også?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Et KI-merke gjør ikke en løgn akseptabel",
+      "summary": "En lege anbefaler et kosttilskudd i en KI-reklame. Har legen virkelig anbefalt det?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfakes får oss til å tvile på ekte opptak",
+      "summary": "Penger skifter hender. Hva ble sagt ti sekunder tidligere?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Videoredigering er ikke i seg selv bedrageri",
+      "summary": "§ 23 · 30. desember trakk Malaysias nasjonale sikkerhetsråd fram deepfakes. Cybercrimes Act 2026 trer i kraft 1. januar 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "En konto kan klare seg uten en avhengighetsskapende feed",
+      "summary": "AB 1709 · En venn sender deg lørdagens mål. Du trykker for å se det. Hvem velger video nummer to?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kan du stole på en populær profil?",
+      "summary": "En fotograf vil kjøpe bruksrett til videoen din. Hundrevis liker bildene. Hvor mange har du snakket med?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Hva viser et KI-merke?",
+      "summary": "Et kamera kan signere en ekte video fra fjorårets flom. Bildeteksten kan likevel si at opptaket viser uværet i morges."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Ble videoen din brukt til å trene KI?",
+      "summary": "Du la ut et klipp og ga en festival lov til å vise det. Hvilken del av avtalen dekket KI-trening?"
     }
   }
 }

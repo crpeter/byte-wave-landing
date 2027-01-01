@@ -351,8 +351,8 @@
       "summary": "Ɗalibai sun sami maki mafi yawa da chatbot na AI, amma bayan an ɗauke shi, makinsu ya yi ƙasa da na waɗanda suka yi aiki ba tare da shi ba. Dalilin da ya sa Google ya kamata ta cire taƙaitawar AI daga binciken makarantu."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Yarjejeniyar Meta ta dala biliyan 17.1 kan tsaron matasa: abin da zai canza—da abin da ba zai canza ba",
-      "summary": "Tsarin biyan kuɗi, kariyar matasa, iyakoki, da tasirin yarjejeniyar da aka amince da ita ga tsarin dandalin sada zumunta—tare da hanyoyin haɗi zuwa tushen asali."
+      "title": "Me yarjejeniyar kare matasa ta ɗora wa Meta?",
+      "summary": "Ana saita iyakar lokaci ta yau da kullum da yanayin dare tun farko. Ana iya ci gaba da aika saƙonni, kuma ba a ƙirga lokacin saƙonni cikin iyakar ranar."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Malamar AI ta yi kuskure.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta ta ce an ɓoye fuskoki. Gwaje-gwajen Holland sun ce akasin haka.",
-      "summary": "Masu binciken Holland suna ƙalubalantar tabbacin Meta na dusashe fuskoki wajen tambayar AI ta gilashi masu fasaha. Shaidar da suka bayyana, matsayin Meta da shari'ar da ke jiran hukunci."
+      "summary": "Gwajin dusashe fuskoki a Netherlands, umarnin wucin gadi guda biyu da dalilin da Marktplaats ke cire tallan tabaran Meta har da na hannu biyu."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta ta ce bibiyar halayya ta zama dole. Kotu ta ƙi yarda.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Jerin Abun Ciki Ya Kamata Ya Bar Ka Ka Tafi.",
       "summary": "EU ta ci TikTok tarar euro biliyan 1.91 saboda ƙirar da ke jawo jarabar amfani. TikTok tana shirin ɗaukaka ƙara. Dalilin da ya sa jerin abun ciki masu amfani su mutunta shawarar daina kallo."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin Ya Ce Meta Ta Ba Shi Kwanaki 30 a WhatsApp.",
+      "summary": "Sanarwar WhatsApp da Twin ya ce ya samu ta jawo tambayoyi kan ƙuntatawar Meta ga AI: wa’adin Janairu 2027, yankunan da aka ware, da dogaro da dandali."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Jerin bidiyon AI na Perfect yana da sananniyar sha’awar tattara bayananka",
+      "summary": "Perfect ciyarwar siyayya ta AI tayi alƙawarin keɓantawa. Sanarwa ta keɓanta yana bayyana ƙididdigar ɗabi'a, riƙe tarihin kallo, da rahotannin siyan gidan yanar gizo ga Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Jerin bidiyon AI na Perfect ya rasa muhimmin abu: mutane suna damuwa da mutane",
+      "summary": "Shin jerin bidiyon da AI ya samar zai iya maye gurbin haɗin ɗan adam? Wani zargi na Perfect hangen nesa, roba filler, da kuma ruɗar hankali da rayuwa mai ma'ana."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Kafofin sada zumunta ba tare da bibiyar halayya ba",
+      "summary": "Shawarwari masu amfani bai kamata su bukaci kamfanoni su tara kundin halayya na dogon lokaci ba. Keɓancewa a cikin na'ura tana ba da wata iyaka ga bayanai."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Me ya sa Claude Desktop ya duba kwamfutarka?",
+      "summary": "Manhajar ta nemi izini daga sabobin Anthropic. Ta tambaye ka kuwa?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Alamar AI ba ta halatta ƙarya ba",
+      "summary": "Likita ya ba da shawarar amfani da ƙarin abinci a tallar da aka ƙirƙira da AI. Shin ya taɓa ba da wannan shawarar da gaske?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Bidiyon bogi na AI na sa mu yi shakkar har ma da bidiyon gaskiya",
+      "summary": "An ga ana miƙa kuɗi. Me aka faɗa daƙiƙa goma kafin nan?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Gyaran bidiyo kaɗai ba zamba ba ne",
+      "summary": "§ 23 · A ranar 30 ga Disamba, Majalisar Tsaron Ƙasa ta Malaysia ta yi magana kan jabun sauti da hotuna na deepfake. Cybercrimes Act 2026 zai fara aiki ranar 1 ga Janairu 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Asusu zai iya kasancewa ba tare da jerin saƙonnin da ke sa a kamu da su ba",
+      "summary": "AB 1709 · Aboki ya aiko maka da bidiyon ƙwallon da aka ci ranar Asabar. Ka taɓa allo ka kalla. Wa zai zaɓi bidiyo na biyu?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Za ka yarda da shafin da ya shahara?",
+      "summary": "Mai ɗaukar hoto yana neman lasisin amfani da bidiyonka. Ɗaruruwa sun so aikinsa. Da nawa ka yi magana?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Me ke bayan alamar AI?",
+      "summary": "Kyamarar na iya sa hannun dijital a kan sahihin bidiyon ambaliyar bara. Bayanin na iya cewa guguwar safiyar yau ce."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "An yi amfani da bidiyonka wajen horar da AI?",
+      "summary": "Ka wallafa ɗan bidiyo kuma ka ba da lasisin nuna shi a bikin finafinai. Wane sashe na yarjejeniyar ya shafi horar da AI?"
     }
   },
   "topics": "Batutuwan bulogi",

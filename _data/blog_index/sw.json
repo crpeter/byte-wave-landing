@@ -351,8 +351,8 @@
       "summary": "Wanafunzi walipata alama za juu zaidi wakiwa na chatbot ya AI na za chini zaidi ilipoondolewa. Kwa nini Google inapaswa kuweka muhtasari wa AI nje ya utafutaji wa shule."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Makubaliano ya Meta ya $17.1 bilioni kuhusu usalama wa vijana: nini kinabadilika—na nini hakibadiliki",
-      "summary": "Muundo wa malipo wa makubaliano yaliyoidhinishwa, vidhibiti vya vijana, mipaka na maana yake kwa usanifu wa bidhaa za kijamii—pamoja na viungo vya vyanzo vya msingi."
+      "title": "Makubaliano ya usalama wa vijana yanaitaka Meta kufanya nini?",
+      "summary": "Kikomo cha muda wa kila siku na hali ya usiku huwashwa kwa chaguo-msingi. Ujumbe bado unapatikana na muda wa kutuma na kusoma ujumbe hauhesabiwi kwenye kikomo cha kila siku."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Mwalimu wa AI alikosea.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta inasema nyuso zimefichwa. Vipimo vya Uholanzi vinasema vinginevyo.",
-      "summary": "Watafiti wa Uholanzi wanapinga hakikisho la Meta la kufifisha nyuso katika maswali ya AI kupitia miwani janja. Ushahidi wanaoueleza, msimamo wa Meta na shauri linalosubiri uamuzi."
+      "summary": "Majaribio ya kufifisha nyuso Uholanzi, amri mbili za muda na sababu Marktplaats inaondoa hata matangazo ya miwani ya Meta iliyotumika."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta ilisema ufuatiliaji ulikuwa lazima. Mahakama haikukubaliana.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Mfululizo wa Maudhui Unapaswa Kukuruhusu Kuondoka.",
       "summary": "EU imeipiga TikTok faini ya euro bilioni 1.91 kwa muundo unaosababisha uraibu. TikTok inapanga kukata rufaa. Kwa nini milisho yenye manufaa inapaswa kuheshimu uamuzi wa kuacha kutazama."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin Inasema Meta Iliipa Siku 30 kwenye WhatsApp.",
+      "summary": "Notisi ya WhatsApp inayoripotiwa na Twin inaibua maswali kuhusu vizuizi vya AI vya Meta: tarehe ya mwisho Januari 2027, maeneo yaliyotengwa, na utegemezi wa jukwaa."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Mtiririko wa AI wa Perfect una hamu iliyozoeleka ya data zako",
+      "summary": "Mlisho wa ununuzi wa Perfect 's AI huahidi ubinafsishaji. Notisi yake ya faragha inaelezea uchanganuzi wa tabia, historia ya utazamaji iliyohifadhiwa, na ripoti za ununuzi wa tovuti kwa Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Mtiririko wa AI wa Perfect unakosa kiini: watu wanajali watu",
+      "summary": "Je, mlisho unaozalishwa na AI unaweza kuchukua nafasi ya muunganisho wa binadamu? Uhakiki wa maono ya Perfect, kichujio cha sintetiki, na umakini unaochanganya na maisha ya kijamii yenye maana."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Mitandao ya kijamii bila kufuatilia tabia",
+      "summary": "Mapendekezo yenye manufaa hayapaswi kuhitaji kampuni kukusanya wasifu wa kudumu wa tabia. Ubinafsishaji kwenye kifaa unaweka mpaka tofauti wa data."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Kwa nini Claude Desktop ilikagua kompyuta yako?",
+      "summary": "Programu iliomba ruhusa kwa seva za Anthropic. Je, ilikuomba wewe?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Lebo ya AI haihalalishi uongo",
+      "summary": "Daktari anapendekeza kirutubisho katika tangazo lililotengenezwa kwa AI. Je, kweli aliwahi kukipendekeza?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Video bandia za AI hutufanya tutilie shaka hata picha halisi",
+      "summary": "Pesa zinakabidhiwa. Ni nini kilisemwa sekunde kumi kabla ya hapo?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Kuhariri video pekee si ulaghai",
+      "summary": "§ 23 · Desemba 30, Baraza la Usalama la Taifa la Malaysia lilizungumzia ughushi wa kidijitali. Cybercrimes Act 2026 inaanza kutumika Januari 1, 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Akaunti inaweza kuwepo bila mtiririko unaosababisha uraibu",
+      "summary": "AB 1709 · Rafiki anakutumia video ya bao la Jumamosi. Unagusa skrini kuitazama. Nani anachagua video ya pili?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Je, wasifu maarufu unaaminika?",
+      "summary": "Mpiga picha anataka leseni ya kutumia video yako. Mamia wamependa kazi zake. Umezungumza na wangapi?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Lebo ya AI inaonyesha nini?",
+      "summary": "Kamera inaweza kutia sahihi ya kidijitali kwenye video halisi ya mafuriko ya mwaka jana. Maelezo bado yanaweza kudai ni dhoruba ya asubuhi hii."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Je, video yako ilitumika kufunza AI?",
+      "summary": "Ulichapisha video fupi na kutoa leseni ya kuionyesha kwenye tamasha. Ni kipengele gani cha mkataba kilichohusu kufunza AI?"
     }
   },
   "topics": "Mada za blogu",

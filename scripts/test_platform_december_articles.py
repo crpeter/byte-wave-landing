@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check December 17 articles for complete translations, citations and rendered navigation."""
 import argparse
+from datetime import date
 import json
 from html.parser import HTMLParser
 from pathlib import Path
@@ -53,10 +54,18 @@ class Body(HTMLParser):
     def handle_data(self,data):
         if data.strip():self.text.append(data.strip())
 
+def hub_date(lang):
+    hub = (ROOT/(prefix(lang)+'/blog/index.html').lstrip('/')).read_text()
+    dates = re.findall(r'^last_modified_at: "(\d{4}-\d{2}-\d{2})"$', hub, re.M)
+    assert len(dates) == 1, (lang, 'missing or duplicate blog modification date')
+    return date.fromisoformat(dates[0])
+
+
 def check_sources(locales):
     catalogue=json.loads((ROOT/'_data/blog_sections.json').read_text())
     declared={c['href']:c for cards in catalogue.values() for c in cards}
     scopes={}
+    hub_dates = {lang: hub_date(lang) for lang in locales}
     for index,slug in enumerate(SLUGS):
         href=f'/blog/{slug}.html'
         section='meta-record' if index<3 else 'platforms-creators'
@@ -96,8 +105,7 @@ def check_sources(locales):
                 if basepath.endswith('/'):localized/='index.html'
                 if lang!='en' and localized.is_file():
                     assert parsed.path.startswith(prefix(lang)+'/'),(path,'missed local reading link',link)
-            hub=(ROOT/(prefix(lang)+'/blog/index.html').lstrip('/')).read_text()
-            assert 'last_modified_at: "2026-12-29"' in hub,(lang,'hub modification date')
+            assert hub_dates[lang] >= date.fromisoformat(meta['updated_on']), (lang, 'stale blog date')
     return scopes
 
 def check_rendered(site,scopes):
@@ -127,7 +135,7 @@ def check_rendered(site,scopes):
             assert schema['inLanguage']==lang,(relative,'schema language')
             assert dates[url]=='2026-12-17',(relative,'sitemap date')
             pages[url]=page;records.append((url,page,relative))
-        assert dates[BASE+prefix(lang)+'/blog/']=='2026-12-29',(lang,'hub sitemap date')
+        assert dates[BASE+prefix(lang)+'/blog/'] == hub_date(lang).isoformat(),(lang,'hub sitemap date')
     for url,page,relative in records:
         assert not validate_language_alternates(url,page,relative,pages,scopes),(relative,'language links')
 

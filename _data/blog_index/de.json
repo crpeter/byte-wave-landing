@@ -127,8 +127,8 @@
       "summary": "Deine Follower sehen das Herz. Welches Bild hat Facebook zuvor erhalten?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metas Vergleich zum Jugendschutz",
-      "summary": "Zahlungen, Schutzfunktionen und Grenzen der Vereinbarung über 17,1 Milliarden Dollar."
+      "title": "Was der Vergleich mit Meta zum Jugendschutz vorsieht",
+      "summary": "Tageslimit und Nachtmodus sind Voreinstellungen. Nachrichten bleiben zugänglich und zählen nicht zum Tageslimit."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Was sagt „Mit KI erstellt“ aus?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta sagt, Gesichter seien verborgen. Niederländische Tests widersprechen dem.",
-      "summary": "Niederländische Forscher widersprechen Metas Zusicherungen zur Gesichtsverpixelung bei KI-Anfragen über Datenbrillen. Die beschriebenen Belege, Metas Position und das laufende Gerichtsverfahren."
+      "summary": "Die niederländischen Tests zur Gesichtsverpixelung, zwei Eilentscheidungen und warum Marktplaats auch gebrauchte Meta-Brillen ausschließt."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta hielt das Tracking für notwendig. Das Gericht widersprach.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Ein Feed sollte Sie gehen lassen.",
       "summary": "Die EU hat TikTok wegen suchtfördernden Designs mit einer Geldbuße von 1,91 Milliarden Euro belegt. TikTok will dagegen vorgehen. Warum nützliche Feeds die Entscheidung respektieren sollten, nicht weiterzuschauen."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin sagt, Meta habe ihm auf WhatsApp 30 Tage gegeben.",
+      "summary": "Twin berichtet von einer WhatsApp-Frist. Was Metas KI-Beschränkungen, der Termin im Januar 2027 und regionale Ausnahmen über Plattformabhängigkeit zeigen."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfects KI-Feed hat einen vertrauten Appetit auf deine Daten",
+      "summary": "Der KI-Shopping-Feed von Perfect verspricht Personalisierung. In der Datenschutzerklärung werden Verhaltensanalysen, gespeicherte Anzeigehistorien und Website-Kaufberichte an Meta beschrieben."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfects KI-Feed verkennt den Kern: Menschen interessieren sich für Menschen",
+      "summary": "Kann ein KI-generierter Feed die menschliche Verbindung ersetzen? Eine Kritik an der Vision von Perfect, dem synthetischen Füllmaterial und der Verwechslung von Aufmerksamkeit mit sinnvollem gesellschaftlichem Leben."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Soziale Medien ohne Verhaltensverfolgung",
+      "summary": "Nützliche Empfehlungen sollten keine dauerhaften Verhaltensprofile bei Unternehmen voraussetzen. Lokale Personalisierung setzt eine andere Grenze für persönliche Daten."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Warum prüfte Claude Desktop deinen Rechner?",
+      "summary": "Die App bat die Server von Anthropic um Erlaubnis. Und dich?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Ein KI-Hinweis rechtfertigt keine Lüge",
+      "summary": "Ein Arzt empfiehlt in einem KI-generierten Werbespot ein Nahrungsergänzungsmittel. Hat er es je empfohlen?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfakes wecken Zweifel an echten Aufnahmen",
+      "summary": "Geld wechselt den Besitzer. Was wurde zehn Sekunden zuvor gesagt?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Ein Videoschnitt ist noch kein Betrug",
+      "summary": "§ 23 · Am 30. Dezember wies Malaysias Nationaler Sicherheitsrat auf Deepfakes hin. Der Cybercrimes Act 2026 tritt am 1. Januar 2027 in Kraft."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Ein Konto geht auch ohne süchtig machenden Feed",
+      "summary": "AB 1709 · Ein Freund schickt dir das Tor vom Samstag. Du tippst darauf. Wer wählt das zweite Video aus?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Wie glaubwürdig ist ein beliebtes Profil?",
+      "summary": "Ein Fotograf möchte Ihr Video lizenzieren. Hunderte mögen seine Arbeiten. Mit wie vielen haben Sie gesprochen?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Was steckt hinter dem KI-Hinweis?",
+      "summary": "Eine Kamera kann ein echtes Video vom Hochwasser des Vorjahres signieren. Der Begleittext kann es trotzdem dem Unwetter von heute Morgen zuschreiben."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Wurde KI mit deinem Video trainiert?",
+      "summary": "Du hast einen Clip veröffentlicht und die Vorführung auf einem Festival erlaubt. Wo im Vertrag steht etwas über KI-Training?"
     }
   }
 }

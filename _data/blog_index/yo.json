@@ -331,8 +331,8 @@
       "summary": "Àbójútó ohùn tún ń mú ìwádìí nípa ìbínú àti bí a ṣe ń pa àwọn olùṣeré mọ́ jáde. Ohun tí Rockstar àti Modulate sọ àti ohun tí ẹ̀rí kò fi ìdí rẹ̀ múlẹ̀."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Àdéhùn Meta ti $17.1 bílíọ̀nù lórí ààbò àwọn ọ̀dọ́: ohun tí ó yí padà àti ohun tí kò yí",
-      "summary": "Ètò ìsanwó àdéhùn tí a fọwọ́ sí, àwọn ìṣàkóso fún ọ̀dọ́, àwọn ààlà àti ipa wọn lórí bí a ṣe kọ́ ọjà àjọṣepọ̀, pẹ̀lú ìjápọ̀ sí àwọn orísun àkọ́kọ́."
+      "title": "Kí ni àdéhùn ààbò àwọn ọ̀dọ́ béèrè lọ́wọ́ Meta?",
+      "summary": "A ṣètò ààlà àkókò ojoojúmọ́ àti ìlànà alẹ́ láti ìbẹ̀rẹ̀. Àwọn ọ̀dọ́ ṣì lè fi ìránṣẹ́ ránṣẹ́ sí ara wọn, àkókò tí wọ́n lò fún èyí kò sì wà lára ààlà ojoojúmọ́."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Olùkọ́ AI náà ṣe àṣìṣe.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta sọ pé a fi ojú pamọ́. Àyẹ̀wò ní Netherlands sọ òdìkejì.",
-      "summary": "Àwọn olùwádìí Netherlands tako ìdánilójú Meta nípa ṣíṣe ojú ní bàìbàì fún ìbéèrè AI lórí gíláàsì. Ẹ̀rí tí wọ́n ṣàlàyé, ipò Meta àti ẹjọ́ tó ṣì ń lọ."
+      "summary": "Ìdánwò ṣíṣe ojú bàìbàì ní Netherlands, àṣẹ ìgbà díẹ̀ méjì àti ìdí tí Marktplaats fi ń yọ ìpolówó dígí Meta tí a ti lò pàápàá."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta sọ pé ìtọpinpin jẹ́ dandan. Ilé ẹjọ́ kò fara mọ́ ọn.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Ìṣàn àkóónú yẹ kí ó jẹ́ kí o dáwọ́ dúró.",
       "summary": "EU fi owó ìtanràn €1.91 bílíọ̀nù lé TikTok nítorí àgbékalẹ̀ ohun èlò rẹ̀ tó ń fa afẹ́sódì. TikTok ń gbèrò láti pe ẹjọ́ kòtẹ́milọ́rùn. Ìdí tí ìṣàn àkóónú tó wúlò fi yẹ kí ó bọ̀wọ̀ fún ìpinnu ènìyàn láti dá wíwò dúró."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin Sọ Pé Meta Fún Un Ní Ọjọ́ 30 Lórí WhatsApp.",
+      "summary": "Ìfitónilétí WhatsApp tí Twin sọ pé ó gbà ń gbé ìbéèrè dìde nípa ìdènà AI Meta: àkókò ìparí ní Oṣù Kínní 2027, àwọn agbègbè tí a yọ sílẹ̀, àti gbígbẹ́kẹ̀ lé pèpéle."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Àkójọpọ̀ fídíò AI ti Perfect ní ìfẹ́ tí a mọ̀ tẹ́lẹ̀ sí dátà rẹ",
+      "summary": "Perfect 's AI tio kikọ sii ileri ti ara ẹni. Akiyesi asiri rẹ ṣe apejuwe awọn atupale ihuwasi, itan wiwo idaduro, ati awọn ijabọ rira oju opo wẹẹbu si Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Àkójọpọ̀ fídíò AI ti Perfect pàdánù kókó: ènìyàn bìkítà nípa ènìyàn",
+      "summary": "Njẹ àkójọ fídíò AI ti ipilẹṣẹ le rọpo asopọ eniyan bi? A lodi ti Perfect 's iran, sintetiki kikun, ati airoju akiyesi pẹlu o nilari awujo aye."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Ìkànnì àjọṣepọ̀ láìsí ìtọ́pinpin ìhùwàsí",
+      "summary": "Àwọn àbá tó wúlò kò yẹ kí ó nílò kí ilé-iṣẹ́ kó àkọsílẹ̀ ìhùwàsí tí yóò pé jọ. Ṣíṣe àtúnṣe sí ìfẹ́ ẹni nínú ẹ̀rọ ń fi ààlà mìíràn sí dátà."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Kí ló dé tí Claude Desktop fi yẹ kọ̀ǹpútà rẹ wò?",
+      "summary": "Ìṣàfilọ́lẹ̀ náà béèrè àṣẹ lọ́wọ́ àwọn ẹ̀rọ ìpèsè Anthropic. Ṣé ó béèrè lọ́wọ́ rẹ?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Àmì AI kò sọ irọ́ di ohun tó tọ́",
+      "summary": "Dókítà kan dámọ̀ràn àfikún oúnjẹ nínú ìpolówó tí AI ṣe. Ṣé lóòótọ́ ló ti dámọ̀ràn rẹ̀ rí?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Fídíò àyédèrú AI ń mú ká ṣiyèméjì nípa èyí tó jẹ́ òótọ́ pàápàá",
+      "summary": "A rí i tí owó ń bọ́ láti ọwọ́ kan sí òmíràn. Kí ni wọ́n sọ ní ìṣẹ́jú àáyá mẹ́wàá ṣáájú?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Ṣíṣe àtúnṣe fídíò nìkan kì í ṣe jìbìtì",
+      "summary": "§ 23 · Ní ọjọ́ 30 Oṣù Kejìlá, Ìgbìmọ̀ Ààbò Orílẹ̀-Èdè Malaysia sọ̀rọ̀ nípa àwòrán àti ohùn èké tó dà bí ojúlówó. Cybercrimes Act 2026 yóò bẹ̀rẹ̀ sí í ṣiṣẹ́ ní ọjọ́ 1 Oṣù Kínní 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Àkọọ́lẹ̀ lè wà láìsí ọ̀wọ́ ìfìwéránṣẹ́ tó ń sọni di bárakú",
+      "summary": "AB 1709 · Ọ̀rẹ́ rẹ fi fídíò góòlù ọjọ́ Àbámẹ́ta ránṣẹ́ sí ọ. O tẹ̀ ẹ́ láti wò ó. Ta ló yan fídíò kejì?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Ṣé o lè gbẹ́kẹ̀ lé àkọọ́lẹ̀ olókìkí?",
+      "summary": "Ayàwòrán fẹ́ ra àṣẹ láti lo fídíò rẹ. Ọgọ́rọ̀ọ̀rún ènìyàn fẹ́ràn iṣẹ́ rẹ̀. Mélòó ni o ti bá sọ̀rọ̀?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Kí ni àmì AI fi hàn?",
+      "summary": "Kámẹ́rà lè fi ìbuwọ́lu ẹ̀rọ sí ojúlówó fídíò ìkún omi ọdún tó kọjá. Àlàyé ṣì lè pè é ní ìjì òwúrọ̀ òní."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Ṣé wọ́n fi fídíò rẹ kọ́ AI?",
+      "summary": "O gbé fídíò kúkúrú kan jáde, o sì fún àwọn alájọyọ̀ fíìmù ní àṣẹ láti ṣàfihàn rẹ̀. Apá wo nínú àdéhùn náà ló kan kíkọ́ AI?"
     }
   },
   "topics": "Àwọn kókó búlóògù",

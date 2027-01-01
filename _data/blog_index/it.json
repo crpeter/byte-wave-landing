@@ -127,8 +127,8 @@
       "summary": "I follower vedono il cuore sovrapposto. Che cosa ha visto prima Facebook?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "L’accordo di Meta sulla sicurezza dei minori",
-      "summary": "Pagamenti, controlli e limiti dell’accordo approvato da 17,1 miliardi di dollari."
+      "title": "Cosa prevede l’accordo con Meta per la sicurezza degli adolescenti",
+      "summary": "Il limite giornaliero e la modalità notturna sono impostazioni predefinite. I messaggi restano accessibili e il tempo dedicato alla messaggistica non rientra nel limite."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Che cosa significa «creato con l’IA»?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta dice che i volti sono nascosti. I test olandesi dicono altro.",
-      "summary": "Ricercatori olandesi contestano le garanzie di Meta sull’oscuramento dei volti nelle richieste all’IA degli occhiali. Le prove descritte, la posizione di Meta e la causa ancora in corso."
+      "summary": "I test olandesi sull’oscuramento dei volti, due provvedimenti cautelari e perché Marktplaats ritira anche gli occhiali Meta usati."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta diceva che il tracciamento era necessario. Il Tribunale non è d’accordo.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Un feed dovrebbe lasciarti andare.",
       "summary": "L’UE ha multato TikTok per 1,91 miliardi di euro per il suo design che crea dipendenza. TikTok intende ricorrere. Un feed utile dovrebbe rispettare la decisione di smettere di guardare."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin dice che Meta gli ha dato 30 giorni su WhatsApp.",
+      "summary": "Il preavviso WhatsApp segnalato da Twin solleva dubbi sui limiti di Meta all’IA: scadenza di gennaio 2027, eccezioni regionali e dipendenza dalle piattaforme."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Il feed IA di Perfect ha un appetito familiare per i tuoi dati",
+      "summary": "Il feed di shopping AI di Perfect promette la personalizzazione. La sua informativa sulla privacy descrive l'analisi comportamentale, la cronologia delle visualizzazioni conservata e i rapporti sugli acquisti di siti Web su Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Il feed IA di Perfect perde di vista l’essenziale: ci interessano le persone",
+      "summary": "Un feed generato dall’intelligenza artificiale può sostituire la connessione umana? Una critica alla visione di Perfect, al riempitivo sintetico e alla confusione tra attenzione e vita sociale significativa."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Social media senza tracciamento comportamentale",
+      "summary": "I consigli utili non dovrebbero richiedere alle aziende di accumulare profili comportamentali duraturi. La personalizzazione locale offre un diverso confine per i dati."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Perché Claude Desktop ha controllato il tuo computer?",
+      "summary": "L’app ha chiesto il permesso ai server di Anthropic. E a te?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Un’etichetta IA non giustifica una bugia",
+      "summary": "Un medico consiglia un integratore in uno spot generato con l’IA. Lo ha mai consigliato davvero?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "I deepfake fanno dubitare anche delle immagini vere",
+      "summary": "Si vede del denaro passare di mano. Che cosa è stato detto dieci secondi prima?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Montare un video non equivale a commettere una frode",
+      "summary": "§ 23 · Il 30 dicembre il Consiglio di sicurezza nazionale della Malaysia ha richiamato l’attenzione sui deepfake. Il Cybercrimes Act 2026 entra in vigore il 1º gennaio 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Un account può fare a meno di un feed che crea dipendenza",
+      "summary": "AB 1709 · Un amico ti manda il gol di sabato. Tocchi lo schermo per vederlo. Chi sceglie il secondo video?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Un profilo popolare è affidabile?",
+      "summary": "Un fotografo vuole acquistare una licenza per il tuo video. Centinaia di persone apprezzano i suoi lavori. Con quante hai parlato?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Cosa rivela l’etichetta IA?",
+      "summary": "Una videocamera può firmare un video autentico dell’alluvione dell’anno scorso. La didascalia può comunque attribuirlo al temporale di stamattina."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Hanno addestrato un’IA con il tuo video?",
+      "summary": "Hai pubblicato un filmato e ne hai autorizzato la proiezione a un festival. Quale parte dell’accordo riguardava l’addestramento dell’IA?"
     }
   }
 }

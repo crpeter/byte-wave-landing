@@ -127,8 +127,8 @@
       "summary": "追蹤者看到的是愛心，但 Facebook 最先收到的是哪一張圖？"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta 的青少年安全和解案",
-      "summary": "從一手資料看 171 億美元和解案的付款方式、保護措施與限制。"
+      "title": "青少年安全和解協議要求 Meta 做什麼？",
+      "summary": "每日使用時間限制和夜間模式預設為開啟。青少年仍能收發訊息，收發訊息的時間不計入每日上限。"
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "「以 AI 製作」到底說明了什麼？",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta說臉孔已遮蔽，荷蘭測試卻得出不同結果。",
-      "summary": "荷蘭研究者質疑Meta對智慧眼鏡AI提問時臉部模糊處理的保證。本文整理他們描述的證據、Meta的立場，以及仍在審理中的案件。"
+      "summary": "荷蘭臉部模糊測試、兩項暫時裁定，以及 Marktplaats 連二手 Meta 眼鏡都禁止刊登的原因。"
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta說追蹤有必要，法院並不同意。",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "動態消息應讓你自在離開。",
       "summary": "歐盟因成癮性設計對TikTok處以19.1億歐元罰款，TikTok計畫上訴。為何有用的動態消息應尊重人們停止觀看的決定。"
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin 表示，Meta 給了它 30 天停止在 WhatsApp 提供服務。",
+      "summary": "Twin 據稱收到的 WhatsApp 通知，引出 Meta AI 限制的爭議。了解 2027 年 1 月期限、地區例外，以及依賴平台的風險。"
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfect 的 AI 動態牆，對你的資料仍有熟悉的胃口",
+      "summary": "Perfect的人工智慧購物動態牆保證個人化。其隱私權聲明描述了行為分析、保留的觀看歷史記錄以及向Meta提供的網站購買報告。"
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfect 的 AI 動態牆忽略了重點：人們在乎的是人",
+      "summary": "人工智慧產生的動態牆可以取代人類連結嗎？對Perfect的願景、合成填充物以及將注意力與有意義的社交生活混淆的批評。"
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "不追蹤行為的社群媒體",
+      "summary": "實用的推薦不應以企業長期累積行為側寫為前提。裝置端個人化能為資料劃定不同的界線。"
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Claude Desktop 為什麼要檢查你的電腦？",
+      "summary": "應用程式向 Anthropic 的伺服器請求許可。它問過你嗎？"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "標示 AI 生成，也不能說謊",
+      "summary": "一則標明由 AI 生成的廣告裡，醫師推薦了營養補充品。這位醫師真的推薦過嗎？"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "深偽技術讓人連真實影像也懷疑",
+      "summary": "畫面中有人把錢交給對方。十秒前，他們說了什麼？"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "剪輯影片本身不等於詐欺",
+      "summary": "§ 23 · 馬來西亞國家安全理事會於12月30日提及深度偽造。《2026年網路犯罪法》（Cybercrimes Act 2026）將於2027年1月1日生效。"
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "社群帳號可以沒有讓人上癮的動態消息",
+      "summary": "AB 1709 · 朋友傳來週六比賽的進球片段。你點開來看。第二支影片由誰選？"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "熱門帳號值得信任嗎？",
+      "summary": "一位攝影師想取得你的影片授權。作品集有數百人按讚，你和其中幾人聊過？"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "AI 標籤背後有什麼證據？",
+      "summary": "相機可以為去年水災的真實影片加上數位簽章，說明文字卻能把它說成今天早上的暴雨。"
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "你的影片曾用來訓練 AI 嗎？",
+      "summary": "你公開了一段影片，也授權影展放映。合約中哪一條涵蓋了 AI 訓練？"
     }
   }
 }

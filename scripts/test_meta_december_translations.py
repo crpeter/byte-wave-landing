@@ -121,7 +121,12 @@ def check_sources(locales=LOCALES):
                 assert isinstance(meta.get(field), str) and meta[field].strip(), (lang, slug, field)
                 if lang != 'en':
                     assert meta[field] != english_meta[field], (lang, slug, 'English metadata', field)
-            assert meta['display_date'] == meta['display_sources_check'], (lang, slug, 'display dates')
+            same_day = meta['published_on'] == meta['sources_checked_on']
+            assert (meta['display_date'] == meta['display_sources_check']) == same_day, (lang, slug, 'display dates')
+            if slug == 'meta-smart-glasses-face-blurring-dispute':
+                assert meta['published_on'] == '2026-12-13'
+                assert meta['updated_on'] == meta['sources_checked_on'] == '2027-01-01'
+                assert '2026' in meta['display_date'] and '2027' in meta['display_sources_check']
             assert body.events == english.events, (lang, slug, 'structure, citations or anchors changed')
             assert len(body.text) == len(english.text), (lang, slug, 'text-node coverage')
             assert numeric_facts_preserved(english, body), (lang, slug, 'dates or numerical facts changed')

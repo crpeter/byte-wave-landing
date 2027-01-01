@@ -351,8 +351,8 @@
       "summary": "Õpilased said tehisaruvestlusrobotiga kõrgemaid tulemusi ja selle eemaldamisel madalamaid. Miks Google peaks tehisarukokkuvõtted kooliotsingutest eemal hoidma."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta 17,1 miljardi dollari noorte turvalisuse kokkulepe: mis muutub ja mis mitte",
-      "summary": "Heakskiidetud kokkuleppe maksete ülesehitus, noorte kaitsevalikud, piirid ja mõju sotsiaaltoodete arhitektuurile koos esmaste allikatega."
+      "title": "Mida nõuab Metaga sõlmitud noorte turvalisuse kokkulepe?",
+      "summary": "Päevalimiit ja öörežiim on vaikeseaded. Sõnumid jäävad kättesaadavaks ning nendele kulutatud aeg ei lähe päevalimiidi arvestusse."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Tehisaruõpetaja eksis.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta sõnul on näod peidetud. Hollandi katsed väidavad vastupidist.",
-      "summary": "Hollandi uurijad vaidlustavad Meta kinnitused nägude hägustamise kohta nutiprillide tehisintellektipäringutes. Kirjeldatud tõendid, Meta seisukoht ja pooleliolev kohtuasja menetlus."
+      "summary": "Hollandi näohägustustestid, kaks esialgset kohtulahendit ja miks Marktplaats eemaldab ka kasutatud Meta prillide kuulutused."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta väitis, et jälgimine on vajalik. Kohus ei nõustunud.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Voog peaks laskma teil lahkuda.",
       "summary": "EL trahvis TikToki sõltuvust tekitava disaini eest 1,91 miljardi euroga. TikTok kavatseb otsuse vaidlustada. Miks kasulikud vood peaksid austama otsust vaatamine lõpetada."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twini sõnul andis Meta neile WhatsAppis 30 päeva.",
+      "summary": "Twini kirjeldatud WhatsAppi teade tõstatab küsimusi Meta tehisintellektipiirangute kohta. Jaanuari 2027 tähtaeg, piirkondlikud erandid ja platvormisõltuvus."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfecti tehisaruvoo isu sinu andmete järele on tuttav",
+      "summary": "Perfect AI ostuvoog lubab isikupärastamist. Selle privaatsusteatis kirjeldab käitumisanalüüsi, säilitatud vaatamisajalugu ja veebisaidi ostuaruandeid Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfecti tehisaruvoog unustab peamise: inimestele lähevad korda inimesed",
+      "summary": "Kas tehisintellekti loodud sööt võib asendada inimsidemeid? Perfect nägemuse kriitika, sünteetiline täiteaine ja tähelepanu segamine tähendusrikka ühiskonnaeluga."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sotsiaalmeedia ilma käitumise jälgimiseta",
+      "summary": "Kasulikud soovitused ei peaks eeldama, et ettevõtted koguvad püsivaid käitumisprofiile. Kohalik isikupärastamine seab andmetele teistsuguse piiri."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Miks kontrollis Claude Desktop sinu arvutit?",
+      "summary": "Rakendus küsis luba Anthropicu serveritelt. Kas ka sinult?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Tehisintellekti märge ei õigusta valet",
+      "summary": "Arst soovitab tehisintellekti loodud reklaamis toidulisandit. Kas ta on seda üldse soovitanud?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Süvavõltsingud panevad kahtlema ka ehtsas videos",
+      "summary": "Raha vahetab omanikku. Mida öeldi kümme sekundit varem?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Video töötlemine ei ole iseenesest pettus",
+      "summary": "§ 23 · 30. detsembril juhtis Malaisia riiklik julgeolekunõukogu tähelepanu süvavõltsingutele. Cybercrimes Act 2026 jõustub 1. jaanuaril 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Konto saab hakkama sõltuvust tekitava voota",
+      "summary": "AB 1709 · Sõber saadab sulle laupäevase värava. Puudutad ekraani, et seda vaadata. Kes valib teise video?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kas populaarset profiili saab usaldada?",
+      "summary": "Fotograaf tahab osta su video kasutusõigust. Tema tööd meeldivad sadadele. Kui paljudega oled rääkinud?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Mida näitab tehisarumärgis?",
+      "summary": "Kaamera võib allkirjastada ehtsa video mullusest üleujutusest. Allkiri pildi all võib aga väita, et see näitab hommikust tormi."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Kas sinu videoga treeniti tehisaru?",
+      "summary": "Avaldasid klipi ja lubasid seda festivalil näidata. Milline kokkuleppe punkt hõlmas tehisaru treenimist?"
     }
   },
   "topics": "Blogi teemad",

@@ -351,8 +351,8 @@
       "summary": "Dijaki so s klepetalnikom UI dosegli višje rezultate, brez njega pa nižje. Zakaj bi moral Google iz šolskih iskanj izključiti povzetke UI."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metina poravnava za varnost mladih v višini 17,1 milijarde $: kaj se spremeni in kaj ne",
-      "summary": "Struktura plačil, nadzor za mlade, omejitve in posledice odobrene poravnave za arhitekturo družbenih izdelkov s povezavami do primarnih virov."
+      "title": "Kaj zahteva poravnava s podjetjem Meta glede varnosti najstnikov?",
+      "summary": "Dnevna omejitev in nočni način sta privzeti nastavitvi. Sporočila so še vedno na voljo in čas za dopisovanje se ne všteva v dnevno omejitev."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Učiteljica UI se je motila.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta pravi, da so obrazi skriti. Nizozemski testi kažejo drugače.",
-      "summary": "Nizozemski raziskovalci izpodbijajo Metina zagotovila o zamegljevanju obrazov pri poizvedbah umetni inteligenci prek pametnih očal. Opisani dokazi, Metino stališče in sodni postopek, ki še poteka."
+      "summary": "Nizozemski preizkusi zamegljevanja obrazov, dve začasni odredbi in zakaj Marktplaats umika tudi oglase za rabljena očala Meta."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta je trdila, da je sledenje nujno. Sodišče se ni strinjalo.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Tok vsebin vam mora dovoliti oditi.",
       "summary": "EU je TikToku naložila globo 1,91 milijarde evrov zaradi zasnove, ki povzroča zasvojenost. TikTok se namerava pritožiti. Zakaj naj koristni tokovi vsebin spoštujejo odločitev ljudi, da nehajo gledati."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin trdi, da mu je Meta dala 30 dni na WhatsAppu.",
+      "summary": "Obvestilo, o katerem poroča Twin, odpira vprašanja o Metinih omejitvah AI na WhatsAppu: rok januarja 2027, regionalne izjeme in odvisnost od platforme."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Vsebinski tok UI podjetja Perfect ima znan apetit po vaših podatkih",
+      "summary": "Nakupovalni vir Perfect 's AI obljublja personalizacijo. Njegovo obvestilo o zasebnosti opisuje vedenjsko analizo, ohranjeno zgodovino ogledov in poročila o nakupih na spletnem mestu za Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfectov tok UI zgreši bistvo: ljudem je mar za ljudi",
+      "summary": "Ali lahko vir, ustvarjen z umetno inteligenco, nadomesti človeško povezavo? Kritika Perfect vizije, sintetičnega polnila in zmede pozornosti s smiselnim družbenim življenjem."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Družbena omrežja brez sledenja vedenju",
+      "summary": "Koristna priporočila ne bi smela zahtevati, da podjetja kopičijo trajne vedenjske profile. Lokalno prilagajanje postavlja drugačno mejo za podatke."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Zakaj je Claude Desktop preverjal vaš računalnik?",
+      "summary": "Aplikacija je za dovoljenje vprašala strežnike podjetja Anthropic. Kaj pa vas?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Oznaka UI ne opravičuje laži",
+      "summary": "Zdravnik v oglasu, ustvarjenem z UI, priporoča prehransko dopolnilo. Ga je res kdaj priporočil?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Zaradi globokih ponaredkov dvomimo tudi o pristnih posnetkih",
+      "summary": "Denar gre iz rok v roke. Kaj je bilo rečeno deset sekund prej?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Montaža videa sama po sebi ni goljufija",
+      "summary": "§ 23 · Malezijski svet za nacionalno varnost je 30. decembra opozoril na globoke ponaredke. Cybercrimes Act 2026 začne veljati 1. januarja 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Račun lahko deluje brez zasvojljivega toka objav",
+      "summary": "AB 1709 · Prijatelj ti pošlje sobotni gol. Dotakneš se zaslona. Kdo izbere drugi posnetek?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Lahko zaupate priljubljenemu profilu?",
+      "summary": "Fotograf želi kupiti licenco za vaš posnetek. Njegova dela so všeč stotinam. S koliko ste govorili?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Kaj pove oznaka umetne inteligence?",
+      "summary": "Kamera lahko podpiše pristen posnetek lanske poplave. Opis ga vseeno lahko pripiše jutranji nevihti."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "So z vašim posnetkom učili umetno inteligenco?",
+      "summary": "Objavili ste posnetek in dovolili predvajanje na festivalu. Kateri del pogodbe je zajemal učenje umetne inteligence?"
     }
   },
   "topics": "Teme bloga",

@@ -127,8 +127,8 @@
       "summary": "Seuraajasi näkevät sydämen. Minkä kuvan Facebook näki ensin?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metan sopimus nuorten turvallisuudesta",
-      "summary": "17,1 miljardin dollarin sovinnon maksut, suojatoimet ja rajat."
+      "title": "Mitä nuorten turvallisuutta koskeva sovinto edellyttää Metalta?",
+      "summary": "Päivittäinen aikaraja ja yötila ovat oletusasetuksia. Viestit ovat edelleen käytettävissä, eikä viestittelyyn käytetty aika kuluta päivittäistä aikarajaa."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Mitä tekoälymerkintä kertoo?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta sanoo kasvojen peittyvän. Alankomaiden testit kertovat muuta.",
-      "summary": "Alankomaalaiset tutkijat kiistävät Metan lupaukset kasvojen sumentamisesta älylasien tekoälykyselyissä. Heidän kuvaamansa näyttö, Metan kanta ja vireillä oleva oikeusjuttu."
+      "summary": "Alankomaiden kasvojen sumennustestit, kaksi väliaikaispäätöstä ja syy siihen, miksi Marktplaats poistaa myös käytettyjen Meta-lasien ilmoituksia."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta sanoi seurannan olevan välttämätöntä. Tuomioistuin oli eri mieltä.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Syötteen pitäisi antaa sinun lähteä.",
       "summary": "EU määräsi TikTokille 1,91 miljardin euron sakon koukuttavasta suunnittelusta. TikTok aikoo valittaa. Miksi hyödyllisten syötteiden pitäisi kunnioittaa päätöstä lopettaa katselu."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin kertoo Metan antaneen sille 30 päivää WhatsAppissa.",
+      "summary": "Twinin kertoma WhatsApp-ilmoitus herättää kysymyksiä Metan tekoälyrajoituksista. Tammikuun 2027 määräaika, alueelliset poikkeukset ja alustariippuvuus."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfectin tekoälysyöte himoitsee tietojasi tutulla tavalla",
+      "summary": "Perfect tekoälyn ostosyöte lupaa personointia. Sen tietosuojailmoitus kuvaa käyttäytymisanalytiikkaa, säilytettyä katseluhistoriaa ja verkkosivustojen ostoraportteja Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfectin tekoälysyöte unohtaa olennaisen: ihmisiä kiinnostavat ihmiset",
+      "summary": "Voiko tekoälyn luoma syöte korvata ihmissuhteen? Perfect vision kritiikki, synteettinen täyteaine ja huomion sekoittaminen merkitykselliseen sosiaaliseen elämään."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sosiaalinen media ilman käyttäytymisen seurantaa",
+      "summary": "Hyödyllisten suositusten ei pitäisi edellyttää pysyvien käyttäytymisprofiilien keräämistä yrityksille. Paikallinen personointi tarjoaa toisenlaisen rajan tiedoille."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Miksi Claude Desktop tarkisti tietokoneesi?",
+      "summary": "Sovellus pyysi luvan Anthropicin palvelimilta. Kysyikö se sinulta?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Tekoälymerkintä ei oikeuta valhetta",
+      "summary": "Lääkäri suosittelee ravintolisää tekoälymainoksessa. Suositteliko hän sitä koskaan oikeasti?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Syväväärennökset saavat epäilemään aitojakin videoita",
+      "summary": "Raha vaihtaa omistajaa. Mitä sanottiin kymmenen sekuntia aiemmin?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Videon editointi ei itsessään ole petos",
+      "summary": "§ 23 · Malesian kansallinen turvallisuusneuvosto nosti syväväärennökset esiin 30. joulukuuta. Cybercrimes Act 2026 tulee voimaan 1. tammikuuta 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Tili toimii ilman koukuttavaa syötettä",
+      "summary": "AB 1709 · Kaveri lähettää lauantain maalin. Napautat sitä katsoaksesi. Kuka valitsee toisen videon?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Voiko suosittuun profiiliin luottaa?",
+      "summary": "Valokuvaaja haluaa ostaa videosi käyttöoikeuden. Sadat pitävät hänen töistään. Monenko kanssa olet puhunut?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Miten tarkistat tekoälymerkinnän perusteet?",
+      "summary": "Kamera voi allekirjoittaa aidon videon viime vuoden tulvasta. Kuvateksti voi silti väittää sen näyttävän aamun myrskyn."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Koulutettiinko tekoälyä videollasi?",
+      "summary": "Julkaisit videon ja annoit luvan esittää sen festivaalilla. Mikä sopimuksen kohta koski tekoälyn koulutusta?"
     }
   }
 }

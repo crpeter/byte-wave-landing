@@ -1,6 +1,10 @@
 {
   "meta-record": [
     {
+      "href": "/blog/california-teen-accounts-addictive-feeds.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
       "href": "/blog/meta-italy-election-day-information.html",
       "tag": "privacy-opinion"
     },
@@ -373,6 +377,10 @@
       ]
     },
     {
+      "href": "/blog/whatsapp-twin-ai-restrictions.html",
+      "tag": "platform-control-opinion"
+    },
+    {
       "href": "/blog/meta-muse-ai-privacy-concerns.html",
       "tag": "privacy-opinion"
     },
@@ -555,6 +563,22 @@
   ],
   "check-ai-media": [
     {
+      "href": "/blog/ai-ad-labels-fake-endorsements.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/deepfakes-doubting-real-evidence.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/malaysia-section-23-video-editing-fraud.html",
+      "tag": "current-analysis"
+    },
+    {
+      "href": "/blog/california-platform-provenance.html",
+      "tag": "ai-media-guide"
+    },
+    {
       "href": "/blog/chatgpt-fake-artist-signatures.html",
       "tag": "creator-opinion",
       "brand": "OpenAI",
@@ -634,11 +658,60 @@
   ],
   "protect-your-privacy": [
     {
+      "href": "/blog/claude-desktop-device-check.html",
+      "tag": "privacy-opinion",
+      "brand": "Anthropic",
+      "image": "/assets/brands/anthropic.svg"
+    },
+    {
       "href": "/blog/social-media-without-behavioral-tracking.html",
       "tag": "privacy-opinion",
       "locales": [
-        "en"
+        "ar",
+        "bg",
+        "bs",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "ha",
+        "hr",
+        "is",
+        "it",
+        "ja",
+        "km",
+        "ko",
+        "lt",
+        "lv",
+        "mk",
+        "nl",
+        "no",
+        "pl",
+        "pt-BR",
+        "pt-PT",
+        "qu",
+        "ro",
+        "sk",
+        "sl",
+        "sq",
+        "sv",
+        "sw",
+        "th",
+        "tr",
+        "uk",
+        "vi",
+        "yo",
+        "zh-Hant"
       ]
+    },
+    {
+      "href": "/blog/perfect-ai-feed-behavioral-tracking.html",
+      "tag": "privacy-opinion"
     },
     {
       "href": "/blog/gta-online-anger-scores-player-privacy.html",
@@ -686,6 +759,14 @@
     }
   ],
   "platforms-creators": [
+    {
+      "href": "/blog/popular-profile-identity-check.html",
+      "tag": "platform-accountability-opinion"
+    },
+    {
+      "href": "/blog/ai-training-data-video-consent.html",
+      "tag": "creator-opinion"
+    },
     {
       "href": "/blog/google-schools-ai-search-access.html",
       "tag": "platform-control-opinion",
@@ -787,6 +868,10 @@
       "tag": "platform-control-opinion",
       "brand": "X / Twitter",
       "image": "/assets/brands/x.svg"
+    },
+    {
+      "href": "/blog/perfect-ai-feed-people-over-slop.html",
+      "tag": "perspective"
     },
     {
       "href": "/blog/tiktok-privacy-settlement-trump-arch.html",

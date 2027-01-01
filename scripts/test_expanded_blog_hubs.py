@@ -14,6 +14,7 @@ SITE = SOURCE / '_site'
 LANGUAGES = json.loads((SOURCE / '_data/expanded_languages.json').read_text())
 CATALOG = json.loads((SOURCE / '_data/blog_sections.json').read_text())
 INCOMING = (
+    'whatsapp-twin-ai-restrictions',
     'meta-25-billion-privacy-judgment',
     'meta-italy-facebook-camera-roll-fine',
     'meta-ray-ban-glasses-unwanted-recordings',

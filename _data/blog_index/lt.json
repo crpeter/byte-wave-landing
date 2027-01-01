@@ -351,8 +351,8 @@
       "summary": "Mokiniai su DI pokalbių robotu surinko daugiau balų, o jį atėmus – mažiau. Kodėl Google neturėtų rodyti DI santraukų mokyklų paieškoje."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta $17.1 mlrd. susitarimas dėl jaunimo saugumo: kas keičiasi ir kas ne",
-      "summary": "Patvirtinto susitarimo mokėjimų struktūra, jaunimo kontrolės priemonės, ribos ir pasekmės socialinių produktų architektūrai – su nuorodomis į pirminius šaltinius."
+      "title": "Ko iš „Meta“ reikalauja susitarimas dėl paauglių saugumo?",
+      "summary": "Dienos laiko riba ir nakties režimas taikomi pagal numatytąsias nuostatas. Žinutėmis galima naudotis ir toliau, o tam skirtas laikas į dienos ribą neįskaičiuojamas."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "DI mokytoja klydo.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "„Meta“ teigia, kad veidai paslepiami. Nyderlandų bandymai rodo kitaip.",
-      "summary": "Nyderlandų tyrėjai ginčija „Meta“ garantijas dėl veidų suliejimo teikiant DI užklausas išmaniaisiais akiniais. Jų aprašyti įrodymai, „Meta“ pozicija ir tebevykstanti byla."
+      "summary": "Nyderlandų veidų suliejimo bandymai, dvi laikinosios nutartys ir kodėl „Marktplaats“ šalina net naudotų „Meta“ akinių skelbimus."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "„Meta“ sakė, kad sekimas būtinas. Teismas nesutiko.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Srautas turėtų leisti jums išeiti.",
       "summary": "ES skyrė „TikTok“ 1,91 milijardo eurų baudą už priklausomybę skatinantį dizainą. „TikTok“ planuoja apskųsti. Kodėl naudingi srautai turėtų gerbti sprendimą nustoti žiūrėti."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin teigia, kad Meta suteikė jam 30 dienų platformoje WhatsApp.",
+      "summary": "Twin aprašytas WhatsApp įspėjimas kelia klausimų apie Meta DI ribojimus. 2027 m. sausio terminas, regioninės išimtys ir priklausomybė nuo platformų."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfect DI srautas turi pažįstamą apetitą jūsų duomenims",
+      "summary": "Perfect 's AI“ apsipirkimo sklaidos kanalas žada suasmeninimą. Jo privatumo pranešime aprašoma elgesio analizė, išsaugota žiūrėjimo istorija ir svetainės pirkimo ataskaitos Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfect DI srautas nepastebi esmės: žmonėms rūpi žmonės",
+      "summary": "Ar dirbtinio intelekto sukurtas kanalas gali pakeisti žmonių ryšį? Perfect vizijos kritika, sintetinis užpildas ir painiojantis dėmesį su prasmingu socialiniu gyvenimu."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Socialiniai tinklai be elgesio stebėjimo",
+      "summary": "Naudingos rekomendacijos neturėtų reikalauti, kad įmonės kauptų ilgalaikius elgesio profilius. Vietinis suasmeninimas nustato kitokią duomenų ribą."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Kodėl „Claude Desktop“ tikrino jūsų kompiuterį?",
+      "summary": "Programėlė paprašė „Anthropic“ serverių leidimo. O jūsų?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "DI žyma nepateisina melo",
+      "summary": "Gydytojas DI sukurtoje reklamoje rekomenduoja maisto papildą. Ar jis tikrai kada nors jį rekomendavo?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Giliosios klastotės verčia abejoti ir tikrais įrašais",
+      "summary": "Pinigai keliauja iš rankų į rankas. Kas pasakyta prieš dešimt sekundžių?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Vaizdo įrašo montavimas savaime nėra sukčiavimas",
+      "summary": "§ 23 · Gruodžio 30 d. Malaizijos nacionalinio saugumo taryba atkreipė dėmesį į gilumines klastotes. Cybercrimes Act 2026 įsigalioja 2027 m. sausio 1 d."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Paskyrai nereikia priklausomybę keliančio srauto",
+      "summary": "AB 1709 · Draugas atsiunčia šeštadienio įvartį. Palieti ekraną. Kas parenka antrą vaizdo įrašą?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Ar galima pasitikėti populiaria paskyra?",
+      "summary": "Fotografas nori įsigyti teisę naudoti jūsų vaizdo įrašą. Šimtams patinka jo darbai. Su keliais kalbėjotės?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Ką rodo DI žyma?",
+      "summary": "Kamera gali pasirašyti tikrą pernykščio potvynio įrašą. Aprašas vis tiek gali skelbti apie šio ryto audrą."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Ar jūsų vaizdo įrašu mokė DI?",
+      "summary": "Paskelbėte įrašą ir leidote jį rodyti festivalyje. Kuris sutarties punktas apėmė DI mokymą?"
     }
   },
   "topics": "Tinklaraščio temos",

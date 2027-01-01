@@ -351,8 +351,8 @@
       "summary": "Žáci měli s AI chatbotem vyšší výsledky a po jeho odebrání nižší. Proč by Google měl nechat AI souhrny mimo školní vyhledávání."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Vyrovnání Mety o bezpečnosti mladých za 17,1 miliardy dolarů: co se mění a co ne",
-      "summary": "Struktura plateb, ochrany pro mladé, omezení a dopady schválené dohody na architekturu sociálních produktů s odkazy na primární zdroje."
+      "title": "Co vyžaduje dohoda se společností Meta o ochraně dospívajících?",
+      "summary": "Denní limit a noční režim jsou výchozí nastavení. Zprávy zůstávají dostupné a čas strávený jejich psaním a čtením se do limitu nezapočítává."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "AI učitelka se mýlila.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta tvrdí, že tváře jsou skryté. Nizozemské testy ukazují něco jiného.",
-      "summary": "Nizozemští výzkumníci zpochybňují ujištění společnosti Meta o rozmazávání tváří při dotazech AI přes chytré brýle. Popsané důkazy, stanovisko společnosti a probíhající soudní řízení."
+      "summary": "Nizozemské testy rozmazání tváří, dvě předběžná opatření a proč Marktplaats stahuje i nabídky použitých brýlí Meta."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta označila sledování za nezbytné. Soud nesouhlasil.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Kanál příspěvků vám má umožnit odejít.",
       "summary": "EU uložila TikToku pokutu 1,91 miliardy eur za návykový design. TikTok se hodlá odvolat. Proč mají užitečné kanály obsahu respektovat rozhodnutí přestat sledovat."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin tvrdí, že mu Meta dala na WhatsAppu 30 dní.",
+      "summary": "Oznámení pro Twin podle zveřejněné zprávy otevírá otázky kolem omezení AI na WhatsAppu: termín v lednu 2027, regionální výjimky a závislost na platformě."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "AI kanál Perfect má známou chuť na vaše data",
+      "summary": "Nákupní kanál AI společnosti Perfect slibuje personalizaci. Oznámení o ochraně osobních údajů popisuje analýzy chování, uchovávanou historii prohlížení a zprávy o nákupech webových stránek společnosti Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "AI kanál Perfect přehlíží podstatu: lidi zajímají lidé",
+      "summary": "Může zdroj generovaný umělou inteligencí nahradit lidské spojení? Kritika Perfect vize, syntetická výplň a matení pozornosti se smysluplným společenským životem."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sociální sítě bez sledování chování",
+      "summary": "Užitečná doporučení by neměla vyžadovat, aby firmy hromadily trvalé profily chování. Místní personalizace stanovuje jinou hranici pro data."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Proč Claude Desktop kontroloval váš počítač?",
+      "summary": "Aplikace požádala servery Anthropic o svolení. A vás?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Označení AI neomlouvá lež",
+      "summary": "Lékař v reklamě vytvořené AI doporučuje doplněk stravy. Doporučil ho vůbec někdy?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Kvůli deepfake videím pochybujeme i o pravých záběrech",
+      "summary": "Peníze přecházejí z ruky do ruky. Co zaznělo o deset sekund dříve?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Střih videa sám o sobě není podvod",
+      "summary": "§ 23 · Malajsijská národní bezpečnostní rada 30. prosince upozornila na deepfaky. Cybercrimes Act 2026 nabývá účinnosti 1. ledna 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Účet se obejde bez návykového kanálu příspěvků",
+      "summary": "AB 1709 · Kamarád ti pošle sobotní gól. Klepneš na něj. Kdo vybere druhé video?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Dá se věřit oblíbenému profilu?",
+      "summary": "Fotograf chce koupit licenci na vaše video. Stovkám lidí se líbí jeho práce. S kolika jste mluvili?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Co skrývá štítek AI?",
+      "summary": "Kamera může podepsat pravé video loňské povodně. Popisek ho přesto může vydávat za záběr dnešní ranní bouře."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Trénovala se AI na vašem videu?",
+      "summary": "Zveřejnili jste klip a povolili jeho projekci na festivalu. Která část smlouvy se týkala trénování AI?"
     }
   },
   "topics": "Témata blogu",

@@ -351,8 +351,8 @@
       "summary": "Učenici su ostvarili više rezultate uz AI chatbot, a niže kada im je oduzet. Zašto Google treba ukloniti AI sažetke iz školskih pretraga."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metina nagodba o sigurnosti mladih od 17,1 milijardu dolara: šta se mijenja, a šta ne",
-      "summary": "Struktura isplate, kontrole za mlade, ograničenja i posljedice za arhitekturu društvenih proizvoda iz odobrenog sporazuma, s poveznicama na primarne izvore."
+      "title": "Šta nagodba s Metom zahtijeva za zaštitu tinejdžera?",
+      "summary": "Dnevno ograničenje i noćni režim su zadane postavke. Poruke su i dalje dostupne i vrijeme za njih ne ulazi u dnevno ograničenje."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "AI nastavnica nije bila u pravu.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta kaže da su lica skrivena. Nizozemski testovi pokazuju drugačije.",
-      "summary": "Nizozemski istraživači osporavaju Metina jamstva o zamućivanju lica pri upitima umjetnoj inteligenciji kroz pametne naočale. Opisani dokazi, Metin stav i sudski postupak u tijeku."
+      "summary": "Nizozemski testovi zamućivanja lica, dvije privremene mjere i zašto Marktplaats uklanja i oglase za polovne naočale Meta."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta je tvrdila da je praćenje nužno. Sud se nije složio.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Tok sadržaja treba vam dozvoliti da odete.",
       "summary": "EU je kaznila TikTok s 1,91 milijardom eura zbog dizajna koji potiče ovisnost. TikTok planira žalbu. Zašto korisni tokovi sadržaja trebaju poštovati odluku ljudi da prestanu gledati."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin kaže da mu je Meta dala 30 dana na WhatsAppu.",
+      "summary": "Navodna obavijest Twinu otvara pitanja o Metinim ograničenjima za AI na WhatsAppu: rok u januaru 2027, regionalni izuzeci i zavisnost od platforme."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfectov AI sadržaj ima poznat apetit za vaše podatke",
+      "summary": "Perfect 's AI shopping feed obećava personalizaciju. Njegovo obaveštenje o privatnosti opisuje analitiku ponašanja, zadržanu istoriju gledanja i izveštaje o kupovini veb sajta za Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfectov AI sadržaj promašuje suštinu: ljudima je stalo do ljudi",
+      "summary": "Može li AI generiran feed zamijeniti ljudsku vezu? Kritika Perfect vizije, sintetičkog punila i zbunjujuće pažnje sa smislenim društvenim životom."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Društvene mreže bez praćenja ponašanja",
+      "summary": "Korisne preporuke ne bi trebale zahtijevati da kompanije gomilaju trajne profile ponašanja. Lokalna personalizacija postavlja drugačiju granicu za podatke."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Zašto je Claude Desktop provjeravao vaš računar?",
+      "summary": "Aplikacija je tražila dozvolu od servera kompanije Anthropic. A od vas?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Oznaka umjetne inteligencije ne opravdava laž",
+      "summary": "Ljekar u reklami napravljenoj umjetnom inteligencijom preporučuje dodatak prehrani. Je li ga ikada stvarno preporučio?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Zbog deepfake snimaka sumnjamo i u autentične snimke",
+      "summary": "Novac prelazi iz ruke u ruku. Šta je rečeno deset sekundi ranije?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Montaža videa sama po sebi nije prevara",
+      "summary": "§ 23 · Malezijsko vijeće za nacionalnu sigurnost 30. decembra upozorilo je na deepfake snimke. Cybercrimes Act 2026 stupa na snagu 1. januara 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Račun može i bez niza objava koji izaziva ovisnost",
+      "summary": "AB 1709 · Prijatelj ti pošalje gol od subote. Dodirneš ekran. Ko bira drugi video?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Možete li vjerovati popularnom profilu?",
+      "summary": "Fotograf želi kupiti licencu za vaš video. Stotinama ljudi sviđaju se njegovi radovi. S koliko ste ih razgovarali?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Što otkriva oznaka umjetne inteligencije?",
+      "summary": "Kamera može potpisati autentičnu snimku lanjske poplave. Opis je ipak može pripisati jutrošnjem nevremenu."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Je li vaš video korišten za obuku umjetne inteligencije?",
+      "summary": "Objavili ste snimak i dozvolili prikazivanje na festivalu. Koji dio ugovora je obuhvatao obuku umjetne inteligencije?"
     }
   },
   "topics": "Teme bloga",
