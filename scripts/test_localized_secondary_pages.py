@@ -329,7 +329,7 @@ article_counts = {
     "starlink-ukraine-cell-service-trust": (4, 17, 0),
     "is-capcut-banned-2026": (5, 13, 0),
     "free-software-movement-2.0": (4, 21, 0),
-    "meta-settlement-youth-safety-social-media-design": (6, 14, 5),
+    "meta-settlement-youth-safety-social-media-design": (8, 18, 10),
     "tiktok-congress-child-safety-platform-accountability": (6, 20, 4),
     "video-editing-app-comparison-2026": (7, 14, 2),
     "best-free-video-editor-no-watermark": (6, 12, 0),
@@ -454,7 +454,13 @@ for name, counts in article_counts.items():
                 assert speed in article, (lang, speed)
         if name == "meta-settlement-youth-safety-social-media-design":
             assert "52" in article and "Firebase Authentication" in article, lang
-            assert '<time datetime="2026-10-21">' in article, lang
+            assert re.findall(r'<time datetime="([^"]+)"', article) == ["2026-08-28", "2027-01-01"], lang
+            amounts = {
+                "ja": ("3億3700万", "3億5000万", "5億"),
+                "ko": ("3억 3700만", "3억 5000만", "5억"),
+                "zh-Hant": ("3.37 億", "3.5 億", "5 億"),
+            }.get(lang, ("337", "350", "500"))
+            assert all(token in article for token in ("Snap", "Meta", "iCloud", *amounts)), lang
         if name == "video-editing-app-comparison-2026":
             for platform in ("iOS 26", "iPadOS 26", "macOS 26", "M1"):
                 assert platform in article, (lang, platform)

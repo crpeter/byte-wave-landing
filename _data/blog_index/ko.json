@@ -127,8 +127,8 @@
       "summary": "팔로워는 하트를 보지만 페이스북이 처음 받은 사진은 무엇일까요?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "메타의 청소년 안전 합의",
-      "summary": "승인된 171억 달러 합의의 지급 구조, 청소년 보호 기능과 한계를 알아봅니다."
+      "title": "청소년 안전 합의에 따라 Meta가 지켜야 할 사항",
+      "summary": "일일 사용 시간 제한과 야간 모드는 기본 설정입니다. 메시지 기능은 계속 사용할 수 있으며 메시지 이용 시간은 일일 한도에 포함되지 않습니다."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "“AI로 제작”이라는 표시가 알려주는 것",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta는 얼굴을 가린다고 말합니다. 네덜란드의 실험 결과는 달랐습니다.",
-      "summary": "네덜란드 연구진은 스마트 안경의 AI 질의 중 얼굴을 흐림 처리한다는 Meta의 설명에 이의를 제기합니다. 제시된 증거와 Meta의 입장, 진행 중인 소송을 살펴봅니다."
+      "summary": "네덜란드 얼굴 흐림 처리 실험과 두 건의 가처분, Marktplaats가 중고 Meta 안경 거래까지 막은 이유."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta는 추적이 필요하다고 했습니다. 법원의 판단은 달랐습니다.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "피드는 당신이 떠날 수 있게 해야 한다.",
       "summary": "EU가 중독을 유도하는 설계를 이유로 TikTok에 19억 1,000만 유로의 과징금을 부과했다. TikTok은 불복할 계획이다. 유용한 피드가 시청을 멈추려는 결정을 존중해야 하는 이유."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin, Meta가 WhatsApp 서비스 중단까지 30일을 줬다고 밝혀",
+      "summary": "Twin이 받았다는 WhatsApp 통지가 Meta의 AI 제한에 의문을 제기합니다. 2027년 1월 기한, 지역별 예외, 플랫폼 의존 문제를 살펴봅니다."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfect의 AI 피드, 사용자 데이터를 향한 익숙한 욕심",
+      "summary": "Perfect 의 AI 쇼핑 피드는 개인화를 약속합니다. 개인 정보 보호 정책에는 행동 분석, 시청 기록 유지 및 Meta 에 대한 웹 사이트 구매 보고서가 설명되어 있습니다."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfect의 AI 피드가 놓친 핵심: 사람은 사람에게 관심을 갖는다",
+      "summary": "AI가 생성한 피드가 인간의 연결을 대체할 수 있을까? Perfect 의 비전, 합성 필러, 의미 있는 사회 생활에 대한 혼란스러운 관심에 대한 비판입니다."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "행동 추적 없는 소셜 미디어",
+      "summary": "유용한 추천을 위해 기업이 지속적인 행동 프로필을 쌓아야 하는 것은 아닙니다. 기기 내 개인화는 데이터에 다른 경계를 설정합니다."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Claude Desktop은 왜 내 컴퓨터를 검사했을까?",
+      "summary": "앱은 Anthropic 서버에 허락을 구했다. 당신에게도 물었을까?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "AI 표시가 거짓말을 정당화하지는 않는다",
+      "summary": "AI로 만들었다는 광고에서 의사가 영양제를 추천한다. 그 의사가 실제로 추천한 적이 있을까?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "딥페이크는 진짜 영상까지 의심하게 만든다",
+      "summary": "돈이 오가는 장면이 보인다. 10초 전에는 어떤 말이 오갔을까?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "영상 편집 자체가 사기는 아니다",
+      "summary": "§ 23 · 말레이시아 국가안보회의는 12월 30일 딥페이크를 언급했습니다. 사이버범죄법(Cybercrimes Act 2026)은 2027년 1월 1일 시행됩니다."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "소셜 계정에 중독성 피드가 꼭 필요할까",
+      "summary": "AB 1709 · 친구가 토요일 경기의 골 장면을 보냈다. 눌러서 본다. 두 번째 영상은 누가 고를까?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "인기 있는 프로필을 믿어도 될까요?",
+      "summary": "사진작가가 내 영상을 쓰고 싶다고 합니다. 작품에 수백 명이 좋아요를 눌렀습니다. 그중 몇 명과 대화해 보셨나요?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "AI 표시의 근거는 무엇일까요?",
+      "summary": "카메라가 작년 홍수의 실제 영상에 전자서명을 해도 설명에는 오늘 아침 폭풍이라고 쓸 수 있습니다."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "내 영상이 AI 학습에 쓰였을까?",
+      "summary": "짧은 영상을 공개하고 영화제 상영을 허락했습니다. 계약서 어느 조항에 AI 학습까지 포함됐을까요?"
     }
   }
 }

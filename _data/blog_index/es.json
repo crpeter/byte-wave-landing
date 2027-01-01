@@ -127,8 +127,8 @@
       "summary": "Un corazón oculta el rostro a tus seguidores. ¿Qué imagen recibió Facebook?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "El acuerdo de Meta sobre seguridad juvenil",
-      "summary": "Pagos, controles para menores y límites del acuerdo aprobado de 17.100 millones de dólares."
+      "title": "Qué exige el acuerdo con Meta para proteger a los adolescentes",
+      "summary": "El límite diario y el modo nocturno se activan de forma predeterminada. La mensajería sigue disponible y su uso no cuenta para el límite diario."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "¿Qué significa «hecho con IA»?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta dice que oculta los rostros. Las pruebas neerlandesas dicen lo contrario.",
-      "summary": "Investigadores neerlandeses cuestionan las garantías de Meta sobre el difuminado de rostros en las consultas a la IA de sus gafas. Las pruebas descritas, la posición de Meta y el proceso judicial pendiente."
+      "summary": "Las pruebas neerlandesas de difuminado facial, dos medidas cautelares y por qué Marktplaats retira incluso las gafas Meta usadas."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta decía que el seguimiento era necesario. El Tribunal discrepó.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Un feed debería dejarte marchar.",
       "summary": "La UE multó a TikTok con 1,91 mil millones de euros por su diseño adictivo. TikTok prevé recurrir. Por qué los feeds útiles deberían respetar la decisión de dejar de ver vídeos."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin afirma que Meta le ha dado 30 días en WhatsApp.",
+      "summary": "El aviso sobre WhatsApp que denuncia Twin plantea dudas sobre las restricciones de IA de Meta: enero de 2027, excepciones regionales y dependencia de plataformas."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "El feed de IA de Perfect tiene un apetito conocido por tus datos",
+      "summary": "El feed de compras con IA de Perfect promete personalización. Su aviso de privacidad describe análisis de comportamiento, historial de visualización retenido e informes de compras en sitios web para Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "El feed de IA de Perfect olvida lo esencial: nos importan las personas",
+      "summary": "¿Puede un feed generado por IA reemplazar la conexión humana? Una crítica de la visión de Perfect, el relleno sintético y la atención confusa con una vida social significativa."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Redes sociales sin seguimiento del comportamiento",
+      "summary": "Las recomendaciones útiles no deberían exigir que las empresas acumulen perfiles de comportamiento duraderos. La personalización local ofrece otro límite para los datos."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "¿Por qué examinó Claude Desktop tu ordenador?",
+      "summary": "La aplicación pidió permiso a los servidores de Anthropic. ¿Y a ti?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Una etiqueta de IA no justifica una mentira",
+      "summary": "Un médico recomienda un suplemento en un anuncio generado con IA. ¿De verdad lo recomendó alguna vez?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Los deepfakes facilitan poner en duda la verdad",
+      "summary": "Un vídeo muestra una entrega de dinero. ¿Qué se dijo diez segundos antes?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Editar un vídeo no equivale a cometer fraude",
+      "summary": "§ 23 · El 30 de diciembre, el Consejo de Seguridad Nacional de Malasia destacó las falsificaciones digitales. La Cybercrimes Act 2026 entra en vigor el 1 de enero de 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Una cuenta sin un muro adictivo",
+      "summary": "AB 1709 · Un amigo te manda el gol del sábado. Pulsas para verlo. ¿Quién elige el segundo vídeo?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "¿Es de fiar un perfil popular?",
+      "summary": "Un fotógrafo quiere licenciar tu vídeo. Su trabajo tiene cientos de «me gusta». ¿Con cuántas de esas personas has hablado?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "¿Qué hay detrás de una etiqueta de IA?",
+      "summary": "Una cámara puede firmar un vídeo auténtico de la inundación del año pasado. El pie de vídeo puede atribuirlo a la tormenta de esta mañana."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "¿Se entrenó una IA con tu vídeo?",
+      "summary": "Publicaste un vídeo y autorizaste su proyección en un festival. ¿Qué parte del acuerdo cubría el entrenamiento de IA?"
     }
   }
 }

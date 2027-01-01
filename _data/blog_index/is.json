@@ -351,8 +351,8 @@
       "summary": "Nemendur fengu hærri einkunnir með gervigreindarspjallmenni en lægri þegar það var tekið burt. Hvers vegna Google ætti að halda gervigreindarsamantektum utan skólaleitar."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Sátt Meta um öryggi ungmenna upp á $17.1 milljarð: hvað breytist — og hvað ekki",
-      "summary": "Greiðslufyrirkomulag samþykkta samkomulagsins, ungmennastýringar, takmarkanir og áhrif á uppbyggingu samfélagsþjónustu — með tenglum í frumheimildir."
+      "title": "Hvað felst í sátt Meta um öryggi unglinga?",
+      "summary": "Dagleg tímamörk og næturstilling eru sjálfgefnar stillingar. Skilaboð eru áfram aðgengileg og tími sem fer í þau telst ekki með í daglegum tímamörkum."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Gervigreindarkennarinn hafði rangt fyrir sér.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta segir að andlit séu falin. Hollenskar prófanir segja annað.",
-      "summary": "Hollenskir rannsakendur véfengja loforð Meta um afmáningu andlita við gervigreindarfyrirspurnir í snjallgleraugum. Gögnin sem þeir lýsa, afstaða Meta og dómsmálið sem er enn í gangi."
+      "summary": "Hollenskar prófanir á andlitsmóðun, tveir bráðabirgðaúrskurðir og af hverju Marktplaats fjarlægir jafnvel auglýsingar um notuð Meta-gleraugu."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta sagði rakninguna nauðsynlega. Dómurinn var ósammála.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Efnisstraumur ætti að leyfa þér að hætta.",
       "summary": "ESB sektaði TikTok um 1,91 milljarð evra vegna ávanabindandi hönnunar. TikTok hyggst bera ákvörðunina undir dómstóla. Hvers vegna gagnlegir efnisstraumar ættu að virða ákvörðun fólks um að hætta að horfa."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin segist hafa fengið 30 daga frest frá Meta á WhatsApp.",
+      "summary": "Tilkynningin sem Twin segist hafa fengið vekur spurningar um gervigreindartakmarkanir Meta á WhatsApp. Frestur í janúar 2027, svæðisundanþágur og háð kerfum."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Gervigreindarstraumur Perfect hefur kunnuglega lyst á gögnunum þínum",
+      "summary": "AI verslunarstraumur Perfect lofar sérstillingu. Persónuverndartilkynning þess lýsir hegðunargreiningum, geymdum skoðunarferli og tilkynningum um kaup á vefsíðu til Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Gervigreindarstraumur Perfect missir af aðalatriðinu: fólki þykir vænt um fólk",
+      "summary": "Getur gervigreind-myndað fóður komið í stað mannlegrar tengingar? Gagnrýni á sýn Perfect, tilbúið fylliefni og ruglandi athygli og þroskandi félagslífi."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Samfélagsmiðlar án atferlisrakningar",
+      "summary": "Gagnlegar tillögur ættu ekki að krefjast þess að fyrirtæki safni varanlegum atferlissniðum. Persónusniðin vinnsla á tækinu setur gögnunum önnur mörk."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Hvers vegna skoðaði Claude Desktop tölvuna þína?",
+      "summary": "Forritið bað netþjóna Anthropic um leyfi. Spurði það þig líka?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Gervigreindarmerking réttlætir ekki lygi",
+      "summary": "Læknir mælir með fæðubótarefni í auglýsingu sem gervigreind bjó til. Mælti læknirinn í raun með því?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Djúpfalsanir vekja efasemdir um ósviknar upptökur",
+      "summary": "Peningar skipta um hendur. Hvað var sagt tíu sekúndum fyrr?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Myndvinnsla er ekki í sjálfu sér svik",
+      "summary": "§ 23 · Þjóðaröryggisráð Malasíu vakti athygli á djúpfölsunum 30. desember. Cybercrimes Act 2026 tekur gildi 1. janúar 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Reikningur þarf ekki ávanabindandi efnisveitu",
+      "summary": "AB 1709 · Vinur sendir þér markið frá því á laugardag. Þú ýtir til að horfa. Hver velur annað myndbandið?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Má treysta vinsælum prófíl?",
+      "summary": "Ljósmyndari vill kaupa afnotarétt að myndbandinu þínu. Hundruðum líkar verkin. Við hve marga hefurðu talað?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Hvað segir gervigreindarmerking?",
+      "summary": "Myndavél getur undirritað ósvikið myndband af flóði síðasta árs. Textinn getur samt sagt að það sýni óveðrið í morgun."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Var gervigreind þjálfuð á myndbandinu þínu?",
+      "summary": "Þú birtir myndskeið og leyfðir hátíð að sýna það. Hvaða ákvæði samningsins náði til þjálfunar gervigreindar?"
     }
   },
   "topics": "Umfjöllunarefni bloggsins",

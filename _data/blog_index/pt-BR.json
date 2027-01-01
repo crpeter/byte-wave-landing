@@ -127,8 +127,8 @@
       "summary": "Os seguidores veem o coração sobre a foto. Qual imagem chegou ao Facebook?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "O acordo da Meta sobre segurança dos jovens",
-      "summary": "Pagamentos, controles e limites do acordo aprovado de 17,1 bilhões de dólares."
+      "title": "O que o acordo com a Meta exige para proteger adolescentes",
+      "summary": "O limite diário e o modo noturno são ativados por padrão. As mensagens continuam disponíveis e o tempo de uso desse recurso não conta para o limite diário."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "O que diz o rótulo “feito com IA”?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "A Meta diz que oculta os rostos. Testes neerlandeses dizem o contrário.",
-      "summary": "Investigadores neerlandeses contestam as garantias da Meta sobre a desfoque de rostos nas consultas à IA dos óculos. Os elementos descritos, a posição da Meta e o processo judicial pendente."
+      "summary": "Os testes holandeses de desfoque de rostos, duas decisões provisórias e por que o Marktplaats retira até os óculos Meta usados."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "A Meta dizia que o rastreamento era necessário. O Tribunal discordou.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Um feed deve deixar você sair.",
       "summary": "A UE multou o TikTok em 1,91 bilhão de euros pelo seu design viciante. O TikTok pretende recorrer. Um feed útil deve respeitar a decisão de parar de assistir a vídeos."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "A Twin diz que a Meta lhe deu 30 dias no WhatsApp.",
+      "summary": "O aviso sobre o WhatsApp relatado pela Twin levanta questões sobre as restrições de IA da Meta: janeiro de 2027, exceções regionais e dependência de plataformas."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "O feed de IA da Perfect tem um apetite conhecido pelos seus dados",
+      "summary": "O feed de compras de IA da Perfect promete personalização. Seu aviso de privacidade descreve análises comportamentais, histórico de visualizações retidas e relatórios de compras de sites para Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "O feed de IA da Perfect ignora o essencial: pessoas se importam com pessoas",
+      "summary": "Um feed gerado por IA pode substituir a conexão humana? Uma crítica à visão de Perfect, ao preenchimento sintético e à confusão de atenção com vida social significativa."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Redes sociais sem rastreamento comportamental",
+      "summary": "Recomendações úteis não deveriam exigir que as empresas acumulem perfis comportamentais duradouros. A personalização local estabelece outro limite para os dados."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Por que o Claude Desktop verificou seu computador?",
+      "summary": "O aplicativo pediu permissão aos servidores da Anthropic. E a você?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Um aviso de IA não justifica uma mentira",
+      "summary": "Um médico recomenda um suplemento em um anúncio gerado por IA. Ele realmente fez essa recomendação?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfakes fazem a gente duvidar até de imagens reais",
+      "summary": "O vídeo mostra dinheiro mudando de mãos. O que foi dito dez segundos antes?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Editar um vídeo não equivale a cometer fraude",
+      "summary": "§ 23 · Em 30 de dezembro, o Conselho de Segurança Nacional da Malásia alertou para os deepfakes. A Cybercrimes Act 2026 entra em vigor em 1º de janeiro de 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Uma conta pode existir sem um feed viciante",
+      "summary": "AB 1709 · Um amigo manda o gol de sábado. Você toca para assistir. Quem escolhe o segundo vídeo?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Dá para confiar num perfil popular?",
+      "summary": "Um fotógrafo quer licenciar seu vídeo. Centenas de pessoas curtiram o portfólio. Com quantas você conversou?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "O que há por trás do rótulo de IA?",
+      "summary": "Uma câmera pode assinar um vídeo autêntico da enchente do ano passado. A legenda ainda pode atribuí-lo à tempestade desta manhã."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Usaram seu vídeo para treinar IA?",
+      "summary": "Você publicou um vídeo e autorizou a exibição em um festival. Que parte do contrato abrangia o treinamento de IA?"
     }
   }
 }

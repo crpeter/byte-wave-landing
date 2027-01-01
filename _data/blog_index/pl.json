@@ -127,8 +127,8 @@
       "summary": "Obserwujący widzą serce. Jakie zdjęcie wcześniej otrzymał Facebook?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Ugoda Mety w sprawie bezpieczeństwa młodzieży",
-      "summary": "Płatności, zabezpieczenia i ograniczenia porozumienia na 17,1 mld dolarów."
+      "title": "Czego wymaga od firmy Meta ugoda w sprawie bezpieczeństwa nastolatków?",
+      "summary": "Dzienny limit czasu i tryb nocny to ustawienia domyślne. Wiadomości pozostają dostępne, a czas poświęcony na korespondencję nie wlicza się do limitu."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Co mówi oznaczenie „utworzono przez AI”?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta mówi, że twarze są ukryte. Holenderskie testy wskazują coś innego.",
-      "summary": "Holenderscy badacze kwestionują zapewnienia Meta o rozmywaniu twarzy podczas zapytań do AI w inteligentnych okularach. Opisane dowody, stanowisko Meta i trwająca sprawa sądowa."
+      "summary": "Holenderskie testy rozmywania twarzy, dwa tymczasowe orzeczenia i dlaczego Marktplaats usuwa nawet oferty używanych okularów Meta."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta twierdziła, że śledzenie jest konieczne. Sąd się nie zgodził.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Kanał powinien pozwalać ci odejść.",
       "summary": "UE ukarała TikToka kwotą 1,91 miliarda euro za uzależniający projekt. TikTok planuje odwołanie. Dlaczego użyteczne kanały powinny szanować decyzję o zakończeniu oglądania."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin twierdzi, że Meta dała mu 30 dni na WhatsAppie.",
+      "summary": "Zgłoszone przez Twin powiadomienie rodzi pytania o ograniczenia AI na WhatsAppie: termin w styczniu 2027 r., wyjątki regionalne i zależność od platformy."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Kanał AI Perfect ma znajomy apetyt na twoje dane",
+      "summary": "Kanał zakupowy AI firmy Perfect zapewnia personalizację. W jego polityce prywatności opisano analizy behawioralne, zachowaną historię przeglądania i raporty dotyczące zakupów w witrynach internetowych przesyłane do Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Kanał AI Perfect pomija sedno: ludzi obchodzą inni ludzie",
+      "summary": "Czy kanał generowany przez sztuczną inteligencję może zastąpić połączenie międzyludzkie? Krytyka wizji Perfect, syntetycznego wypełniacza i mylenia uwagi z sensownym życiem społecznym."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Media społecznościowe bez śledzenia zachowań",
+      "summary": "Trafne rekomendacje nie powinny wymagać gromadzenia trwałych profili zachowań przez firmy. Lokalna personalizacja wyznacza inną granicę wykorzystania danych."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Dlaczego Claude Desktop sprawdzał twój komputer?",
+      "summary": "Aplikacja poprosiła serwery Anthropic o zgodę. A ciebie?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Oznaczenie AI nie usprawiedliwia kłamstwa",
+      "summary": "Lekarz poleca suplement w reklamie wygenerowanej przez AI. Czy naprawdę go polecił?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Przez deepfake’i wątpimy nawet w prawdziwe nagrania",
+      "summary": "Pieniądze przechodzą z rąk do rąk. Co powiedziano dziesięć sekund wcześniej?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Montaż filmu sam w sobie nie jest oszustwem",
+      "summary": "§ 23 · 30 grudnia malezyjska Rada Bezpieczeństwa Narodowego zwróciła uwagę na deepfake’i. Cybercrimes Act 2026 wchodzi w życie 1 stycznia 2027 r."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Konto może się obyć bez uzależniającego strumienia treści",
+      "summary": "AB 1709 · Znajomy wysyła ci bramkę z soboty. Dotykasz ekranu. Kto wybiera drugi film?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Czy można ufać popularnemu profilowi?",
+      "summary": "Fotograf chce kupić licencję na twój film. Setki osób lubią jego prace. Z iloma udało ci się porozmawiać?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Co kryje oznaczenie AI?",
+      "summary": "Kamera może podpisać autentyczny film z zeszłorocznej powodzi. Opis może jednak sugerować, że to dzisiejsza poranna burza."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Czy na Twoim filmie trenowano AI?",
+      "summary": "Publikujesz film i zezwalasz na pokaz na festiwalu. Który punkt umowy obejmował trening AI?"
     }
   }
 }

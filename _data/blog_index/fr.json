@@ -127,8 +127,8 @@
       "summary": "Vos abonnés voient le cœur superposé à la photo. Quelle image Facebook a-t-il pu analyser ?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "L’accord de Meta sur la sécurité des jeunes",
-      "summary": "Versements, contrôles et limites de l’accord approuvé de 17,1 milliards de dollars, sources à l’appui."
+      "title": "Ce que l’accord avec Meta prévoit pour protéger les adolescents",
+      "summary": "La limite quotidienne et le mode nuit sont activés par défaut. La messagerie reste accessible et le temps passé à échanger des messages ne compte pas dans la limite."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Que dit vraiment la mention « créé avec l’IA » ?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta affirme masquer les visages. Des tests néerlandais disent le contraire.",
-      "summary": "Des chercheurs néerlandais contestent les assurances de Meta sur le floutage des visages lors des requêtes à l’IA de ses lunettes. Les éléments présentés, la position de Meta et la procédure en cours."
+      "summary": "Tests néerlandais de floutage des visages, deux ordonnances de référé et retrait des lunettes Meta même d’occasion sur Marktplaats."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta disait que le suivi était nécessaire. Le Tribunal n’est pas d’accord.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Un fil devrait vous laisser partir.",
       "summary": "L’UE a infligé à TikTok une amende de 1,91 milliard d’euros pour sa conception addictive. TikTok prévoit un recours. Un fil utile devrait respecter la décision d’arrêter de regarder."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin affirme que Meta lui a donné 30 jours sur WhatsApp.",
+      "summary": "Le préavis WhatsApp signalé par Twin interroge les restrictions d’IA de Meta : échéance de janvier 2027, exceptions régionales et dépendance aux plateformes."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Le fil d’IA de Perfect a un appétit familier pour vos données",
+      "summary": "Quelles données Perfect conserve-t-elle sur votre historique de visionnage ? Que transmet-elle à Meta sur le Web et sur iOS ?"
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Le fil d’IA de Perfect oublie l’essentiel : les gens s’intéressent aux gens",
+      "summary": "Un flux généré par l’IA peut-il remplacer la connexion humaine ? Une critique de la vision de Perfect, du remplissage synthétique et de la confusion entre l'attention et la vie sociale significative."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Les réseaux sociaux sans suivi comportemental",
+      "summary": "Des recommandations utiles ne devraient pas exiger que les entreprises accumulent des profils comportementaux durables. La personnalisation locale offre une autre approche."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Pourquoi Claude Desktop a-t-il inspecté votre ordinateur ?",
+      "summary": "L’application a demandé la permission aux serveurs d’Anthropic. Et à vous ?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Une mention « IA » ne justifie pas un mensonge",
+      "summary": "Un médecin vante un complément alimentaire dans une publicité générée par IA. L’a-t-il vraiment recommandé ?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Les hypertrucages sèment le doute sur les images vraies",
+      "summary": "On voit de l’argent passer de main en main. Que disait-on dix secondes plus tôt ?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Monter une vidéo ne revient pas à commettre une fraude",
+      "summary": "§ 23 · Le 30 décembre, le Conseil de sécurité nationale de Malaisie a signalé le risque des hypertrucages. Le Cybercrimes Act 2026 entre en vigueur le 1er janvier 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Un compte peut se passer de fil addictif",
+      "summary": "AB 1709 · Un ami t’envoie le but de samedi. Tu appuies pour le voir. Qui choisit la deuxième vidéo ?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Peut-on se fier à un profil populaire ?",
+      "summary": "Un photographe veut acheter les droits de diffusion de votre vidéo. Des centaines de personnes aiment son travail. À combien avez-vous parlé ?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Que cache la mention IA ?",
+      "summary": "Une caméra peut signer une vidéo authentique des inondations de l’an dernier. La légende peut pourtant la présenter comme un effet de l’orage de ce matin."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Votre vidéo a-t-elle servi à entraîner une IA ?",
+      "summary": "Vous avez publié un extrait et autorisé sa projection en festival. Quelle clause de l’accord couvrait l’entraînement d’une IA ?"
     }
   }
 }

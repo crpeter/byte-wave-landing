@@ -351,8 +351,8 @@
       "summary": "Học sinh đạt điểm cao hơn khi có chatbot AI và thấp hơn khi nó bị lấy đi. Vì sao Google nên loại bản tóm tắt AI khỏi tìm kiếm ở trường học."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Thỏa thuận 17.1 tỷ $ của Meta về an toàn thanh thiếu niên: điều gì thay đổi, điều gì không",
-      "summary": "Cơ cấu thanh toán, biện pháp kiểm soát cho thanh thiếu niên, giới hạn và tác động với kiến trúc sản phẩm xã hội của thỏa thuận đã được phê duyệt, có liên kết nguồn sơ cấp."
+      "title": "Thỏa thuận về an toàn cho thanh thiếu niên yêu cầu Meta làm gì?",
+      "summary": "Giới hạn thời gian hằng ngày và chế độ ban đêm là các cài đặt mặc định. Người dùng vẫn có thể nhắn tin và thời gian nhắn tin không tính vào giới hạn hằng ngày."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Cô giáo AI đã sai.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta nói các khuôn mặt đã được che. Thử nghiệm tại Hà Lan cho kết quả khác.",
-      "summary": "Các nhà nghiên cứu Hà Lan phản bác cam kết làm mờ khuôn mặt khi hỏi AI bằng kính thông minh của Meta. Bằng chứng họ mô tả, lập trường của Meta và vụ kiện đang chờ giải quyết."
+      "summary": "Thử nghiệm làm mờ mặt ở Hà Lan, hai phán quyết tạm thời và lý do Marktplaats gỡ cả tin bán kính Meta cũ."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta nói việc theo dõi là cần thiết. Tòa án không đồng ý.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Bảng tin cần để bạn rời đi.",
       "summary": "EU phạt TikTok 1,91 tỷ euro vì thiết kế gây nghiện. TikTok dự định kháng cáo. Vì sao bảng tin hữu ích cần tôn trọng quyết định ngừng xem của người dùng."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin nói Meta cho họ 30 ngày trước khi ngừng hoạt động trên WhatsApp.",
+      "summary": "Thông báo WhatsApp mà Twin cho biết đã nhận đặt ra câu hỏi về hạn chế AI của Meta: thời hạn tháng 1/2027, ngoại lệ theo khu vực và sự phụ thuộc nền tảng."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Bảng tin AI của Perfect vẫn khao khát dữ liệu của bạn theo cách quen thuộc",
+      "summary": "Nguồn cấp dữ liệu mua sắm AI của Perfect hứa hẹn mang tính cá nhân hóa. Thông báo về quyền riêng tư của nó mô tả các phân tích hành vi, lịch sử xem được lưu lại và báo cáo mua hàng trên trang web cho Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Bảng tin AI của Perfect bỏ qua điều cốt lõi: con người quan tâm đến con người",
+      "summary": "Nguồn cấp dữ liệu do AI tạo có thể thay thế kết nối của con người không? Một bài phê bình về tầm nhìn của Perfect, chất bổ sung tổng hợp và sự chú ý khó hiểu với đời sống xã hội có ý nghĩa."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Mạng xã hội không theo dõi hành vi",
+      "summary": "Đề xuất hữu ích không nên đòi hỏi các công ty tích lũy hồ sơ hành vi lâu dài. Cá nhân hóa trên thiết bị đặt ra một ranh giới khác cho dữ liệu."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Vì sao Claude Desktop kiểm tra máy tính của bạn?",
+      "summary": "Ứng dụng đã xin phép máy chủ của Anthropic. Còn bạn thì sao?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Nhãn AI không biện minh cho lời nói dối",
+      "summary": "Một bác sĩ giới thiệu thực phẩm bổ sung trong quảng cáo do AI tạo. Vị bác sĩ ấy đã bao giờ thực sự khuyên dùng chưa?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfake khiến ta nghi ngờ cả hình ảnh thật",
+      "summary": "Tiền được trao tay. Mười giây trước đó, họ đã nói gì?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Dựng video tự nó không phải là lừa đảo",
+      "summary": "§ 23 · Ngày 30 tháng 12, Hội đồng An ninh Quốc gia Malaysia đề cập đến deepfake. Cybercrimes Act 2026 có hiệu lực ngày 1 tháng 1 năm 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Tài khoản mạng xã hội không cần bảng tin gây nghiện",
+      "summary": "AB 1709 · Một người bạn gửi pha ghi bàn hôm thứ Bảy. Bạn chạm để xem. Ai chọn video thứ hai?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Hồ sơ nổi tiếng có đáng tin?",
+      "summary": "Một nhiếp ảnh gia muốn mua quyền dùng video của bạn. Hàng trăm người thích bộ ảnh. Bạn đã nói chuyện với bao nhiêu người trong số đó?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Đằng sau nhãn AI là gì?",
+      "summary": "Máy quay có thể ký số cho video thật về trận lũ năm ngoái. Chú thích vẫn có thể nói đó là cơn bão sáng nay."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Video của bạn có được dùng để huấn luyện AI?",
+      "summary": "Bạn đăng một đoạn phim và cấp phép chiếu tại liên hoan phim. Điều khoản nào trong thỏa thuận cho phép huấn luyện AI?"
     }
   },
   "topics": "Chủ đề blog",

@@ -351,8 +351,8 @@
       "summary": "Elever fik højere resultater med en AI-chatbot og lavere, da den blev fjernet. Hvorfor Google bør holde AI-resuméer ude af skolesøgninger."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metas forlig om unges sikkerhed på 17,1 milliarder dollars: hvad ændres, og hvad ændres ikke",
-      "summary": "Den godkendte aftales betalingsstruktur, ungdomskontroller, begrænsninger og betydning for sociale produkters arkitektur – med links til primærkilder."
+      "title": "Hvilke krav stiller Metas forlig om unges sikkerhed?",
+      "summary": "Den daglige tidsgrænse og nattilstanden er standardindstillinger. Beskeder er stadig tilgængelige, og tidsforbruget tæller ikke med i den daglige grænse."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "AI-læreren tog fejl.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta siger, at ansigter skjules. Nederlandske test siger noget andet.",
-      "summary": "Nederlandske forskere bestrider Metas løfter om ansigtssløring ved AI-spørgsmål gennem intelligente briller. De beskrevne beviser, Metas holdning og den verserende retssag."
+      "summary": "Nederlandske test af ansigtssløring, to foreløbige afgørelser og hvorfor Marktplaats også fjerner brugte Meta-briller."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta sagde, at sporingen var nødvendig. Retten var uenig.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Et feed bør lade dig gå.",
       "summary": "EU har givet TikTok en bøde på 1,91 milliarder euro for afhængighedsskabende design. TikTok vil anke. Hvorfor nyttige feeds bør respektere folks beslutning om at stoppe med at se."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin siger, at Meta gav dem 30 dage på WhatsApp.",
+      "summary": "Twins omtalte WhatsApp-varsel rejser spørgsmål om Metas AI-begrænsninger. Fristen i januar 2027, regionale undtagelser og afhængighed af platforme."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfects AI-feed har en velkendt appetit på dine data",
+      "summary": "Perfect 's AI shopping-feed lover personalisering. Dens fortrolighedserklæring beskriver adfærdsanalyser, bevaret visningshistorik og rapporter om webstedskøb til Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfects AI-feed overser pointen: mennesker interesserer sig for mennesker",
+      "summary": "Kan et AI-genereret feed erstatte menneskelig forbindelse? En kritik af Perfect vision, syntetiske fyldstof og forvirrende opmærksomhed med meningsfuldt socialt liv."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sociale medier uden adfærdssporing",
+      "summary": "Nyttige anbefalinger bør ikke kræve, at virksomheder opbygger varige adfærdsprofiler. Lokal personalisering sætter en anden grænse for data."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Hvorfor tjekkede Claude Desktop din computer?",
+      "summary": "Appen bad Anthropics servere om lov. Spurgte den også dig?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Et AI-mærke gør ikke en løgn acceptabel",
+      "summary": "En læge anbefaler et kosttilskud i en AI-reklame. Har lægen nogensinde anbefalet det?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfakes får os til at tvivle på ægte optagelser",
+      "summary": "Penge skifter hænder. Hvad blev der sagt ti sekunder før?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Videoredigering er ikke i sig selv bedrageri",
+      "summary": "§ 23 · Den 30. december fremhævede Malaysias nationale sikkerhedsråd deepfakes. Cybercrimes Act 2026 træder i kraft 1. januar 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "En konto kan godt undvære et vanedannende feed",
+      "summary": "AB 1709 · En ven sender dig lørdagens mål. Du trykker for at se det. Hvem vælger video nummer to?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kan man stole på en populær profil?",
+      "summary": "En fotograf vil købe brugsret til din video. Hundredvis synes om billederne. Hvor mange har du talt med?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Hvad viser et AI-mærke?",
+      "summary": "Et kamera kan signere en ægte video af sidste års oversvømmelse. Billedteksten kan stadig påstå, at optagelsen viser morgenens storm."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Blev din video brugt til at træne AI?",
+      "summary": "Du lagde et klip ud og gav en festival lov til at vise det. Hvilken del af aftalen dækkede AI-træning?"
     }
   },
   "topics": "Blogemner",

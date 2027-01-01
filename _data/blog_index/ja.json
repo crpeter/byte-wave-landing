@@ -127,8 +127,8 @@
       "summary": "フォロワーに見えるのはハートでも、その前にFacebookが受け取った画像は何でしょうか。"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metaの若者の安全をめぐる和解",
-      "summary": "承認された171億ドルの和解について、支払い、保護機能、限界を一次資料で確認します。"
+      "title": "若者の安全をめぐる和解でMetaに求められること",
+      "summary": "1日の利用制限と夜間モードは初期設定です。メッセージ機能は引き続き利用でき、利用時間は1日の制限に含まれません。"
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "「AIで作成」の表示で何が分かる？",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Metaは顔が隠されると説明。オランダの検証結果は異なります。",
-      "summary": "オランダの研究者は、スマートグラスでAIに質問する際の顔ぼかしについてMetaの説明に異議を唱えています。報告された証拠、Metaの立場、係争中の裁判を整理します。"
+      "summary": "オランダの顔ぼかし実験と二つの仮処分。Marktplaatsが中古のMeta製メガネまで出品禁止にした理由。"
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Metaは追跡が必要だと主張。裁判所は認めませんでした。",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "フィードは、あなたがやめることを尊重すべきだ。",
       "summary": "EUは依存を誘う設計を理由にTikTokへ19億1,000万ユーロの制裁金を科した。TikTokは不服申立てを予定している。役立つフィードが視聴をやめる判断を尊重すべき理由。"
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twinによると、MetaはWhatsAppでの提供停止まで30日の猶予を通知。",
+      "summary": "Twinへの通知とされる内容から、MetaのWhatsApp AI制限を考えます。2027年1月の期限、対象外の地域、プラットフォームへの依存について。"
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "PerfectのAIフィードに見る、変わらないデータ収集への欲求",
+      "summary": "Perfectの AI ショッピング フィードはパーソナライゼーションを約束します。そのプライバシー通知には、行動分析、保持される閲覧履歴、およびMetaへの Web サイト購入レポートについて説明されています。"
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "PerfectのAIフィードが見落とす本質：人は人に関心を持つ",
+      "summary": "AI が生成したフィードは人間のつながりに取って代わることができるでしょうか? Perfectのビジョン、合成フィラー、注意を有意義な社会生活と混同することに対する批判。"
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "行動を追跡しないソーシャルメディア",
+      "summary": "役立つおすすめのために、企業が長期的な行動プロファイルを蓄積する必要はないはずです。端末内でのパーソナライズなら、データの境界を変えられます。"
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Claude Desktop はなぜあなたのパソコンを調べたのか？",
+      "summary": "アプリは Anthropic のサーバーに許可を求めた。あなたには？"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "AI生成と明記しても、うそは許されない",
+      "summary": "AI生成と表示された広告で医師がサプリを勧めている。その医師は本当に勧めたのだろうか。"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "ディープフェイクは本物の映像にも疑いを向けさせる",
+      "summary": "現金を手渡す場面が映っている。その10秒前にどんな言葉が交わされたのか。"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "動画の編集だけで詐欺になるわけではない",
+      "summary": "§ 23 · マレーシア国家安全保障会議は12月30日、ディープフェイクに言及しました。サイバー犯罪法（Cybercrimes Act 2026）は2027年1月1日に施行されます。"
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "SNSのアカウントに依存を招くフィードはいらない",
+      "summary": "AB 1709 · 友達から土曜の試合のゴール動画が届いた。タップして見る。2本目を選ぶのは誰だろう。"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "人気のアカウントなら信用できる？",
+      "summary": "写真家から動画の使用許諾を求められました。作品には何百もの「いいね」。そのうち何人と話しましたか。"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "AIラベルの根拠は？",
+      "summary": "昨年の洪水を写した本物の映像にカメラが電子署名を付けても、説明文には今朝の嵐と書けます。"
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "あなたの動画はAIの学習に使われた？",
+      "summary": "短い動画を公開し、映画祭での上映を許可したとします。契約のどの条項がAIの学習まで認めていたでしょうか。"
     }
   }
 }

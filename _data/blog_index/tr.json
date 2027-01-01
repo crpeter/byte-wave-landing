@@ -127,8 +127,8 @@
       "summary": "Takipçileriniz kalbi görür. Facebook önce hangi görüntüyü gördü?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta’nın gençlerin güvenliğine ilişkin uzlaşması",
-      "summary": "17,1 milyar dolarlık anlaşmanın ödemeleri, denetimleri ve sınırları."
+      "title": "Gençlerin güvenliğiyle ilgili uzlaşma Meta’ya hangi yükümlülükleri getiriyor?",
+      "summary": "Günlük süre sınırı ve gece modu varsayılan ayarlardır. Mesajlaşma kullanılabilir durumda kalır ve mesajlaşmaya ayrılan süre günlük sınırdan düşülmez."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "“Yapay zekâyla üretildi” ne anlatır?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta yüzlerin gizlendiğini söylüyor. Hollanda'daki testler aksini gösteriyor.",
-      "summary": "Hollandalı araştırmacılar, akıllı gözlüklerin yapay zekâ sorgularında yüzleri bulanıklaştırdığına ilişkin Meta güvencelerine itiraz ediyor. Anlattıkları kanıtlar, Meta'nın tutumu ve süren dava."
+      "summary": "Hollanda’daki yüz bulanıklaştırma testleri, iki geçici karar ve Marktplaats’ın ikinci el Meta gözlük ilanlarını bile kaldırma nedeni."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta takibin gerekli olduğunu söyledi. Mahkeme katılmadı.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Bir Akış Ayrılmanıza İzin Vermeli.",
       "summary": "AB, bağımlılık yaratan tasarım nedeniyle TikTok’a 1,91 milyar avro ceza verdi. TikTok itiraz etmeyi planlıyor. Yararlı akışların izlemeyi bırakma kararına neden saygı duyması gerektiği."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin, Meta’nın WhatsApp için Kendisine 30 Gün Verdiğini Söylüyor.",
+      "summary": "Twin’in aldığını söylediği WhatsApp bildirimi, Meta’nın yapay zekâ kısıtlamalarını gündeme getiriyor: Ocak 2027 süresi, bölgesel istisnalar ve platforma bağımlılık."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfect’in yapay zekâ akışı, verilerinize duyulan tanıdık iştahı sürdürüyor",
+      "summary": "Perfect yapay zeka alışveriş akışı kişiselleştirme vaat ediyor. Gizlilik bildirimi, davranışsal analizleri, tutulan görüntüleme geçmişini ve Meta yönelik web sitesi satın alma raporlarını açıklar."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfect’in yapay zekâ akışı asıl noktayı kaçırıyor: insanlar insanları önemsiyor",
+      "summary": "Yapay zeka tarafından oluşturulan bir yayın, insan bağlantısının yerini alabilir mi? Perfect vizyonunun, sentetik dolgu maddesinin ve dikkati anlamlı sosyal yaşamla karıştırmanın bir eleştirisi."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Davranış Takibi Olmadan Sosyal Medya",
+      "summary": "Yararlı öneriler, şirketlerin kalıcı davranış profilleri biriktirmesini gerektirmemeli. Cihaz üzerinde kişiselleştirme, veriler için farklı bir sınır sunar."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Claude Desktop bilgisayarınızı neden kontrol etti?",
+      "summary": "Uygulama Anthropic sunucularından izin istedi. Peki ya sizden?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Yapay zekâ etiketi yalanı haklı çıkarmaz",
+      "summary": "Yapay zekâyla üretilen bir reklamda doktor bir takviye öneriyor. Gerçekten önermiş mi?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfake’ler gerçek görüntülerden de kuşku duymamıza yol açıyor",
+      "summary": "Para el değiştiriyor. On saniye önce ne söylendi?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Video düzenlemek tek başına dolandırıcılık değildir",
+      "summary": "§ 23 · Malezya Ulusal Güvenlik Konseyi 30 Aralık’ta deepfake riskine dikkat çekti. Cybercrimes Act 2026, 1 Ocak 2027’de yürürlüğe giriyor."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Bağımlılık yaratan bir akış olmadan da hesap kullanılabilir",
+      "summary": "AB 1709 · Arkadaşın cumartesi günkü golü gönderiyor. İzlemek için dokunuyorsun. İkinci videoyu kim seçiyor?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Popüler bir profile güvenilir mi?",
+      "summary": "Bir fotoğrafçı videonuzun kullanım hakkını istiyor. Yüzlerce kişi çalışmalarını beğenmiş. Kaçıyla konuştunuz?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Yapay zekâ etiketi ne gösterir?",
+      "summary": "Kamera geçen yılki selin gerçek görüntülerini imzalayabilir. Açıklama yine de bu sabahki fırtınayı gösterdiğini söyleyebilir."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Videonuz yapay zekâ eğitiminde kullanıldı mı?",
+      "summary": "Bir video yayımladınız ve festivalde gösterilmesine izin verdiniz. Sözleşmenin hangi maddesi yapay zekâ eğitimini kapsıyordu?"
     }
   }
 }

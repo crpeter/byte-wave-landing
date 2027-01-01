@@ -351,8 +351,8 @@
       "summary": "Nxënësit morën rezultate më të larta me një chatbot IA-je dhe më të ulëta kur ai u hoq. Pse Google duhet t'i mbajë përmbledhjet e IA-së jashtë kërkimeve shkollore."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Marrëveshja e Meta për sigurinë e të rinjve prej 17,1 miliardë $: çfarë ndryshon dhe çfarë jo",
-      "summary": "Struktura e pagesës, kontrollet për të rinjtë, kufijtë dhe pasojat e marrëveshjes së miratuar për arkitekturën e produkteve sociale, me lidhje te burimet parësore."
+      "title": "Çfarë kërkon marrëveshja me Meta-n për sigurinë e adoleshentëve?",
+      "summary": "Kufiri ditor dhe modaliteti i natës janë cilësime të paracaktuara. Mesazhet mbeten të disponueshme dhe koha e shkëmbimit të tyre nuk llogaritet në kufirin ditor."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Mësuesja IA e kishte gabim.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta thotë se fytyrat fshihen. Testet holandeze tregojnë të kundërtën.",
-      "summary": "Studiues holandezë kundërshtojnë garancitë e Meta-s për turbullimin e fytyrave gjatë pyetjeve drejtuar IA-së përmes syzeve inteligjente. Provat që përshkruajnë, qëndrimi i Meta-s dhe çështja gjyqësore në pritje."
+      "summary": "Testet holandeze për turbullimin e fytyrave, dy vendime të përkohshme dhe pse Marktplaats heq edhe njoftimet për syze Meta të përdorura."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta tha se gjurmimi ishte i nevojshëm. Gjykata nuk u pajtua.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Një Rrjedhë Përmbajtjeje Duhet të të Lejojë të Largohesh.",
       "summary": "BE-ja gjobiti TikTok me 1,91 miliardë euro për dizajn që nxit varësinë. TikTok planifikon ankim. Pse rrjedhat e dobishme duhet të respektojnë vendimin për të ndalur shikimin."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin thotë se Meta i dha 30 ditë në WhatsApp.",
+      "summary": "Njoftimi për WhatsApp që Twin thotë se ka marrë ngre pyetje për kufizimet e Meta-s ndaj IA: afati i janarit 2027, përjashtimet rajonale dhe varësia nga platformat."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Rrjedha e IA-së së Perfect ka një oreks të njohur për të dhënat tuaja",
+      "summary": "Furnizimi i blerjeve me AI të Perfect premton personalizim. Njoftimi i tij i privatësisë përshkruan analizat e sjelljes, historikun e ruajtur të shikimit dhe raportet e blerjeve të uebsajtit te Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Rrjedha e IA-së së Perfect humbet thelbin: njerëzve u interesojnë njerëzit",
+      "summary": "A mundet një burim i gjeneruar nga AI të zëvendësojë lidhjen njerëzore? Një kritikë e vizionit të Perfect, mbushësit sintetik dhe vëmendjes konfuze me jetën shoqërore kuptimplote."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Rrjete sociale pa gjurmim të sjelljes",
+      "summary": "Rekomandimet e dobishme nuk duhet të kërkojnë që kompanitë të grumbullojnë profile afatgjata të sjelljes. Personalizimi lokal vendos një kufi tjetër për të dhënat."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Pse e kontrolloi Claude Desktop kompjuterin tuaj?",
+      "summary": "Aplikacioni u kërkoi leje serverëve të Anthropic. Po juve?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Etiketa e IA-së nuk e justifikon gënjeshtrën",
+      "summary": "Një mjek rekomandon një suplement në një reklamë të krijuar me IA. A e ka rekomanduar vërtet?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Videot deepfake na bëjnë të dyshojmë edhe te pamjet e vërteta",
+      "summary": "Paratë kalojnë nga një dorë në tjetrën. Çfarë u tha dhjetë sekonda më parë?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Montazhi i videos në vetvete nuk është mashtrim",
+      "summary": "§ 23 · Më 30 dhjetor, Këshilli i Sigurisë Kombëtare i Malajzisë tërhoqi vëmendjen te falsifikimet digjitale. Cybercrimes Act 2026 hyn në fuqi më 1 janar 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Një llogari mund të funksionojë pa rrjedhë postimesh që krijon varësi",
+      "summary": "AB 1709 · Një shok të dërgon golin e së shtunës. Prek ekranin. Kush e zgjedh videon e dytë?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "A mund t’i besosh një profili popullor?",
+      "summary": "Një fotograf kërkon licencë për videon tënde. Qindra vetë pëlqejnë punët e tij. Me sa ke folur?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Çfarë tregon etiketa e IA-së?",
+      "summary": "Kamera mund të nënshkruajë një video të vërtetë të përmbytjes së vjetshme. Përshkrimi mund t’ia atribuojë stuhisë së mëngjesit të sotëm."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "A u përdor videoja juaj për të trajnuar IA-në?",
+      "summary": "Publikuat një video dhe lejuat shfaqjen e saj në një festival. Cila pjesë e marrëveshjes mbulonte trajnimin e IA-së?"
     }
   },
   "topics": "Temat e blogut",

@@ -127,8 +127,8 @@
       "summary": "You put a heart over your child’s face. Your followers see the heart. But what did Meta get to see first?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta's $17.1 Billion Youth-Safety Settlement: What Changes",
-      "summary": "The approved agreement's payment structure, youth controls, limits, and implications for social-product architecture—linked to primary sources."
+      "title": "What Meta’s Youth Safety Settlement Requires",
+      "summary": "New York put the payment to its coalition at $12.1 billion to $17.1 billion. Which protections for teens depend on other platforms taking action?"
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "If Everything Is “Made With AI,” What Does the Label Actually Tell Us?",
@@ -428,7 +428,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta Says Faces Are Hidden. Dutch Tests Say Otherwise.",
-      "summary": "Dutch researchers dispute Meta’s face-blurring assurances for smart-glasses AI queries. The evidence they describe, Meta’s position, and the pending court case."
+      "summary": "Dutch researchers challenged Meta’s face-blurring claims. Two interim rulings later, Marktplaats is taking down listings even for used glasses."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta Said the Tracking Was Necessary. The Court Disagreed.",
@@ -461,6 +461,50 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "A Feed Should Let You Leave.",
       "summary": "The EU fined TikTok €1.91 billion over addictive design. TikTok plans to appeal. Why useful feeds should respect people’s decision to stop watching."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin Says Meta Gave It 30 Days to Stop Certain WhatsApp Messages",
+      "summary": "Twin says Meta set a January 4 deadline for certain messages on the WhatsApp Business Platform. Where do the exceptions apply?"
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfect’s AI Feed Has a Familiar Appetite for Your Data",
+      "summary": "What Perfect says it keeps about your viewing history, which website purchases it reports to Meta, and how the tracking prompt changes what it shares on iOS."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfect’s AI Feed Misses the Point: People Care About People",
+      "summary": "Can an AI-generated feed replace human connection? A critique of Perfect’s vision, synthetic filler, and confusing attention with meaningful social life."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Why Did Claude Desktop Check Your Computer?",
+      "summary": "The app asked Anthropic’s servers for permission. Did anyone ask you?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "An AI Label Doesn’t Make a Lie Acceptable",
+      "summary": "A doctor recommends a supplement on camera. The ad says “AI-generated.” Did the doctor ever recommend it?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfakes Make It Easier to Doubt the Truth",
+      "summary": "Imagine a clip that shows money changing hands. What was said ten seconds earlier?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Editing a Video Is Not the Same as Committing Fraud",
+      "summary": "Malaysia’s Cybercrimes Act takes effect on January 1, 2027. What could put a private voice message within section 23?"
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "A Social Media Account Doesn’t Need an Addictive Feed",
+      "summary": "AB 1709 · A friend sends you a goal from Saturday’s game. You tap to watch. Who gets to pick the second video?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Can you trust a popular profile?",
+      "summary": "A photographer wants to license your video. Hundreds of people like the portfolio. How many have you spoken to?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "What’s behind an AI label?",
+      "summary": "A camera can sign a genuine video of last year’s flood. A caption can still call it this morning’s storm."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Did AI train on your video?",
+      "summary": "You posted a clip and licensed it for a festival screening. Which part of that deal covered AI training?"
     }
   }
 }

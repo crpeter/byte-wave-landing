@@ -351,8 +351,8 @@
       "summary": "Elevii au obținut scoruri mai mari cu un chatbot IA și mai mici când acesta a fost retras. De ce Google ar trebui să excludă rezumatele IA din căutările școlare."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Acordul Meta de 17,1 miliarde $ pentru siguranța tinerilor: ce se schimbă și ce nu",
-      "summary": "Structura plăților, controalele pentru tineri, limitele și implicațiile acordului aprobat pentru arhitectura produselor sociale, cu linkuri către surse primare."
+      "title": "Ce obligații are Meta prin acordul privind siguranța adolescenților?",
+      "summary": "Limita zilnică și modul de noapte sunt setări implicite. Mesageria rămâne disponibilă, iar timpul dedicat mesajelor nu se scade din limita zilnică."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "Profesoara IA s-a înșelat.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta spune că fețele sunt ascunse. Testele neerlandeze spun altceva.",
-      "summary": "Cercetători neerlandezi contestă garanțiile Meta privind estomparea fețelor în solicitările către IA a ochelarilor. Dovezile descrise, poziția Meta și procesul aflat în desfășurare."
+      "summary": "Testele olandeze de estompare a fețelor, două hotărâri provizorii și de ce Marktplaats retrage chiar și anunțurile pentru ochelari Meta folosiți."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta spunea că urmărirea este necesară. Tribunalul nu a fost de acord.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Un flux ar trebui să te lase să pleci.",
       "summary": "UE a amendat TikTok cu 1,91 miliarde de euro pentru designul care creează dependență. TikTok intenționează să conteste decizia. Un flux util ar trebui să respecte decizia de a opri vizionarea."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin spune că Meta i-a dat 30 de zile pe WhatsApp.",
+      "summary": "Notificarea WhatsApp pe care Twin spune că a primit-o ridică întrebări despre restricțiile Meta privind IA: termenul din ianuarie 2027, excepții și dependența de platforme."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Fluxul AI al Perfect are un apetit familiar pentru datele tale",
+      "summary": "Feedul de cumpărături AI al lui Perfect promite personalizare. Notificarea sa de confidențialitate descrie analize comportamentale, istoricul reținut de vizionări și rapoarte de achiziție de site-uri web către Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Fluxul AI al Perfect ratează esențialul: oamenilor le pasă de oameni",
+      "summary": "Poate un feed generat de AI să înlocuiască conexiunea umană? O critică a viziunii lui Perfect, umplutură sintetică și atenție confuză cu viața socială semnificativă."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Rețele sociale fără urmărirea comportamentului",
+      "summary": "Recomandările utile nu ar trebui să impună acumularea unor profiluri comportamentale durabile de către companii. Personalizarea locală stabilește o altă limită pentru date."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "De ce ți-a verificat Claude Desktop calculatorul?",
+      "summary": "Aplicația a cerut permisiunea serverelor Anthropic. Dar ție?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "O etichetă IA nu justifică o minciună",
+      "summary": "Un medic recomandă un supliment într-o reclamă generată cu IA. Chiar l-a recomandat vreodată?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfake-urile ne fac să ne îndoim și de imaginile autentice",
+      "summary": "Banii trec dintr-o mână în alta. Ce s-a spus cu zece secunde înainte?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Montajul video în sine nu înseamnă fraudă",
+      "summary": "§ 23 · Pe 30 decembrie, Consiliul Național de Securitate al Malaeziei a atras atenția asupra falsurilor de tip deepfake. Cybercrimes Act 2026 intră în vigoare la 1 ianuarie 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Un cont poate exista fără un flux care creează dependență",
+      "summary": "AB 1709 · Un prieten îți trimite golul de sâmbătă. Apeși să-l vezi. Cine alege al doilea clip?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Poți avea încredere într-un profil popular?",
+      "summary": "Un fotograf vrea să cumpere licența pentru clipul tău. Sute de oameni îi apreciază portofoliul. Cu câți ai vorbit?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Ce ascunde eticheta IA?",
+      "summary": "O cameră poate semna o filmare autentică a inundației de anul trecut. Descrierea o poate atribui totuși furtunii de azi dimineață."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "A fost antrenată o IA cu filmarea ta?",
+      "summary": "Ai publicat un clip și ai autorizat proiecția la un festival. Ce parte din acord acoperea antrenarea IA?"
     }
   },
   "topics": "Subiectele blogului",

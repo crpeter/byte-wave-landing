@@ -127,8 +127,8 @@
       "summary": "Följarna ser hjärtat. Vilken bild fick Facebook se först?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Metas uppgörelse om ungas säkerhet",
-      "summary": "Betalningar, ungdomsskydd och begränsningar i den godkända uppgörelsen på 17,1 miljarder dollar."
+      "title": "Vad kräver förlikningen med Meta om tonåringars säkerhet?",
+      "summary": "Den dagliga tidsgränsen och nattläget är standardinställningar. Meddelanden är fortfarande tillgängliga och tiden för dem räknas inte in i den dagliga gränsen."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Vad betyder ”skapat med AI”?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta säger att ansikten döljs. Nederländska tester säger något annat.",
-      "summary": "Nederländska forskare ifrågasätter Metas löften om ansiktsmaskering vid AI-frågor genom smarta glasögon. Deras beskrivna belägg, Metas ståndpunkt och det pågående målet."
+      "summary": "Nederländska tester av ansiktsmaskering, två tillfälliga beslut och varför Marktplaats tar bort även begagnade Meta-glasögon."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta sa att spårningen var nödvändig. Domstolen höll inte med.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Ett flöde ska låta dig lämna.",
       "summary": "EU gav TikTok böter på 1,91 miljarder euro för beroendeframkallande design. TikTok tänker överklaga. Varför användbara flöden bör respektera människors beslut att sluta titta."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin säger att Meta gav dem 30 dagar på WhatsApp.",
+      "summary": "Twins uppgifter om ett WhatsApp-varsel väcker frågor om Metas AI-begränsningar. Tidsfristen i januari 2027, regionala undantag och plattformsberoende."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfects AI-flöde har en välbekant aptit på dina data",
+      "summary": "Perfect AI-shoppingflöde lovar personalisering. Dess sekretessmeddelande beskriver beteendeanalys, bibehållen visningshistorik och rapporter om webbplatsköp till Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfects AI-flöde missar poängen: människor bryr sig om människor",
+      "summary": "Kan ett AI-genererat flöde ersätta mänsklig anslutning? En kritik av Perfect vision, syntetiska fyllmedel och förvirrande uppmärksamhet med meningsfullt socialt liv."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sociala medier utan beteendespårning",
+      "summary": "Användbara rekommendationer bör inte kräva att företag bygger bestående beteendeprofiler. Lokal anpassning sätter en annan gräns för data."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Varför kontrollerade Claude Desktop din dator?",
+      "summary": "Appen bad Anthropics servrar om lov. Frågade den dig också?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "En AI-märkning gör inte en lögn acceptabel",
+      "summary": "En läkare rekommenderar ett kosttillskott i en AI-reklam. Har läkaren verkligen rekommenderat det?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Deepfakes får oss att tvivla på äkta bilder",
+      "summary": "Pengar byter ägare. Vad sades tio sekunder tidigare?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Videoredigering är inte i sig bedrägeri",
+      "summary": "§ 23 · Den 30 december lyfte Malaysias nationella säkerhetsråd fram deepfakes. Cybercrimes Act 2026 träder i kraft den 1 januari 2027."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Ett konto klarar sig utan ett beroendeframkallande flöde",
+      "summary": "AB 1709 · En vän skickar lördagens mål. Du trycker för att se det. Vem väljer den andra videon?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kan du lita på en populär profil?",
+      "summary": "En fotograf vill licensiera din film. Hundratals gillar bilderna. Hur många har du pratat med?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Vad visar AI-märkningen?",
+      "summary": "En kamera kan signera en äkta film från fjolårets översvämning. Bildtexten kan ändå påstå att filmen visar morgonens oväder."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Tränades AI på din video?",
+      "summary": "Du lade upp ett klipp och gav en festival rätt att visa det. Vilken del av avtalet gällde AI-träning?"
     }
   }
 }

@@ -127,8 +127,8 @@
       "summary": "Je volgers zien het hartje. Welke foto kreeg Facebook zelf te zien?"
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta’s schikking over jongerenveiligheid",
-      "summary": "Betalingen, beperkingen en toezicht in de goedgekeurde schikking van 17,1 miljard dollar."
+      "title": "Wat de schikking met Meta over de veiligheid van tieners inhoudt",
+      "summary": "De daglimiet en de nachtmodus staan standaard aan. Berichten blijven beschikbaar en de tijd die je eraan besteedt telt niet mee voor de daglimiet."
     },
     "/blog/facebook-ai-labels-filters-generated-images.html": {
       "title": "Wat zegt ‘gemaakt met AI’ eigenlijk?",
@@ -408,7 +408,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta zegt dat gezichten verborgen zijn. Nederlandse tests spreken dat tegen.",
-      "summary": "Nederlandse onderzoekers betwisten Meta’s garanties over gezichtsvervaging bij AI-vragen via slimme brillen. Hun beschreven bewijs, Meta’s standpunt en de lopende rechtszaak."
+      "summary": "De Nederlandse tests met gezichtsvervaging, twee kortgedingvonnissen en waarom Marktplaats ook tweedehands Meta-brillen weert."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta zei dat volgen noodzakelijk was. De rechter dacht daar anders over.",
@@ -437,6 +437,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Een feed moet je laten vertrekken.",
       "summary": "De EU legde TikTok een boete van € 1,91 miljard op wegens verslavend ontwerp. TikTok wil in beroep. Waarom nuttige feeds de keuze om te stoppen met kijken moeten respecteren."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin zegt dat Meta het 30 dagen heeft gegeven op WhatsApp.",
+      "summary": "Twin meldt een WhatsApp-waarschuwing over Meta’s AI-beperkingen. De deadline in januari 2027, regionale uitzonderingen en afhankelijkheid van platforms."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "De AI-feed van Perfect heeft een vertrouwde honger naar je gegevens",
+      "summary": "De AI-winkelfeed van Perfect belooft personalisatie. De privacyverklaring beschrijft gedragsanalyses, bewaarde kijkgeschiedenis en website-aankooprapporten aan Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "De AI-feed van Perfect mist de kern: mensen geven om mensen",
+      "summary": "Kan een door AI gegenereerde feed de menselijke verbinding vervangen? Een kritiek op de visie van Perfect, synthetische vuller en verwarrende aandacht met een zinvol sociaal leven."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sociale media zonder gedragsregistratie",
+      "summary": "Nuttige aanbevelingen zouden niet moeten vereisen dat bedrijven blijvende gedragsprofielen opbouwen. Lokale personalisatie stelt een andere grens aan gegevensgebruik."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Waarom controleerde Claude Desktop je computer?",
+      "summary": "De app vroeg de servers van Anthropic om toestemming. En jou?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "Een AI-label maakt een leugen niet aanvaardbaar",
+      "summary": "Een arts prijst een supplement aan in een AI-reclame. Heeft die arts het ooit aanbevolen?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Door deepfakes twijfelen we ook aan echte beelden",
+      "summary": "Geld gaat van hand tot hand. Wat werd er tien seconden eerder gezegd?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Een video bewerken is nog geen fraude",
+      "summary": "§ 23 · Op 30 december wees de Maleisische Nationale Veiligheidsraad op deepfakes. De Cybercrimes Act 2026 treedt op 1 januari 2027 in werking."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Een account kan zonder verslavende feed",
+      "summary": "AB 1709 · Een vriend stuurt je het doelpunt van zaterdag. Je tikt om te kijken. Wie kiest de tweede video?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Kun je een populair profiel vertrouwen?",
+      "summary": "Een fotograaf wil een licentie voor je video. Honderden mensen waarderen het portfolio. Hoeveel heb je gesproken?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Wat zit er achter een AI-label?",
+      "summary": "Een camera kan een echte video van de overstroming van vorig jaar ondertekenen. Volgens het bijschrift kan het toch om de storm van vanochtend gaan."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Is AI getraind met jouw video?",
+      "summary": "Je plaatste een filmpje en gaf een festival toestemming om het te vertonen. Waar stond in die afspraak iets over AI-training?"
     }
   }
 }

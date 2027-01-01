@@ -351,8 +351,8 @@
       "summary": "Yachaqkuna AI chatbotwan aswan hatun puntajeta, hurqusqa kaptintaq aswan pisi puntajeta chaskirqanku. Imaraykutaq Google yachaywasi mask'aykunapi AI resumenkunata mana churananchu."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta-pa $17.1 waranqa millón jovenkunapa seguridad acuerdo: ima tikrakun, ima mana tikrakunchu",
-      "summary": "Aprobasqa acuerdopa pago estructuran, joven controlkuna, limitekuna hinaspa social producto arquitecturapaq implicacionkuna, ñawpaq pukyukunaman t'inkisqa."
+      "title": "Wayna sipaskunata waqaychanapaq rimaykuyqa imatam Meta-manta mañan?",
+      "summary": "Sapa p’unchawpa pacha tupun, tuta llamk’ayninpas qallariymantam llamk’an. Willakuykunataqa kachayta atinkuraqmi. Chay pachataqa manam sapa p’unchawpa tupunpi yupankuchu."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "AI yachachiq pantarqan.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta ninqa uyakuna pakasqam. Países Bajospa pruebakunan hukta nin.",
-      "summary": "Países Bajos t'aqwiriqkuna Meta-pa lentesninwan AI tapuykunapi uyakunata pakasqan nisqanta tapunku. Paykunapa willasqan pruebas, Meta-pa yuyaynin, tribunalpi suyasqa cason ima."
+      "summary": "Países Bajospi uyakunata tutayayachispa pruebakuna, iskay pisi pachapaq kamachikuykuna, imaraykutaq Marktplaats ña llamk’achisqa Meta lenteskunatapas qhatumanta hurqun."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta nirqan qatiyqa necesario kasqanta. Tribunalqa mana yuyaychakurqanchu.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Huk Sinriqa Lluqsinaykipaq Saqisunanmi.",
       "summary": "EUqa TikTok-man adiccionta paqarichiq diseñonrayku €1,91 waranqa millón multata churarqan. TikTok tribunalpi kutin qhawanankupaq mañayta munan. Imarayku allin sinrikuna qhawayta saqiyta akllaq runapa munayninta yupaychananku."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin Nin Meta WhatsApp-pi 30 P’unchaw Plazota Qusqanta.",
+      "summary": "Twin-pa willakusqan WhatsApp willakuyqa Meta-pa AI hark’ayninkunamanta tapukuykunata paqarichin: 2027 enero plazo, mana hark’asqa suyukuna, plataformamanta hap’ipakuy ima."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfectpa AI videokunaqa datoykikunata huñuyta munan",
+      "summary": "Perfectpa AI rantiy videokuna prometekun personalización. Sapanchasqa willakuynin comportamiento t'aqwiykunata, waqaychasqa qhaway willayta chaymanta web kiti rantiy willakuykunata Meta kaqman willan."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfectpa AI videokunaqa kayta qunqan: runakunaqa runakunamanta llakikunku",
+      "summary": "¿AI-manta ruwasqa videokuna runap tinkiyninpa rantinpichu kanman? Perfectpa rikuymanta huk k'amiy, sintético hunt'achiq, hinallataq pantachiq atencionwan significativo kawsay socialwan."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Runakuna tinkina llikakuna, mana ruwasqakunata qatipaspa",
+      "summary": "Allin yuyaychaykunaqa manam empresakunapaq unaypaq ruwasqakuna perfilta huñunata mañananmanchu. Aparatupi munayman hina allichayqa willakuypaq huk saywata qun."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Imaraykutaq Claude Desktop computadoraykita qhawarqan?",
+      "summary": "Appqa Anthropicpa servidorninkunamanta permisota mañakurqan. Qamtari tapurqanchu?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "AI nisqa unanchawanpas llullakuyqa mana allinchu",
+      "summary": "AI ruwasqan willakuypi huk hampiqmi mikhunaman yapana rantiyta yuyaychan. ¿Chiqaptachu chayna yuyaycharqan?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "AI llulla videokunarayku chiqap videotapas iskayrayanchik",
+      "summary": "Huk runa qullqita hukman qun. Chunka segundu ñawpaqta imatataq rimarqanku?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Videota allichayllaqa manam engañaychu",
+      "summary": "§ 23 · 30 de diciembre p’unchawpi Malasiapa Consejo de Seguridad Nacional nisqanqa deepfake nisqamanta rimarqan. Cybercrimes Act 2026 kamachiyqa 1 de enero 2027 p’unchawmanta qallarin."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Llikapi yupayqa mana hap’ichiq willaykunawanpas kanmanmi",
+      "summary": "AB 1709 · Masiykiqa sabadopi golta apachimun. Qhawanaykipaq ñit’inki. Pitaq iskay kaq videota akllan?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Achka runakuna munasqan cuentatachu iñiwaq?",
+      "summary": "Huk fotuq videoykita llamk’achinpaq permisota rantiyta munan. Pachak pachak runakuna llamk’ayninta munanku. Hayk’awanmi rimarqanki?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "AI unanchap qhipanpi imataq kachkan?",
+      "summary": "Cámara qayna watap unu hunt’asqan chiqaq videota digitalwan firmayta atin. Qillqan ichaqa kunan tutamanta para nispa niyta atin."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Videoykiwanchu IA nisqata yachachirqanku?",
+      "summary": "Huk huch’uy videota lluqsichirqanki, festivalpitaq qhawachinankupaq saqirqanki. Rimanakusqaykichikpa mayqin t’aqanpi IA yachachiymanta rimarqankichik?"
     }
   },
   "topics": "Blogpa rimana temankuna",

@@ -351,8 +351,8 @@
       "summary": "Ar MI tērzēšanas robotu skolēni ieguva vairāk punktu, bet bez tā – mazāk. Kāpēc Google būtu jātur MI kopsavilkumi ārpus meklēšanas skolā."
     },
     "/blog/meta-settlement-youth-safety-social-media-design.html": {
-      "title": "Meta $17.1 miljardu izlīgums par jauniešu drošību: kas mainās un kas ne",
-      "summary": "Apstiprinātās vienošanās maksājumu struktūra, jauniešu kontroles iespējas, robežas un ietekme uz sociālo produktu arhitektūru – ar saitēm uz pirmavotiem."
+      "title": "Ko paredz vienošanās ar „Meta” par pusaudžu drošību?",
+      "summary": "Dienas laika ierobežojums un nakts režīms ir noklusējuma iestatījumi. Ziņapmaiņa joprojām ir pieejama, un tās laiks netiek ieskaitīts dienas limitā."
     },
     "/blog/the-ai-teacher-was-wrong.html": {
       "title": "MI skolotāja kļūdījās.",
@@ -404,7 +404,7 @@
     },
     "/blog/meta-smart-glasses-face-blurring-dispute.html": {
       "title": "Meta apgalvo, ka sejas tiek slēptas. Nīderlandes testi rāda pretējo.",
-      "summary": "Nīderlandes pētnieki apstrīd Meta apgalvojumus par seju aizmiglošanu viedbriļļu mākslīgā intelekta pieprasījumos. Aprakstītie pierādījumi, Meta nostāja un vēl neizlemtā tiesas lieta."
+      "summary": "Nīderlandes seju aizmiglošanas testi, divi pagaidu nolēmumi un kāpēc Marktplaats izņem arī lietotu Meta briļļu sludinājumus."
     },
     "/blog/meta-behavioral-advertising-eu-court.html": {
       "title": "Meta apgalvoja, ka izsekošana ir nepieciešama. Tiesa nepiekrita.",
@@ -433,6 +433,54 @@
     "/blog/tiktok-eu-addictive-design-fine.html": {
       "title": "Plūsmai būtu jāļauj jums aiziet.",
       "summary": "ES piemēroja TikTok 1,91 miljarda eiro sodu par atkarību veicinošu dizainu. TikTok plāno pārsūdzību. Kāpēc noderīgām plūsmām būtu jāciena lēmums beigt skatīties."
+    },
+    "/blog/whatsapp-twin-ai-restrictions.html": {
+      "title": "Twin apgalvo, ka Meta tam devusi 30 dienas platformā WhatsApp.",
+      "summary": "Twin aprakstītais WhatsApp paziņojums rada jautājumus par Meta MI ierobežojumiem. 2027. gada janvāra termiņš, reģionālie izņēmumi un atkarība no platformām."
+    },
+    "/blog/perfect-ai-feed-behavioral-tracking.html": {
+      "title": "Perfect MI plūsmai ir pazīstama apetīte pēc jūsu datiem",
+      "summary": "Perfect 's AI iepirkšanās plūsma sola personalizāciju. Tās konfidencialitātes paziņojumā ir aprakstīta uzvedības analīze, saglabātā skatīšanās vēsture un vietņu pirkumu pārskati uzņēmumam Meta."
+    },
+    "/blog/perfect-ai-feed-people-over-slop.html": {
+      "title": "Perfect MI plūsma palaiž garām būtību: cilvēkiem rūp cilvēki",
+      "summary": "Vai AI ģenerēta plūsma var aizstāt cilvēku savienojumu? Perfect vīzijas kritika, sintētisks pildījums un jauc uzmanība ar jēgpilnu sabiedrisko dzīvi."
+    },
+    "/blog/social-media-without-behavioral-tracking.html": {
+      "title": "Sociālie tīkli bez uzvedības izsekošanas",
+      "summary": "Noderīgiem ieteikumiem nevajadzētu prasīt, lai uzņēmumi uzkrātu pastāvīgus uzvedības profilus. Vietēja personalizācija nosaka citādu datu robežu."
+    },
+    "/blog/claude-desktop-device-check.html": {
+      "title": "Kāpēc Claude Desktop pārbaudīja tavu datoru?",
+      "summary": "Lietotne lūdza atļauju Anthropic serveriem. Vai arī tev?"
+    },
+    "/blog/ai-ad-labels-fake-endorsements.html": {
+      "title": "MI marķējums neattaisno melus",
+      "summary": "Ārsts MI veidotā reklāmā iesaka uztura bagātinātāju. Vai viņš to tiešām ir ieteicis?"
+    },
+    "/blog/deepfakes-doubting-real-evidence.html": {
+      "title": "Dziļviltojumi liek apšaubīt arī īstus ierakstus",
+      "summary": "Nauda pāriet no rokas rokā. Kas tika teikts desmit sekundes iepriekš?"
+    },
+    "/blog/malaysia-section-23-video-editing-fraud.html": {
+      "title": "Video rediģēšana pati par sevi nav krāpšana",
+      "summary": "§ 23 · 30. decembrī Malaizijas Nacionālā drošības padome izcēla dziļviltojumus. Cybercrimes Act 2026 stājas spēkā 2027. gada 1. janvārī."
+    },
+    "/blog/california-teen-accounts-addictive-feeds.html": {
+      "title": "Konts var iztikt bez atkarību izraisošas plūsmas",
+      "summary": "AB 1709 · Draugs atsūta sestdien gūtos vārtus. Tu pieskaries ekrānam. Kas izvēlas otro video?"
+    },
+    "/blog/popular-profile-identity-check.html": {
+      "title": "Vai var uzticēties populāram profilam?",
+      "summary": "Fotogrāfs vēlas iegādāties tava video lietošanas tiesības. Simtiem cilvēku patīk viņa darbi. Ar cik esi runājis?"
+    },
+    "/blog/california-platform-provenance.html": {
+      "title": "Ko rāda MI marķējums?",
+      "summary": "Kamera var parakstīt īstu video par pērnā gada plūdiem. Apraksts var vēstīt, ka redzama šī rīta vētra."
+    },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Vai ar tavu video apmācīja MI?",
+      "summary": "Tu publicēji video un atļāvi to rādīt festivālā. Kurš līguma punkts attiecās uz MI apmācību?"
     }
   },
   "topics": "Bloga tēmas",
