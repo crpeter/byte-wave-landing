@@ -78,6 +78,10 @@
       "title": "DI žymos nebuvimas nereiškia, kad vaizdo įrašas tikras.",
       "summary": "Facebook paliko sintetinę vaizdo klastotę internete be DI žymos. Sužinokite, kodėl žymų ir Content Credentials nebuvimas neįrodo vaizdo įrašo tikrumo."
     },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Ar jūsų vaizdo įrašu mokė DI?",
+      "summary": "Paskelbėte įrašą ir leidote jį rodyti festivalyje. Kuris sutarties punktas apėmė DI mokymą?"
+    },
     "/blog/google-schools-ai-search-access.html": {
       "title": "Mokyklos prašė paieškos be DI. „Google“ pagaliau sutiko.",
       "summary": "„Google“ skelbia paieškos valdiklius mokykloms ir šeimoms po siūlomo 1 milijardo dolerių susitarimo su FTC. Kas keičiasi, kas dar neišspręsta ir kodėl svarbus pasirinkimas."

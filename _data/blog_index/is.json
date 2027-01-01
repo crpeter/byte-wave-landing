@@ -78,6 +78,10 @@
       "title": "Engin gervigreindarmerking þýðir ekki að myndbandið sé raunverulegt.",
       "summary": "Facebook lét djúpfölsun vera á netinu án gervigreindarmerkingar. Lestu hvers vegna vöntun á merkingum og Content Credentials sannar ekki að myndband sé raunverulegt."
     },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Var gervigreind þjálfuð á myndbandinu þínu?",
+      "summary": "Þú birtir myndskeið og leyfðir hátíð að sýna það. Hvaða ákvæði samningsins náði til þjálfunar gervigreindar?"
+    },
     "/blog/google-schools-ai-search-access.html": {
       "title": "Skólar báðu um leit án gervigreindar. Google féllst loks á það.",
       "summary": "Google kynnir leitarstillingar fyrir skóla og fjölskyldur eftir tillögu að eins milljarðs dala sátt við FTC. Hvað breytist, hvað er enn óafgreitt og hvers vegna val skiptir máli."

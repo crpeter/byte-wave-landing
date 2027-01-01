@@ -78,6 +78,10 @@
       "title": "MI marķējuma trūkums nenozīmē, ka video ir īsts.",
       "summary": "Facebook atstāja dziļviltojumu internetā bez MI marķējuma. Uzziniet, kāpēc marķējuma un Content Credentials trūkums nevar pierādīt, ka video ir īsts."
     },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Vai ar tavu video apmācīja MI?",
+      "summary": "Tu publicēji video un atļāvi to rādīt festivālā. Kurš līguma punkts attiecās uz MI apmācību?"
+    },
     "/blog/google-schools-ai-search-access.html": {
       "title": "Skolas lūdza meklēšanu bez MI. Google beidzot piekrita.",
       "summary": "Google paziņo par meklēšanas vadības iespējām skolām un ģimenēm pēc ierosināta 1 miljarda dolāru izlīguma ar FTC. Kas mainās, kas vēl nav izlemts un kāpēc izvēle ir svarīga."

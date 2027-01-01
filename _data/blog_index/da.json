@@ -78,6 +78,10 @@
       "title": "Ingen AI-mærkning betyder ikke, at videoen er ægte.",
       "summary": "Facebook lod en deepfake blive online uden AI-mærkning. Læs, hvorfor manglende mærkning og manglende Content Credentials ikke kan bevise, at en video er ægte."
     },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Blev din video brugt til at træne AI?",
+      "summary": "Du lagde et klip ud og gav en festival lov til at vise det. Hvilken del af aftalen dækkede AI-træning?"
+    },
     "/blog/google-schools-ai-search-access.html": {
       "title": "Skoler bad om søgning uden AI. Google sagde endelig ja.",
       "summary": "Google annoncerer søgeindstillinger til skoler og familier efter et foreslået FTC-forlig på 1 milliard dollar. Hvad der ændres, hvad der stadig er uafklaret, og hvorfor valgfrihed betyder noget."

@@ -687,6 +687,10 @@
   ],
   "platforms-creators": [
     {
+      "href": "/blog/ai-training-data-video-consent.html",
+      "tag": "creator-opinion"
+    },
+    {
       "href": "/blog/google-schools-ai-search-access.html",
       "tag": "platform-control-opinion",
       "locales": [

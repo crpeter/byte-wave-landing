@@ -78,6 +78,10 @@
       "title": "Không có nhãn AI không có nghĩa là video thật.",
       "summary": "Facebook đã để một deepfake trực tuyến mà không gắn nhãn AI. Tìm hiểu vì sao thiếu nhãn và Content Credentials không thể chứng minh video là thật."
     },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Video của bạn có được dùng để huấn luyện AI?",
+      "summary": "Bạn đăng một đoạn phim và cấp phép chiếu tại liên hoan phim. Điều khoản nào trong thỏa thuận cho phép huấn luyện AI?"
+    },
     "/blog/google-schools-ai-search-access.html": {
       "title": "Trường học muốn tìm kiếm không có AI. Google cuối cùng đã đồng ý.",
       "summary": "Google công bố công cụ kiểm soát tìm kiếm cho trường học và gia đình sau đề xuất dàn xếp 1 tỷ USD với FTC. Điều thay đổi, điều còn chờ và ý nghĩa của quyền lựa chọn."

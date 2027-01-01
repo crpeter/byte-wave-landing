@@ -78,6 +78,10 @@
       "title": "Bez AI oznake ne znači da je video stvaran.",
       "summary": "Facebook je ostavio deepfake na internetu bez AI oznake. Saznajte zašto nedostatak oznaka i Content Credentials ne može dokazati da je video stvaran."
     },
+    "/blog/ai-training-data-video-consent.html": {
+      "title": "Je li vaš video poslužio za treniranje umjetne inteligencije?",
+      "summary": "Objavili ste snimku i dopustili prikazivanje na festivalu. Koji je dio ugovora obuhvaćao treniranje umjetne inteligencije?"
+    },
     "/blog/google-schools-ai-search-access.html": {
       "title": "Škole su tražile pretraživanje bez AI-ja. Google je konačno pristao.",
       "summary": "Google najavljuje postavke pretraživanja za škole i obitelji nakon predložene nagodbe s FTC-om u iznosu od milijardu dolara. Što se mijenja, što još nije riješeno i zašto je izbor važan."
