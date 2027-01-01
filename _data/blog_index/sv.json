@@ -482,6 +482,10 @@
       "title": "Vad visar AI-märkningen?",
       "summary": "En kamera kan signera en äkta film från fjolårets översvämning. Bildtexten kan ändå påstå att filmen visar morgonens oväder."
     },
+    "/blog/china-ai-law-dubbing.html": {
+      "title": "Vem bestämmer vad dubbrösten säger?",
+      "summary": "En oberoende filmare märker dubbningen som AI-genererad. Visar märkningen vilka ord verktyget vägrade uttala?"
+    },
     "/blog/ai-training-data-video-consent.html": {
       "title": "Tränades AI på din video?",
       "summary": "Du lade upp ett klipp och gav en festival rätt att visa det. Vilken del av avtalet gällde AI-träning?"

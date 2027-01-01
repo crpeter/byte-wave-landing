@@ -478,6 +478,10 @@
       "title": "Hvad viser et AI-mærke?",
       "summary": "Et kamera kan signere en ægte video af sidste års oversvømmelse. Billedteksten kan stadig påstå, at optagelsen viser morgenens storm."
     },
+    "/blog/china-ai-law-dubbing.html": {
+      "title": "Hvem bestemmer, hvad dubbingstemmen siger?",
+      "summary": "En uafhængig filmskaber mærker sin dubbing som AI-genereret. Viser mærket, hvilke ord værktøjet nægtede at udtale?"
+    },
     "/blog/ai-training-data-video-consent.html": {
       "title": "Blev din video brugt til at træne AI?",
       "summary": "Du lagde et klip ud og gav en festival lov til at vise det. Hvilken del af aftalen dækkede AI-træning?"

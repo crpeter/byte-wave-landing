@@ -482,6 +482,10 @@
       "title": "Hva viser et KI-merke?",
       "summary": "Et kamera kan signere en ekte video fra fjorårets flom. Bildeteksten kan likevel si at opptaket viser uværet i morges."
     },
+    "/blog/china-ai-law-dubbing.html": {
+      "title": "Hvem bestemmer hva dubbestemmen sier?",
+      "summary": "En uavhengig filmskaper merker dubbingen som KI-generert. Viser merkingen hvilke ord verktøyet nektet å uttale?"
+    },
     "/blog/ai-training-data-video-consent.html": {
       "title": "Ble videoen din brukt til å trene KI?",
       "summary": "Du la ut et klipp og ga en festival lov til å vise det. Hvilken del av avtalen dekket KI-trening?"

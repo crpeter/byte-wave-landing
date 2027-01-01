@@ -482,6 +482,10 @@
       "title": "Miten tarkistat tekoälymerkinnän perusteet?",
       "summary": "Kamera voi allekirjoittaa aidon videon viime vuoden tulvasta. Kuvateksti voi silti väittää sen näyttävän aamun myrskyn."
     },
+    "/blog/china-ai-law-dubbing.html": {
+      "title": "Kuka päättää, mitä dubbauksessa sanotaan?",
+      "summary": "Riippumaton elokuvantekijä merkitsee dubbauksen tekoälyllä tuotetuksi. Kertooko merkintä, mitä sanoja työkalu kieltäytyi lausumasta?"
+    },
     "/blog/ai-training-data-video-consent.html": {
       "title": "Koulutettiinko tekoälyä videollasi?",
       "summary": "Julkaisit videon ja annoit luvan esittää sen festivaalilla. Mikä sopimuksen kohta koski tekoälyn koulutusta?"
