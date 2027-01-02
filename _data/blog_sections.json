@@ -658,6 +658,10 @@
   ],
   "protect-your-privacy": [
     {
+      "href": "/blog/childhood-family-channel-consent.html",
+      "tag": "privacy-opinion"
+    },
+    {
       "href": "/blog/claude-desktop-device-check.html",
       "tag": "privacy-opinion",
       "brand": "Anthropic",
