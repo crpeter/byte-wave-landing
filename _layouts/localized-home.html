@@ -83,6 +83,18 @@
             }
         }
     </script>
+    {% if page.search_image %}
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "url": {{ page.url | absolute_url | jsonify }},
+            "isPartOf": { "@id": "https://bytewaveai.com/#website" },
+            "mainEntity": { "@id": "https://bytewaveai.com/#app" },
+            "primaryImageOfPage": {{ page.search_image | absolute_url | jsonify }}
+        }
+    </script>
+    {% endif %}
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
