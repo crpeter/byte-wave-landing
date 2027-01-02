@@ -458,6 +458,10 @@
       "title": "Claude Desktop 為什麼要檢查你的電腦？",
       "summary": "應用程式向 Anthropic 的伺服器請求許可。它問過你嗎？"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "租屋廣告裡的照片，看得到原圖嗎？",
+      "summary": "調整曝光可以讓窗外的景色更清楚。把對面的大樓修掉，等於承諾了一片你看不到的風景。"
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "標示 AI 生成，也不能說謊",
       "summary": "一則標明由 AI 生成的廣告裡，醫師推薦了營養補充品。這位醫師真的推薦過嗎？"

@@ -478,6 +478,10 @@
       "title": "Why Did Claude Desktop Check Your Computer?",
       "summary": "The app asked Anthropic’s servers for permission. Did anyone ask you?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Can you see the original rental photo?",
+      "summary": "Correcting exposure can show the view more clearly. Editing out the building across the street promises a view you won’t get."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "An AI Label Doesn’t Make a Lie Acceptable",
       "summary": "A doctor recommends a supplement on camera. The ad says “AI-generated.” Did the doctor ever recommend it?"

@@ -458,6 +458,10 @@
       "title": "¿Por qué examinó Claude Desktop tu ordenador?",
       "summary": "La aplicación pidió permiso a los servidores de Anthropic. ¿Y a ti?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "¿Puedes ver la foto original del piso en alquiler?",
+      "summary": "Corregir la exposición puede aclarar la vista. Borrar el edificio de enfrente promete una vista que no tendrás."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "Una etiqueta de IA no justifica una mentira",
       "summary": "Un médico recomienda un suplemento en un anuncio generado con IA. ¿De verdad lo recomendó alguna vez?"

@@ -454,6 +454,10 @@
       "title": "Zakaj je Claude Desktop preverjal vaš računalnik?",
       "summary": "Aplikacija je za dovoljenje vprašala strežnike podjetja Anthropic. Kaj pa vas?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Ali lahko vidite izvirno fotografijo stanovanja za najem?",
+      "summary": "Popravek osvetlitve lahko razjasni pogled. Izbris stavbe nasproti obljublja razgled, ki ga ne bo."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "Oznaka UI ne opravičuje laži",
       "summary": "Zdravnik v oglasu, ustvarjenem z UI, priporoča prehransko dopolnilo. Ga je res kdaj priporočil?"

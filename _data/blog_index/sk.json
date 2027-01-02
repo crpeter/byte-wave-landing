@@ -454,6 +454,10 @@
       "title": "Prečo Claude Desktop kontroloval váš počítač?",
       "summary": "Aplikácia požiadala servery Anthropic o povolenie. A vás?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Môžete vidieť pôvodnú fotku bytu na prenájom?",
+      "summary": "Úprava expozície môže výhľad vyjasniť. Vymazanie domu oproti sľubuje výhľad, ktorý mať nebudete."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "Označenie AI neospravedlňuje lož",
       "summary": "Lekár v reklame vytvorenej AI odporúča výživový doplnok. Odporučil ho vôbec niekedy?"

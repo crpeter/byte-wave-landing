@@ -454,6 +454,10 @@
       "title": "De ce ți-a verificat Claude Desktop calculatorul?",
       "summary": "Aplicația a cerut permisiunea serverelor Anthropic. Dar ție?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Poți vedea fotografia originală a locuinței de închiriat?",
+      "summary": "Corectarea expunerii poate clarifica priveliștea. Ștergerea blocului de vizavi promite o vedere pe care nu o vei avea."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "O etichetă IA nu justifică o minciună",
       "summary": "Un medic recomandă un supliment într-o reclamă generată cu IA. Chiar l-a recomandat vreodată?"

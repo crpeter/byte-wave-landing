@@ -454,6 +454,10 @@
       "title": "Zašto je Claude Desktop provjeravao vaše računalo?",
       "summary": "Aplikacija je zatražila dopuštenje od Anthropicovih poslužitelja. A od vas?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Možete li vidjeti izvornu fotografiju stana za najam?",
+      "summary": "Ispravak ekspozicije može razjasniti pogled. Brisanje zgrade preko puta obećava pogled kojeg neće biti."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "Oznaka umjetne inteligencije ne opravdava laž",
       "summary": "Liječnik u oglasu izrađenom umjetnom inteligencijom preporučuje dodatak prehrani. Je li ga ikad doista preporučio?"
