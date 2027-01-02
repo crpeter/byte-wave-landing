@@ -1,11 +1,40 @@
 title: Edit on your device.
 gallery: Watch videos made with ByteWave
 open_video: Open video
+feature_grid: true
 items:
+  templates:
+    title: Templates
+    description: Start with a ready-made template or describe the edit you want. Fine-tune the timing, colors and transitions, then save it for your next video.
+    note: Generating a custom template requires Apple Intelligence.
   edit-locally:
-    title: Edit locally.
+    title: Layout
+    description: Show two angles of the same moment side by side. Mix photos and videos in a single frame and adjust the size and position of each one.
   music-wakes-the-light:
-    title: Music wakes the light.
+    title: Audio-aware filters
+    description: Unmute the video to hear what drives the light. Watch the globe pulse as the music changes.
   code-your-own-effects:
-    title: Code your own effects.
+    title: Code your own effects
+    description: Open a filter in the Metal shader editor. Change the code and see the effect on your footage as you work.
     alt: ByteWave’s shader editor on an iPad, with code beside a live effect combining sunset and beach footage
+more_tools: More editing tools
+preview_notice: Video previews coming soon.
+upcoming:
+  - id: stickers
+    title: Stickers
+    description: Layer images and stickers over your footage.
+  - id: transitions
+    title: Transitions
+    description: Pick a transition and adjust how long it lasts.
+  - id: speed
+    title: Speed ramps
+    description: Slow down a jump at its peak and speed up the landing.
+  - id: captions
+    title: Captions
+    description: Turn speech into timed captions on your device.
+  - id: audio
+    title: Audio
+    description: Mix music, voiceovers and sound effects on separate tracks.
+  - id: export
+    title: Advanced Export
+    description: Queue different versions of the same edit.

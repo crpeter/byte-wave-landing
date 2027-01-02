@@ -1,10 +1,11 @@
-<section class="product-previews" id="see-bytewave" aria-labelledby="showcase-title">
+<section class="product-previews{% if home_previews.feature_grid %} product-previews--features{% endif %}" id="see-bytewave" aria-labelledby="showcase-title">
     <div class="product-previews-intro">
         <h2 id="showcase-title">{{ home_previews.title | escape }}</h2>
     </div>
     <div class="product-previews-grid">
         {% assign localized_media = site.data.home_preview_media_localized[page.lang] %}
         {% for shared_preview in site.data.home_preview_media %}
+        {% if shared_preview.lang and shared_preview.lang != page.lang %}{% continue %}{% endif %}
         {% assign preview = localized_media.items[shared_preview.id] | default: shared_preview %}
         {% assign preview_copy = home_previews.items[preview.id] %}
         <figure class="product-preview" style="--preview-ratio: {{ preview.width }} / {{ preview.height }}; --preview-weight: {{ preview.width | times: 1.0 | divided_by: preview.height }}">
@@ -33,9 +34,41 @@
             {% endif %}
             <figcaption>
                 <h3 id="preview-{{ preview.id }}-title">{{ preview_copy.title | escape }}</h3>
+                {% if preview_copy.description %}<p>{{ preview_copy.description | escape }}</p>{% endif %}
+                {% if preview_copy.note %}<p class="preview-note">{{ preview_copy.note | escape }}</p>{% endif %}
             </figcaption>
         </figure>
         {% endfor %}
     </div>
+    {% if home_previews.upcoming %}
+    <div class="preview-upcoming">
+        <div class="preview-upcoming-intro">
+            <h3>{{ home_previews.more_tools | escape }}</h3>
+            <p>{{ home_previews.preview_notice | escape }}</p>
+        </div>
+        <ul role="list">
+            {% for tool in home_previews.upcoming %}
+            <li>
+                <span class="preview-icon preview-icon--{{ tool.id }}" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        {% case tool.id %}
+                        {% when 'stickers' %}<path d="M5 7V3h11l5 5v9h-4M3 7h10l4 4v10H3zM13 7v4h4"/>
+                        {% when 'transitions' %}<path d="M3 5l8 7-8 7zM21 5l-8 7 8 7z"/>
+                        {% when 'speed' %}<path d="M4 18a10 10 0 1 1 16 0M12 14l5-6M5 12h1M8 7l1 1M12 5v1"/><circle cx="12" cy="14" r="1.5"/>
+                        {% when 'captions' %}<path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5 3v-3H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM7 9h4m3 0h3M7 13h10"/>
+                        {% when 'audio' %}<path d="M3 10v4M7.5 6v12M12 3v18M16.5 8v8M21 10v4"/>
+                        {% when 'export' %}<path d="M12 14V2m-4 4 4-4 4 4M8 10H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-3"/>
+                        {% endcase %}
+                    </svg>
+                </span>
+                <div>
+                    <h4>{{ tool.title | escape }}</h4>
+                    <p>{{ tool.description | escape }}</p>
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endif %}
     <a class="product-previews-gallery" href="{{ gallery.url | default: '/gallery/' | relative_url }}">{{ home_previews.gallery | escape }}</a>
 </section>

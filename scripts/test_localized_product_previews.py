@@ -35,6 +35,18 @@ def main(rendered=None):
     manifest = json.loads((ROOT / '_data/home_preview_media_localized.json').read_text())
     english = Previews()
     english.feed((rendered / 'index.html').read_text())
+    shared = {'edit-locally', 'music-wakes-the-light', 'code-your-own-effects'}
+    assert set(english.media) == shared | {'templates'}, 'English feature grid must include Templates'
+    templates = english.media['templates']
+    template_path = '/assets/landing/product-previews/en/templates'
+    assert (templates['width'], templates['height']) == ('720', '1418')
+    assert templates['poster'] == template_path + '.jpg' and templates['preload'] == 'none'
+    assert 'data-bw-player' in templates and 'playsinline' in templates
+    for extension in ('.jpg', '.mp4'):
+        asset = ROOT / (template_path[1:] + extension)
+        assert asset.is_file() and asset.stat().st_size > 1024, ('missing Templates media', asset)
+    thumbnail = '/assets/landing/bytewave-editor-tools.png'
+    assert (ROOT / thumbnail[1:]).stat().st_size > 1024, 'missing English search thumbnail'
     locales = sorted(path.stem for path in (ROOT / '_data/i18n').iterdir() if path.is_file())
     assert set(manifest) == set(locales) - {'en'}, 'Every non-English locale must have translated preview media'
     assert 'en' not in manifest, 'English previews must keep their approved assets'
@@ -43,7 +55,15 @@ def main(rendered=None):
         home = (rendered / slug / 'index.html').read_text()
         parsed = Previews()
         parsed.feed(home)
-        assert set(parsed.media) == set(english.media), (locale, 'missing preview')
+        if locale == 'en':
+            assert f'"primaryImageOfPage": "https://bytewaveai.com{thumbnail}"' in home
+            assert f'<source src="{template_path}.mp4" type="video/mp4">' in home, 'wrong Templates video'
+            assert f'href="{template_path}.mp4"' in home, 'missing Templates fallback'
+            assert 'product-previews--features' in home and 'preview-upcoming' in home
+        else:
+            assert thumbnail not in home, (locale, 'English search thumbnail leaked')
+            assert set(parsed.media) == shared, (locale, 'unexpected preview set')
+            assert 'product-previews--features' not in home and 'preview-upcoming' not in home, locale
         assert all(
             parsed.media['music-wakes-the-light'].get(key) == english.media['music-wakes-the-light'].get(key)
             for key in ('data-stream', 'data-compatible', 'poster', 'width', 'height')

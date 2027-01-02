@@ -1,12 +1,16 @@
 # English homepage product previews
 
-These English assets are the defaults for the homepage previews. The first and third panels use localized media when supplied in `_data/home_preview_media_localized.json`; otherwise they retain these English assets with translated headings, captions, image descriptions and player labels. The text-free music video remains shared.
+These English assets are the defaults for the homepage previews. The Layout and effects panels use localized media when supplied in `_data/home_preview_media_localized.json`; otherwise they retain these English assets with translated headings, captions, image descriptions and player labels. The text-free music video remains shared.
 
 | Source upload | Website asset | Use |
 | --- | --- | --- |
 | `2.mp4` | `edit-locally.mp4` | English Edit locally preview, supplied for the brightness-corrected version |
 | `source-assets/music-wakes-the-light/BBF59C2D-705B-43B1-A19D-05F31195F936-stamped.MOV` | `music-wakes-the-light-gamut.mp4` | Full 2:59 English Music wakes the light preview, including the supplied ending credit |
 | `06-code-your-own-effects.png` | `code-your-own-effects.png` | Original effects screenshot; no effects video supplied yet |
+
+## Templates
+
+The English-only demo uses the full 11.67-second Templates recording. The 720 × 1418 H.264 MP4 is 30 fps SDR Rec.709 with fast-start headers. The silent audio track and recording metadata were removed. The poster comes from 00:00:10, after Frost Line Passage appears.
 
 ## Edit locally
 
@@ -41,7 +45,7 @@ The section heading is:
 
 There is no repeated “Make something real” heading or explanatory paragraph.
 
-Localized copy lives in `_data/home_previews/`, and shared asset mappings live in `_data/home_preview_media.yml`, rendered by `_includes/home-product-previews.html`. On desktop, the three previews have equal image height and widths proportional to their actual source ratios. The 9:16 music video is wider than the App Store screenshots; nothing is cropped, stretched or letterboxed. On mobile, panels stack and each retains its source ratio. To replace the effects still with a video later, add the video and poster, then replace its `image` field with `video` and `poster` fields in the shared media file.
+Localized copy lives in `_data/home_previews/`, and shared asset mappings live in `_data/home_preview_media.yml`, rendered by `_includes/home-product-previews.html`. English opts into the two-column feature grid via `feature_grid` and lists demos awaiting footage under `upcoming`. The other locales keep their three equal-height previews. A media entry with a `lang` key only renders for that locale. The 9:16 music video is wider than the App Store screenshots; nothing is cropped, stretched or letterboxed. On mobile, panels stack and each retains its source ratio. To promote a tool from the English preview list, move its copy from `upcoming` to `items` under its ID, then supply a matching `lang: en` media entry with video, poster and dimensions.
 
 Localized media overrides are selected independently for each panel. See `source-assets/localized-product-previews/README.md` for the App Store locale mappings and reproducible web preparation.
 

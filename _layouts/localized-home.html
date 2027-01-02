@@ -83,6 +83,18 @@
             }
         }
     </script>
+    {% if page.search_image %}
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "url": {{ page.url | absolute_url | jsonify }},
+            "isPartOf": { "@id": "https://bytewaveai.com/#website" },
+            "mainEntity": { "@id": "https://bytewaveai.com/#app" },
+            "primaryImageOfPage": {{ page.search_image | absolute_url | jsonify }}
+        }
+    </script>
+    {% endif %}
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
@@ -537,7 +549,7 @@
     </style>
     <link rel="stylesheet" href="/assets/css/landing.css?v=8a481a485a93">
     <link rel="stylesheet" href="/assets/css/site.css?v=ce82222fd12b">
-    {% if home_previews %}<link rel="stylesheet" href="/assets/css/product-previews.css?v=b367e079b561">{% endif %}
+    {% if home_previews %}<link rel="stylesheet" href="/assets/css/product-previews.css?v=dec5449900c1">{% endif %}
 {% include localized-nav-styles.html %}
 </head>
 <body class="site-page site-home">
