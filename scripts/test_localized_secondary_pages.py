@@ -554,17 +554,22 @@ for lang in preview_locales:
     prefix = f"/{slug}" if slug else ""
     assert (SOURCE / "_data/home_previews" / f"{lang}.yml").is_file(), (lang, "missing preview translation")
     home = (RENDERED / slug / "index.html").read_text()
-    section = re.search(r'<section class="product-previews"[^>]*>(.*?)</section>', home, re.S)
+    section = re.search(r'<section [^>]*id="see-bytewave"[^>]*>(.*?)</section>', home, re.S)
     assert section, (lang, "missing product previews")
     preview = section[1]
     heading = re.search(r'<h2 id="showcase-title">([^<]+)</h2>', preview)
     assert heading and unescape(heading[1]).strip(), (lang, "empty preview heading")
     assert (unescape(heading[1]) == english_heading) == (lang == "en"), (lang, "preview heading language")
     captions = re.findall(r'<h3 id="preview-([^"]+)-title">([^<]+)</h3>', preview)
-    assert [key for key, _ in captions] == ["edit-locally", "music-wakes-the-light", "code-your-own-effects"], (lang, "preview cards")
+    expected_cards = ["edit-locally", "music-wakes-the-light", "code-your-own-effects"]
+    if lang == "en":
+        expected_cards.insert(0, "templates")
+    assert [key for key, _ in captions] == expected_cards, (lang, "preview cards")
     assert all(unescape(text).strip() for _, text in captions), (lang, "empty preview caption")
     parsed = Markup(); parsed.feed(preview)
-    assert (parsed.h2, parsed.gallery_figcaption, parsed.gallery_video, parsed.video_with_labels) == (1, 3, 2, 2), (lang, "preview structure")
+    expected_videos = 3 if lang == "en" else 2
+    assert (parsed.h2, parsed.gallery_figcaption) == (1, len(expected_cards)), (lang, "preview structure")
+    assert parsed.gallery_video == parsed.video_with_labels == expected_videos, (lang, "labeled preview videos")
     assert re.search(r'<img\b[^>]*alt="[^"]+"', preview), (lang, "missing preview image description")
     assert f'href="{prefix}/gallery/"' in preview, (lang, "preview gallery destination")
     labels = re.findall(r'data-bw-labels="([^"]+)"', preview)
