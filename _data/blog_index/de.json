@@ -458,6 +458,10 @@
       "title": "Warum prüfte Claude Desktop deinen Rechner?",
       "summary": "Die App bat die Server von Anthropic um Erlaubnis. Und dich?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Ist das Originalfoto der Mietwohnung zu sehen?",
+      "summary": "Eine Belichtungskorrektur kann die Aussicht deutlicher zeigen. Wer das Haus gegenüber wegretuschiert, verspricht eine Aussicht, die es nicht gibt."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "Ein KI-Hinweis rechtfertigt keine Lüge",
       "summary": "Ein Arzt empfiehlt in einem KI-generierten Werbespot ein Nahrungsergänzungsmittel. Hat er es je empfohlen?"

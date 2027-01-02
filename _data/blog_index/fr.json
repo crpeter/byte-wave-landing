@@ -458,6 +458,10 @@
       "title": "Pourquoi Claude Desktop a-t-il inspecté votre ordinateur ?",
       "summary": "L’application a demandé la permission aux serveurs d’Anthropic. Et à vous ?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Peut-on voir la photo originale de la location ?",
+      "summary": "Corriger l’exposition peut rendre la vue plus nette. Effacer l’immeuble d’en face, c’est promettre une vue que vous n’aurez pas."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "Une mention « IA » ne justifie pas un mensonge",
       "summary": "Un médecin vante un complément alimentaire dans une publicité générée par IA. L’a-t-il vraiment recommandé ?"

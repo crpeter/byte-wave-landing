@@ -458,6 +458,10 @@
       "title": "Claude Desktop はなぜあなたのパソコンを調べたのか？",
       "summary": "アプリは Anthropic のサーバーに許可を求めた。あなたには？"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "賃貸物件の写真、元の画像は見られますか？",
+      "summary": "露出を直せば景色が見やすくなります。向かいのビルを消すと、実際には見えない眺めを約束することになります。"
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "AI生成と明記しても、うそは許されない",
       "summary": "AI生成と表示された広告で医師がサプリを勧めている。その医師は本当に勧めたのだろうか。"

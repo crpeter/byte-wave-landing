@@ -454,6 +454,10 @@
       "title": "Miks kontrollis Claude Desktop sinu arvutit?",
       "summary": "Rakendus küsis luba Anthropicu serveritelt. Kas ka sinult?"
     },
+    "/blog/original-rental-photo.html": {
+      "title": "Kas näed üürikorteri originaalfotot?",
+      "summary": "Särituse korrigeerimine võib vaadet selgemaks teha. Vastasmaja kustutamine lubab vaadet, mida sa ei saa."
+    },
     "/blog/ai-ad-labels-fake-endorsements.html": {
       "title": "Tehisintellekti märge ei õigusta valet",
       "summary": "Arst soovitab tehisintellekti loodud reklaamis toidulisandit. Kas ta on seda üldse soovitanud?"
