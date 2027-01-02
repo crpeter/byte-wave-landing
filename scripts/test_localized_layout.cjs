@@ -192,6 +192,32 @@ async function screenshots(browser, base, kind) {
         }
         if (size.width<=390) report(data.cellOverflow.length===0,id+' table cell bounds',{overflow:data.cellOverflow});
         report(data.staticSunrise,id+' golden sunrise loaded without background video controls');
+        if (lang === 'en') {
+          const previews = page.locator('#see-bytewave');
+          const grid = await previews.evaluate(section => {
+            const figures = [...section.querySelectorAll('.product-preview')];
+            const pending = section.querySelector('.preview-upcoming');
+            return {
+              columns: getComputedStyle(section.querySelector('.product-previews-grid')).gridTemplateColumns.split(' ').length,
+              count: figures.length,
+              uncropped: figures.every(figure => {
+                const media = figure.querySelector('video, img');
+                const rect = media.getBoundingClientRect();
+                return rect.width > 0 && rect.height > 0 && getComputedStyle(media).objectFit === 'contain' &&
+                  Math.abs(rect.width - rect.height * Number(media.getAttribute('width')) / Number(media.getAttribute('height'))) < 1;
+              }),
+              pending: pending?.querySelectorAll('li').length,
+              inert: !pending?.querySelector('a, video, button')
+            };
+          });
+          report(grid.count === 4 && grid.columns === (size.width > 700 ? 2 : 1) && grid.uncropped,
+            id+' responsive feature grid with original media ratios', grid);
+          report(grid.pending === 6 && grid.inert, id+' upcoming videos have no inactive controls', grid);
+          if (size.width !== 320) {
+            await previews.locator('img').evaluate(img => { img.loading = 'eager'; return img.decode(); });
+            await previews.screenshot({path:capture('after', 'en-features-' + size.width), animations:'disabled'});
+          }
+        }
         if (size.width===1440) {
           const expected=CANONICAL_URL+(slug?'/'+slug+'/':'/');
           report(data.canonical===expected,id+' self canonical',{canonical:data.canonical});

@@ -1,3 +1,9 @@
+- id: templates
+  lang: en
+  video: /assets/landing/product-previews/en/templates.mp4
+  poster: /assets/landing/product-previews/en/templates.jpg
+  width: 720
+  height: 1418
 - id: edit-locally
   video: /assets/landing/product-previews/en/edit-locally.mp4
   stream: /assets/landing/product-previews/en/edit-locally/playlist.m3u8

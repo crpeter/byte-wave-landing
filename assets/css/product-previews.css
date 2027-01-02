@@ -24,3 +24,84 @@
 
 /* Keep diacritics and joining scripts clear in translated headings. */
 .product-previews:lang(ar) h2, .product-previews:lang(km) h2, .product-previews:lang(th) h2 { letter-spacing: normal; line-height: 1.45; }
+
+/* Opt in per locale. Use each source ratio to align the portrait demos without cropping the editor. */
+.product-previews--features .product-previews-grid,
+.preview-upcoming ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2rem, 4vw, 3.5rem);
+}
+.product-previews--features .product-previews-grid { row-gap: 3.5rem; }
+.product-previews--features .product-preview {
+  --media-height: min(39vw, 29rem);
+  display: grid;
+  grid-template-columns: calc(var(--media-height) * var(--preview-weight)) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 2vw, 1.75rem);
+}
+.product-previews--features figcaption { margin: 0; }
+.product-previews--features h3 {
+  font-size: clamp(1.375rem, 2.1vw, 1.75rem);
+  line-height: 1.16;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+.product-previews--features p { line-height: 1.55; text-wrap: pretty; }
+.product-previews--features .preview-note,
+.preview-upcoming p { color: var(--text-muted); font-size: .9rem; }
+.preview-note { margin-top: .85rem; }
+.preview-upcoming { margin-top: 4rem; }
+.preview-upcoming-intro {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-bottom: 1.25rem;
+}
+.preview-upcoming ul { list-style: none; }
+.preview-upcoming li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.2rem;
+  border-top: 1px solid var(--border);
+}
+.preview-upcoming h4 { font-size: 1.1rem; line-height: 1.35; margin-bottom: .25rem; }
+.preview-icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3.375rem;
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  color: #fff;
+  background: var(--badge, var(--surface));
+}
+.preview-icon--stickers { --badge: #7345ef; }
+.preview-icon--transitions { --badge: #008dea; }
+.preview-icon--speed { --badge: #f43561; }
+.preview-icon--captions { --badge: #c533dc; }
+.preview-icon--audio { --badge: #0488de; }
+.preview-icon--export { --badge: #12a957; }
+@media (max-width: 64rem) {
+  .product-previews--features .product-preview {
+    --media-height: min(70vw, 32rem);
+    display: flex;
+    align-items: center;
+    max-width: 25rem;
+    margin-inline: auto;
+  }
+  .product-previews--features .bw-player,
+  .product-previews--features .product-preview-image {
+    width: min(100%, calc(var(--media-height) * var(--preview-weight)));
+  }
+  .product-previews--features figcaption { width: 100%; }
+}
+@media (max-width: 700px) {
+  .product-previews--features .product-previews-grid,
+  .preview-upcoming ul { grid-template-columns: minmax(0, 1fr); }
+  .product-previews--features .product-previews-grid { row-gap: 2.5rem; }
+  .product-previews--features .product-preview { --media-height: min(140vw, 34rem); }
+  .preview-upcoming { margin-top: 3rem; }
+}
