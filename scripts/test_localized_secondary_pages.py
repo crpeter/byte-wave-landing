@@ -304,7 +304,7 @@ print("Verified both AI-label guides in all 17 languages, including citations, s
 
 # Check the complete article body and resolve each source link across editions.
 article_counts = {
-    "tiktok-privacy-settlement-trump-arch": (3, 9, 3),
+    "tiktok-privacy-settlement-trump-arch": (4, 13, 3),
     "anthropic-tegmark-democratic-control": (5, 18, 3),
     "adobe-firefly-partner-models-creative-control": (4, 8, 2),
     "california-openai-agent-testing-lawsuit": (4, 9, 2),
